@@ -1,0 +1,1279 @@
+{
+ "id": "t25",
+ "title": "Practice Test 25",
+ "speakers": {
+  "Narrator": "N",
+  "Andre": "M",
+  "Nurse": "F",
+  "Kelly": "F",
+  "Hamid": "M",
+  "Manager": "F",
+  "Reporter": "M",
+  "Rosa": "F",
+  "Tim": "M",
+  "Joy": "F",
+  "Host": "M",
+  "Yvonne": "F",
+  "Kurt": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a nurse at a medical clinic.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Nurse",
+        "Maple Family Clinic, this is the nurse's line."
+       ],
+       [
+        "Andre",
+        "Hi, I'm travelling to Peru in five weeks, and I wanted to ask about vaccines."
+       ],
+       [
+        "Nurse",
+        "Good timing. Many travel vaccines need a few weeks to work, so five weeks is about right. Where in Peru will you be?"
+       ],
+       [
+        "Andre",
+        "Lima for a few days, then hiking near Cusco, and maybe a few days in the Amazon."
+       ],
+       [
+        "Nurse",
+        "The Amazon region changes things a bit. You'll probably need a yellow fever vaccine, and you should talk to the doctor about medication to prevent malaria."
+       ],
+       [
+        "Andre",
+        "Can I get all of that here?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the man calling?",
+        "opts": [
+         "To ask about travel vaccines",
+         "To book a regular check-up",
+         "To get test results",
+         "To refill a prescription"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the nurse say five weeks is good timing?",
+        "opts": [
+         "The doctor is away next month.",
+         "The clinic is busy later.",
+         "Some vaccines take weeks to work.",
+         "Flights are cheaper then."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What part of the trip affects the vaccines he needs?",
+        "opts": [
+         "The flight",
+         "Cusco's restaurants",
+         "Lima",
+         "The Amazon region"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Nurse",
+        "Most vaccines, yes. But yellow fever vaccine is only given at certified travel clinics. The closest one is at the hospital downtown. I'll give you their number."
+       ],
+       [
+        "Andre",
+        "Okay. Is it covered by my health plan?"
+       ],
+       [
+        "Nurse",
+        "Travel vaccines usually aren't covered. The yellow fever vaccine costs around one hundred and fifty dollars. Some workplace insurance plans pay for part of it."
+       ],
+       [
+        "Andre",
+        "I'll check. Should I see the doctor here first?"
+       ],
+       [
+        "Nurse",
+        "Yes. Book an appointment with Dr. Hall about the malaria medication and any other vaccines. Bring your vaccination records if you have them. That way, we won't give you vaccines you've already had."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where can the man get the yellow fever vaccine?",
+        "opts": [
+         "At this clinic",
+         "At a certified travel clinic",
+         "At any pharmacy",
+         "At the airport"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the nurse say about cost?",
+        "opts": [
+         "All vaccines are free.",
+         "The airline will pay.",
+         "The clinic will pay.",
+         "Travel vaccines usually are not covered."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should the man bring his vaccination records?",
+        "opts": [
+         "To avoid repeating vaccines",
+         "To prove he is healthy",
+         "For his insurance",
+         "For his passport"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Andre",
+        "I'm not sure where my records are. I got most vaccines as a child in Haiti."
+       ],
+       [
+        "Nurse",
+        "That's okay. If you can't find them, the doctor may do a simple blood test for some vaccines, or just give a booster to be safe. Also, since you'll be at high altitude near Cusco, ask the doctor about altitude sickness."
+       ],
+       [
+        "Andre",
+        "I didn't think about that. Thanks."
+       ],
+       [
+        "Nurse",
+        "You're welcome. I can book you with Dr. Hall on Monday at nine-thirty."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What might the doctor do if the man has no records?",
+        "opts": [
+         "Contact his school",
+         "Give a booster or do a blood test",
+         "Refuse to vaccinate him",
+         "Send him to Haiti"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What else should the man ask the doctor about?",
+        "opts": [
+         "Sunburn",
+         "Jet lag",
+         "Altitude sickness",
+         "Food allergies"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Kelly",
+        "Hamid, I've noticed you have a compost bin in your back yard. How's that working?"
+       ],
+       [
+        "Hamid",
+        "It's great. I started it last spring. Now I have rich soil for my vegetable garden, and our garbage is about half what it used to be."
+       ],
+       [
+        "Kelly",
+        "I'd love to try, but I'm worried it'll smell and attract animals."
+       ],
+       [
+        "Hamid",
+        "It only smells if you put the wrong things in, like meat or dairy. I just use fruit and vegetable scraps, coffee grounds, eggshells, and dry leaves."
+       ],
+       [
+        "Kelly",
+        "Dry leaves?"
+       ],
+       [
+        "Hamid",
+        "Yes, you need a mix of \"greens,\" like food scraps, and \"browns,\" like leaves or shredded paper. If it's mostly food, it gets wet and smelly."
+       ],
+       [
+        "Kelly",
+        "That makes sense. Where did you get the bin?"
+       ],
+       [
+        "Hamid",
+        "The city sells them for twenty-five dollars. That's much cheaper than in stores. You can order online, and they deliver it."
+       ],
+       [
+        "Kelly",
+        "Perfect. I'll order one this week. Can I ask you questions if I get stuck?"
+       ],
+       [
+        "Hamid",
+        "Of course. And I have a big pile of dry leaves from last fall you can have."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What benefit of composting does Hamid mention?",
+        "opts": [
+         "Lower water bills",
+         "More birds",
+         "Fewer weeds",
+         "Less garbage"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Kelly worried about?",
+        "opts": [
+         "The cost",
+         "The space needed",
+         "Her neighbours' opinion",
+         "Smell and animals"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should not go in the compost, according to Hamid?",
+        "opts": [
+         "Meat and dairy",
+         "Vegetable scraps",
+         "Eggshells",
+         "Coffee grounds"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why are \"browns\" important?",
+        "opts": [
+         "They keep animals away.",
+         "They feed the plants.",
+         "They stop the compost from getting too wet.",
+         "They make it faster."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Where can Kelly buy a cheap compost bin?",
+        "opts": [
+         "From the city",
+         "At a hardware store",
+         "From Hamid",
+         "At a garden store"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a manager giving an orientation at a coworking space.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Manager",
+        "Welcome to Hive Workspace! I'm Yvonne, the community manager. Let me give you a quick overview of how everything works here."
+       ],
+       [
+        "Manager",
+        "Your membership gives you twenty-four-hour access using the code you received by email. Staff are here from eight to six on weekdays, so if you have problems outside those hours, use the help button in the app."
+       ],
+       [
+        "Manager",
+        "The open area on this floor is first come, first served. Please don't leave your things on a desk overnight. Members with a dedicated desk have their names on them, so please respect those spaces."
+       ],
+       [
+        "Manager",
+        "Meeting rooms can be booked through the app. Each member gets five free hours per month, and extra hours cost fifteen dollars each. Phone booths don't need to be booked, but please keep calls under thirty minutes if others are waiting."
+       ],
+       [
+        "Manager",
+        "Coffee, tea, and fruit are free in the kitchen. Please wash your own dishes, and anything left in the fridge on Friday afternoons will be thrown out."
+       ],
+       [
+        "Manager",
+        "Finally, we host a networking breakfast on the first Wednesday of every month. It's a great way to meet other members, and many have found clients or business partners there."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When are staff available?",
+        "opts": [
+         "Only on weekends",
+         "Twenty-four hours a day",
+         "Only in the mornings",
+         "From eight to six on weekdays"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should members not do in the open area?",
+        "opts": [
+         "Drink coffee",
+         "Use laptops",
+         "Leave their things on a desk overnight",
+         "Make phone calls"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many free meeting room hours do members get each month?",
+        "opts": [
+         "Thirty",
+         "Five",
+         "Fifteen",
+         "Ten"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What rule applies to phone booths?",
+        "opts": [
+         "Pay for each call",
+         "Use them only in the morning",
+         "Book them in advance",
+         "Keep calls short if others are waiting"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What happens to food left in the fridge on Friday afternoons?",
+        "opts": [
+         "It is given away.",
+         "It is moved to another fridge.",
+         "It is thrown out.",
+         "It is labelled."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What happens on the first Wednesday of each month?",
+        "opts": [
+         "A networking breakfast",
+         "A members' meeting",
+         "A cleaning day",
+         "A free lunch"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A man in Moncton, New Brunswick, has received a surprise in the mail: the wallet he lost twenty-three years ago, with everything still inside."
+       ],
+       [
+        "Reporter",
+        "Daniel Arsenault lost the wallet in 2001 while watching a hockey game at an old arena. The arena was torn down last month to make room for a new community centre."
+       ],
+       [
+        "Reporter",
+        "Construction workers found the wallet under the old wooden seats. Inside was Arsenault's driver's licence, a library card, two concert tickets, and forty dollars in cash."
+       ],
+       [
+        "Reporter",
+        "One worker, Sylvie Gagnon, searched online for Arsenault's name and found his address, which hadn't changed. She mailed the wallet with a short note."
+       ],
+       [
+        "Reporter",
+        "Arsenault says the best part was finding a photo of his late mother inside. He plans to frame it. He has also invited Gagnon and her co-workers to a hockey game, his treat."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long ago did the man lose his wallet?",
+        "opts": [
+         "Two years ago",
+         "Twenty-three years ago",
+         "Thirty years ago",
+         "Twenty years ago"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where was the wallet found?",
+        "opts": [
+         "In a construction truck",
+         "In a park",
+         "In a library",
+         "Under seats at an old arena"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How did the worker find the man?",
+        "opts": [
+         "She searched online.",
+         "She posted on social media.",
+         "She called the police.",
+         "She asked the arena owners."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What was most important to the man?",
+        "opts": [
+         "The cash",
+         "His driver's licence",
+         "A photo of his mother",
+         "The concert tickets"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What has the man offered to do?",
+        "opts": [
+         "Give the tickets away",
+         "Pay the worker a reward",
+         "Donate money to the community centre",
+         "Take the workers to a hockey game"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers planning a booth at a trade show.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rosa",
+        "So, the home and garden show is in three weeks, and we've got a booth for the first time. We need to plan."
+       ],
+       [
+        "Tim",
+        "The booth is three metres by three. That's not huge. What do we want people to see?"
+       ],
+       [
+        "Joy",
+        "Our best-selling product is the self-watering planter. I think it should be the main display. We could have a few planters with real plants, so people can see how they work."
+       ],
+       [
+        "Rosa",
+        "Good. But we need something to bring people over. There'll be hundreds of booths."
+       ],
+       [
+        "Tim",
+        "What about a free draw? People enter by giving us their email, and the prize is a set of planters."
+       ],
+       [
+        "Joy",
+        "That's a great way to build our mailing list. But we have to make it clear how we'll use their information."
+       ],
+       [
+        "Rosa",
+        "Right, we'll add a line on the form. What about staff? The show runs from ten to eight for three days."
+       ],
+       [
+        "Tim",
+        "That's long. We should have two people at the booth at all times, working in shifts."
+       ],
+       [
+        "Joy",
+        "I can do mornings, but I have to pick up my son at three on Friday."
+       ],
+       [
+        "Rosa",
+        "I'll do Friday afternoon, then. Tim, can you do the evenings?"
+       ],
+       [
+        "Tim",
+        "Sure. I'll also order a banner with our logo."
+       ],
+       [
+        "Joy",
+        "And I'll prepare the plants and bring them on Thursday night."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the booth's main display?",
+        "opts": [
+         "Self-watering planters",
+         "Outdoor lights",
+         "Gardening tools",
+         "Garden furniture"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Rosa want an extra attraction?",
+        "opts": [
+         "They want to sell more tickets.",
+         "The booth is too large.",
+         "The show is short.",
+         "There will be many other booths."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the prize in the free draw?",
+        "opts": [
+         "A set of planters",
+         "A garden makeover",
+         "A gift card",
+         "Free plants for a year"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What concern does Joy raise about the draw?",
+        "opts": [
+         "Too few people will enter",
+         "Explaining how people's information will be used",
+         "The prize is too expensive",
+         "It takes too much time"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long does the show run each day?",
+        "opts": [
+         "From noon to eight",
+         "From nine to five",
+         "From eight to ten",
+         "From ten to eight"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why can't Joy work on Friday afternoon?",
+        "opts": [
+         "She has another meeting.",
+         "She works evenings.",
+         "She has to pick up her son.",
+         "She is travelling."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Tim order?",
+        "opts": [
+         "Shirts",
+         "A banner",
+         "Plants",
+         "Business cards"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When will Joy bring the plants?",
+        "opts": [
+         "On the first day of the show",
+         "Next week",
+         "Thursday night",
+         "Friday morning"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about electric bikes.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Electric bikes, or e-bikes, are one of the fastest-growing ways of getting around Canadian cities. Are they worth the price? I'm joined by Kurt Wagner, who owns a bike shop, and Dr. Joy Chen, a transportation researcher."
+       ],
+       [
+        "Kurt",
+        "E-bikes have completely changed my business. Many of my customers are people who never thought they'd cycle to work, older adults, people who live in hilly areas, or people with long commutes. The motor helps you, so you arrive without being exhausted or sweaty."
+       ],
+       [
+        "Joy",
+        "The research supports that. Studies show that e-bike owners ride much more often and much farther than people with regular bikes. And many of them replace car trips, which saves money and reduces emissions."
+       ],
+       [
+        "Kurt",
+        "The main barrier is cost. A good e-bike costs between two and four thousand dollars. That's a lot for many families."
+       ],
+       [
+        "Joy",
+        "That's true, but compared with owning a second car, it's very cheap. Some provinces and cities now offer rebates of several hundred dollars to help with the cost."
+       ],
+       [
+        "Kurt",
+        "Another concern is theft. E-bikes are expensive, so they're popular with thieves. I always tell customers to buy two good locks and register the bike with the police."
+       ],
+       [
+        "Joy",
+        "Safety is the other big issue. E-bikes are fast, and many cities don't have enough protected bike lanes. Better infrastructure would encourage even more people to ride."
+       ],
+       [
+        "Kurt",
+        "I agree. When the city built a protected lane near my shop, e-bike sales went up almost thirty percent."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who are many of Kurt's e-bike customers?",
+        "opts": [
+         "People who never expected to cycle",
+         "Tourists",
+         "Professional racers",
+         "Teenagers"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does research show about e-bike owners?",
+        "opts": [
+         "They ride less than regular cyclists.",
+         "They are mostly young.",
+         "They ride more often and farther.",
+         "They rarely replace car trips."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is the main barrier, according to Kurt?",
+        "opts": [
+         "Cost",
+         "Speed limits",
+         "Battery life",
+         "Weight"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How does Joy compare the cost of an e-bike?",
+        "opts": [
+         "It is the same as a transit pass.",
+         "It is cheaper than a regular bike.",
+         "It is more expensive than a car.",
+         "It is cheaper than owning a second car."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Kurt advise customers to do about theft?",
+        "opts": [
+         "Avoid riding downtown",
+         "Use two locks and register the bike",
+         "Buy insurance",
+         "Keep the bike inside"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happened after a protected bike lane was built near Kurt's shop?",
+        "opts": [
+         "His shop had to move.",
+         "Fewer people cycled.",
+         "Traffic got worse.",
+         "E-bike sales increased."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Property Owner,",
+    "The City of Brookfield is installing new water meters in all homes over the next twelve months. The new meters can be read from a distance, so city workers will no longer need to enter your property or estimate your water use. You will also be able to check your daily water use online.",
+    "Our contractor, AquaTech Services, will contact you by phone or mail to book an appointment. Installation takes about one hour and requires access to the place where your water pipe enters your home, usually in the basement. Your water will be turned off for about thirty minutes during the work.",
+    "Please make sure the area around your current meter is clear, with at least one metre of space. An adult over eighteen must be present during the appointment.",
+    "All AquaTech workers will wear photo identification badges. If someone comes to your door without an appointment or without a badge, do not let them in, and call the city at 311.",
+    "There is no cost for the new meter or its installation. Homeowners who refuse installation will be charged a monthly fee of $50 until the meter is installed.",
+    "Thank you for helping us improve our water system.",
+    "City of Brookfield Utilities Department"
+   ],
+   "resp": [
+    "Dear Utilities Department,",
+    "Thank you for your letter about the new water meters. I think it's a good idea, especially being able to [7] my water use online.",
+    "However, I have a few concerns. I live alone and work long hours, so I'm not usually home during the day. Is it [8] to book an appointment in the evening or on a weekend?",
+    "Also, my current meter is in a small storage room in the basement, and there are some heavy shelves in front of it. I'll [9] them before the appointment, but I may need some time.",
+    "Finally, I [10] a phone call last week from someone saying they were from the city, asking for my credit card number to pay for the meter. Since your letter says the meter is free, I think it was a [11]. I wanted to report it.",
+    "Sincerely,",
+    "Grace Liu"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of this letter?",
+     "opts": [
+      "To announce higher water prices",
+      "To ask owners to reduce water use",
+      "To inform owners about new water meter installations",
+      "To report a water problem"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is one benefit of the new meters?",
+     "opts": [
+      "Owners can check their water use online.",
+      "Water will be cheaper.",
+      "They are easier to repair.",
+      "They prevent leaks."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How long will the water be turned off during installation?",
+     "opts": [
+      "About ten minutes",
+      "About one hour",
+      "All day",
+      "About thirty minutes"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Who must be at home during the appointment?",
+     "opts": [
+      "The property owner only",
+      "A city official",
+      "A plumber",
+      "An adult over eighteen"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should owners do if a worker has no badge?",
+     "opts": [
+      "Ask for their name",
+      "Not let them in and call the city",
+      "Let them in quickly",
+      "Call AquaTech"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What will happen if an owner refuses installation?",
+     "opts": [
+      "Their water will be turned off.",
+      "They will be fined once.",
+      "Nothing will happen.",
+      "They will pay a monthly fee."
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "track",
+      "stop",
+      "hide",
+      "waste"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "difficult",
+      "expensive",
+      "necessary",
+      "possible"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "paint",
+      "sell",
+      "move",
+      "buy"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "recorded",
+      "ignored",
+      "made",
+      "received"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "scam",
+      "joke",
+      "survey",
+      "mistake"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>HomeStyle Furniture — Delivery Options</h3>\n<table><tr><th>Service</th><th>Price</th><th>Includes</th></tr>\n<tr><td>Curbside delivery</td><td>$49</td><td>Items left outside the front door or building lobby</td></tr>\n<tr><td>Room of choice</td><td>$89</td><td>Items carried into any room</td></tr>\n<tr><td>White glove</td><td>$149</td><td>Room of choice + assembly + packaging removed</td></tr>\n<tr><td>Old furniture removal</td><td>+$40 per item</td><td>Added to any delivery</td></tr>\n</table><p>Free curbside delivery on orders over $1,500. Stairs: +$10 per floor above the 2nd floor if there is no elevator.<br>Delivery windows are 4 hours. A text is sent 30 minutes before arrival.</p></div>",
+   "email": [
+    "Hi Rahul,",
+    "I finally ordered the new sofa and bed frame! My order is $1,800, so the [1] delivery is free. But since I live on the fifth floor and the building has no elevator, I'll pay for [2] so they carry everything upstairs.",
+    "That will also cost an extra [3] because of the stairs.",
+    "I'll also pay [4] to remove my old mattress, since I can't carry it down myself.",
+    "They'll send me a text [5] before they arrive, so I don't have to stay by the window all afternoon.",
+    "Maya"
+   ],
+   "qs": [
+    {
+     "q": "What does the white glove service include that room of choice does not?",
+     "opts": [
+      "Assembly and packaging removal",
+      "Free delivery",
+      "Old furniture removal",
+      "Delivery to any room"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How long is the delivery window?",
+     "opts": [
+      "2 hours",
+      "All day",
+      "4 hours",
+      "30 minutes"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much would curbside delivery cost for a $900 order?",
+     "opts": [
+      "$89",
+      "Free",
+      "$40",
+      "$49"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "white glove",
+      "curbside",
+      "room of choice",
+      "removal"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "stairs",
+      "removal",
+      "room of choice",
+      "curbside"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "$50",
+      "$30",
+      "$10",
+      "$40"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "$10",
+      "$89",
+      "$40",
+      "$49"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "one day",
+      "4 hours",
+      "one hour",
+      "30 minutes"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Drive-in movie theatres were once a big part of North American culture. In the 1950s, there were more than two hundred in Canada. Families would drive to an outdoor screen, park their cars, and watch movies under the stars. By the 2000s, most had closed, as land became more valuable and people began watching movies at home.",
+    "B. In recent years, drive-ins have made a small comeback. During the pandemic, they offered a safe way to enjoy entertainment, since people could stay in their own cars. Some closed theatres reopened, and pop-up drive-ins appeared in parking lots and fairgrounds.",
+    "C. Modern drive-ins are different from the old ones. Instead of speakers hanging on car windows, sound is played through car radios. Many sell food that can be ordered by phone and delivered to the car. Some also host concerts, graduations, and even weddings.",
+    "D. Owners say the business is not easy. Movies can only be shown after dark, which means late start times in summer and short seasons in many parts of Canada. Bad weather can also keep customers away. Still, many fans say the nostalgic experience is worth it."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Food can be ordered without leaving the car.",
+     "ans": "C"
+    },
+    {
+     "s": "Drive-ins were popular in the 1950s.",
+     "ans": "A"
+    },
+    {
+     "s": "Short seasons are a challenge for owners.",
+     "ans": "D"
+    },
+    {
+     "s": "Drive-ins became popular again during the pandemic.",
+     "ans": "B"
+    },
+    {
+     "s": "Sound comes through the car's radio.",
+     "ans": "C"
+    },
+    {
+     "s": "Many drive-ins closed because land became expensive.",
+     "ans": "A"
+    },
+    {
+     "s": "Some drive-ins appeared temporarily in parking lots.",
+     "ans": "B"
+    },
+    {
+     "s": "Customers enjoy the old-fashioned feeling.",
+     "ans": "D"
+    },
+    {
+     "s": "Most drive-ins now show films during the day.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Borrowing Seeds from the Library",
+    "Libraries have always lent books. Now, many Canadian libraries are lending seeds too. In a seed library, members can \"borrow\" packets of vegetable, herb, and flower seeds for free. In return, they are encouraged to let some of their plants go to seed at the end of the season and return new seeds to the library.",
+    "The idea has several goals. It makes gardening more accessible for people who might not be able to afford seeds, which can cost four dollars or more per packet. It also helps preserve local plant varieties that are well adapted to the area's climate. Over time, seeds saved from plants that grew well in local gardens may produce stronger plants.",
+    "Seed libraries often offer workshops on topics such as starting seeds indoors, growing vegetables on balconies, and saving seeds properly. These programs are popular with new gardeners and families with children.",
+    "There are some challenges. Not all borrowers return seeds, and some plants can cross with others, producing seeds that don't grow true to the original variety. Libraries usually suggest that beginners start with easy plants like beans, peas, and tomatoes, which are simpler to save seeds from.",
+    "\"It's not about perfection,\" says librarian Teresa Nguyen. \"It's about getting more people growing food and connecting with their neighbours.\""
+   ],
+   "comment": [
+    "I borrowed seeds from our library's seed collection last spring, mostly tomatoes and basil. It was my first time [6] a garden on my balcony, and I was surprised by how well everything grew. At the end of the summer, I went to a workshop to learn how to [7] tomato seeds. It was a bit messy, but [8]! This spring, I returned three packets to the library. I like the idea that someone else will [9] the same tomatoes I grew. It makes me feel [10] to my community."
+   ],
+   "qs": [
+    {
+     "q": "How does a seed library work?",
+     "opts": [
+      "Members borrow seeds and return new seeds later.",
+      "Members donate money for seeds.",
+      "Members trade books for seeds.",
+      "Members buy seeds at a discount."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is one goal of seed libraries?",
+     "opts": [
+      "Preserving local plant varieties",
+      "Selling more books",
+      "Training farmers",
+      "Reducing library costs"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What kind of workshops are offered?",
+     "opts": [
+      "Selling plants",
+      "Growing vegetables on balconies",
+      "Cooking with vegetables",
+      "Building greenhouses"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one challenge of seed libraries?",
+     "opts": [
+      "Not all borrowers return seeds.",
+      "Seeds are too expensive.",
+      "Seeds cannot be stored.",
+      "Few people are interested."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why are beans and tomatoes recommended for beginners?",
+     "opts": [
+      "They need no water.",
+      "They grow fastest.",
+      "Their seeds are easier to save.",
+      "They are the most popular."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "building",
+      "painting",
+      "growing",
+      "cleaning"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "sell",
+      "save",
+      "eat",
+      "cook"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "boring",
+      "dangerous",
+      "expensive",
+      "fun"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "grow",
+      "throw away",
+      "forget",
+      "buy"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "lost",
+      "connected",
+      "different",
+      "tired"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the amount of homework your child has been receiving.",
+    "Explain how this is affecting your child and family.",
+    "Suggest a possible solution."
+   ],
+   "title": "Concern About Homework",
+   "info": "Your child is in grade four. Recently, your child has been receiving a large amount of homework every night, and it is causing stress at home.",
+   "task": "Write an email to your child's teacher in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Bouchard,\nI am writing about the amount of homework my son, Lucas, has been bringing home over the past month. Most evenings, he has a math worksheet, a reading log, a spelling list and sometimes a science project to work on. Together, these tasks usually take him about two hours to complete.\nThis has been quite difficult for Lucas and for our family. He has hockey practice twice a week, and on those nights, he often doesn't finish his homework until after nine o'clock. He has started to feel anxious and tired, and he told me last week that he doesn't enjoy school as much anymore. We also have very little time to eat dinner together or read for fun, which we used to enjoy.\nI understand that homework is important for practice, and I want to support his learning. Would it be possible to reduce the daily amount, or to give homework for the whole week on Monday, so we can plan around his activities? I would also be happy to meet with you to discuss this further.\nThank you for all your work with the class.\nSincerely,\nMarie Tremblay"
+  },
+  "t2": {
+   "title": "Employee Commuting Benefit",
+   "info": "Your company wants to help employees with the cost of getting to work. Employees have been asked to choose between two options.",
+   "options": [
+    "Build twenty more parking spaces next to the office.",
+    "Provide a free monthly transit pass for every employee."
+   ],
+   "sample": "I would choose Option B, a free monthly transit pass for every employee.\nMy first reason is that it would benefit more people. Twenty parking spaces would only help twenty employees, and our company has over a hundred staff. A transit pass, on the other hand, would be available to everyone, including those who cannot afford a car or do not drive.\nSecond, it would save employees a lot of money. A monthly transit pass in our city costs over one hundred dollars, which is a significant expense, especially for younger or part-time employees. Free passes would be like a raise for many of us.\nThird, it would be better for the environment and for the neighbourhood. Encouraging people to take the bus or train instead of driving would reduce traffic and pollution around the office.\nI understand that some employees live far from transit and depend on their cars. Perhaps the company could also arrange carpool parking for them. However, overall, I believe free transit passes would be the fairest and most useful benefit."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is starting a new job where they will work from home every day. Give your friend some advice.",
+   "sample": "Congratulations on the new job! Working from home has a lot of benefits, but it can also be challenging. First, set up a proper workspace. Try not to work from your bed or the sofa. A desk with a good chair, near a window if possible, will help you focus and protect your back. Second, keep a routine. Get up at the same time every day, get dressed as if you were going to the office, and start and finish work at regular times. Otherwise, work can take over your whole day. Third, take real breaks. Step away from your computer for lunch, and go for a short walk outside. Fourth, communicate a lot with your team. When you're not in the office, people can't see how hard you're working, so update your manager regularly and turn on your camera in meetings. And finally, make plans with friends after work, so you don't feel isolated."
+  },
+  "t2": {
+   "text": "Talk about a time when you had to learn something very quickly. Describe what happened.",
+   "sample": "A few years ago, I started a new job as a receptionist at a busy dental clinic. On my second day, the office manager got sick and had to go home, and suddenly I was responsible for the booking system, which I had only seen for an hour. The phones were ringing nonstop, and patients were arriving at the desk. I was really nervous. I quickly asked one of the dental assistants to show me the most important functions, like how to find a patient's file and book an appointment. I wrote short notes on sticky papers and put them around my computer. When I didn't know something, I told patients honestly that I was new and asked them to wait a moment. By the end of the day, I had booked over forty appointments and only made one small mistake. My manager was impressed, and that experience gave me a lot of confidence in my ability to learn under pressure."
+  },
+  "t3": {
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🎉",
+      "x": 50.0,
+      "y": 10.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🎂",
+      "x": 46.0,
+      "y": 46.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👧‍👦",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🎁",
+      "x": 64.0,
+      "y": 60.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🎈",
+      "x": 84.0,
+      "y": 28.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🛋️",
+      "x": 80.0,
+      "y": 72.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🍕",
+      "x": 20.0,
+      "y": 76.0,
+      "s": 28.0,
+      "label": ""
+     },
+     {
+      "e": "🎶",
+      "x": 12.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a birthday party in someone's living room. At the top, there are party decorations, and on the right side, there are some balloons. In the middle, on a table, there's a big birthday cake, so I think someone is about to blow out the candles. On the left side, there's a family standing together. They look happy and are probably about to sing \"Happy Birthday.\" Next to them, there's a gift wrapped in colourful paper. In the bottom left corner, there's a pizza, so the guests are probably eating dinner too. On the right, there's a comfortable sofa, and in the top left, there's a musical note, which suggests that music is playing. Overall, it looks like a fun family celebration at home, with food, music and presents."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🧑‍🍳",
+      "x": 40.0,
+      "y": 46.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🍽️",
+      "x": 46.0,
+      "y": 32.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "⚠️",
+      "x": 62.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": "Wet floor"
+     },
+     {
+      "e": "💧",
+      "x": 56.0,
+      "y": 80.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🤝‍🧑",
+      "x": 84.0,
+      "y": 50.0,
+      "s": 44.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a waiter in a restaurant is carrying a tray full of plates. He's walking quickly, and he's looking at the customers on the right side, so he isn't watching the floor. Just in front of him, there's a \"Wet floor\" sign and a puddle of water. I think the waiter will step in the water and slip. He might lose his balance, and the plates could fall to the floor and break. The customers at the table will probably be shocked, and some might stand up to help him. Hopefully he won't be hurt. After that, other staff will come to clean up the broken plates and the food, and the kitchen will have to prepare the meals again. The customers might have to wait longer for their food, but the manager may offer them a free dessert to apologize."
+  },
+  "t5": {
+   "scenario": "You need a new cell phone. Two options are available. Choose the one you prefer.",
+   "a": {
+    "name": "New Phone",
+    "desc": "Latest model, one-year warranty. $1,200, or $50 per month for two years."
+   },
+   "b": {
+    "name": "Refurbished Phone",
+    "desc": "Last year's model, professionally repaired and tested. $550, six-month warranty."
+   },
+   "persuade": "Your friend prefers the other option. Persuade your friend that your choice is better.",
+   "sample": "I know the new phone is exciting, and it has the latest features. But I think the refurbished phone is the smarter choice. First, the price. It's six hundred and fifty dollars cheaper. That's a huge difference for a phone that's only one year older. Honestly, the camera and speed are almost the same. Most people wouldn't notice the difference in everyday use. Second, the new phone's monthly plan is fifty dollars for two years, which means I'd be paying for it until 2028. I don't want that kind of commitment. Third, refurbished phones are professionally tested, and they come with a warranty, so it's not risky. And finally, it's better for the environment. Using a phone that already exists means less waste and fewer resources used to make a new one. With the money I save, I could buy a good case, a screen protector, and still have plenty left over."
+  },
+  "t6": {
+   "situation": "Your neighbour's dog barks loudly for several hours every day while the neighbour is at work. You work from home, and the noise makes it hard to concentrate.",
+   "a": "Talk to your neighbour about the problem.",
+   "b": "Talk to your building manager about the noise.",
+   "sample": "Hi, Laura, do you have a minute? I don't think we've really met. I'm Ben, from the unit next door. I wanted to talk to you about your dog. He seems really sweet, by the way. The thing is, I work from home, and during the day, while you're at work, he barks quite a lot, sometimes for a couple of hours. I think he might feel lonely or anxious when you're gone. It's been making it hard for me to concentrate, especially during video calls with clients. I wanted to let you know because you're probably not aware of it, since you're not home. I'm not trying to cause problems. Maybe a dog walker at lunchtime, or some toys to keep him busy, could help? I've heard that some people leave the radio on for their dogs too. If it helps, I'd even be happy to take him for a short walk sometimes when I have a break."
+  },
+  "t7": {
+   "q": "Some people prefer to travel alone, while others prefer to travel with family or friends. Which do you prefer? Explain your reasons.",
+   "sample": "Personally, I prefer to travel with friends or family, though I can see the appeal of travelling alone. My first reason is that sharing experiences makes them more meaningful. When I see something amazing, like the Northern Lights or a beautiful beach, I want someone next to me to say \"wow\" with. Years later, we can remember those moments together. Second, it's safer and more practical. If someone gets sick, loses their passport or gets lost, there's someone to help. You can also share costs, like hotel rooms, taxis and meals, which makes travel cheaper. Third, travelling with others can strengthen relationships. Some of my best memories with my sister are from our trips together. Of course, travelling alone gives you more freedom and helps you meet new people. But for me, the joy of sharing the experience is the most important part of travelling."
+  },
+  "t8": {
+   "text": "Your friends are planning a picnic, and you found the item below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧺",
+      "x": 46.0,
+      "y": 52.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🍷",
+      "x": 80.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hey, I'm at the home store, and I found a picnic basket set that I think would be perfect for our picnics this summer. It's a traditional wicker basket, light brown, with two wooden handles that fold down on top. It's about the size of a small suitcase, so it's not too heavy to carry from the car. When you open the lid, there are straps holding everything in place: four plates, four sets of forks, knives and spoons, four cups, and four cloth napkins in red and white checks. There's also a small cutting board and a bottle opener. On one side, there's an insulated cooler section to keep drinks and cheese cold for a few hours. It even comes with a matching blanket that has a waterproof bottom, so we wouldn't get wet sitting on the grass. It's eighty-five dollars. Should we buy it together?"
+  }
+ }
+}

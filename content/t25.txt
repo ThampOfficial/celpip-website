@@ -1,0 +1,291 @@
+@title Practice Test 25
+@speakers Narrator:N Andre:M Nurse:F Kelly:F Hamid:M Manager:F Reporter:M Rosa:F Tim:M Joy:F Host:M Yvonne:F Kurt:M
+
+== L1
+#ctx You will hear a conversation between a man and a nurse at a medical clinic.
+#sec
+Nurse: Maple Family Clinic, this is the nurse's line.
+Andre: Hi, I'm travelling to Peru in five weeks, and I wanted to ask about vaccines.
+Nurse: Good timing. Many travel vaccines need a few weeks to work, so five weeks is about right. Where in Peru will you be?
+Andre: Lima for a few days, then hiking near Cusco, and maybe a few days in the Amazon.
+Nurse: The Amazon region changes things a bit. You'll probably need a yellow fever vaccine, and you should talk to the doctor about medication to prevent malaria.
+Andre: Can I get all of that here?
+#q Why is the man calling? | To ask about travel vaccines | To book a regular check-up | To get test results | To refill a prescription
+#q Why does the nurse say five weeks is good timing? | Some vaccines take weeks to work. | The clinic is busy later. | Flights are cheaper then. | The doctor is away next month.
+#q What part of the trip affects the vaccines he needs? | The Amazon region | Lima | The flight | Cusco's restaurants
+#sec
+Nurse: Most vaccines, yes. But yellow fever vaccine is only given at certified travel clinics. The closest one is at the hospital downtown. I'll give you their number.
+Andre: Okay. Is it covered by my health plan?
+Nurse: Travel vaccines usually aren't covered. The yellow fever vaccine costs around one hundred and fifty dollars. Some workplace insurance plans pay for part of it.
+Andre: I'll check. Should I see the doctor here first?
+Nurse: Yes. Book an appointment with Dr. Hall about the malaria medication and any other vaccines. Bring your vaccination records if you have them. That way, we won't give you vaccines you've already had.
+#q Where can the man get the yellow fever vaccine? | At a certified travel clinic | At this clinic | At any pharmacy | At the airport
+#q What does the nurse say about cost? | Travel vaccines usually are not covered. | All vaccines are free. | The clinic will pay. | The airline will pay.
+#q Why should the man bring his vaccination records? | To avoid repeating vaccines | To prove he is healthy | For his passport | For his insurance
+#sec
+Andre: I'm not sure where my records are. I got most vaccines as a child in Haiti.
+Nurse: That's okay. If you can't find them, the doctor may do a simple blood test for some vaccines, or just give a booster to be safe. Also, since you'll be at high altitude near Cusco, ask the doctor about altitude sickness.
+Andre: I didn't think about that. Thanks.
+Nurse: You're welcome. I can book you with Dr. Hall on Monday at nine-thirty.
+#q What might the doctor do if the man has no records? | Give a booster or do a blood test | Refuse to vaccinate him | Send him to Haiti | Contact his school
+#q! What else should the man ask the doctor about? | Altitude sickness | Food allergies | Jet lag | Sunburn
+
+== L2
+#ctx You will hear a conversation between two neighbours.
+Kelly: Hamid, I've noticed you have a compost bin in your back yard. How's that working?
+Hamid: It's great. I started it last spring. Now I have rich soil for my vegetable garden, and our garbage is about half what it used to be.
+Kelly: I'd love to try, but I'm worried it'll smell and attract animals.
+Hamid: It only smells if you put the wrong things in, like meat or dairy. I just use fruit and vegetable scraps, coffee grounds, eggshells, and dry leaves.
+Kelly: Dry leaves?
+Hamid: Yes, you need a mix of "greens," like food scraps, and "browns," like leaves or shredded paper. If it's mostly food, it gets wet and smelly.
+Kelly: That makes sense. Where did you get the bin?
+Hamid: The city sells them for twenty-five dollars. That's much cheaper than in stores. You can order online, and they deliver it.
+Kelly: Perfect. I'll order one this week. Can I ask you questions if I get stuck?
+Hamid: Of course. And I have a big pile of dry leaves from last fall you can have.
+#q What benefit of composting does Hamid mention? | Less garbage | Fewer weeds | Lower water bills | More birds
+#q What is Kelly worried about? | Smell and animals | The cost | The space needed | Her neighbours' opinion
+#q What should not go in the compost, according to Hamid? | Meat and dairy | Eggshells | Coffee grounds | Vegetable scraps
+#q Why are "browns" important? | They stop the compost from getting too wet. | They feed the plants. | They keep animals away. | They make it faster.
+#q! Where can Kelly buy a cheap compost bin? | From the city | From Hamid | At a garden store | At a hardware store
+
+== L3
+#ctx You will hear a manager giving an orientation at a coworking space.
+Manager: Welcome to Hive Workspace! I'm Yvonne, the community manager. Let me give you a quick overview of how everything works here.
+Manager: Your membership gives you twenty-four-hour access using the code you received by email. Staff are here from eight to six on weekdays, so if you have problems outside those hours, use the help button in the app.
+Manager: The open area on this floor is first come, first served. Please don't leave your things on a desk overnight. Members with a dedicated desk have their names on them, so please respect those spaces.
+Manager: Meeting rooms can be booked through the app. Each member gets five free hours per month, and extra hours cost fifteen dollars each. Phone booths don't need to be booked, but please keep calls under thirty minutes if others are waiting.
+Manager: Coffee, tea, and fruit are free in the kitchen. Please wash your own dishes, and anything left in the fridge on Friday afternoons will be thrown out.
+Manager: Finally, we host a networking breakfast on the first Wednesday of every month. It's a great way to meet other members, and many have found clients or business partners there.
+#q When are staff available? | From eight to six on weekdays | Twenty-four hours a day | Only on weekends | Only in the mornings
+#q What should members not do in the open area? | Leave their things on a desk overnight | Make phone calls | Drink coffee | Use laptops
+#q How many free meeting room hours do members get each month? | Five | Fifteen | Thirty | Ten
+#q What rule applies to phone booths? | Keep calls short if others are waiting | Book them in advance | Use them only in the morning | Pay for each call
+#q What happens to food left in the fridge on Friday afternoons? | It is thrown out. | It is given away. | It is labelled. | It is moved to another fridge.
+#q What happens on the first Wednesday of each month? | A networking breakfast | A free lunch | A cleaning day | A members' meeting
+
+== L4
+#ctx You will hear a news report.
+Reporter: A man in Moncton, New Brunswick, has received a surprise in the mail: the wallet he lost twenty-three years ago, with everything still inside.
+Reporter: Daniel Arsenault lost the wallet in 2001 while watching a hockey game at an old arena. The arena was torn down last month to make room for a new community centre.
+Reporter: Construction workers found the wallet under the old wooden seats. Inside was Arsenault's driver's licence, a library card, two concert tickets, and forty dollars in cash.
+Reporter: One worker, Sylvie Gagnon, searched online for Arsenault's name and found his address, which hadn't changed. She mailed the wallet with a short note.
+Reporter: Arsenault says the best part was finding a photo of his late mother inside. He plans to frame it. He has also invited Gagnon and her co-workers to a hockey game, his treat.
+#q! How long ago did the man lose his wallet? | Twenty-three years ago | Two years ago | Twenty years ago | Thirty years ago
+#q Where was the wallet found? | Under seats at an old arena | In a library | In a park | In a construction truck
+#q How did the worker find the man? | She searched online. | She called the police. | She asked the arena owners. | She posted on social media.
+#q What was most important to the man? | A photo of his mother | The cash | The concert tickets | His driver's licence
+#q What has the man offered to do? | Take the workers to a hockey game | Pay the worker a reward | Donate money to the community centre | Give the tickets away
+
+== L5
+#ctx You will hear three co-workers planning a booth at a trade show.
+Rosa: So, the home and garden show is in three weeks, and we've got a booth for the first time. We need to plan.
+Tim: The booth is three metres by three. That's not huge. What do we want people to see?
+Joy: Our best-selling product is the self-watering planter. I think it should be the main display. We could have a few planters with real plants, so people can see how they work.
+Rosa: Good. But we need something to bring people over. There'll be hundreds of booths.
+Tim: What about a free draw? People enter by giving us their email, and the prize is a set of planters.
+Joy: That's a great way to build our mailing list. But we have to make it clear how we'll use their information.
+Rosa: Right, we'll add a line on the form. What about staff? The show runs from ten to eight for three days.
+Tim: That's long. We should have two people at the booth at all times, working in shifts.
+Joy: I can do mornings, but I have to pick up my son at three on Friday.
+Rosa: I'll do Friday afternoon, then. Tim, can you do the evenings?
+Tim: Sure. I'll also order a banner with our logo.
+Joy: And I'll prepare the plants and bring them on Thursday night.
+#q What is the booth's main display? | Self-watering planters | Garden furniture | Outdoor lights | Gardening tools
+#q Why does Rosa want an extra attraction? | There will be many other booths. | The booth is too large. | They want to sell more tickets. | The show is short.
+#q What is the prize in the free draw? | A set of planters | A gift card | A garden makeover | Free plants for a year
+#q What concern does Joy raise about the draw? | Explaining how people's information will be used | The prize is too expensive | Too few people will enter | It takes too much time
+#q How long does the show run each day? | From ten to eight | From eight to ten | From nine to five | From noon to eight
+#q Why can't Joy work on Friday afternoon? | She has to pick up her son. | She has another meeting. | She is travelling. | She works evenings.
+#q What will Tim order? | A banner | Plants | Business cards | Shirts
+#q When will Joy bring the plants? | Thursday night | Friday morning | On the first day of the show | Next week
+
+== L6
+#ctx You will hear a discussion on a radio program about electric bikes.
+Host: Electric bikes, or e-bikes, are one of the fastest-growing ways of getting around Canadian cities. Are they worth the price? I'm joined by Kurt Wagner, who owns a bike shop, and Dr. Joy Chen, a transportation researcher.
+Kurt: E-bikes have completely changed my business. Many of my customers are people who never thought they'd cycle to work, older adults, people who live in hilly areas, or people with long commutes. The motor helps you, so you arrive without being exhausted or sweaty.
+Joy: The research supports that. Studies show that e-bike owners ride much more often and much farther than people with regular bikes. And many of them replace car trips, which saves money and reduces emissions.
+Kurt: The main barrier is cost. A good e-bike costs between two and four thousand dollars. That's a lot for many families.
+Joy: That's true, but compared with owning a second car, it's very cheap. Some provinces and cities now offer rebates of several hundred dollars to help with the cost.
+Kurt: Another concern is theft. E-bikes are expensive, so they're popular with thieves. I always tell customers to buy two good locks and register the bike with the police.
+Joy: Safety is the other big issue. E-bikes are fast, and many cities don't have enough protected bike lanes. Better infrastructure would encourage even more people to ride.
+Kurt: I agree. When the city built a protected lane near my shop, e-bike sales went up almost thirty percent.
+#q Who are many of Kurt's e-bike customers? | People who never expected to cycle | Professional racers | Teenagers | Tourists
+#q What does research show about e-bike owners? | They ride more often and farther. | They ride less than regular cyclists. | They are mostly young. | They rarely replace car trips.
+#q What is the main barrier, according to Kurt? | Cost | Weight | Battery life | Speed limits
+#q How does Joy compare the cost of an e-bike? | It is cheaper than owning a second car. | It is more expensive than a car. | It is the same as a transit pass. | It is cheaper than a regular bike.
+#q What does Kurt advise customers to do about theft? | Use two locks and register the bike | Keep the bike inside | Buy insurance | Avoid riding downtown
+#q What happened after a protected bike lane was built near Kurt's shop? | E-bike sales increased. | Traffic got worse. | His shop had to move. | Fewer people cycled.
+
+== R1
+#passage
+Dear Property Owner,
+The City of Brookfield is installing new water meters in all homes over the next twelve months. The new meters can be read from a distance, so city workers will no longer need to enter your property or estimate your water use. You will also be able to check your daily water use online.
+Our contractor, AquaTech Services, will contact you by phone or mail to book an appointment. Installation takes about one hour and requires access to the place where your water pipe enters your home, usually in the basement. Your water will be turned off for about thirty minutes during the work.
+Please make sure the area around your current meter is clear, with at least one metre of space. An adult over eighteen must be present during the appointment.
+All AquaTech workers will wear photo identification badges. If someone comes to your door without an appointment or without a badge, do not let them in, and call the city at 311.
+There is no cost for the new meter or its installation. Homeowners who refuse installation will be charged a monthly fee of $50 until the meter is installed.
+Thank you for helping us improve our water system.
+City of Brookfield Utilities Department
+#q What is the main purpose of this letter? | To inform owners about new water meter installations | To announce higher water prices | To ask owners to reduce water use | To report a water problem
+#q What is one benefit of the new meters? | Owners can check their water use online. | Water will be cheaper. | They are easier to repair. | They prevent leaks.
+#q How long will the water be turned off during installation? | About thirty minutes | About one hour | All day | About ten minutes
+#q Who must be at home during the appointment? | An adult over eighteen | The property owner only | A plumber | A city official
+#q What should owners do if a worker has no badge? | Not let them in and call the city | Ask for their name | Let them in quickly | Call AquaTech
+#q What will happen if an owner refuses installation? | They will pay a monthly fee. | Their water will be turned off. | They will be fined once. | Nothing will happen.
+#resp
+Dear Utilities Department,
+Thank you for your letter about the new water meters. I think it's a good idea, especially being able to [7] my water use online.
+However, I have a few concerns. I live alone and work long hours, so I'm not usually home during the day. Is it [8] to book an appointment in the evening or on a weekend?
+Also, my current meter is in a small storage room in the basement, and there are some heavy shelves in front of it. I'll [9] them before the appointment, but I may need some time.
+Finally, I [10] a phone call last week from someone saying they were from the city, asking for my credit card number to pay for the meter. Since your letter says the meter is free, I think it was a [11]. I wanted to report it.
+Sincerely,
+Grace Liu
+#b 7 | track | hide | stop | waste
+#b 8 | possible | necessary | expensive | difficult
+#b 9 | move | buy | paint | sell
+#b 10 | received | made | ignored | recorded
+#b 11 | scam | mistake | survey | joke
+
+== R2
+#diagram
+<div class="dg"><h3>HomeStyle Furniture — Delivery Options</h3>
+<table><tr><th>Service</th><th>Price</th><th>Includes</th></tr>
+<tr><td>Curbside delivery</td><td>$49</td><td>Items left outside the front door or building lobby</td></tr>
+<tr><td>Room of choice</td><td>$89</td><td>Items carried into any room</td></tr>
+<tr><td>White glove</td><td>$149</td><td>Room of choice + assembly + packaging removed</td></tr>
+<tr><td>Old furniture removal</td><td>+$40 per item</td><td>Added to any delivery</td></tr>
+</table><p>Free curbside delivery on orders over $1,500. Stairs: +$10 per floor above the 2nd floor if there is no elevator.<br>Delivery windows are 4 hours. A text is sent 30 minutes before arrival.</p></div>
+#email
+Hi Rahul,
+I finally ordered the new sofa and bed frame! My order is $1,800, so the [1] delivery is free. But since I live on the fifth floor and the building has no elevator, I'll pay for [2] so they carry everything upstairs.
+That will also cost an extra [3] because of the stairs.
+I'll also pay [4] to remove my old mattress, since I can't carry it down myself.
+They'll send me a text [5] before they arrive, so I don't have to stay by the window all afternoon.
+Maya
+#b 1 | curbside | room of choice | white glove | removal
+#b 2 | room of choice | curbside | removal | stairs
+#b 3 | $30 | $10 | $50 | $40
+#b 4 | $40 | $49 | $89 | $10
+#b 5 | 30 minutes | 4 hours | one hour | one day
+#q What does the white glove service include that room of choice does not? | Assembly and packaging removal | Free delivery | Delivery to any room | Old furniture removal
+#q How long is the delivery window? | 4 hours | 30 minutes | 2 hours | All day
+#q How much would curbside delivery cost for a $900 order? | $49 | Free | $89 | $40
+
+== R3
+#passage
+A. Drive-in movie theatres were once a big part of North American culture. In the 1950s, there were more than two hundred in Canada. Families would drive to an outdoor screen, park their cars, and watch movies under the stars. By the 2000s, most had closed, as land became more valuable and people began watching movies at home.
+B. In recent years, drive-ins have made a small comeback. During the pandemic, they offered a safe way to enjoy entertainment, since people could stay in their own cars. Some closed theatres reopened, and pop-up drive-ins appeared in parking lots and fairgrounds.
+C. Modern drive-ins are different from the old ones. Instead of speakers hanging on car windows, sound is played through car radios. Many sell food that can be ordered by phone and delivered to the car. Some also host concerts, graduations, and even weddings.
+D. Owners say the business is not easy. Movies can only be shown after dark, which means late start times in summer and short seasons in many parts of Canada. Bad weather can also keep customers away. Still, many fans say the nostalgic experience is worth it.
+#s Food can be ordered without leaving the car. | C
+#s Drive-ins were popular in the 1950s. | A
+#s Short seasons are a challenge for owners. | D
+#s Drive-ins became popular again during the pandemic. | B
+#s Sound comes through the car's radio. | C
+#s Many drive-ins closed because land became expensive. | A
+#s Some drive-ins appeared temporarily in parking lots. | B
+#s Customers enjoy the old-fashioned feeling. | D
+#s Most drive-ins now show films during the day. | E
+
+== R4
+#passage
+Borrowing Seeds from the Library
+Libraries have always lent books. Now, many Canadian libraries are lending seeds too. In a seed library, members can "borrow" packets of vegetable, herb, and flower seeds for free. In return, they are encouraged to let some of their plants go to seed at the end of the season and return new seeds to the library.
+The idea has several goals. It makes gardening more accessible for people who might not be able to afford seeds, which can cost four dollars or more per packet. It also helps preserve local plant varieties that are well adapted to the area's climate. Over time, seeds saved from plants that grew well in local gardens may produce stronger plants.
+Seed libraries often offer workshops on topics such as starting seeds indoors, growing vegetables on balconies, and saving seeds properly. These programs are popular with new gardeners and families with children.
+There are some challenges. Not all borrowers return seeds, and some plants can cross with others, producing seeds that don't grow true to the original variety. Libraries usually suggest that beginners start with easy plants like beans, peas, and tomatoes, which are simpler to save seeds from.
+"It's not about perfection," says librarian Teresa Nguyen. "It's about getting more people growing food and connecting with their neighbours."
+#q How does a seed library work? | Members borrow seeds and return new seeds later. | Members buy seeds at a discount. | Members trade books for seeds. | Members donate money for seeds.
+#q What is one goal of seed libraries? | Preserving local plant varieties | Selling more books | Reducing library costs | Training farmers
+#q What kind of workshops are offered? | Growing vegetables on balconies | Cooking with vegetables | Building greenhouses | Selling plants
+#q What is one challenge of seed libraries? | Not all borrowers return seeds. | Seeds are too expensive. | Few people are interested. | Seeds cannot be stored.
+#q Why are beans and tomatoes recommended for beginners? | Their seeds are easier to save. | They grow fastest. | They need no water. | They are the most popular.
+#comment
+I borrowed seeds from our library's seed collection last spring, mostly tomatoes and basil. It was my first time [6] a garden on my balcony, and I was surprised by how well everything grew. At the end of the summer, I went to a workshop to learn how to [7] tomato seeds. It was a bit messy, but [8]! This spring, I returned three packets to the library. I like the idea that someone else will [9] the same tomatoes I grew. It makes me feel [10] to my community.
+#b 6 | growing | building | painting | cleaning
+#b 7 | save | eat | sell | cook
+#b 8 | fun | boring | expensive | dangerous
+#b 9 | grow | throw away | buy | forget
+#b 10 | connected | tired | lost | different
+
+== W1
+#title Concern About Homework
+#info Your child is in grade four. Recently, your child has been receiving a large amount of homework every night, and it is causing stress at home.
+#task Write an email to your child's teacher in about 150-200 words. Your email should do the following things:
+#point Describe the amount of homework your child has been receiving.
+#point Explain how this is affecting your child and family.
+#point Suggest a possible solution.
+#sample
+Dear Ms. Bouchard,
+I am writing about the amount of homework my son, Lucas, has been bringing home over the past month. Most evenings, he has a math worksheet, a reading log, a spelling list and sometimes a science project to work on. Together, these tasks usually take him about two hours to complete.
+This has been quite difficult for Lucas and for our family. He has hockey practice twice a week, and on those nights, he often doesn't finish his homework until after nine o'clock. He has started to feel anxious and tired, and he told me last week that he doesn't enjoy school as much anymore. We also have very little time to eat dinner together or read for fun, which we used to enjoy.
+I understand that homework is important for practice, and I want to support his learning. Would it be possible to reduce the daily amount, or to give homework for the whole week on Monday, so we can plan around his activities? I would also be happy to meet with you to discuss this further.
+Thank you for all your work with the class.
+Sincerely,
+Marie Tremblay
+== W2
+#title Employee Commuting Benefit
+#info Your company wants to help employees with the cost of getting to work. Employees have been asked to choose between two options.
+#optA Build twenty more parking spaces next to the office.
+#optB Provide a free monthly transit pass for every employee.
+#sample
+I would choose Option B, a free monthly transit pass for every employee.
+My first reason is that it would benefit more people. Twenty parking spaces would only help twenty employees, and our company has over a hundred staff. A transit pass, on the other hand, would be available to everyone, including those who cannot afford a car or do not drive.
+Second, it would save employees a lot of money. A monthly transit pass in our city costs over one hundred dollars, which is a significant expense, especially for younger or part-time employees. Free passes would be like a raise for many of us.
+Third, it would be better for the environment and for the neighbourhood. Encouraging people to take the bus or train instead of driving would reduce traffic and pollution around the office.
+I understand that some employees live far from transit and depend on their cars. Perhaps the company could also arrange carpool parking for them. However, overall, I believe free transit passes would be the fairest and most useful benefit.
+
+== S1
+#text A friend of yours is starting a new job where they will work from home every day. Give your friend some advice.
+#sample
+Congratulations on the new job! Working from home has a lot of benefits, but it can also be challenging. First, set up a proper workspace. Try not to work from your bed or the sofa. A desk with a good chair, near a window if possible, will help you focus and protect your back. Second, keep a routine. Get up at the same time every day, get dressed as if you were going to the office, and start and finish work at regular times. Otherwise, work can take over your whole day. Third, take real breaks. Step away from your computer for lunch, and go for a short walk outside. Fourth, communicate a lot with your team. When you're not in the office, people can't see how hard you're working, so update your manager regularly and turn on your camera in meetings. And finally, make plans with friends after work, so you don't feel isolated.
+== S2
+#text Talk about a time when you had to learn something very quickly. Describe what happened.
+#sample
+A few years ago, I started a new job as a receptionist at a busy dental clinic. On my second day, the office manager got sick and had to go home, and suddenly I was responsible for the booking system, which I had only seen for an hour. The phones were ringing nonstop, and patients were arriving at the desk. I was really nervous. I quickly asked one of the dental assistants to show me the most important functions, like how to find a patient's file and book an appointment. I wrote short notes on sticky papers and put them around my computer. When I didn't know something, I told patients honestly that I was new and asked them to wait a moment. By the end of the day, I had booked over forty appointments and only made one small mistake. My manager was impressed, and that experience gave me a lot of confidence in my ability to learn under pressure.
+== S3
+#scene bg=indoor
+🎉 50 10 40
+🎂 46 46 30
+👨‍👩‍👧‍👦 30 60 50
+🎁 64 60 30
+🎈 84 28 34
+🛋️ 80 72 50
+🍕 20 76 28
+🎶 12 30 30
+#sample
+This picture shows a birthday party in someone's living room. At the top, there are party decorations, and on the right side, there are some balloons. In the middle, on a table, there's a big birthday cake, so I think someone is about to blow out the candles. On the left side, there's a family standing together. They look happy and are probably about to sing "Happy Birthday." Next to them, there's a gift wrapped in colourful paper. In the bottom left corner, there's a pizza, so the guests are probably eating dinner too. On the right, there's a comfortable sofa, and in the top left, there's a musical note, which suggests that music is playing. Overall, it looks like a fun family celebration at home, with food, music and presents.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=indoor
+🧑‍🍳 40 46 46
+🍽️ 46 32 30
+⚠️ 62 70 30 Wet floor
+💧 56 80 24
+🧑‍🤝‍🧑 84 50 44
+#sample
+In this picture, a waiter in a restaurant is carrying a tray full of plates. He's walking quickly, and he's looking at the customers on the right side, so he isn't watching the floor. Just in front of him, there's a "Wet floor" sign and a puddle of water. I think the waiter will step in the water and slip. He might lose his balance, and the plates could fall to the floor and break. The customers at the table will probably be shocked, and some might stand up to help him. Hopefully he won't be hurt. After that, other staff will come to clean up the broken plates and the food, and the kitchen will have to prepare the meals again. The customers might have to wait longer for their food, but the manager may offer them a free dessert to apologize.
+== S5
+#scenario You need a new cell phone. Two options are available. Choose the one you prefer.
+#a New Phone | Latest model, one-year warranty. $1,200, or $50 per month for two years.
+#b Refurbished Phone | Last year's model, professionally repaired and tested. $550, six-month warranty.
+#persuade Your friend prefers the other option. Persuade your friend that your choice is better.
+#sample
+I know the new phone is exciting, and it has the latest features. But I think the refurbished phone is the smarter choice. First, the price. It's six hundred and fifty dollars cheaper. That's a huge difference for a phone that's only one year older. Honestly, the camera and speed are almost the same. Most people wouldn't notice the difference in everyday use. Second, the new phone's monthly plan is fifty dollars for two years, which means I'd be paying for it until 2028. I don't want that kind of commitment. Third, refurbished phones are professionally tested, and they come with a warranty, so it's not risky. And finally, it's better for the environment. Using a phone that already exists means less waste and fewer resources used to make a new one. With the money I save, I could buy a good case, a screen protector, and still have plenty left over.
+== S6
+#situation Your neighbour's dog barks loudly for several hours every day while the neighbour is at work. You work from home, and the noise makes it hard to concentrate.
+#a Talk to your neighbour about the problem.
+#b Talk to your building manager about the noise.
+#sample
+Hi, Laura, do you have a minute? I don't think we've really met. I'm Ben, from the unit next door. I wanted to talk to you about your dog. He seems really sweet, by the way. The thing is, I work from home, and during the day, while you're at work, he barks quite a lot, sometimes for a couple of hours. I think he might feel lonely or anxious when you're gone. It's been making it hard for me to concentrate, especially during video calls with clients. I wanted to let you know because you're probably not aware of it, since you're not home. I'm not trying to cause problems. Maybe a dog walker at lunchtime, or some toys to keep him busy, could help? I've heard that some people leave the radio on for their dogs too. If it helps, I'd even be happy to take him for a short walk sometimes when I have a break.
+== S7
+#q Some people prefer to travel alone, while others prefer to travel with family or friends. Which do you prefer? Explain your reasons.
+#sample
+Personally, I prefer to travel with friends or family, though I can see the appeal of travelling alone. My first reason is that sharing experiences makes them more meaningful. When I see something amazing, like the Northern Lights or a beautiful beach, I want someone next to me to say "wow" with. Years later, we can remember those moments together. Second, it's safer and more practical. If someone gets sick, loses their passport or gets lost, there's someone to help. You can also share costs, like hotel rooms, taxis and meals, which makes travel cheaper. Third, travelling with others can strengthen relationships. Some of my best memories with my sister are from our trips together. Of course, travelling alone gives you more freedom and helps you meet new people. But for me, the joy of sharing the experience is the most important part of travelling.
+== S8
+#text Your friends are planning a picnic, and you found the item below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🧺 46 52 90
+🍷 80 40 30
+#sample
+Hey, I'm at the home store, and I found a picnic basket set that I think would be perfect for our picnics this summer. It's a traditional wicker basket, light brown, with two wooden handles that fold down on top. It's about the size of a small suitcase, so it's not too heavy to carry from the car. When you open the lid, there are straps holding everything in place: four plates, four sets of forks, knives and spoons, four cups, and four cloth napkins in red and white checks. There's also a small cutting board and a bottle opener. On one side, there's an insulated cooler section to keep drinks and cheese cold for a few hours. It even comes with a matching blanket that has a waterproof bottom, so we wouldn't get wet sitting on the grass. It's eighty-five dollars. Should we buy it together?

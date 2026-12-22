@@ -1,0 +1,296 @@
+@title Practice Test 24
+@speakers Narrator:N Lucia:F Tailor:M Ben:M Helena:F Ranger:F Reporter:M Zara:F Matt:M Ines:F Host:M Rob:M Asha:F
+
+== L1
+#ctx You will hear a conversation between a woman and a tailor.
+#sec
+Tailor: Good morning. How can I help?
+Lucia: Hi. I bought this dress for my brother's wedding, but it's too long, and it's a little loose around the waist.
+Tailor: Let's take a look. Could you put it on in the fitting room? I'll pin it so we can see exactly how much to change.
+Lucia: Sure.
+Tailor: Okay, I'd take about four centimetres off the bottom, and two centimetres in at the waist. Will you be wearing heels at the wedding?
+Lucia: Yes, these ones. I brought them with me.
+#q Why is the woman visiting the tailor? | Her dress needs to be altered. | She wants a new dress made. | She needs to repair a suit. | She wants to return a dress.
+#q What does the tailor do first? | Pins the dress | Measures her shoes | Cuts the fabric | Writes a receipt
+#q Why does the tailor ask about her shoes? | The length depends on the shoes. | He sells shoes too. | Heels damage dresses. | He needs to clean them.
+#sec
+Tailor: Good thinking. Bringing the shoes is very important for the length. Now, when is the wedding?
+Lucia: In ten days.
+Tailor: Normally, alterations take two weeks. But I can do it faster for an extra fifteen dollars. It would be ready in five days.
+Lucia: That's fine. How much is it in total?
+Tailor: Shortening a dress like this, with a lining, is forty-five dollars, and taking in the waist is thirty. With the rush fee, that's ninety dollars.
+Lucia: Okay. Can I pay when I pick it up?
+Tailor: I need a twenty-dollar deposit today, and you can pay the rest when you pick it up.
+#q! How long does the tailor normally need for alterations? | Two weeks | Five days | Ten days | One week
+#q How much will the woman pay in total? | Ninety dollars | Forty-five dollars | Seventy-five dollars | Fifteen dollars
+#q What must the woman pay today? | A deposit | The full price | The rush fee only | Nothing
+#sec
+Lucia: Perfect. One more question. My husband's suit jacket has a broken zipper on the pocket. Could you fix that too?
+Tailor: Bring it in anytime. Zipper repairs usually take a day or two.
+Lucia: Great. I'll bring it when I come back for the dress.
+Tailor: Here's your ticket. Please bring it when you pick up the dress.
+#q What else does the woman want repaired? | A zipper on a jacket | Her husband's pants | A button on her coat | A wedding veil
+#q What should the woman bring when she picks up the dress? | Her ticket | Her shoes | Her husband's suit | Her receipt from the store
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Helena: Ben, how are you finding the new scheduling software?
+Ben: Honestly, I'm struggling. I spent half an hour yesterday just trying to book a meeting room.
+Helena: Same here at first. Did you go to the training session last week?
+Ben: No, I was with a client that afternoon.
+Helena: That's probably why. They showed some shortcuts that make it much easier. They also recorded the session. It's on the company website, under "Training."
+Ben: Oh, I didn't know that. How long is it?
+Helena: About forty minutes. But honestly, the most useful part is the first ten minutes. They explain how to set up your calendar so it shows only your team.
+Ben: That would help. Right now, I see everyone's meetings, and it's really confusing.
+Helena: If you still have problems after watching it, IT holds drop-in help sessions every Thursday at two.
+Ben: Thanks, Helena. I'll watch it during lunch today.
+#q What is Ben having trouble with? | New scheduling software | A difficult client | Booking a flight | His computer
+#q Why did Ben miss the training session? | He was with a client. | He was sick. | He was on vacation. | He forgot.
+#q Where can Ben find the recorded session? | On the company website | In his email | In the IT office | On a USB key
+#q What is the most useful part of the training, according to Helena? | Setting up the calendar to show only your team | Booking meeting rooms | Sending invitations | Changing passwords
+#q When does IT hold drop-in help sessions? | Thursdays at two | Mondays at noon | Every morning | Fridays at four
+
+== L3
+#ctx You will hear a park ranger speaking to campers about wildfire safety.
+Ranger: Good evening, campers. I'm Ranger Ines Moreau. Before you settle in tonight, I need to talk to you about fire safety, because the fire danger rating in the park is currently high.
+Ranger: As of today, campfires are only allowed in the metal fire rings at your campsites. Fires anywhere else, including on the beach, are not permitted. Fines for breaking this rule start at one thousand dollars.
+Ranger: Never leave a fire unattended, even for a few minutes. Keep a bucket of water nearby. When you're finished, pour water on the fire, stir the ashes, and pour more water until everything is cold to the touch.
+Ranger: If the rating rises to extreme, a complete campfire ban will start, including in fire rings. Gas camping stoves will still be allowed. We'll post updates at the park entrance and on the board outside the washroom building.
+Ranger: Smokers, please use the ashtrays at the camp office, and never throw cigarette butts on the ground.
+Ranger: If you see smoke or a fire anywhere outside a campsite, call the number on the back of your camping permit immediately. Don't try to put out a large fire yourself.
+#q Why is the ranger giving this talk? | The fire danger rating is high. | A fire started yesterday. | New campers arrived. | It is required every night.
+#q Where are campfires allowed? | Only in fire rings at campsites | On the beach | Anywhere in the park | Only at the camp office
+#q What should campers do when they finish with a fire? | Pour water and stir until it is cold | Cover it with sand | Let it burn out | Call a ranger
+#q What will still be allowed during a complete ban? | Gas camping stoves | Fires on the beach | Small campfires | Candles
+#q Where will updates be posted? | At the entrance and near the washrooms | Online only | At each campsite | At the beach
+#q What should campers do if they see a fire? | Call the number on their permit | Try to put it out | Leave the park | Ignore it
+
+== L4
+#ctx You will hear a news report.
+Reporter: The Fraser Street Bridge in New Westminster has officially reopened after eighteen months of repairs, ending long detours for thousands of drivers.
+Reporter: The bridge was closed after engineers discovered serious cracks in its steel supports during a routine inspection. The repairs were originally expected to take one year, but they were delayed by a shortage of steel and bad weather last winter.
+Reporter: The repaired bridge now has a separated lane for cyclists and a wider sidewalk for pedestrians, two changes that local residents had been asking for.
+Reporter: Business owners near the bridge say the closure was hard on them, with some reporting a thirty percent drop in customers. The city has offered a small grant to help affected businesses with advertising.
+Reporter: To celebrate the reopening, the bridge will be closed to cars on Sunday for a community walk and bike ride.
+#q! How long was the bridge closed? | Eighteen months | One year | Six months | Two years
+#q Why was the bridge closed? | Engineers found cracks. | It was hit by a ship. | It was being widened. | A storm damaged it.
+#q What caused the delays? | A steel shortage and bad weather | Lack of workers | Money problems | Protests
+#q What has been added to the bridge? | A bike lane and wider sidewalk | Two new car lanes | A toll booth | Street lights
+#q What will happen on Sunday? | A community walk and bike ride | A car parade | A business fair | A press conference
+
+== L5
+#ctx You will hear three friends planning a shared vacation rental.
+Zara: Okay, so for the long weekend in August, we've found two cottages. One's on a lake near Muskoka, and the other one's by the ocean in Prince Edward County.
+Matt: The lake one has a hot tub, and it's only two hours from the city.
+Ines: The ocean one is actually on Lake Ontario, not the ocean. But it's near some great wineries.
+Zara: Ha, right. Okay, the lake one is twelve hundred dollars for three nights, and the wine country one is fifteen hundred.
+Matt: Split between six of us, the lake one is two hundred each, and the other is two fifty.
+Ines: But the wine country one sleeps eight. We could invite two more friends, and then it'd be cheaper per person.
+Zara: That's true, but it's harder to organize eight people. And someone always cancels at the last minute.
+Matt: What about driving? Most of us don't have cars.
+Ines: I have a van that fits seven. And Zara has a car.
+Zara: Then two cars is plenty either way.
+Matt: Let's vote. I like the hot tub, so I vote for the lake.
+Ines: I'd still prefer the wineries, but I don't mind.
+Zara: I'll go with the lake. It's closer, and nobody has to drive four hours after work on Friday.
+Matt: Great. I'll book it tonight, and everyone can send me their share.
+#q Why does Matt like the lake cottage? | It has a hot tub. | It is cheaper per night. | It sleeps more people. | It is near wineries.
+#q What does Ines correct? | The second cottage is not on the ocean. | The price is wrong. | The lake is too far. | The cottage has no hot tub.
+#q How much will each person pay for the lake cottage? | Two hundred dollars | Two hundred and fifty dollars | Twelve hundred dollars | Fifteen hundred dollars
+#q What does Ines suggest to reduce the cost of the second cottage? | Inviting two more friends | Staying two nights | Bringing their own food | Driving one car
+#q Why does Zara hesitate about eight people? | Someone often cancels. | The cottage is too small. | It is too expensive. | She doesn't know the others.
+#q How will they get there? | In two cars | By train | By bus | In one van
+#q Why does Zara choose the lake? | It is closer. | It is newer. | It is cheaper per night. | It has a beach.
+#q What will Matt do tonight? | Book the cottage | Rent a car | Call the wineries | Invite more friends
+
+== L6
+#ctx You will hear a discussion on a radio program about banning cars near schools at drop-off times.
+Host: Some cities have started closing streets in front of schools to cars for thirty minutes at the start and end of the school day. These are sometimes called "school streets." Are they a good idea? I'm joined by Dr. Asha Kaur, a public health researcher, and Rob Fisher, a parent and president of a school parent council.
+Asha: The evidence is very encouraging. In cities like London and Montreal, school streets have reduced traffic and air pollution near schools, and more children walk or bike to school. Fewer cars also means fewer dangerous situations, like drivers making sudden U-turns or stopping in crosswalks.
+Rob: I like the goal, but not every family can walk. At our school, many children live more than two kilometres away, and some parents drop their kids off on the way to work. If the street is closed, they'll just park on nearby streets and create traffic there instead.
+Asha: That can happen at first. But many programs create drop-off zones a block or two away, so children walk the last few hundred metres. It's still a short walk, and it's safer.
+Rob: That might work. My other concern is who manages the closure. Someone has to put up barriers every day.
+Asha: In most cities, volunteers or school staff do it, with training from the city. Some cities use moveable gates that are easy to open and close.
+Rob: If the city provides the equipment and there's a clear drop-off zone, I think many parents would support it. It's worth trying for a few months.
+#q What is a "school street"? | A street closed to cars near a school at certain times | A street with a school bus lane | A street where children play after school | A street with lower speed limits all day
+#q What benefit does Dr. Kaur mention? | More children walk or bike to school | Lower taxes | Shorter school days | Better grades
+#q What is Rob's concern about families? | Not all families can walk to school. | Parents don't like walking. | Children will be late. | Buses will be cancelled.
+#q What does Dr. Kaur suggest as a solution? | Drop-off zones a block or two away | Hiring more buses | Starting school later | Closing the school
+#q Who usually manages the closures, according to Dr. Kaur? | Volunteers or school staff | Police officers | Parents only | Students
+#q What is Rob's final position? | It is worth trying for a few months. | He completely opposes it. | It should be permanent immediately. | It should only be on weekends.
+
+== R1
+#passage
+Hi everyone,
+I'm so excited to announce that the Okafor family reunion will finally happen this summer! It has been six years since we were all together, and the family has grown a lot since then, with four new babies and two weddings!
+The reunion will take place on Saturday, July 19, at Lakeview Park in Kingston. We've reserved the large picnic shelter from 11 a.m. to 7 p.m. There's a playground, a beach, and plenty of space for games.
+To keep things simple, it will be a potluck. Please reply to this email by June 1 and let me know how many people are coming from your household and what dish you'd like to bring. I'll make a list so we don't end up with ten potato salads!
+Uncle Chidi has offered to bring his barbecue and grill burgers and chicken. We're asking each household to contribute twenty dollars to cover the shelter rental and the meat.
+For those coming from out of town, several hotels near the park are offering a group rate. Mention "Okafor Reunion" when you book. Aunt Grace has also offered her spare rooms to anyone with young children.
+Finally, if you have old family photos, please bring them! We'll set up a table to share memories.
+Love,
+Ngozi
+#q What is the main purpose of the email? | To invite family members to a reunion | To announce a wedding | To ask for help planning a funeral | To share family photos
+#q How long has it been since the family was together? | Six years | Four years | Two years | One year
+#q What should family members include in their reply? | How many people are coming and what dish they will bring | Their hotel booking | Their phone numbers | Their travel plans
+#q What will the twenty-dollar contribution pay for? | The shelter and the meat | Hotel rooms | Games for children | Drinks
+#q What has Aunt Grace offered? | Rooms for families with young children | To cook the burgers | To bring photos | To organize games
+#q What are family members asked to bring besides food? | Old family photos | Sports equipment | Camping gear | Gifts for babies
+#resp
+Hi Ngozi,
+What wonderful news! We will [7] be there. There will be four of us: Kemi, me, and our two kids.
+I'd like to bring jollof rice, if no one else has [8] it yet. I'll make a big pot.
+We're driving from Ottawa, so we'll probably [9] at one of the hotels. Thanks for arranging a group rate.
+I also found a box of old photos in my mother's basement, including some from my parents' wedding in Lagos. I'll [10] them with me.
+I'll send my twenty dollars by e-transfer this week. Let me know if you need any [11] with the planning.
+Love,
+Tunde
+#b 7 | definitely | rarely | never | almost
+#b 8 | chosen | eaten | cooked | refused
+#b 9 | stay | work | eat | park
+#b 10 | bring | sell | throw | hide
+#b 11 | help | money | food | time
+
+== R2
+#diagram
+<div class="dg"><h3>Happy Paws Dog Daycare — Services</h3>
+<table><tr><th>Service</th><th>Price</th><th>Details</th></tr>
+<tr><td>Full day</td><td>$42</td><td>7 a.m.–6:30 p.m.</td></tr>
+<tr><td>Half day</td><td>$28</td><td>Up to 5 hours</td></tr>
+<tr><td>10-day pass</td><td>$380</td><td>Full days, valid 3 months</td></tr>
+<tr><td>Overnight boarding</td><td>$65/night</td><td>Includes daycare during the day</td></tr>
+<tr><td>Bath &amp; brush</td><td>$30</td><td>Add-on to any visit</td></tr>
+</table><p>All dogs must be spayed or neutered (if over 7 months) and have up-to-date vaccines.<br>First visit: free 2-hour trial to check that your dog gets along with the group.</p></div>
+#email
+Hi Tom,
+I found a daycare for Max while we're both working longer hours this month. Before he can start, he has to do a free [1] to see if he gets along with the other dogs.
+If that goes well, I'll buy the [2], because it's cheaper than paying $42 every day.
+We'll also need to show proof that his [3] are up to date. I'll find the papers from the vet.
+When we go away for the wedding next month, Max can stay overnight for [4] a night, and he'll still get to play during the day.
+I might also book a [5] before we pick him up, because he always comes home muddy.
+Anna
+#b 1 | two-hour trial | half day | full day | bath
+#b 2 | 10-day pass | half-day pass | overnight package | monthly pass
+#b 3 | vaccines | photos | licences | microchips
+#b 4 | $65 | $42 | $28 | $30
+#b 5 | bath and brush | half day | walk | training class
+#q How much would a full day plus a bath cost? | $72 | $42 | $58 | $30
+#q What is required for dogs older than seven months? | They must be spayed or neutered. | They must be trained. | They must be small. | They must have a licence.
+#q How long can a dog stay during a half day? | Up to five hours | Up to seven hours | Until noon | Up to two hours
+
+== R3
+#passage
+A. Escape rooms have become a popular activity for friends, families, and co-workers. Players are locked in a themed room and have a limited time, usually sixty minutes, to solve a series of puzzles and find a way out. The first escape rooms opened in Japan around 2007, and today there are hundreds in Canada.
+B. Each room tells a story. Players might be detectives solving a crime, astronauts fixing a spaceship, or prisoners escaping from a castle. The puzzles often involve finding hidden objects, decoding messages, or opening locks with combinations.
+C. Many businesses use escape rooms for team building. Because players must communicate and combine their skills, the activity shows who naturally takes the lead and who notices small details. Some companies say it helps new teams work together better.
+D. Players do not need special knowledge to succeed. Staff watch through cameras and can give hints if a group gets stuck. Doors are not actually locked in a way that would prevent anyone from leaving in an emergency, so people who feel uncomfortable in small spaces can still take part safely.
+#s Staff can help players who are having trouble. | D
+#s Players may need to find hidden items. | B
+#s Companies use escape rooms to improve teamwork. | C
+#s The activity began in Asia. | A
+#s Players can leave if there is an emergency. | D
+#s Each room has its own theme. | B
+#s The game can reveal people's natural roles in a group. | C
+#s Players usually have one hour to finish. | A
+#s Escape rooms are only suitable for adults. | E
+
+== R4
+#passage
+Tiny Pieces, Big Problem: Microplastics in Our Water
+When plastic breaks down, it doesn't disappear. Instead, it breaks into smaller and smaller pieces, called microplastics, which are less than five millimetres long. Scientists have found them almost everywhere: in oceans, lakes, soil, the air, and even in drinking water.
+Some microplastics come from larger items, like bags and bottles, that break apart over time. Others come from everyday products. Synthetic clothing, such as polyester and nylon, releases tiny fibres every time it is washed. Car tires also shed small particles as they wear down on the road.
+The health effects on humans are not yet fully understood. Studies have found microplastics in human blood and lungs, but researchers are still investigating what harm, if any, they cause. Scientists are more certain about the effects on wildlife, as fish and birds can mistake plastic for food.
+There are some steps people can take. Washing clothes less often, using cold water, and using a special laundry bag or filter can reduce the fibres released. Choosing natural fabrics like cotton and wool also helps.
+Environmental scientist Dr. Sophie Martin says that individual actions matter, but bigger changes are needed. "We need better filters in washing machines and water treatment plants," she says, "and less plastic produced in the first place."
+#q What are microplastics? | Very small pieces of plastic | A type of recycled plastic | Plastic used in medicine | Biodegradable plastic
+#q What is one source of microplastics mentioned in the article? | Washing synthetic clothing | Burning garbage | Cooking with plastic pans | Paper products
+#q What do researchers say about human health effects? | They are not yet fully understood. | They are very serious. | They are harmless. | They only affect children.
+#q How do microplastics harm wildlife? | Animals mistake them for food. | They make water too warm. | They block sunlight. | They cause animals to migrate.
+#q What does Dr. Martin believe? | Larger changes, like better filters, are needed. | Individual actions are useless. | People should stop washing clothes. | Plastic should be banned immediately.
+#comment
+I had no idea that my workout clothes were [6] microplastics every time I washed them. After reading this, I [7] a filter bag for my laundry, and it's surprising how many fibres it catches. I've also started washing my clothes in [8] water, which saves energy too. But I agree with Dr. Martin. Not everyone will [9] these changes. Washing machine companies should be [10] to include filters in new models.
+#b 6 | releasing | collecting | cleaning | recycling
+#b 7 | bought | lost | threw away | returned
+#b 8 | cold | hot | salt | dirty
+#b 9 | make | lose | stop | sell
+#b 10 | required | allowed | invited | paid
+
+== W1
+#title Asking Permission for a Pet
+#info You rent an apartment, and your lease says pets are not allowed without the landlord's permission. You would like to adopt a small dog.
+#task Write an email to your landlord in about 150-200 words. Your email should do the following things:
+#point Explain what kind of pet you want to have.
+#point Describe why you would be a responsible pet owner.
+#point Offer something to address the landlord's possible concerns.
+#sample
+Dear Mrs. Kowalski,
+I hope you are well. I am writing to ask for your permission to adopt a small dog. My lease says that pets are not allowed without your approval, so I wanted to ask you before making any decisions. The dog I am interested in is a four-year-old Shih Tzu named Teddy from the local SPCA. He weighs only six kilograms, is fully house-trained, and the shelter says he is very quiet.
+I believe I would be a responsible owner. I have had dogs most of my life, and I work from home three days a week, so Teddy would not be left alone for long periods. On the other days, my sister, who lives nearby, has offered to walk him. I would always clean up after him in the yard and keep him on a leash in shared areas.
+I understand you may be worried about damage or noise. I would be happy to pay an additional pet deposit, as allowed by provincial law, and I would have the carpets professionally cleaned when I move out. I can also provide a reference from my previous landlord.
+Thank you for considering my request.
+Sincerely,
+Elena Garcia
+== W2
+#title Transportation Spending
+#info Your city has some extra money in its transportation budget. Residents are asked to choose between two projects.
+#optA Build a new separated bike path connecting several neighbourhoods to downtown.
+#optB Repair potholes and resurface damaged roads across the city.
+#sample
+I would choose Option B, repairing potholes and resurfacing damaged roads.
+My main reason is that roads are used by almost everyone. Drivers, bus passengers, cyclists and even delivery trucks all depend on safe roads. At the moment, many streets in our city have deep potholes that damage cars, cause flat tires and create dangerous situations, especially for cyclists who swerve to avoid them. Fixing roads would make travel safer for all residents.
+Second, damaged roads cost residents money. Many people have paid hundreds of dollars to repair their cars after hitting potholes. Buses also suffer damage, which increases maintenance costs that are eventually paid through taxes and fares.
+I understand that a new bike path would encourage cycling and reduce pollution, which are important goals. However, cyclists also need good road surfaces, since bike paths cannot reach every street. Once the roads are repaired, the city could plan bike paths in future budgets. For these reasons, I believe repairing the roads would benefit the most people right now.
+
+== S1
+#text A friend of yours has to give a speech at a wedding and is very nervous about public speaking. Give your friend some advice.
+#sample
+Don't worry, almost everyone gets nervous about speeches. Here's what helps. First, keep it short. Three to five minutes is perfect. Guests want to hear something heartfelt and maybe a little funny, not a long story. Second, write it down and practise it out loud many times. Practise in front of a mirror, and then in front of a friend or family member. The more you practise, the more natural it'll feel. Third, start with something simple, like introducing yourself and how you know the couple, and end with a toast. That gives your speech a clear structure. Fourth, bring notes on small cards, but don't read every word. Look up at the audience and smile. And during the speech, speak slowly and take a breath between ideas. People speed up when they're nervous. Finally, remember that everyone in the room is on your side. They want you to do well.
+== S2
+#text Talk about how you met one of your close friends. Describe what happened.
+#sample
+I met one of my closest friends, Leila, in a very unusual way. About six years ago, I was on a long flight from Toronto to Dubai, and I was sitting next to her. At first, we didn't talk at all. But halfway through the flight, there was a lot of turbulence, and she grabbed my arm because she was scared. We both laughed about it, and then we started talking. We discovered we were both moving to Vancouver for new jobs, and we'd both grown up in Tehran. We talked for the rest of the flight, about eight hours. When we arrived, we exchanged numbers, and a few weeks later, we met for coffee. Since then, we've been through so much together, including weddings, job changes and even her moving to another apartment in my building. I always say we were lucky that the plane hit turbulence.
+== S3
+#scene bg=indoor
+🏋️ 20 50 40
+🚴 44 56 44
+🤸 68 62 40
+🧘 86 70 36
+💧 10 72 24
+🪞 50 20 60 Mirror
+⏱️ 84 18 26
+#sample
+This picture shows the inside of a gym or fitness centre. Along the back wall, there's a big mirror, which is common in gyms so people can check their form. On the left side, there's someone lifting weights. In the middle, there's a person on an exercise bike, and they look like they're working hard. On the right, one person is doing some kind of stretching or gymnastics movement, and in the corner, another person is doing yoga in a calm position. In the bottom left, there's a water bottle, which reminds us that people need to stay hydrated while exercising. There's also a timer or stopwatch on the wall. Overall, it looks like a busy and active place, with people doing different types of exercise. Everyone seems focused on their own workout.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🪁 66 18 30
+⚡ 80 30 40
+🧒 40 66 44
+🌳 14 30 56
+👨 24 64 44
+#sample
+In this picture, a boy is flying a kite in a park on a windy day. The kite is quite high in the sky, and it's getting very close to some power lines on the right side. I think the wind will push the kite into the power lines, and the string will get tangled. The boy might try to pull it free, which could be dangerous. Luckily, there's an adult nearby, probably his father. I think the father will see what's happening and shout to the boy to let go of the string immediately. Then they'll probably call the power company to report it, because you should never try to remove something from power lines yourself. The boy will be disappointed about losing his kite, but his father will explain why safety is more important. Maybe they'll buy a new kite and fly it in an open field away from the wires next time.
+== S5
+#scenario You want to celebrate your anniversary with your partner. Two ideas have been suggested. Choose the one you prefer.
+#a Fancy Dinner | A tasting menu at an award-winning restaurant. $300 for two.
+#b Concert | Tickets to see your favourite band from when you first met. $220 for two.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know the fancy dinner sounds really romantic, and that restaurant is supposed to be amazing. But I really think the concert would be more special for our anniversary. First, it's personal. That band was playing at the party where we first met, and we listened to their album on our first road trip together. Hearing those songs live would bring back so many memories, and that's what an anniversary is about. Second, it's an experience we can't have any time. The band only comes to Vancouver every few years, but we can go to a nice restaurant whenever we want. Third, it's eighty dollars cheaper, so we could still have a nice dinner before the show at a smaller place. And honestly, at a tasting menu, we'd be quiet and formal all evening, but at the concert, we'll dance and sing together. That feels more like us.
+== S6
+#situation You agreed to host your book club's monthly meeting at your home this Thursday. Now your apartment's water has been turned off for repairs that day.
+#a Talk to a book club member and ask if they can host instead.
+#b Talk to your building manager and ask if the repairs can be moved to another day.
+#sample
+Hi Sandra, it's Priya from book club. I'm sorry to call about this so late, but I have a problem with Thursday. My building just told us the water will be turned off all day Thursday for pipe repairs, and they're not sure exactly when it'll come back on. That means no toilet, no dishwasher and no way to make tea or coffee, which isn't great with ten people coming. I was wondering if you might be able to host this month instead? I know you hosted in March, so I completely understand if it's not possible. I'd still bring all the snacks and drinks I'd planned, and I'd come early to help you set up and stay to clean up after. And of course, I'll host the next two meetings at my place to make up for it. If you can't, I'll ask someone else or see if the library has a room available. Thanks so much.
+== S7
+#q Some companies allow employees to bring their pets to work. Do you think this is a good idea? Explain your reasons.
+#sample
+In my opinion, allowing pets at work can be a good idea, but only with clear rules. On the positive side, pets can reduce stress. Many studies show that petting a dog can lower blood pressure and improve mood. A happier, calmer office could also improve productivity and teamwork. Second, it helps pet owners. Many people feel guilty leaving their dogs alone for nine hours, or they pay a lot for dog walkers. Being able to bring their pets would make their lives easier. However, there are also problems to consider. Some employees are allergic to animals, and others are afraid of dogs. A barking or badly behaved pet can also distract people. So I think companies should allow pets only if all employees agree, only well-behaved animals are allowed, and there are pet-free areas for those with allergies. With these rules, I believe it could work well.
+== S8
+#text You are looking for a gift for your niece's third birthday. You found the toy below in a store. Call your sibling and describe it in detail so they can decide whether it's a good gift. They cannot see it.
+#scene bg=plain
+🍳 46 54 80
+🧸 80 66 34
+#sample
+Hi, I'm at the toy store, and I think I found a great gift for Lily. It's a play kitchen, made of wood, and it's about a metre tall, the perfect size for a three-year-old. It's painted white with light pink and mint-green details. It has a little stove with two burners that light up and make a sizzling sound when you press them, which I think she'd love. There's an oven with a door that opens, a sink with a tap that turns, and a small fridge on the side. It also comes with some accessories: a frying pan, a pot, two plates, wooden vegetables and plastic eggs. There are hooks on the side to hang the utensils. It's quite sturdy, and the box says it takes about an hour to put together. It's one hundred and twenty dollars. Do you think she'd like it, and do you have room for it?

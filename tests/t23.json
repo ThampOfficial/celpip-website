@@ -1,0 +1,1308 @@
+{
+ "id": "t23",
+ "title": "Practice Test 23",
+ "speakers": {
+  "Narrator": "N",
+  "Paul": "M",
+  "Clerk": "F",
+  "Ivy": "F",
+  "Sam": "M",
+  "Agent": "F",
+  "Reporter": "M",
+  "Mina": "F",
+  "Jack": "M",
+  "Rhea": "F",
+  "Host": "M",
+  "Diane": "F",
+  "Marco": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a clerk at a pet store.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Hi! Are you finding everything okay?"
+       ],
+       [
+        "Paul",
+        "Hi. My daughter wants fish for her birthday, so I'm thinking about getting an aquarium. But I've never had one before."
+       ],
+       [
+        "Clerk",
+        "That's a fun present. How old is your daughter?"
+       ],
+       [
+        "Paul",
+        "She's turning nine."
+       ],
+       [
+        "Clerk",
+        "Great age to start. For beginners, I'd suggest a tank of about seventy litres. Smaller tanks seem easier, but the water quality changes faster, so they're actually harder to look after."
+       ],
+       [
+        "Paul",
+        "Oh, I would have bought a small one. That's good to know."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man want an aquarium?",
+        "opts": [
+         "It is a birthday present for his daughter.",
+         "His fish need a bigger tank.",
+         "He is starting a new hobby.",
+         "His doctor recommended it."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the clerk recommend for beginners?",
+        "opts": [
+         "A very large tank",
+         "The smallest tank available",
+         "A bowl without a filter",
+         "A tank of about seventy litres"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why are small tanks harder to care for?",
+        "opts": [
+         "Water quality changes faster.",
+         "They need more food.",
+         "They break easily.",
+         "Fish don't like them."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "The tank kit here includes a filter, a heater, and a light. It's one hundred and sixty dollars."
+       ],
+       [
+        "Paul",
+        "Okay. Can I buy the fish today too?"
+       ],
+       [
+        "Clerk",
+        "I'd recommend waiting. You need to set up the tank and let it run for about two weeks before adding fish. That allows good bacteria to grow in the filter. If you add fish right away, they often get sick."
+       ],
+       [
+        "Paul",
+        "Two weeks? Her birthday is on Saturday."
+       ],
+       [
+        "Clerk",
+        "Many parents give the tank as the gift, and then the child chooses the fish two weeks later. Kids usually love that part."
+       ],
+       [
+        "Paul",
+        "That's a nice idea. She can pick them herself."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the tank kit include?",
+        "opts": [
+         "Fish and food",
+         "A filter, heater, and light",
+         "Plants and rocks",
+         "A stand and cover"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why should the man wait before buying fish?",
+        "opts": [
+         "The fish are sold out.",
+         "Bacteria need time to grow in the filter.",
+         "His daughter is away.",
+         "The tank must be cleaned first."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the clerk suggest for the birthday?",
+        "opts": [
+         "Buying a smaller tank",
+         "Buying fish from another store",
+         "Giving the tank first and choosing fish later",
+         "Moving the birthday"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Paul",
+        "Anything else I need?"
+       ],
+       [
+        "Clerk",
+        "A water conditioner, to remove chlorine from tap water, and a test kit, so you can check the water. Together, they're about thirty dollars. And if you bring a sample of your tank water in before you buy fish, we'll test it for free."
+       ],
+       [
+        "Paul",
+        "Perfect. I'll take everything."
+       ],
+       [
+        "Clerk",
+        "Great. And here's a beginner guide with the types of fish that are easiest to keep."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man need a water conditioner?",
+        "opts": [
+         "To heat the water",
+         "To feed the fish",
+         "To clean the glass",
+         "To remove chlorine from tap water"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What service does the store offer for free?",
+        "opts": [
+         "Tank delivery",
+         "Tank cleaning",
+         "Fish delivery",
+         "Water testing"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ivy",
+        "Sam, I've decided to start a podcast!"
+       ],
+       [
+        "Sam",
+        "Really? What's it going to be about?"
+       ],
+       [
+        "Ivy",
+        "Stories from newcomers to Canada. I'll interview people about their first year here: the funny moments, the hard parts, what surprised them."
+       ],
+       [
+        "Sam",
+        "That's a great idea. Lots of people would relate to that. Do you have equipment?"
+       ],
+       [
+        "Ivy",
+        "Not yet. I was going to just use my phone."
+       ],
+       [
+        "Sam",
+        "Your phone is fine to start, but a cheap microphone makes a huge difference. You can get a decent one for about sixty dollars. People will stop listening if the sound is bad, even if the content is good."
+       ],
+       [
+        "Ivy",
+        "Okay, I'll buy one. How often should I post episodes?"
+       ],
+       [
+        "Sam",
+        "Choose a schedule you can keep. Every two weeks is better than every week if you can't keep up. Listeners like to know when to expect new episodes."
+       ],
+       [
+        "Ivy",
+        "Makes sense. Would you be my first guest? You moved here from Brazil, right?"
+       ],
+       [
+        "Sam",
+        "Sure! As long as I can tell the story about my first snowstorm."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will Ivy's podcast be about?",
+        "opts": [
+         "Newcomers' experiences in Canada",
+         "Travel in Brazil",
+         "Learning English",
+         "Snowstorms in Canada"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Sam suggest buying?",
+        "opts": [
+         "A computer",
+         "Headphones",
+         "A new phone",
+         "A microphone"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does Sam think sound quality is important?",
+        "opts": [
+         "People stop listening if it is poor.",
+         "It is required for podcasts.",
+         "It attracts sponsors.",
+         "It makes episodes shorter."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Sam advise about posting episodes?",
+        "opts": [
+         "Choose a schedule you can keep",
+         "Post every day",
+         "Post once a month",
+         "Post whenever possible"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Ivy ask Sam to do?",
+        "opts": [
+         "Help edit the podcast",
+         "Buy her a microphone",
+         "Find guests for her",
+         "Be her first guest"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an announcement at an airport gate.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Agent",
+        "Good afternoon, passengers on flight 417 to Halifax. I'm afraid we have a delay. A mechanical issue was found during the pre-flight check, and our technicians are working on it now."
+       ],
+       [
+        "Agent",
+        "Our new estimated departure time is six-fifteen p.m., about three hours later than scheduled. We'll update you at this gate every thirty minutes."
+       ],
+       [
+        "Agent",
+        "Because of the length of the delay, every passenger will receive a meal voucher worth twenty dollars, which can be used at any restaurant in this area of the terminal. Please come to the desk with your boarding pass to collect it."
+       ],
+       [
+        "Agent",
+        "Passengers with connecting flights in Halifax, please speak with an agent at the desk now. We'll check whether you can still make your connection, and if not, we'll rebook you on the next available flight."
+       ],
+       [
+        "Agent",
+        "If you prefer not to wait, you may change to tomorrow morning's flight at no cost. In that case, hotel accommodation will be provided."
+       ],
+       [
+        "Agent",
+        "Please stay near the gate. If the repair is finished early, we'll begin boarding immediately, and we won't be able to wait for passengers who are not here."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the flight delayed?",
+        "opts": [
+         "The crew is late.",
+         "There is a mechanical issue.",
+         "The airport is closed.",
+         "The weather is bad."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the new departure time?",
+        "opts": [
+         "Three p.m.",
+         "Three-fifteen p.m.",
+         "Six-fifteen p.m.",
+         "Six p.m."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will all passengers receive?",
+        "opts": [
+         "A meal voucher",
+         "A hotel room",
+         "A seat upgrade",
+         "A free flight"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What should passengers with connecting flights do?",
+        "opts": [
+         "Wait for an update",
+         "Speak with an agent now",
+         "Go to another gate",
+         "Call the airline"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is offered to passengers who choose tomorrow's flight?",
+        "opts": [
+         "A refund",
+         "Business class seats",
+         "A meal voucher only",
+         "Hotel accommodation"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should passengers stay near the gate?",
+        "opts": [
+         "The gate may change.",
+         "The vouchers are limited.",
+         "Boarding may start early.",
+         "Security will check them."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "The city of Winnipeg has announced a plan to plant ten thousand new trees over the next three years, focusing on neighbourhoods with the fewest trees."
+       ],
+       [
+        "Reporter",
+        "City officials say some areas of Winnipeg have more than three times as much tree cover as others. Neighbourhoods with fewer trees are often hotter in summer and tend to have more low-income residents."
+       ],
+       [
+        "Reporter",
+        "The plan comes after the city lost thousands of elm and ash trees to disease and insects in recent years. To avoid this happening again, the new trees will include more than twenty different species, so a single disease cannot destroy so many."
+       ],
+       [
+        "Reporter",
+        "Residents can request a free tree for their front yard through the city's website. In return, they must agree to water it regularly for the first two summers."
+       ],
+       [
+        "Reporter",
+        "The program will cost about four million dollars, part of which will come from a federal climate fund."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has Winnipeg announced?",
+        "opts": [
+         "A ban on cutting trees",
+         "A new park",
+         "A tree disease study",
+         "A plan to plant ten thousand trees"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Which neighbourhoods will be the focus?",
+        "opts": [
+         "Those near downtown",
+         "Those with new homes",
+         "Those with the fewest trees",
+         "Those near rivers"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why will the new trees include many species?",
+        "opts": [
+         "Because some trees are cheaper",
+         "To attract more birds",
+         "Because residents asked for variety",
+         "So one disease cannot destroy many trees"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What must residents agree to if they get a free tree?",
+        "opts": [
+         "Water it for two summers",
+         "Pay for planting",
+         "Plant it themselves",
+         "Remove an old tree"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where will part of the funding come from?",
+        "opts": [
+         "A federal climate fund",
+         "Residents' taxes only",
+         "A private donor",
+         "Local businesses"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three students organizing a study group.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Mina",
+        "Okay, the chemistry final is in three weeks, and I'm really worried. Do you want to study together?"
+       ],
+       [
+        "Jack",
+        "Definitely. I'm completely lost on the reaction chapter."
+       ],
+       [
+        "Rhea",
+        "Me too. How often should we meet?"
+       ],
+       [
+        "Mina",
+        "Twice a week? Maybe Monday and Thursday evenings?"
+       ],
+       [
+        "Jack",
+        "Thursday is fine, but I work at the restaurant on Mondays."
+       ],
+       [
+        "Rhea",
+        "What about Tuesday and Thursday, then?"
+       ],
+       [
+        "Mina",
+        "Works for me. Where should we meet? The library study rooms are always booked."
+       ],
+       [
+        "Jack",
+        "We could book one online. You can reserve up to a week in advance. I'll book them for the next three weeks."
+       ],
+       [
+        "Rhea",
+        "Great. I think we should each be responsible for one topic. We explain it to the others, and then we do practice problems together."
+       ],
+       [
+        "Mina",
+        "Good idea. Explaining something is the best way to really learn it."
+       ],
+       [
+        "Jack",
+        "Which topic should I take?"
+       ],
+       [
+        "Rhea",
+        "Not the reaction chapter, since you said you're lost on it. Maybe you could take the lab safety questions. You always get those right."
+       ],
+       [
+        "Jack",
+        "Fair enough. And I'll bring snacks."
+       ],
+       [
+        "Mina",
+        "I'll take the reactions, then. I'm not great at them either, but preparing will force me to learn them."
+       ],
+       [
+        "Rhea",
+        "And I'll do the periodic table section. Let's also ask the professor for old exams."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When is the chemistry final?",
+        "opts": [
+         "In three weeks",
+         "At the end of the month",
+         "Next week",
+         "In two days"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why can't Jack meet on Mondays?",
+        "opts": [
+         "He visits family.",
+         "He has another class.",
+         "He works at a restaurant.",
+         "He plays sports."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Which days will they meet?",
+        "opts": [
+         "Friday and Sunday",
+         "Monday and Wednesday",
+         "Monday and Thursday",
+         "Tuesday and Thursday"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Jack do to arrange the meeting place?",
+        "opts": [
+         "Use his apartment",
+         "Book a library room online",
+         "Find a café",
+         "Ask the professor"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What study method does Rhea suggest?",
+        "opts": [
+         "Each person explains one topic",
+         "Taking turns asking questions",
+         "Reading the textbook aloud",
+         "Watching videos together"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Rhea suggest Jack take lab safety questions?",
+        "opts": [
+         "He is good at them.",
+         "They are easy.",
+         "The professor asked him.",
+         "He missed those classes."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Mina choose the reactions topic?",
+        "opts": [
+         "It is the shortest topic.",
+         "Nobody else wants it.",
+         "Preparing will help her learn it.",
+         "She is an expert on it."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What else does Rhea suggest?",
+        "opts": [
+         "Meeting online",
+         "Hiring a tutor",
+         "Asking the professor for old exams",
+         "Studying every day"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about parents tracking their teenagers' phones.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Many parents now use apps to track their teenagers' location through their phones. Is it a smart safety measure or an invasion of privacy? I'm joined by Diane Fisher, a parenting coach, and Marco Ricci, a father of two teenagers."
+       ],
+       [
+        "Marco",
+        "For our family, it's been helpful. My daughter takes the bus home late after dance practice, and it gives me peace of mind to see that she's on her way. She knows I can see her location, and she doesn't seem to mind."
+       ],
+       [
+        "Diane",
+        "That's the key point: she knows. The problem is when parents track their kids secretly. Teenagers who find out often feel betrayed, and that can damage trust more than almost anything else."
+       ],
+       [
+        "Marco",
+        "I agree that it should never be secret. But even when it's open, some people say it stops kids from learning independence."
+       ],
+       [
+        "Diane",
+        "That's a real concern. Teenagers need to make some decisions on their own, and occasionally make mistakes, to become responsible adults. If they always feel watched, they may never develop good judgement."
+       ],
+       [
+        "Marco",
+        "So what would you suggest?"
+       ],
+       [
+        "Diane",
+        "Have an honest conversation and agree on rules together. For example, location sharing might be on only during certain situations, like late at night, and the agreement can change as the child gets older and shows responsibility."
+       ],
+       [
+        "Marco",
+        "That's actually close to what we do. When my son turned seventeen, we stopped tracking him except on long drives."
+       ],
+       [
+        "Host",
+        "So the age and the agreement matter."
+       ],
+       [
+        "Diane",
+        "Exactly. It's a tool, not a replacement for trust."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Marco track his daughter's location?",
+        "opts": [
+         "She takes the bus home late.",
+         "She is learning to drive.",
+         "She asked him to.",
+         "She has lost her phone before."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Diane say about secret tracking?",
+        "opts": [
+         "It can damage trust.",
+         "It is common and acceptable.",
+         "It is more effective.",
+         "It is illegal."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What concern does Diane have even when tracking is open?",
+        "opts": [
+         "It may prevent teens from developing independence.",
+         "It uses too much data.",
+         "It is inaccurate.",
+         "It is too expensive."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Diane suggest?",
+        "opts": [
+         "Stopping tracking completely",
+         "Agreeing on rules together",
+         "Letting schools decide",
+         "Tracking only younger children"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What did Marco do when his son turned seventeen?",
+        "opts": [
+         "Took away his phone",
+         "Stopped tracking him except on long drives",
+         "Bought him a car",
+         "Started tracking him more"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is Diane's final view?",
+        "opts": [
+         "All parents should track their children.",
+         "Teens should track their parents.",
+         "Tracking is a tool, not a replacement for trust.",
+         "Tracking should be banned."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Riverside Community Centre Members,",
+    "We are excited to announce that the centre will undergo major renovations this summer. The work will include a new roof, an expanded fitness room, accessible washrooms, and a new elevator to the second floor.",
+    "To complete the renovations safely, the centre will be closed from July 2 to August 30. During this time, all programs at our building will be paused or moved to other locations.",
+    "Swimming lessons will move to Westside Pool, about ten minutes away by car. Bus route 22 stops directly in front of the pool. Summer day camps will run as usual, but at Lincoln Elementary School, which is just two blocks from our centre.",
+    "Members with monthly passes will not be charged during the closure. Annual pass holders will have their passes extended by two months at no cost. If you would prefer a refund instead, please contact the front desk before June 15.",
+    "Our seniors' coffee mornings will continue every Tuesday at the public library branch on Oak Street.",
+    "We know that this closure will be inconvenient, and we thank you for your patience. We look forward to welcoming you to a better, more accessible centre in September.",
+    "Sincerely,",
+    "Elaine Morrison",
+    "Centre Manager"
+   ],
+   "resp": [
+    "Dear Ms. Morrison,",
+    "Thank you for letting us know about the renovations. I'm especially happy about the new elevator, because I use a [7] and have never been able to attend classes on the second floor.",
+    "I have an annual pass, and I would like to keep it rather than [8] a refund.",
+    "My grandson is registered for swimming lessons in July. Unfortunately, I don't [9], so I'll take the bus. Could you tell me how long the ride is from Main Street?",
+    "Also, will the summer camp at Lincoln Elementary still offer [10] care in the afternoons? My daughter works until 5:30.",
+    "I look forward to [11] the new centre.",
+    "Best regards,",
+    "Margaret Ellis"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To raise membership fees",
+      "To announce a renovation and closure",
+      "To advertise new programs",
+      "To announce a new manager"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one improvement mentioned?",
+     "opts": [
+      "A new café",
+      "A bigger parking lot",
+      "A new elevator",
+      "A larger pool"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Where will swimming lessons take place during the closure?",
+     "opts": [
+      "At Westside Pool",
+      "At Lincoln Elementary School",
+      "At the library",
+      "Online"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What will happen to annual passes?",
+     "opts": [
+      "They will be extended by two months.",
+      "They will cost more.",
+      "They will be cancelled.",
+      "They will be refunded automatically."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What should members do if they want a refund?",
+     "opts": [
+      "Visit Westside Pool",
+      "Wait until September",
+      "Contact the front desk before June 15",
+      "Email the manager in August"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Where will seniors' coffee mornings be held?",
+     "opts": [
+      "At a coffee shop",
+      "At Westside Pool",
+      "At the public library",
+      "At the school"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "bicycle",
+      "computer",
+      "car",
+      "wheelchair"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "refuse",
+      "request",
+      "pay",
+      "lose"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "walk",
+      "drive",
+      "swim",
+      "work"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "swimming",
+      "after-school",
+      "morning",
+      "medical"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "paying",
+      "seeing",
+      "building",
+      "closing"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Snowcrest Mountain — Equipment Rentals</h3>\n<table><tr><th>Package</th><th>Includes</th><th>Half day</th><th>Full day</th><th>3 days</th></tr>\n<tr><td>Adult Ski</td><td>Skis, boots, poles</td><td>$45</td><td>$62</td><td>$165</td></tr>\n<tr><td>Adult Snowboard</td><td>Board, boots</td><td>$45</td><td>$62</td><td>$165</td></tr>\n<tr><td>Junior Ski (12 and under)</td><td>Skis, boots, poles</td><td>$28</td><td>$38</td><td>$100</td></tr>\n<tr><td>Helmet</td><td>—</td><td>$10</td><td>$12</td><td>$30</td></tr>\n<tr><td>Performance Ski</td><td>High-end skis, boots, poles</td><td>$65</td><td>$85</td><td>$225</td></tr>\n</table><p>Half day: until 12:30 or from 12:30. Helmets are free for children under 12 with a junior package.<br>Reserve online 48 hours ahead and save 15%.</p></div>",
+   "email": [
+    "Hi Kai,",
+    "I've booked our ski rentals for the long weekend. We're staying three days, so I booked the [1] option for everyone.",
+    "I got an [2] package for me, since you know I'm a snowboarder.",
+    "For Emma, who's nine, I got the junior ski package, and her helmet is [3].",
+    "You and I will each need to pay [4] for a helmet.",
+    "Because I reserved online more than 48 hours in advance, we saved [5].",
+    "See you Friday!",
+    "Jess"
+   ],
+   "qs": [
+    {
+     "q": "What time does a morning half day end?",
+     "opts": [
+      "1:00",
+      "12:00",
+      "12:30",
+      "11:00"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much would an adult pay for performance skis for one full day?",
+     "opts": [
+      "$225",
+      "$62",
+      "$85",
+      "$65"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Which package includes poles?",
+     "opts": [
+      "Adult Ski",
+      "Adult Snowboard",
+      "Helmet",
+      "None of them"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "3-day",
+      "half-day",
+      "weekly",
+      "full-day"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "Performance Ski",
+      "Junior Ski",
+      "Adult Ski",
+      "Adult Snowboard"
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "free",
+      "$10",
+      "$12",
+      "$30"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "$10",
+      "nothing",
+      "$12",
+      "$30"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "48%",
+      "$15",
+      "10%",
+      "15%"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Food trucks have become a common sight in Canadian cities, offering everything from tacos and dumplings to gourmet grilled cheese. For many cooks, a food truck is a way to start a business without the high costs of opening a full restaurant.",
+    "B. Running a food truck is not as simple as it looks. Owners need a special business licence, health inspections, and permits that allow them to park in certain areas. In some cities, food trucks cannot park within a certain distance of existing restaurants, to protect those businesses from competition.",
+    "C. The work is also physically demanding. Owners often start early in the morning to prepare food, then spend hours in a small, hot kitchen. Weather can have a big impact on sales. Rainy days or cold snaps can mean very few customers, especially in winter.",
+    "D. Despite the challenges, many owners say the freedom and creativity make it worthwhile. Social media is a key tool, as trucks post their daily locations online so customers can find them. Some successful food trucks have later opened permanent restaurants, using the loyal customers they built on the street."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some trucks have later opened regular restaurants.",
+     "ans": "D"
+    },
+    {
+     "s": "Bad weather can reduce business.",
+     "ans": "C"
+    },
+    {
+     "s": "Some rules keep trucks away from existing restaurants.",
+     "ans": "B"
+    },
+    {
+     "s": "Food trucks cost less to start than restaurants.",
+     "ans": "A"
+    },
+    {
+     "s": "Owners share their locations on social media.",
+     "ans": "D"
+    },
+    {
+     "s": "Owners need health inspections.",
+     "ans": "B"
+    },
+    {
+     "s": "The working space is small and hot.",
+     "ans": "C"
+    },
+    {
+     "s": "Food trucks offer many types of food.",
+     "ans": "A"
+    },
+    {
+     "s": "Most food truck owners work only on weekends.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "A Second Career in the Trades",
+    "When Hannah Lee lost her office job at forty-two, she did something that surprised her friends: she became an electrician. \"I'd always liked figuring out how things worked,\" she says. \"I just never thought it was an option for me.\"",
+    "Hannah is part of a growing number of Canadians switching to skilled trades, such as plumbing, carpentry, and electrical work, later in life. With many tradespeople retiring, there is high demand for new workers, and governments are offering grants and tax credits to encourage people to train.",
+    "One advantage is that apprentices earn money while they learn. Instead of paying for years of school, most of the training happens on the job, with short periods of classroom study. Wages increase as apprentices gain experience, and fully certified tradespeople can earn excellent incomes.",
+    "The change is not always easy. The work can be physically tough, and older apprentices may find it harder to keep up with younger co-workers at first. Some also report that it can be challenging to find an employer willing to take on an older apprentice.",
+    "Career counsellor Peter Gill encourages people to try before committing. \"Many colleges offer short introductory courses,\" he says. \"Spending a few weeks trying different trades can help you find the right fit.\""
+   ],
+   "comment": [
+    "I'm fifty and just finished my first year as a carpentry apprentice. Like Hannah, I [6] in an office for twenty years. The first few months were [7]. My body wasn't used to standing all day, and I was slower than the younger guys. But I'm getting [8] every week. I agree it was hard to find an employer at first. I [9] to twelve companies before one said yes. My advice is to be patient and not to give [10]."
+   ],
+   "qs": [
+    {
+     "q": "What did Hannah Lee do after losing her job?",
+     "opts": [
+      "She became an electrician.",
+      "She retired.",
+      "She returned to university.",
+      "She opened a business."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why is there high demand for tradespeople?",
+     "opts": [
+      "Fewer people want office jobs.",
+      "More buildings are being designed.",
+      "Wages have dropped.",
+      "Many are retiring."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is one advantage of an apprenticeship?",
+     "opts": [
+      "It takes only a few weeks.",
+      "It requires no classroom study.",
+      "Apprentices earn money while learning.",
+      "It is only for young people."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What challenge do some older apprentices face?",
+     "opts": [
+      "Passing language tests",
+      "Finding an employer to hire them",
+      "Paying high tuition",
+      "Moving to another city"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Peter Gill recommend?",
+     "opts": [
+      "Taking a short introductory course",
+      "Choosing the highest-paying trade",
+      "Starting a full apprenticeship immediately",
+      "Asking friends for advice"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "worked",
+      "lived",
+      "studied",
+      "slept"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "easy",
+      "relaxing",
+      "boring",
+      "tough"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "slower",
+      "faster",
+      "tired",
+      "older"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "applied",
+      "spoke",
+      "listened",
+      "wrote"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "back",
+      "in",
+      "up",
+      "away"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain why you chose to attend the conference.",
+    "Describe what went wrong.",
+    "Say what you would like the organizer to do."
+   ],
+   "title": "A Disappointing Conference",
+   "info": "You recently attended a two-day professional conference. You paid $450 to attend, but the event did not match what was advertised.",
+   "task": "Write an email to the conference organizer in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Grant,\nI am writing about the Western Canada Marketing Conference, which I attended in Calgary on April 10 and 11. I registered for the conference because your website advertised three workshops on social media advertising, led by industry experts. These workshops were directly related to my job, and my employer paid the $450 registration fee so that I could learn new skills.\nUnfortunately, the event was very different from what was promised. Two of the three social media workshops were cancelled without any explanation, and the one that took place was only thirty minutes long instead of ninety. In addition, the main presentation room was so crowded that many participants, including me, had to stand at the back. Lunch was also advertised as included, but on the second day, there was no food left by the time I reached the table.\nI believe I did not receive the value I paid for. I would like a partial refund of at least $200, or a free registration for next year's conference. I would also appreciate an explanation for the cancelled workshops.\nI look forward to your response.\nSincerely,\nRavi Menon"
+  },
+  "t2": {
+   "title": "Park Improvements",
+   "info": "Your city wants to make the main downtown park more useful for residents. The city is asking people to choose between two improvements.",
+   "options": [
+    "Free public Wi-Fi throughout the park.",
+    "More benches, shaded areas, and water fountains."
+   ],
+   "sample": "I would choose Option B, adding more benches, shaded areas and water fountains.\nMy main reason is that these improvements meet basic needs. At the moment, there are only a few benches in the park, and they are often full. Seniors, parents with young children and people with disabilities need places to rest. During hot summer days, there is very little shade, and there is only one water fountain, which is often broken. These problems make the park uncomfortable for many residents.\nSecond, more benches and shade would encourage people to spend time outside and interact with each other, which is the main purpose of a park. Free Wi-Fi might actually encourage people to stay on their phones instead of enjoying nature and talking to their neighbours.\nI understand that Wi-Fi could help people who don't have internet at home, such as students or low-income residents. However, the public library across the street already offers free Wi-Fi. For these reasons, I believe benches, shade and water fountains would make the park more comfortable and welcoming for everyone."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours has just started using social media and online banking. Give your friend some advice about staying safe online.",
+   "sample": "That's great, and it's really convenient, but it's important to be careful. First, use strong passwords, and don't use the same one everywhere. A good password is long, like a short sentence. A password manager can help you remember them. Second, turn on two-step verification for your bank and email. That way, even if someone gets your password, they can't log in without a code sent to your phone. Third, be careful with messages and emails. Banks will never ask for your password or PIN by email or text. If a message says your account is locked and asks you to click a link, don't click it. Call your bank directly instead. Fourth, think before you post. Don't share your address, your travel plans or photos of documents online. And finally, keep your phone and computer updated, because updates fix security problems."
+  },
+  "t2": {
+   "text": "Talk about a time when you received some very good news. Describe what happened and how you felt.",
+   "sample": "One of the happiest moments of my life was when I found out I had been accepted to the nursing program at my local college. I had applied the year before and wasn't accepted, so I took extra science courses and volunteered at a hospital to improve my application. When I applied again, I tried not to get my hopes up. One afternoon, I was at work, and I got an email notification on my phone. I almost didn't open it, because I was so nervous. When I finally read it and saw the word \"Congratulations,\" I actually screamed in the break room, and my co-workers came running to see what happened. I called my mom right away, and we both cried. That evening, my family took me out for dinner. It felt amazing, because it showed me that hard work and not giving up really pay off."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🛝",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 24.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 54.0,
+      "y": 70.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🍼",
+      "x": 74.0,
+      "y": 60.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🧺",
+      "x": 86.0,
+      "y": 76.0,
+      "s": 28.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 10.0,
+      "y": 20.0,
+      "s": 56.0,
+      "label": ""
+     },
+     {
+      "e": "🐦",
+      "x": 60.0,
+      "y": 14.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "⚽",
+      "x": 44.0,
+      "y": 82.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a playground in a park on a nice day. On the left side, there's a big slide, and at the top, a child is about to slide down. In the middle near the bottom, another child is playing, maybe chasing a soccer ball that's on the ground nearby. On the right side, there's an adult with a baby, probably a parent watching the older children play. Next to them, there's a picnic basket, so maybe the family is planning to have lunch in the park after playing. On the far left, there's a big tree giving some shade, and in the sky, there's a bird flying. Overall, it looks like a happy, relaxing afternoon. The children are having fun, and the parent seems calm, watching them and enjoying the sunshine."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🏠",
+      "x": 50.0,
+      "y": 34.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🚪",
+      "x": 50.0,
+      "y": 46.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🔑",
+      "x": 54.0,
+      "y": 52.0,
+      "s": 16.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 30.0,
+      "y": 58.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🚗",
+      "x": 80.0,
+      "y": 68.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is leaving her house and walking toward her car. Behind her, the front door is closing, and I can see her keys still inside, on a table near the door. I think the door will close and lock automatically, and when she gets to her car, she'll realize she doesn't have her keys. She'll check her pockets and her bag, and then she'll look back at the house and understand what happened. She'll probably feel frustrated, especially if she's in a hurry to go to work. She might call a family member who has a spare key, or a locksmith to open the door. While she waits, she might call her workplace to tell them she'll be late. Next time, I think she'll keep a spare key with a neighbour or put a small hook by the door for her keys."
+  },
+  "t5": {
+   "scenario": "You want to volunteer a few hours each week. Two opportunities are available. Choose the one you prefer.",
+   "a": {
+    "name": "Hospital Volunteer",
+    "desc": "Greeting patients and helping visitors find their way. Weekday mornings."
+   },
+   "b": {
+    "name": "Animal Shelter Volunteer",
+    "desc": "Walking dogs and cleaning cages. Weekend afternoons."
+   },
+   "persuade": "Your friend, who wants to volunteer with you, prefers the other option. Persuade your friend that your choice is better.",
+   "sample": "I know you love animals, and the shelter sounds fun. But I think volunteering at the hospital would be a better experience for us. First, think about our future careers. You want to study nursing, and I'm interested in health administration. Volunteering at a hospital would give us real experience in a healthcare environment, and it would look great on our applications. Second, we'd be helping people at a very stressful time. Patients and families are often worried and confused, and a friendly face can make a big difference to them. Third, the hospital needs volunteers on weekday mornings, and we both have classes in the afternoon, so it fits our schedules. The shelter is on weekends, which are the only days we have to work our part-time jobs. And we can still visit the shelter on our days off to walk dogs sometimes. Let's sign up at the hospital together."
+  },
+  "t6": {
+   "situation": "Your sibling has asked to borrow your car next weekend to drive to a friend's wedding. However, you had already planned to use the car for a trip with your partner.",
+   "a": "Talk to your sibling and explain why you cannot lend the car.",
+   "b": "Talk to your partner and suggest changing your trip plans.",
+   "sample": "Hey, Mia. I got your message about borrowing the car next weekend. I really wish I could help, but unfortunately, I can't lend it to you this time. Weeks ago, Alex and I booked a cabin near Whistler for that same weekend. We've already paid for it, and it's not refundable, and we need the car to get there. I'm really sorry, because I know the wedding is important to you. But I'd like to help you find another way to get there. Have you checked the bus? There's one that goes to Kelowna twice a day. Or maybe you could rent a car. I saw that the rental place near my work has weekend deals for about a hundred dollars. If it helps, I can drive you to the bus station or the rental office on Friday. And next time, if you give me a little more notice, I'll make sure the car is free for you."
+  },
+  "t7": {
+   "q": "Some people think children should have regular chores at home, while others think children should focus only on school and play. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should definitely have regular chores at home. My first reason is that chores teach responsibility. When children have tasks that the family depends on, like setting the table or feeding the pet, they learn that their actions matter to others. Second, chores teach practical life skills. Many young adults leave home without knowing how to cook a simple meal, do laundry or clean a bathroom. If children learn these things gradually, they'll be much more prepared for independent life. Third, chores build a sense of teamwork in the family. Everyone contributes, so parents aren't doing all the work. Of course, chores should match the child's age, and they shouldn't take so much time that children can't do homework or play with friends. But I believe a few simple daily tasks are an important part of growing up."
+  },
+  "t8": {
+   "text": "Your friend wants to buy headphones for working from home. You found the headphones below in a store. Call your friend and describe them in detail so they can decide whether to buy them. Your friend cannot see them.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🎧",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🔋",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the electronics store, and I found some headphones I think would be perfect for working from home. They go over your ears, not in them, and the ear cushions are big and soft, covered with a material that feels like leather. They're matte black, with a thin silver band across the top. The best feature is noise cancelling. You press a button on the left side, and it blocks out background noise, so you wouldn't hear the construction next door or your neighbour's dog. There's also a small microphone built in, which is good for video calls. They're wireless and connect by Bluetooth, and the battery lasts about thirty hours, so you'd only need to charge them a couple of times a week. They fold up and come with a hard carrying case. They're two hundred and twenty dollars, but on sale this week for one seventy-nine. What do you think?"
+  }
+ }
+}

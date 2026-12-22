@@ -1,0 +1,1282 @@
+{
+ "id": "t22",
+ "title": "Practice Test 22",
+ "speakers": {
+  "Narrator": "N",
+  "Sandra": "F",
+  "Broker": "M",
+  "Leo": "M",
+  "Rita": "F",
+  "Keeper": "F",
+  "Reporter": "M",
+  "Natalie": "F",
+  "Chris": "M",
+  "Dev": "M",
+  "Host": "F",
+  "Liam": "M",
+  "Ana": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and an insurance broker.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Broker",
+        "Good afternoon, Westpoint Insurance. This is Mark."
+       ],
+       [
+        "Sandra",
+        "Hi, Mark. My car insurance renews next month, and I just got the renewal notice. The price went up almost three hundred dollars. Can you tell me why?"
+       ],
+       [
+        "Broker",
+        "Let me look at your file. You're Sandra Chu? Okay. I see you had a claim in March for a rear-end collision."
+       ],
+       [
+        "Sandra",
+        "Yes, but that wasn't my fault. Someone hit me at a red light."
+       ],
+       [
+        "Broker",
+        "You're right, and it was recorded as not at fault. So that's not the reason. Actually, the main reason is that rates in your area have gone up for everyone because of more thefts and accidents."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman calling?",
+        "opts": [
+         "Her insurance price increased.",
+         "She lost her renewal notice.",
+         "She wants to buy a new car.",
+         "She was in an accident today."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the broker find in her file?",
+        "opts": [
+         "An unpaid bill",
+         "A change of address",
+         "A speeding ticket",
+         "A claim from March"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "According to the broker, what is the main reason for the increase?",
+        "opts": [
+         "Her accident",
+         "Her age",
+         "Her new car",
+         "Higher rates in her area"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Sandra",
+        "Is there anything I can do to lower the price?"
+       ],
+       [
+        "Broker",
+        "A few things. First, if you increase your deductible from five hundred to one thousand dollars, you'd save about one hundred and twenty dollars a year. The deductible is what you pay yourself if you make a claim."
+       ],
+       [
+        "Sandra",
+        "Hmm. I'm not sure I want to pay a thousand dollars if something happens."
+       ],
+       [
+        "Broker",
+        "That's understandable. Another option is our safe-driving program. We send you a small device for your car that tracks how you drive. Most careful drivers save ten to fifteen percent."
+       ],
+       [
+        "Sandra",
+        "That sounds better. I drive mostly to work and back, and I'm pretty careful."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What would the woman need to accept to save one hundred and twenty dollars?",
+        "opts": [
+         "A smaller car",
+         "A higher deductible",
+         "Monthly payments",
+         "Less coverage"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How does the safe-driving program work?",
+        "opts": [
+         "She installs a camera.",
+         "She drives less often.",
+         "She takes a driving course.",
+         "A device tracks how she drives."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does the woman prefer the safe-driving program?",
+        "opts": [
+         "She drives very long distances.",
+         "She thinks she is a careful driver.",
+         "It is required.",
+         "It is cheaper to join."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Broker",
+        "Great. One more thing: do you have home or tenant insurance with another company?"
+       ],
+       [
+        "Sandra",
+        "Yes, tenant insurance with my bank."
+       ],
+       [
+        "Broker",
+        "If you moved it to us, you'd get a bundle discount on both policies, usually around ten percent."
+       ],
+       [
+        "Sandra",
+        "I'll think about that. Can you send me a quote for both?"
+       ],
+       [
+        "Broker",
+        "Absolutely. I'll email it to you by tomorrow."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the broker suggest to get a bundle discount?",
+        "opts": [
+         "Adding another driver",
+         "Buying life insurance",
+         "Moving her tenant insurance to his company",
+         "Paying for two years"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the broker send the woman?",
+        "opts": [
+         "A quote by email",
+         "A safe-driving device",
+         "A new policy",
+         "A cheque"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rita",
+        "Leo, I've been thinking about starting a lunchtime walking group. Would you be interested?"
+       ],
+       [
+        "Leo",
+        "Actually, yes. I sit at my desk all day, and my doctor told me I need to move more."
+       ],
+       [
+        "Rita",
+        "Same here. There's a nice path along the river, only five minutes from the office. A loop is about three kilometres."
+       ],
+       [
+        "Leo",
+        "That would take about thirty-five minutes, right? That leaves time to eat afterward."
+       ],
+       [
+        "Rita",
+        "Exactly. I was thinking Monday, Wednesday, and Friday."
+       ],
+       [
+        "Leo",
+        "Wednesdays are hard for me. I usually have a team meeting at twelve-thirty."
+       ],
+       [
+        "Rita",
+        "Okay, what about Tuesday instead?"
+       ],
+       [
+        "Leo",
+        "Tuesday works. Should we invite others?"
+       ],
+       [
+        "Rita",
+        "Yes. I'll put a poster in the kitchen. And if it rains, we could walk inside the mall across the street."
+       ],
+       [
+        "Leo",
+        "Good idea. Not many people will walk by the river in November."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Rita want to start?",
+        "opts": [
+         "A lunch club",
+         "A walking group",
+         "A cooking group",
+         "A running club"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is Leo interested?",
+        "opts": [
+         "He wants to meet new co-workers.",
+         "His doctor told him to be more active.",
+         "He likes the river.",
+         "He wants to lose weight for a wedding."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long is the loop?",
+        "opts": [
+         "About thirty-five kilometres",
+         "About one kilometre",
+         "About five kilometres",
+         "About three kilometres"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why can't Leo walk on Wednesdays?",
+        "opts": [
+         "He eats lunch late.",
+         "He has a meeting.",
+         "He works from home.",
+         "He has a doctor's appointment."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where will they walk if it rains?",
+        "opts": [
+         "Inside a mall",
+         "At a gym",
+         "In the office",
+         "Along the river with umbrellas"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a keeper speaking to visitors at an aquarium.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Keeper",
+        "Hi, everyone, and welcome to our sea otter talk! I'm Ana, and I've been caring for these otters for eight years. We have three otters here: Kiki, Mo, and Pebble."
+       ],
+       [
+        "Keeper",
+        "All three were rescued as pups. They were found alone on beaches, and because they were so young when they were rescued, they never learned the survival skills they would need in the wild. That's why they can't be released."
+       ],
+       [
+        "Keeper",
+        "Sea otters have the thickest fur of any animal, up to one million hairs per square inch. Unlike seals and whales, they don't have a layer of fat, so their fur keeps them warm. That's why you'll see them grooming constantly."
+       ],
+       [
+        "Keeper",
+        "They also eat a lot, about a quarter of their body weight every day. In a few minutes, I'll feed them clams and crabs, and you'll see them use rocks as tools to crack open shells."
+       ],
+       [
+        "Keeper",
+        "In the wild, sea otters were almost wiped out by the fur trade. Today, populations along the BC coast have recovered, but they're still listed as a species of special concern."
+       ],
+       [
+        "Keeper",
+        "Please don't tap on the glass. It stresses the animals. And if you have questions, I'll be by the tank for about ten minutes after the feeding."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why can't the otters be released into the wild?",
+        "opts": [
+         "They are sick.",
+         "They are too old.",
+         "They never learned survival skills.",
+         "Their habitat was destroyed."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How do sea otters stay warm?",
+        "opts": [
+         "With their thick fur",
+         "With a layer of fat",
+         "By sleeping in groups",
+         "By staying in warm water"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much do sea otters eat?",
+        "opts": [
+         "About half their body weight weekly",
+         "About one kilogram per day",
+         "Very little",
+         "About a quarter of their body weight daily"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will visitors see during feeding?",
+        "opts": [
+         "Otters doing tricks",
+         "Otters using rocks as tools",
+         "Otters playing with toys",
+         "Otters swimming with fish"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What nearly caused sea otters to disappear?",
+        "opts": [
+         "The fur trade",
+         "Disease",
+         "Pollution",
+         "Fishing nets"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What are visitors asked not to do?",
+        "opts": [
+         "Stand near the tank",
+         "Take photos",
+         "Ask questions",
+         "Tap on the glass"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "The town of Golden, British Columbia, has become one of the first communities in Canada to install heated sidewalks on its main street."
+       ],
+       [
+        "Reporter",
+        "The system uses pipes under the concrete that carry warm water heated by a nearby recreation centre. The heat from the centre's ice rink equipment, which was previously wasted, is now used to melt snow and ice on the sidewalks."
+       ],
+       [
+        "Reporter",
+        "The town says the project cost about one point two million dollars, but it expects to save money on snow clearing and salt. Business owners say customers are already enjoying the ice-free walkways."
+       ],
+       [
+        "Reporter",
+        "Seniors' groups have especially welcomed the change, saying it reduces the risk of falls, which are a leading cause of injury for older adults in winter."
+       ],
+       [
+        "Reporter",
+        "If the project continues to work well, the town plans to extend the heated sidewalks to the street in front of the hospital."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has the town installed?",
+        "opts": [
+         "A new ice rink",
+         "Heated sidewalks",
+         "Snow-melting machines",
+         "Covered walkways"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where does the heat come from?",
+        "opts": [
+         "Equipment at a recreation centre",
+         "A hospital",
+         "Solar panels",
+         "A gas furnace"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How does the town expect to save money?",
+        "opts": [
+         "Fewer workers",
+         "Selling the heat",
+         "Lower electricity bills",
+         "Less snow clearing and salt"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why have seniors' groups welcomed the change?",
+        "opts": [
+         "It reduces the risk of falls.",
+         "It makes the street prettier.",
+         "It lowers taxes.",
+         "It brings more shops."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where might the heated sidewalks be extended?",
+        "opts": [
+         "Along the highway",
+         "In front of the hospital",
+         "Near the school",
+         "To the recreation centre"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three parents discussing a carpool for their children's hockey practice.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Natalie",
+        "So, our three boys all have hockey practice on Tuesdays and Thursdays at six, and on Saturday mornings at eight. That's a lot of driving for each of us."
+       ],
+       [
+        "Chris",
+        "Definitely. What if we take turns? Each of us drives one day a week."
+       ],
+       [
+        "Dev",
+        "That works in theory, but I work until six on Tuesdays. I can't get there in time."
+       ],
+       [
+        "Natalie",
+        "Then you could take Saturdays. You said you're usually up early anyway."
+       ],
+       [
+        "Dev",
+        "True. Saturdays are fine for me."
+       ],
+       [
+        "Chris",
+        "I can do Tuesdays. I work from home, so it's easy."
+       ],
+       [
+        "Natalie",
+        "Great, so I'll take Thursdays. What about pickup after practice? Should it be the same person?"
+       ],
+       [
+        "Chris",
+        "It's probably easier if the same parent drops off and picks up. Otherwise, we'll get confused."
+       ],
+       [
+        "Dev",
+        "Agreed. And we need to think about equipment. Three hockey bags won't fit in a small car."
+       ],
+       [
+        "Natalie",
+        "My van can fit them easily. Chris, does your car have enough space?"
+       ],
+       [
+        "Chris",
+        "Not really. I have a small hatchback."
+       ],
+       [
+        "Dev",
+        "What if we switch, then? Natalie takes Tuesdays and Chris takes Thursdays, and Chris and I could keep the bags at the rink in the team lockers."
+       ],
+       [
+        "Natalie",
+        "Oh, I didn't know there were lockers. That solves the problem. Then we can keep the original schedule."
+       ],
+       [
+        "Chris",
+        "Perfect. I'll make a group chat so we can tell each other if something changes."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What are the parents planning?",
+        "opts": [
+         "A hockey tournament",
+         "A team fundraiser",
+         "A carpool for hockey practice",
+         "A new practice schedule"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why can't Dev drive on Tuesdays?",
+        "opts": [
+         "He has a meeting.",
+         "He coaches another team.",
+         "His car is broken.",
+         "He works until six."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When will Dev drive?",
+        "opts": [
+         "Saturdays",
+         "Thursdays",
+         "Every day",
+         "Tuesdays"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Chris work well for Tuesdays?",
+        "opts": [
+         "He lives near the rink.",
+         "He has a big car.",
+         "He works from home.",
+         "He has no other children."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do the parents agree about pickup?",
+        "opts": [
+         "Children will take the bus home.",
+         "Pickup will rotate.",
+         "The same parent drops off and picks up.",
+         "Natalie will always pick up."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What problem does Dev raise?",
+        "opts": [
+         "Not enough space for hockey bags",
+         "The children don't get along",
+         "The rink is too far",
+         "Practice starts too early"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How is the equipment problem solved?",
+        "opts": [
+         "Carrying bags on the roof",
+         "Keeping bags in lockers at the rink",
+         "Buying smaller bags",
+         "Using Natalie's van every day"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Chris create?",
+        "opts": [
+         "A schedule on paper",
+         "A calendar for the team",
+         "An email list",
+         "A group chat"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about charging visitors to enter popular natural areas.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some popular parks and hiking areas in Canada are now so busy that local governments are considering daily fees or reservation systems. Is this a good idea? I'm joined by Liam Bertrand, a tourism business owner, and Dr. Ana Lopez, a conservation biologist."
+       ],
+       [
+        "Ana",
+        "I support reservation systems for the busiest places. Some trails now get thousands of visitors a day in summer. That causes erosion, damage to plants, and stress for wildlife. When numbers are controlled, nature has time to recover, and visitors have a better experience without huge crowds."
+       ],
+       [
+        "Liam",
+        "I understand the environmental concern, but I worry about the effect on small towns. My kayak rental business depends on tourists. If people can't get a reservation, they might not come to the area at all."
+       ],
+       [
+        "Ana",
+        "That's a fair concern. But in places that introduced reservations, like some trails in British Columbia, visitors have generally adapted. They plan earlier or visit on weekdays."
+       ],
+       [
+        "Liam",
+        "My other concern is fairness. A daily fee of twenty or thirty dollars is nothing for some families, but it's a lot for others. Nature should be available to everyone, not just people who can afford it."
+       ],
+       [
+        "Ana",
+        "I agree completely. Some systems offer free days or free passes for low-income residents. And the money collected can be used to maintain trails and hire more rangers."
+       ],
+       [
+        "Liam",
+        "If the money really goes back into the parks and there are options for families with less money, I could accept it."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Ana support reservation systems?",
+        "opts": [
+         "They help local businesses.",
+         "They make money for the government.",
+         "They protect nature from overuse.",
+         "They reduce crime."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is Liam's concern about small towns?",
+        "opts": [
+         "Rents will increase.",
+         "Fewer tourists may come.",
+         "Too many tourists may come.",
+         "Shops will close early."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "According to Ana, how have visitors responded to reservations?",
+        "opts": [
+         "They visited other countries.",
+         "They stopped visiting.",
+         "They have adjusted their plans.",
+         "They complained strongly."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is Liam's concern about fairness?",
+        "opts": [
+         "Tourists pay less than locals.",
+         "Fees may be too high for some families.",
+         "Reservations are too complicated.",
+         "Only locals can get reservations."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Ana say the money could be used for?",
+        "opts": [
+         "Maintaining trails and hiring rangers",
+         "Building hotels",
+         "Lowering taxes",
+         "Advertising tourism"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Under what conditions would Liam accept fees?",
+        "opts": [
+         "If money returns to parks and there are options for low-income families",
+         "If fees are charged only to tourists",
+         "If reservations are free",
+         "If businesses receive a share"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Hi Priya,",
+    "Thank you so much for agreeing to house-sit while we're in Portugal from June 2 to June 16! Here's everything you need to know.",
+    "The house key is under the blue flowerpot by the back door. Please put it back after you let yourself in, and lock both the front and back doors whenever you leave.",
+    "Our cat, Mango, eats twice a day, at around 7 a.m. and 6 p.m. His dry food is in the pantry, and he gets half a can of wet food in the evening. He's very friendly, but don't let him outside, even if he cries at the door. He's an indoor cat and doesn't know the neighbourhood.",
+    "Please water the tomato plants on the deck every evening, unless it has rained. The indoor plants only need water once a week, on Sundays.",
+    "Garbage and recycling are collected on Thursday mornings, so please put the bins out on Wednesday night.",
+    "Feel free to use anything in the kitchen, and there's a list of good takeout places on the fridge. The Wi-Fi password is on the router in the living room.",
+    "If anything goes wrong, our neighbour Ted at number 14 has a spare key and knows the house well. My phone will be on, but remember we're eight hours ahead.",
+    "Thanks again!",
+    "Laura"
+   ],
+   "resp": [
+    "Hi Laura,",
+    "Thank you for all the details. I'm looking forward to spending time with Mango!",
+    "I have a couple of questions. First, I'm allergic to [7] plants. Are any of your plants the kind that cause allergies? If so, I can wear gloves when I water them.",
+    "Second, I might have a friend [8] for dinner one evening. Is that okay with you?",
+    "Also, I'll be working during the day, so I won't be home much between nine and five. Is that [9] for Mango?",
+    "Lastly, I'll [10] Ted when I arrive, just so he knows who I am.",
+    "Have a wonderful trip, and don't [11] about anything here.",
+    "Priya"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of Laura's email?",
+     "opts": [
+      "To ask Priya to adopt her cat",
+      "To give Priya instructions for house-sitting",
+      "To describe her new house",
+      "To invite Priya to Portugal"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What should Priya do with the key after using it?",
+     "opts": [
+      "Leave it inside",
+      "Put it back under the flowerpot",
+      "Give it to Ted",
+      "Keep it with her"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Laura say about Mango?",
+     "opts": [
+      "He only eats wet food.",
+      "He doesn't like visitors.",
+      "He can go outside during the day.",
+      "He must stay indoors."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How often should the indoor plants be watered?",
+     "opts": [
+      "Twice a week",
+      "Once a week",
+      "Every evening",
+      "Only when it rains"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "When should the bins be put out?",
+     "opts": [
+      "Wednesday night",
+      "Every evening",
+      "Thursday morning",
+      "Sunday night"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why does Laura mention the time difference?",
+     "opts": [
+      "Ted works at night.",
+      "She is eight hours ahead.",
+      "Flights are late.",
+      "She will not have her phone."
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "expensive",
+      "indoor",
+      "all",
+      "certain"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "back",
+      "out",
+      "over",
+      "away"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "necessary",
+      "possible",
+      "okay",
+      "dangerous"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "stay with",
+      "call the police on",
+      "introduce myself to",
+      "borrow from"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "think",
+      "worry",
+      "ask",
+      "forget"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>St. Michael's Hospital — Visitor Parking Rates</h3>\n<table><tr><th>Time parked</th><th>Rate</th></tr>\n<tr><td>First 30 minutes</td><td>Free</td></tr>\n<tr><td>30 minutes – 2 hours</td><td>$6</td></tr>\n<tr><td>2 – 4 hours</td><td>$11</td></tr>\n<tr><td>4 – 24 hours</td><td>$18</td></tr>\n<tr><td>Weekly pass</td><td>$55</td></tr>\n<tr><td>Monthly pass</td><td>$140</td></tr>\n</table><p>Patients receiving regular treatment (e.g. dialysis, chemotherapy) may apply for a discounted monthly pass of $40 at the information desk.<br>Payment by card only. Lost tickets are charged the daily maximum.</p></div>",
+   "email": [
+    "Hi Jordan,",
+    "Thanks for offering to drive Mom to her appointments next week. Here's some information about parking at the hospital.",
+    "Her appointment on Monday is short, probably about twenty minutes, so parking should be [1].",
+    "On Wednesday, she has a three-hour test, so that will cost [2].",
+    "Since she'll be starting chemotherapy next month, we can apply for the [3] monthly pass at the information desk.",
+    "Remember that the machines only accept [4], so don't bring cash.",
+    "And please don't lose the ticket, or you'll have to pay [5].",
+    "Thanks again,",
+    "Mel"
+   ],
+   "qs": [
+    {
+     "q": "How much does it cost to park for one hour?",
+     "opts": [
+      "$11",
+      "$18",
+      "$6",
+      "Free"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who can get a $40 monthly pass?",
+     "opts": [
+      "Patients receiving regular treatment",
+      "Hospital staff",
+      "All visitors",
+      "Seniors"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is the cheapest option for someone visiting every day for a week?",
+     "opts": [
+      "A weekly pass",
+      "Paying the daily rate",
+      "A monthly pass",
+      "Parking for free"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "$6",
+      "$18",
+      "$11",
+      "free"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "$55",
+      "$11",
+      "$18",
+      "$6"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "weekly",
+      "discounted",
+      "regular",
+      "daily"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "cards",
+      "coins",
+      "cheques",
+      "bills"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "$18",
+      "$6",
+      "$11",
+      "$140"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Community choirs are growing in popularity across Canada. Unlike traditional choirs, many of these groups do not require auditions or the ability to read music. Members learn songs by listening and repeating, and anyone who enjoys singing is welcome.",
+    "B. Research suggests that singing in a group has many benefits. Studies have found that it can lower stress, improve breathing, and increase feelings of connection with others. Some researchers believe that when people sing together, their heartbeats can even begin to match.",
+    "C. Choirs have also been formed for specific groups. There are choirs for people living with Parkinson's disease, which can affect the voice, and choirs for new immigrants, who use singing to practise English and make friends. Some hospitals and seniors' homes host choirs as well.",
+    "D. Most community choirs meet once a week and perform a few times a year, often at local events or holiday concerts. Membership fees are usually low, and some choirs offer free spots for people who cannot afford them. Organizers say the most important thing is not talent, but a willingness to try."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some choirs are designed for newcomers learning English.",
+     "ans": "C"
+    },
+    {
+     "s": "Singers in a group may have similar heart rates.",
+     "ans": "B"
+    },
+    {
+     "s": "Many choirs do not hold auditions.",
+     "ans": "A"
+    },
+    {
+     "s": "Some choirs offer free membership to those in need.",
+     "ans": "D"
+    },
+    {
+     "s": "Singing together may help reduce stress.",
+     "ans": "B"
+    },
+    {
+     "s": "Choirs usually meet weekly.",
+     "ans": "D"
+    },
+    {
+     "s": "Members can learn songs without reading music.",
+     "ans": "A"
+    },
+    {
+     "s": "Some choirs are for people with a certain illness.",
+     "ans": "C"
+    },
+    {
+     "s": "Community choirs often travel to sing in other countries.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Small Homes in the Backyard: Are Laneway Houses the Answer?",
+    "In cities such as Vancouver and Toronto, homeowners are now allowed to build small houses in their backyards, often facing the lane behind the property. These laneway houses are usually between forty and eighty square metres and can be rented out or used by family members.",
+    "Supporters say laneway houses are a gentle way to add housing without changing the character of neighbourhoods. They allow aging parents to live close to their children, give young adults a place to live while saving money, and provide homeowners with rental income to help pay their mortgages.",
+    "However, building one is expensive. Costs often range from three hundred thousand to over five hundred thousand dollars, which means only some homeowners can afford it. The approval process can also take many months.",
+    "Neighbours sometimes raise concerns about privacy, shadows, and parking. In older neighbourhoods, some residents worry that laneway houses will make streets more crowded.",
+    "Urban planner Miriam Osei believes laneway houses are useful but limited. \"They're one piece of the solution,\" she says. \"But to really address housing costs, cities also need more apartments near transit. Laneway houses alone won't solve the problem.\""
+   ],
+   "comment": [
+    "We built a laneway house two years ago, and my mother now [6] there. It has been wonderful. She is close enough that we can [7] each other every day, but we both have our privacy. It wasn't cheap, though. We had to take out a [8], and the approval process took almost a year. I agree with the planner that laneway houses are not the whole [9]. Most of my friends could never [10] to build one."
+   ],
+   "qs": [
+    {
+     "q": "What are laneway houses?",
+     "opts": [
+      "Apartments above shops",
+      "Houses on farms",
+      "Small houses built in backyards",
+      "Temporary homes for tourists"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "According to supporters, what is one benefit?",
+     "opts": [
+      "Aging parents can live nearby.",
+      "They reduce property taxes.",
+      "They are cheap to build.",
+      "They increase parking."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is a disadvantage of laneway houses?",
+     "opts": [
+      "They are too large.",
+      "They are only allowed in small towns.",
+      "They are expensive to build.",
+      "They cannot be rented."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What concern do some neighbours have?",
+     "opts": [
+      "Noise from construction only",
+      "Lower property values",
+      "Privacy and parking",
+      "Too many trees"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Miriam Osei say?",
+     "opts": [
+      "Cities should stop building apartments.",
+      "Laneway houses should be banned.",
+      "Laneway houses will solve the housing problem.",
+      "Laneway houses are only part of the solution."
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "visits",
+      "lives",
+      "works",
+      "studies"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "avoid",
+      "phone",
+      "see",
+      "call"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "photo",
+      "loan",
+      "course",
+      "holiday"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "question",
+      "answer",
+      "house",
+      "problem"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "afford",
+      "refuse",
+      "want",
+      "decide"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain your current membership.",
+    "Explain why you need to cancel.",
+    "Ask what options are available."
+   ],
+   "title": "Cancelling a Gym Membership",
+   "info": "You have a one-year contract with a gym. However, you are moving to another city for a new job in two months, and you need to cancel your membership early.",
+   "task": "Write an email to the gym manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Patterson,\nI am writing about my membership at Peak Performance Gym. I signed a one-year contract in January for the Premium Membership, which costs $65 per month and includes access to classes and the pool. My membership number is PP-20417.\nUnfortunately, I need to cancel my membership early. I have accepted a new job in Halifax, and I will be moving there at the end of August. Since your gym does not have any locations in Nova Scotia, I will not be able to use my membership after I move.\nI have really enjoyed being a member, especially the yoga classes and the friendly staff, so I am sorry to leave. However, I understand that my contract includes a cancellation fee. Could you please let me know what options are available? For example, would it be possible to transfer my membership to a friend who would like to join, or to reduce the cancellation fee since I am moving more than 500 kilometres away? I can provide a copy of my job offer if needed.\nThank you for your help. I look forward to your reply.\nSincerely,\nDaniel Kim"
+  },
+  "t2": {
+   "title": "Summer Benefit at Work",
+   "info": "Your company wants to do something special for employees this summer. Employees are being asked to choose between two options.",
+   "options": [
+    "\"Summer Fridays\": employees can leave at noon every Friday in July and August.",
+    "A large summer party with food, games, and prizes for all employees and their families."
+   ],
+   "sample": "I would prefer Option A, Summer Fridays.\nMy main reason is that extra free time is valuable to everyone. Summers in Canada are short, and many of us would love to start our weekends early to go camping, visit family or simply enjoy the sunshine. Over two months, Summer Fridays would give us about four extra days off, which is a much bigger benefit than a single party.\nSecond, Summer Fridays would improve morale throughout the summer, not just on one day. Knowing that we can leave at noon on Friday would motivate employees to finish their work efficiently during the week. Some companies that have tried this report that productivity stays the same or even improves.\nI understand that a party is a good way to bring people together and include families. However, not everyone enjoys large social events, and some employees might not be able to attend because of family responsibilities. Summer Fridays would benefit every employee in their own way. For these reasons, I believe Summer Fridays would be the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is going camping for the first time. Give your friend some advice.",
+   "sample": "That's exciting! Camping is a lot of fun if you're prepared. First, practise setting up your tent at home before you go. It's much easier to figure out in your living room than in the dark or in the rain. Second, bring warm clothes, even in summer. Nights in the forest can get surprisingly cold, so pack a warm sweater, a hat and extra socks. Third, plan simple meals. Things like hot dogs, pasta or pre-made sandwiches are easy. And bring more water than you think you need. Fourth, learn about wildlife safety. In many parks, you need to store food in your car or in a bear locker, never in your tent. Also, bring a flashlight or headlamp, a first-aid kit and bug spray. And finally, check the weather and the campground rules before you leave, like whether campfires are allowed. Most of all, relax and enjoy being away from screens."
+  },
+  "t2": {
+   "text": "Talk about a time when you tried a new food. Describe what it was and what you thought of it.",
+   "sample": "The most memorable new food I tried was poutine, during my first winter in Montreal. A classmate took me to a small restaurant after a long day of exams. When the plate arrived, I honestly didn't know what to think. It was a big bowl of French fries covered with cheese curds and brown gravy. It looked a bit messy. But my friend said it was a Quebec tradition, so I tried it. The fries were crispy, the gravy was hot and salty, and the cheese curds were soft and made a funny squeaky sound when I bit into them. It was delicious, and perfect on a freezing night. I finished the whole plate. Since then, poutine has become my comfort food. Whenever friends visit me from abroad, I take them to that same restaurant. Their reactions always remind me of my own first time."
+  },
+  "t3": {
+   "scene": {
+    "bg": "snow",
+    "items": [
+     {
+      "e": "🏘️",
+      "x": 50.0,
+      "y": 22.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "⛄",
+      "x": 20.0,
+      "y": 58.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 32.0,
+      "y": 64.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 66.0,
+      "y": 62.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🧹",
+      "x": 76.0,
+      "y": 64.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🚗",
+      "x": 88.0,
+      "y": 76.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🌨️",
+      "x": 50.0,
+      "y": 6.0,
+      "s": 36.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a snowy street in a residential neighbourhood. At the top, you can see that it's still snowing, and in the background there are some houses covered in snow. On the left side, there's a big snowman, and next to it, a small child who probably helped build it. The child looks happy and is probably enjoying a snow day from school. On the right side, there's an adult with a broom or shovel, clearing snow, maybe from the sidewalk or driveway. In the bottom right corner, there's a car covered in snow. I think the adult will need to brush the snow off the car before driving anywhere. Overall, it looks like a typical winter day in Canada. The child is having fun, while the adult is doing the hard work of clearing the snow."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🎂",
+      "x": 44.0,
+      "y": 34.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🍳",
+      "x": 44.0,
+      "y": 56.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🪜",
+      "x": 60.0,
+      "y": 70.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 76.0,
+      "y": 82.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🎈",
+      "x": 84.0,
+      "y": 24.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is carrying a large birthday cake up the stairs. The cake is quite tall, and he's holding it in front of his face, so he probably can't see where he's going very well. At the bottom of the stairs, there's a dog running toward him, and it looks very excited, maybe because it can smell the cake. I can also see balloons, so there's a birthday party happening upstairs. I think the dog will run between his legs, and the man will lose his balance. He might manage to save the cake, but some of the icing could fall off, or the whole cake might fall on the stairs. If that happens, the dog will probably start eating it immediately. The man will be frustrated, and the guests will come to see what happened. Hopefully they'll still have some cake left to celebrate."
+  },
+  "t5": {
+   "scenario": "You are moving to a new apartment across town. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Hire Professional Movers",
+    "desc": "Three movers and a truck for one day. About $900."
+   },
+   "b": {
+    "name": "Move with Friends",
+    "desc": "Rent a truck for $150 and ask four friends to help, then buy them pizza."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know moving with friends would save us money, but I really think we should hire professional movers. First, our furniture is heavy. We have a big sofa, a piano and a solid wood dresser, and our new apartment is on the fourth floor. Professional movers do this every day. They have the right equipment and training, so they're much less likely to break things or get hurt. If one of our friends hurts their back, I'd feel terrible. Second, it saves time. Movers will probably finish in five or six hours, while we might take a whole weekend, especially if friends arrive late. Third, professional movers have insurance, so if anything gets damaged, it's covered. And finally, our friends already helped us last time we moved. I don't want to ask them again. If it's about money, we could sell some things we don't need before the move to help pay for it."
+  },
+  "t6": {
+   "situation": "Your manager has asked you to give a presentation at an important meeting next week. However, you already have more work than you can finish, and you are worried you won't have time to prepare well.",
+   "a": "Talk to your manager and explain your situation.",
+   "b": "Talk to a co-worker and ask them to help you with the presentation.",
+   "sample": "Hi Helen, thanks for asking me to present at next week's meeting. I really appreciate the opportunity, and I'd love to do it. But I wanted to be honest with you about my workload right now. This week I'm finishing the quarterly report, which is due Friday, and I'm also training the two new team members. If I add the presentation, I'm worried that I won't be able to prepare it properly, and I don't want to present something that isn't my best work in front of the clients. Would it be possible to move the report deadline to next Tuesday? That way I could focus on the presentation first. Another option could be for me to prepare the slides with Marco, since he worked on the project too, and we could present together. I'm happy to do whatever works best for the team. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think online shopping is better than shopping in stores. Others prefer shopping in person. Which do you prefer? Explain your reasons.",
+   "sample": "Personally, I prefer shopping in stores, although I do shop online sometimes. My first reason is that I like to see and touch products before I buy them. With clothes and shoes, for example, the size and quality are often different from what you see online, and returning items is annoying and sometimes costs money. Second, shopping in stores supports local businesses and local jobs. Many small shops in my neighbourhood are struggling because of online competition, and I want them to survive. Third, I enjoy the experience. Going to a market or a bookstore on a Saturday is relaxing, and sometimes I discover things I wasn't even looking for. That said, online shopping is very convenient for heavy items, like cat litter, or for things I already know well. But overall, I think shopping in person gives me better quality, fewer mistakes and a stronger community."
+  },
+  "t8": {
+   "text": "Your friend's electric kettle broke, and you want to buy them a new one. You found the kettle below. Call your friend and describe it in detail so they can decide whether they like it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🫖",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🌡️",
+      "x": 80.0,
+      "y": 40.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the store, and I found a kettle I think you'd like to replace your old one. It's a glass kettle, so you can see the water inside, and when it's boiling, a blue light turns on, which looks really cool. It holds one point seven litres, so enough for about six or seven cups of tea. The handle and the lid are made of stainless steel, and it sits on a round base that plugs into the wall, so you can lift it off without the cord getting in the way. The best part is that it has temperature settings. There are buttons on the handle for different temperatures, like seventy degrees for green tea and a hundred for black tea or coffee. It also has a keep-warm function for thirty minutes. It turns off automatically if there's no water inside, which is safer. It's sixty-nine dollars. Should I get it for you?"
+  }
+ }
+}

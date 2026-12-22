@@ -1,0 +1,293 @@
+@title Practice Test 21
+@speakers Narrator:N Greg:M Clerk:F Nina:F Owen:M Guide:M Reporter:F Fatima:F Joel:M Kim:F Host:F Ian:M Shauna:F
+
+== L1
+#ctx You will hear a conversation between a man and a clerk at a hardware store.
+#sec
+Clerk: Hi, can I help you?
+Greg: Yes, I'd like to return this drill. I bought it last weekend, but it's not strong enough to go through the brick wall in my garage.
+Clerk: I see. Do you have the receipt?
+Greg: I have it on my phone. The paper one went through the washing machine.
+Clerk: That's fine. A digital receipt works. Since it's within thirty days and you have all the parts, I can give you a full refund. Or would you like to exchange it for a hammer drill? That's what you need for brick.
+Greg: How much is a hammer drill?
+#q Why is the man returning the drill? | It is not powerful enough for brick. | It stopped working. | It is missing parts. | He bought two by mistake.
+#q What happened to the paper receipt? | It was washed by accident. | He threw it away. | He never received one. | The store kept it.
+#q What does the clerk suggest? | Exchanging it for a hammer drill | Buying stronger drill bits | Hiring a contractor | Renting a drill
+#sec
+Clerk: This one is one hundred and forty dollars, so about sixty more than yours. Or, if you only need it for one job, you can rent one from our tool rental counter for twenty-five dollars a day.
+Greg: I only need to drill about six holes to hang shelves. Renting makes more sense.
+Clerk: Good idea. You'll also need masonry bits. A set of three is twelve dollars, and you can keep them.
+Greg: Okay. I'll take the refund, then rent the hammer drill and buy the bits.
+#q! How much does it cost to rent a hammer drill? | Twenty-five dollars a day | One hundred and forty dollars | Sixty dollars | Twelve dollars
+#q Why does the man decide to rent? | He only needs it for one small job. | He can't afford to buy one. | The store has none for sale. | He wants to try it first.
+#q What will the man buy? | Masonry bits | Shelves | Brick | A hammer
+#sec
+Greg: While I'm here, I'm also painting my daughter's bedroom. She wants a bright purple, but I'm worried it'll look too dark.
+Clerk: Many people feel that way. You can buy a small sample pot for six dollars and paint a large square on the wall. Look at it in the morning and evening light before you decide.
+Greg: That's smart. Let's add a sample pot, then.
+Clerk: Sure. The paint mixing counter is in aisle twelve.
+#q What does the clerk suggest about the paint colour? | Test it with a sample first | Choose a lighter colour | Paint only one wall | Ask a designer
+#q Where can the man get the paint mixed? | In aisle twelve | At the rental counter | At the front desk | In the garden centre
+
+== L2
+#ctx You will hear a conversation between two friends.
+Nina: Owen, you skate, right? I've decided this is the winter I finally learn.
+Owen: That's great! Have you ever tried before?
+Nina: Once, when I was ten. I fell about twenty times and never went back.
+Owen: Ha. Well, the community centre offers adult beginner lessons on Monday nights. My sister took them last year, and she says the instructor is really patient.
+Nina: Lessons might be good. I don't want to embarrass myself in front of kids.
+Owen: It's only adults in the class, so no worries. Do you have skates?
+Nina: No. Should I buy some?
+Owen: I'd rent for the first few weeks. If you like it, then buy a pair. Make sure they fit well, though. Loose skates are a big reason beginners fall.
+Nina: Good to know. Would you come skating with me on a weekend once I've had a couple of lessons?
+Owen: Of course. The outdoor rink at the park is free on Sunday mornings.
+#q What does Nina want to do this winter? | Learn to skate | Teach skating | Join a hockey team | Buy new winter clothes
+#q What happened the last time Nina tried skating? | She fell many times. | She hurt her ankle. | She skated very well. | She lost her skates.
+#q Why does Nina like the idea of the class? | It is only for adults. | It is free. | It is on weekends. | Her friend teaches it.
+#q What does Owen advise about skates? | Rent them first | Buy expensive ones | Borrow his | Buy them a size larger
+#q Where will they skate on a weekend? | At an outdoor rink | At the community centre | On a frozen lake | At an arena downtown
+
+== L3
+#ctx You will hear a guide speaking to visitors at a historic fort.
+Guide: Good morning, and welcome to Fort Langford National Historic Site. I'm Joel, and I'll be your guide today. The fort was built in 1827 as a trading post, where Indigenous peoples and fur traders exchanged goods like furs, blankets, and tools.
+Guide: The buildings you'll see today are reconstructions. The original fort burned down in 1866, but archaeologists found the foundations in the 1970s, and the buildings were rebuilt in the same places using traditional methods.
+Guide: Throughout the site, you'll meet costumed interpreters. They will stay in character and talk to you as if it were the 1840s. Feel free to ask them questions. They love it when visitors play along.
+Guide: At eleven o'clock, there's a blacksmith demonstration in the workshop. At one, you can try making bannock, a traditional bread, at the cookhouse.
+Guide: Please don't touch the artefacts in the main house. They're original and very fragile. Items in the trading store, however, are replicas, and you're welcome to handle them.
+Guide: Lunch is available at the café near the entrance, or you can use the picnic area by the river.
+#q What was the original purpose of the fort? | Trading | Defence | Farming | Religious services
+#q What happened to the original fort? | It burned down. | It was moved. | It fell down in a storm. | It was sold.
+#q How should visitors interact with the interpreters? | By asking them questions | By avoiding them | By paying them | By dressing in costumes
+#q What can visitors do at one o'clock? | Try making bannock | Watch a blacksmith | Take a boat tour | Meet an archaeologist
+#q! Which items can visitors touch? | Items in the trading store | Artefacts in the main house | Tools in the workshop | Items in the cookhouse
+#q Where can visitors eat? | At a café or a picnic area | Only in the cookhouse | In the main house | Outside the site
+
+== L4
+#ctx You will hear a news report.
+Reporter: The public library in Kenora, Ontario, has started lending something new: fishing rods.
+Reporter: Library members can now borrow a rod and a small tackle box for up to one week, just like a book. The program was created with help from a local fishing club, which donated twenty rods.
+Reporter: Librarian Joanne Wiebe says the idea came from a teenager who told staff that he had moved to Kenora from the city and wanted to try fishing, but his family couldn't afford equipment.
+Reporter: Since the program started in June, all twenty rods have been borrowed almost every week. Each kit includes a short guide to local fishing rules, and anyone over eighteen is reminded that they need a provincial fishing licence.
+Reporter: The library hopes to add life jackets to the program next summer.
+#q What can library members now borrow? | Fishing rods | Boats | Bicycles | Camping tents
+#q Who donated the rods? | A fishing club | The city | A teenager | A sporting goods store
+#q How did the idea for the program begin? | A teenager mentioned he couldn't afford equipment. | The librarian loves fishing. | Another library suggested it. | The fishing club asked for it.
+#q What is included in each kit? | A guide to local fishing rules | A fishing licence | Bait | A life jacket
+#q What does the library hope to add next summer? | Life jackets | Canoes | More books on fishing | Fishing lessons
+
+== L5
+#ctx You will hear three volunteers organizing a clothing drive.
+Fatima: Thanks for coming. The shelter told us they especially need winter clothing: coats, boots, hats, and gloves.
+Joel: Last year we collected a lot, but honestly, half of it wasn't usable. People donated torn clothes and summer items.
+Kim: We should be very clear on the poster. List exactly what we want, and say that everything must be clean and in good condition.
+Fatima: Agreed. Where should we put the donation bins?
+Joel: The library and the community centre, like last year. Maybe also the grocery store on Fourth Street. They said yes when I asked last week.
+Kim: That's great. The grocery store gets a lot more people.
+Fatima: How long should we collect for?
+Kim: Two weeks seems right. If it's too long, people forget about it.
+Joel: And we'll need help sorting. Last year, the three of us spent a whole weekend sorting bags.
+Fatima: Let's ask the high school. Students need volunteer hours to graduate. I can call the principal.
+Kim: I'll design the poster tonight and send it to you both.
+Joel: And I'll pick up the bins from storage on Friday.
+#q What does the shelter need most? | Winter clothing | Summer clothing | Children's toys | Food
+#q What problem happened last year? | Many donations were not usable. | Too few people donated. | The bins were stolen. | The shelter was full.
+#q What will the poster include? | A clear list of needed items | The shelter's address | Photos of donors | A donation deadline only
+#q Where is the new bin location? | A grocery store | A school | A church | A bank
+#q Why does Kim think two weeks is a good length? | People may forget if it is longer. | The shelter needs items quickly. | The bins are only available for two weeks. | It is the school holiday.
+#q Why does Fatima want to contact the high school? | Students need volunteer hours. | The school has a large gym. | Students can donate clothes. | The principal is her friend.
+#q What will Kim do tonight? | Design the poster | Call the principal | Pick up the bins | Sort donations
+#q What will Joel do on Friday? | Pick up the bins | Visit the shelter | Print the posters | Call the grocery store
+
+== L6
+#ctx You will hear a discussion on a radio program about later school start times.
+Host: Should high schools start later in the morning? Some school districts in Canada are considering moving start times from eight to nine-thirty. I'm joined by sleep researcher Dr. Ian Ross and Shauna Taylor, a parent and school bus coordinator.
+Ian: The research is very strong here. During adolescence, the body's internal clock shifts later. Teenagers naturally fall asleep around eleven or later, even if they go to bed earlier. When school starts at eight, many of them are getting only six or seven hours of sleep, when they need eight to ten.
+Shauna: I don't doubt the science. My own teenagers are exhausted in the morning. But changing start times affects everything. Our buses do three routes each morning: high school first, then middle school, then elementary. If high schools start later, younger children might have to start earlier, or we'd need more buses and drivers.
+Ian: That's a real challenge. Some districts solved it by switching the order, so younger children start first. Little kids tend to wake up early anyway.
+Shauna: True, but then elementary students would be waiting for buses in the dark during winter. That's a safety concern.
+Ian: Fair point. In some places, the districts that made the change saw better attendance, fewer car accidents among teen drivers, and even improved grades.
+Shauna: Those are impressive results. I think it's worth trying, but parents need to be involved in planning, especially for after-school jobs and sports.
+#q According to Dr. Ross, why do teenagers have trouble sleeping early? | Their internal clock shifts later. | They use phones at night. | They drink too much caffeine. | They have too much homework.
+#q How much sleep does Dr. Ross say teenagers need? | Eight to ten hours | Six to seven hours | Five to six hours | Ten to twelve hours
+#q What is Shauna's main concern? | The effect on bus schedules | Teenagers becoming lazy | Lower grades | Higher costs for parents
+#q What solution have some districts used? | Having younger children start first | Hiring fewer drivers | Cancelling buses | Starting all schools at the same time
+#q Why does Shauna worry about that solution? | Young children would wait in the dark. | Teachers would complain. | It would cost too much. | Older students would be late.
+#q What results did some districts see? | Better attendance and grades | More absences | More accidents | Lower test scores
+
+== R1
+#passage
+Dear Residents,
+Several residents have reported seeing mice in the building's storage rooms and in some kitchens. To solve this problem quickly, we have hired Clearview Pest Control to treat the entire building on Tuesday, November 5.
+Technicians will visit every unit between 9:00 a.m. and 3:00 p.m. You do not need to be home, as building staff will let them in. However, if you have a pet that may escape, please keep it in a carrier or in a closed room. If you have a pet bird or fish tank, please let the office know before Monday, as these animals need special care during treatment.
+To prepare for the visit, please:
+– Remove all items from under your kitchen sink.
+– Pull your stove and fridge away from the wall if you can do so safely. If you need help, let the office know.
+– Store all food in sealed containers.
+The products used are safe for people and pets once they have dried, which takes about two hours. Please keep children and pets away from treated areas during that time.
+To prevent mice from returning, please do not leave garbage in the hallways and make sure all food is stored properly. A second visit will take place two weeks later to check the results.
+Thank you for your cooperation.
+Building Management
+#q Why is the building being treated? | Mice have been seen. | It is a yearly inspection. | Residents asked for painting. | Insects were found in the garden.
+#q Do residents need to be home during the visit? | No, staff will let technicians in. | Yes, all residents must be home. | Only residents with pets. | Only on the second visit.
+#q What should residents with pet birds do? | Inform the office before Monday | Take them to a vet | Leave them in the kitchen | Do nothing
+#q What are residents asked to do with food? | Store it in sealed containers | Throw it away | Put it in the hallway | Give it to the office
+#q How long should children and pets stay away from treated areas? | About two hours | All day | One week | Until the second visit
+#q When will the second visit take place? | Two weeks later | The next day | One month later | On Monday
+#resp
+Dear Building Management,
+Thank you for arranging the treatment so quickly. I've seen mice in my kitchen twice this month, so I'm very [7].
+I have a small aquarium with tropical fish in my living room. I'm letting you know, as [8], so the technicians can take the right precautions.
+I'm also not able to move my fridge by myself, because I recently had back [9]. Would someone be able to [10] me with that?
+Finally, I noticed that the back door of the building doesn't close completely. Mice might be getting in that way. Could you have it [11]?
+Thank you,
+Harold Jensen, Unit 6B
+#b 7 | relieved | upset | surprised | bored
+#b 8 | requested | refused | promised | expected
+#b 9 | surgery | pain | trouble | problems
+#b 10 | help | pay | call | show
+#b 11 | checked | painted | locked | removed
+
+== R2
+#diagram
+<div class="dg"><h3>The Kitchen Table — Cooking Classes (March)</h3>
+<table><tr><th>Class</th><th>Date</th><th>Time</th><th>Price</th><th>Level</th></tr>
+<tr><td>Fresh Pasta</td><td>Sat, Mar 8</td><td>10:00–1:00</td><td>$85</td><td>Beginner</td></tr>
+<tr><td>Thai Curries</td><td>Wed, Mar 12</td><td>6:00–8:30</td><td>$75</td><td>Beginner</td></tr>
+<tr><td>Sourdough Bread</td><td>Sat, Mar 15</td><td>9:00–2:00</td><td>$110</td><td>Intermediate</td></tr>
+<tr><td>Knife Skills</td><td>Thu, Mar 20</td><td>6:30–8:30</td><td>$60</td><td>All levels</td></tr>
+<tr><td>Date Night: Sushi</td><td>Fri, Mar 28</td><td>7:00–9:30</td><td>$160 per couple</td><td>Beginner</td></tr>
+</table><p>All classes include a meal. Vegetarian options available on request.<br>Book 2 or more classes and save 10%. Classes cancelled with less than 48 hours' notice are not refunded.</p></div>
+#email
+Hi Leo,
+For your birthday, I've booked us two cooking classes! The first one is [1] on a Wednesday evening, because I know you love spicy food.
+The second is [2] on Friday the 28th, which is designed for couples.
+Since I booked two classes, I saved [3].
+I also asked for the [4] option, since you don't eat meat.
+Don't worry about dinner on those nights, because every class includes a [5].
+Happy early birthday!
+Mia
+#b 1 | Thai Curries | Fresh Pasta | Knife Skills | Sourdough Bread
+#b 2 | Date Night: Sushi | Fresh Pasta | Knife Skills | Thai Curries
+#b 3 | 10% | $10 | 48% | $60
+#b 4 | vegetarian | gluten-free | spicy | beginner
+#b 5 | meal | recipe book | knife | drink
+#q Which class is the longest? | Sourdough Bread | Fresh Pasta | Date Night: Sushi | Thai Curries
+#q Which class is suitable for all levels? | Knife Skills | Sourdough Bread | Fresh Pasta | Thai Curries
+#q What happens if a person cancels the day before a class? | They do not get a refund. | They get half their money back. | They can choose another class. | They get a full refund.
+
+== R3
+#passage
+A. Geocaching is a worldwide treasure hunt that uses GPS. Players hide small containers, called caches, in public places and post their locations online. Others then use a phone app or a GPS device to find them. Today, there are more than three million caches around the world, including many thousands in Canada.
+B. A typical cache contains a small logbook where finders write their names and the date. Larger caches may also hold small items to trade, like key chains or toys. The rule is simple: if you take something, leave something of equal or greater value. Once you're done, you put the cache back exactly where you found it.
+C. Caches are hidden in all kinds of places: in city parks, along hiking trails, and even underwater. Some are easy to find, while others require solving puzzles or climbing. Each cache is rated by difficulty and terrain, so players can choose ones that match their abilities.
+D. Players are expected to follow certain guidelines. Caches should never be buried, placed on private property without permission, or hidden in sensitive natural areas. Many players also practise "cache in, trash out," picking up litter as they search. Families say geocaching is a great way to get children excited about walking outdoors.
+#s Caches should be returned to the same spot. | B
+#s Some caches can only be found by solving puzzles. | C
+#s Players should not bury caches. | D
+#s There are millions of caches worldwide. | A
+#s Players often collect garbage while searching. | D
+#s Each cache has a difficulty rating. | C
+#s Finders write their names in a logbook. | B
+#s Geocaching requires paying a monthly membership. | E
+#s Players use GPS to find hidden containers. | A
+
+== R4
+#passage
+Is Your Smart Speaker Listening?
+Smart speakers and other voice-controlled devices are now found in millions of Canadian homes. With a simple command, users can play music, check the weather, set timers, or turn on lights. But as these devices become more common, so do concerns about privacy.
+Smart speakers work by listening for a "wake word," such as the name of the device. Companies say the speakers only record and send audio to their servers after hearing this word. However, studies have shown that devices sometimes activate by mistake, triggered by similar-sounding words on TV or in conversation. In some cases, these accidental recordings have been reviewed by company employees to improve the system.
+Privacy experts also point out that the data collected can reveal a lot about a household: when people wake up, what they listen to, and even when they are not home.
+Companies have responded by adding privacy features. Most devices now have a button to turn off the microphone, and users can delete their recordings through an app. Some also allow users to choose whether their recordings can be reviewed by people.
+Technology writer Marc Dupuis recommends a few simple steps: "Check your privacy settings, delete recordings regularly, and think about where you put the device. A smart speaker probably doesn't belong in the bedroom."
+#q How do smart speakers usually start recording? | After hearing a wake word | All the time | When a button is pressed | At certain times of day
+#q What problem have studies found? | Devices sometimes activate by mistake. | Devices cannot understand accents. | Devices break easily. | Devices use too much electricity.
+#q What can collected data reveal, according to privacy experts? | Household routines | Bank account details | Medical records | Passwords
+#q What privacy feature is mentioned? | A button to turn off the microphone | A camera cover | Fingerprint access | Automatic encryption of photos
+#q What does Marc Dupuis advise? | Checking settings and choosing where to place the device | Not buying smart speakers | Using only one device | Speaking quietly
+#comment
+After reading this article, I [6] my smart speaker's settings for the first time. I was shocked to find hundreds of recordings from the past two years, including some I didn't [7] making. I deleted them all and turned off the option that lets employees [8] them. I still find the speaker useful for music and timers, but I've moved it from the bedroom to the kitchen. I think companies should make privacy settings much easier to [9]. Most people probably don't even know these [10] exist.
+#b 6 | checked | broke | sold | ignored
+#b 7 | remember | mind | enjoy | stop
+#b 8 | review | delete | create | sell
+#b 9 | find | avoid | change | read
+#b 10 | options | devices | articles | employees
+
+== W1
+#title Changing Vacation Dates
+#info You have already booked one week of vacation from work in August. However, your family has changed their plans, and you need to move your vacation to a different week.
+#task Write an email to your manager in about 150-200 words. Your email should do the following things:
+#point Explain your current vacation dates.
+#point Explain why you need to change them.
+#point Suggest new dates and how your work will be covered.
+#sample
+Dear Mr. Tanaka,
+I am writing to ask if I can change my vacation dates this summer. In February, you approved my request for one week of vacation from August 11 to August 15.
+Unfortunately, my family's plans have changed. We had planned to visit my parents in Manila that week, but my younger sister has just told us that her wedding will be held on August 23. Since my whole family will be travelling for the wedding, it would make much more sense for me to take my vacation the following week, from August 18 to August 22.
+I understand that this is a busy time of year. I have already spoken with my colleague, Amara, who has agreed to cover my client calls that week, and I will make sure all of my reports for the month are completed before I leave. I also checked the team calendar, and no one else has booked vacation during the week of August 18.
+I would really appreciate it if you could approve this change. Please let me know if you would like to discuss it.
+Thank you,
+Jasmine Reyes
+== W2
+#title City Recreation Investment
+#info Your city has money to invest in recreation. The city council is asking residents to choose between two projects.
+#optA Build a new indoor swimming pool.
+#optB Improve existing parks with new playgrounds, lighting, and washrooms.
+#sample
+I would choose Option B, improving the existing parks.
+My first reason is that parks are used by almost everyone, all year round. Families, dog owners, seniors and teenagers visit parks daily, and they are free. A new swimming pool, on the other hand, would only serve people who swim, and most pools charge entrance fees, which some families cannot afford.
+Second, many of our parks are in poor condition. The playgrounds are old and some equipment has been removed for safety reasons. There are also very few washrooms, which makes it difficult for parents with young children and for older adults to stay for long. Better lighting would also make parks safer in the evening, especially in winter when it gets dark early.
+I understand that swimming is a valuable skill, and the current pool is often crowded. However, a new pool would be very expensive to build and maintain, and the same money could improve parks in every neighbourhood across the city. For these reasons, I believe investing in our parks would benefit the most residents.
+
+== S1
+#text A friend of yours wants to learn how to cook but has never cooked before. Give your friend some advice.
+#sample
+That's a great goal, and it'll save you money too. First, start simple. Don't try a complicated recipe with twenty ingredients on your first day. Learn a few basic dishes really well, like scrambled eggs, a simple pasta with tomato sauce, a stir-fry and a soup. Once you can make those, you can change them in lots of ways. Second, buy a few basic tools: a good sharp knife, a cutting board, a large pan and a pot. You don't need fancy equipment. Third, watch some beginner cooking videos. Seeing someone cut an onion or cook rice is much easier than reading about it. Fourth, read the whole recipe before you start, and prepare all the ingredients first. That way you won't panic halfway through. And finally, don't be afraid to make mistakes. Everyone burns something at the beginning. Invite me over when you're ready to test your cooking!
+== S2
+#text Talk about a time when you helped a family member with something important. Describe what happened.
+#sample
+Last year, I helped my grandmother move from her house into a smaller apartment. She had lived in the same house for almost fifty years, so it was a very emotional time for her. My job was to help her decide what to keep, because the apartment was much smaller. We spent three weekends going through every room. It was slow, because almost every object had a story. I listened to her talk about her wedding, my grandfather and my mother as a child. I took photos of the things she couldn't keep so she could still look at them. On moving day, I organized a few cousins to help carry boxes, and I set up her new kitchen exactly like her old one, so it would feel familiar. When she saw it, she hugged me and said it already felt like home. I felt really close to her during that time, and I learned so much about our family.
+== S3
+#scene bg=street
+🚉 50 20 60
+🚆 74 44 50
+🧑‍💼 30 58 40
+🧳 20 64 28
+👩‍👧 56 64 44
+🕘 86 18 26
+☕ 12 40 30 Café
+🪧 40 36 26 Platform 2
+#sample
+This picture shows a busy train station, probably in the morning. At the top of the picture, there's the station building, and on the right side, a train has just arrived or is about to leave. In the top right corner, there's a clock, so people can check the time. On the left side, a businessman is standing with a small suitcase. Maybe he's going on a business trip. Near the middle, there's a sign that says "Platform 2," so people know where to go. On the right, a mother is holding her child's hand, and they seem to be walking toward the train. On the far left, there's a café, where travellers can buy coffee before their trip. Overall, it looks like a normal, busy day at the station. Everyone seems to be in a hurry to catch their train.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🏃 30 58 44
+💧 50 74 30
+🚗 76 66 60
+🌧️ 50 8 40
+#sample
+In this picture, a man is jogging along the sidewalk, and it's been raining, because I can see a rain cloud and a big puddle at the edge of the road. A car is coming down the street, and it's going quite fast. I think the car will drive right through the puddle just as the jogger runs past it. A huge wave of water will splash all over him, from his head to his shoes. The jogger will stop and look really surprised and annoyed. He might wave his arms or shout at the driver, but the car will probably keep going. Then he'll probably laugh, because there's nothing he can do, and continue jogging home, completely wet. Maybe next time he'll choose a route away from the road on rainy days.
+== S5
+#scenario You want to improve your English for work. Two options are available. Choose the one you prefer.
+#a Group Class | Twice a week in the evening, 12 students. $300 for ten weeks.
+#b Private Tutor | One-on-one online, once a week. $45 per hour.
+#persuade Your friend, who is also looking for English practice, prefers the other option. Persuade your friend that your choice is better.
+#sample
+I know a private tutor sounds great because you get all the attention, but I think the group class is a better choice for us. First, the cost. The group class is three hundred dollars for ten weeks, and we get two classes every week. That's about fifteen dollars per class. A tutor is forty-five dollars for just one hour, so ten weeks would be four hundred and fifty dollars, and we'd only get half as many lessons. Second, in a group, we get to practise speaking with lots of different people, with different accents. That's exactly what happens at work, in meetings and on the phone. With a tutor, you only talk to one person. Third, a class has a fixed schedule, which keeps us motivated. It's easy to cancel a tutor session when you're tired. And if we join together, we can practise with each other between classes too.
+== S6
+#situation Your roommate has been eating your food from the fridge without asking. It has happened several times this month.
+#a Talk to your roommate about the problem.
+#b Talk to a friend and ask for advice about how to deal with it.
+#sample
+Hey, Chris, do you have a minute? There's something I'd like to talk about, and I hope it doesn't feel awkward. I've noticed that some of my food in the fridge has been disappearing, like the leftover lasagna on Tuesday and my yogurts. I'm guessing you might have eaten them, and I'm sure you didn't mean anything bad by it. It's just that I plan my meals for the week, and when food is gone, I have to buy lunch, which gets expensive. Could we maybe agree on a system? For example, we could each have our own shelf, and then put shared things like milk and condiments on the door. If you ever really need something of mine, just send me a text and ask. I'm usually happy to share. And of course, if you notice me doing anything that bothers you, please tell me too. Does that sound fair?
+== S7
+#q Some people think people should retire at sixty-five, while others think they should keep working as long as they want. What is your opinion? Explain your reasons.
+#sample
+In my opinion, people should be able to keep working as long as they want and are able to. My first reason is that people today are healthier and live longer than in the past. Many people in their late sixties have lots of energy, experience and skills, and forcing them to stop would be a waste. Second, work gives people a sense of purpose and social connection. Some retirees feel lonely or bored after leaving their jobs, and that can affect their mental health. Third, many people need to keep working for financial reasons, especially if they didn't save enough or if their pension is small. That said, I think people should have the choice to retire at sixty-five if they want to, especially those in physically demanding jobs like construction. So, flexibility is the key. Each person should decide what is best for their own health, finances and happiness.
+== S8
+#text Your friend is decorating a new living room and needs a rug. You found the rug below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🟫 46 54 90
+🛋️ 80 40 34
+#sample
+Hi, I'm at the furniture store and I found a rug I think could work really well in your new living room. It's rectangular, about two metres by three, so it would fit nicely under your coffee table with the front legs of the sofa on it. The main colour is a warm beige, and it has a simple pattern of thin dark-blue lines that make large diamond shapes. It's not too busy, so it would go with your blue sofa and the grey curtains. It's made of wool, so it feels soft and thick under your feet, but the label says it's quite durable and good for busy rooms. It's also stain-resistant, which is great since you have a dog. The edges are finished with a small fringe on the short sides. It costs three hundred and fifty dollars, but it's twenty-five percent off this weekend. They can deliver it for free. What do you think?
