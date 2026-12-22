@@ -11,7 +11,9 @@ You will collect these values along the way:
 | Stripe secret key, 2 price IDs, webhook secret | Supabase secrets |
 | Your site address | `js/config.js` and Supabase secret `SITE_URL` |
 
-> Never put the Supabase **service_role** key, the Stripe secret key or the Anthropic key in any file in this repo.
+**Status for this project:** steps 2 and 3 are done — project `celpip-website` (ref `kalgxmffiwusgoznoyea`, Canada Central), schema + 10 tests loaded, login URLs set, `js/config.js` filled in.
+
+> Never put the Supabase **secret / service_role** key, the Stripe secret key or the Anthropic key in any file in this repo.
 
 ---
 
@@ -30,11 +32,11 @@ You will collect these values along the way:
 5. **Authentication → Sign In / Providers → Email**: keep it on. "Confirm email" on is recommended (new users get a confirmation email).
 
 ## 3. Connect the website to Supabase (3 min)
-1. Supabase → **Project Settings → API** (or **API Keys → Legacy**). Copy the **Project URL** and the **anon public** key.
+1. Supabase → **Project Settings → API Keys**. Copy the **Publishable key** (`sb_publishable_…`) and the Project URL (`https://<ref>.supabase.co`). (A legacy anon key also works, but legacy keys are being retired in 2027.)
 2. Edit `js/config.js` on GitHub (pencil icon):
    ```js
    SUPABASE_URL: 'https://xxxx.supabase.co',
-   SUPABASE_ANON_KEY: 'eyJ...',
+   SUPABASE_ANON_KEY: 'sb_publishable_...',
    SITE_URL: 'https://thampofficial.github.io/celpip-website/',
    GOOGLE_LOGIN: false,   // set to true after step 4
    ```
@@ -77,11 +79,13 @@ supabase secrets set ANTHROPIC_API_KEY=sk-ant-...  \
   STRIPE_PRICE_CREDITS=price_...  STRIPE_PRICE_SUB=price_...  \
   SITE_URL=https://thampofficial.github.io/celpip-website/  \
   CREDITS_PER_PACK=10
-supabase functions deploy ai-score
-supabase functions deploy create-checkout
-supabase functions deploy customer-portal
+supabase functions deploy ai-score --no-verify-jwt
+supabase functions deploy create-checkout --no-verify-jwt
+supabase functions deploy customer-portal --no-verify-jwt
 supabase functions deploy stripe-webhook --no-verify-jwt
 ```
+The functions check the signed-in user themselves, so `--no-verify-jwt` is correct (and required with the new `sb_` keys). Supabase gives the functions the project keys automatically (`SUPABASE_SECRET_KEYS`, or the legacy `SUPABASE_SERVICE_ROLE_KEY`) — you don't set them.
+
 Optional: `ANTHROPIC_MODEL` to choose a different Claude model (default `claude-sonnet-5-5`).
 
 ## 8. Stripe webhook (5 min)

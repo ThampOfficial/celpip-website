@@ -1,9 +1,9 @@
-// Fill these in after creating your Supabase project (see SETUP.md).
-// The anon key is meant to be public; never put the service_role key here.
+// Public settings for the website. The publishable key is meant to be public (security comes from
+// Row Level Security in the database). Never put a secret key (sb_secret_… / service_role) here.
 window.CELPIP_CONFIG = {
-  SUPABASE_URL: '',          // e.g. 'https://abcdefgh.supabase.co'
-  SUPABASE_ANON_KEY: '',     // Project Settings → API → anon public key
-  SITE_URL: '',              // e.g. 'https://thampofficial.github.io/celpip-website/' (leave empty to use the current address)
-  GOOGLE_LOGIN: true,        // set to false until Google sign-in is enabled in Supabase
+  SUPABASE_URL: 'https://kalgxmffiwusgoznoyea.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_SKO41JKOMmrGF1GboCOVkA_oSgYVsQf', // publishable key (or legacy anon key)
+  SITE_URL: 'https://thampofficial.github.io/celpip-website/',
+  GOOGLE_LOGIN: false,       // set to true after Google sign-in is enabled in Supabase (SETUP.md step 4)
   PRICES: { credits: '$4.99', creditsCount: 10, sub: '$9.99' }, // display only; real prices are set in Stripe
 };

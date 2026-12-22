@@ -1,12 +1,14 @@
 # Supabase CLI settings used when deploying the functions.
+# All functions check the signed-in user themselves (via /auth/v1/user), so the gateway JWT check is off.
+# This is required for projects that use the new sb_publishable_/sb_secret_ API keys.
 [functions.ai-score]
-verify_jwt = true
+verify_jwt = false
 
 [functions.create-checkout]
-verify_jwt = true
+verify_jwt = false
 
 [functions.customer-portal]
-verify_jwt = true
+verify_jwt = false
 
 # Stripe calls this one directly, so it has no Supabase login token; it checks Stripe's signature instead.
 [functions.stripe-webhook]

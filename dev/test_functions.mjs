@@ -6,7 +6,11 @@ import { aiScoreHandler, createCheckoutHandler, customerPortalHandler, stripeWeb
 
 execSync(new URL('./resetdb.sh', import.meta.url).pathname);
 const SUPA = 'http://supa.local';
-const env = { SUPABASE_URL: SUPA, SUPABASE_ANON_KEY: M.ANON_KEY, SUPABASE_SERVICE_ROLE_KEY: M.SERVICE_KEY, ANTHROPIC_API_KEY: 'sk-test',
+const keys = process.env.KEYMODE === 'new'
+  ? { SUPABASE_PUBLISHABLE_KEYS: JSON.stringify({ default: M.NEW_PUBLISHABLE }), SUPABASE_SECRET_KEYS: JSON.stringify({ default: M.NEW_SECRET }) }
+  : { SUPABASE_ANON_KEY: M.ANON_KEY, SUPABASE_SERVICE_ROLE_KEY: M.SERVICE_KEY };
+console.log('key mode:', process.env.KEYMODE === 'new' ? 'new sb_ keys' : 'legacy JWT keys');
+const env = { SUPABASE_URL: SUPA, ...keys, ANTHROPIC_API_KEY: 'sk-test',
   STRIPE_SECRET_KEY: 'sk_test_x', STRIPE_WEBHOOK_SECRET: 'whsec_test', STRIPE_PRICE_CREDITS: 'price_credits', STRIPE_PRICE_SUB: 'price_sub',
   SITE_URL: 'https://example.github.io/celpip-website', CREDITS_PER_PACK: '10' };
 

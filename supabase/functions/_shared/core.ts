@@ -30,7 +30,7 @@ async function getUser(req: Request, env: Env, f: Fetch): Promise<{ id: string; 
   const auth = req.headers.get('Authorization') || '';
   if (!auth.startsWith('Bearer ')) throw new HttpError(401, 'Please sign in again.', 'NOT_SIGNED_IN');
   const r = await f(`${need(env, 'SUPABASE_URL')}/auth/v1/user`, {
-    headers: { apikey: env.SUPABASE_ANON_KEY || need(env, 'SUPABASE_SERVICE_ROLE_KEY'), Authorization: auth },
+    headers: { apikey: publicKey(env) || serviceKey(env), Authorization: auth },
   });
   if (!r.ok) throw new HttpError(401, 'Please sign in again.', 'NOT_SIGNED_IN');
   const u = await r.json();
@@ -38,9 +38,24 @@ async function getUser(req: Request, env: Env, f: Fetch): Promise<{ id: string; 
   return u;
 }
 
-function svcHeaders(env: Env) {
-  const k = need(env, 'SUPABASE_SERVICE_ROLE_KEY');
-  return { apikey: k, Authorization: `Bearer ${k}`, 'Content-Type': 'application/json' };
+// Supabase keys: new projects provide JSON dictionaries (SUPABASE_SECRET_KEYS / SUPABASE_PUBLISHABLE_KEYS);
+// older ones provide the legacy JWT keys (SUPABASE_SERVICE_ROLE_KEY / SUPABASE_ANON_KEY). Support both.
+function pick(json: string | undefined): string | undefined {
+  if (!json) return undefined;
+  try { const o = JSON.parse(json); return o.default || Object.values(o)[0] as string; } catch { return undefined; }
+}
+export function serviceKey(env: Env): string {
+  const k = pick(env.SUPABASE_SECRET_KEYS) || env.SUPABASE_SECRET_KEY || env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!k) throw new HttpError(500, 'Server is missing the Supabase secret key');
+  return k;
+}
+export function publicKey(env: Env): string | undefined {
+  return pick(env.SUPABASE_PUBLISHABLE_KEYS) || env.SUPABASE_PUBLISHABLE_KEY || env.SUPABASE_ANON_KEY;
+}
+function svcHeaders(env: Env): Record<string, string> {
+  const k = serviceKey(env);
+  // New sb_secret_ keys are not JWTs: send them only in the apikey header.
+  return k.startsWith('sb_') ? { apikey: k, 'Content-Type': 'application/json' } : { apikey: k, Authorization: `Bearer ${k}`, 'Content-Type': 'application/json' };
 }
 
 export async function rpc(env: Env, f: Fetch, name: string, args: Record<string, unknown>): Promise<any> {

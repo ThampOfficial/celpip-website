@@ -66,9 +66,14 @@ function filters(params) {
 const J = (body, status = 200, extra = {}) => new Response(typeof body === 'string' ? body : JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*', ...extra } });
 const users = new Map(); // refresh token -> user id
 
+export const NEW_SECRET = 'sb_secret_localtest', NEW_PUBLISHABLE = 'sb_publishable_localtest';
 function claimsFor(req) {
-  const tok = (req.headers.get('authorization') || '').replace(/^Bearer /, '') || req.headers.get('apikey');
-  return verifyJwt(tok);
+  const tok = (req.headers.get('authorization') || '').replace(/^Bearer /, '');
+  if (tok) return verifyJwt(tok);
+  const k = req.headers.get('apikey');
+  if (k === NEW_SECRET) return { role: 'service_role' };
+  if (k === NEW_PUBLISHABLE) return { role: 'anon' };
+  return verifyJwt(k);
 }
 
 function session(u) {
