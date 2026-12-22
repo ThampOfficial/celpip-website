@@ -84,12 +84,12 @@ select pg_temp.check((select count(*) = 3 from public.admin_users()), 'admin lis
 select pg_temp.check((select (public.admin_stats()->>'users')::int = 3), 'admin stats');
 insert into public.tests(id, title, data, published) values ('t99', 'Hidden test', '{}'::jsonb, false);
 update public.tests set title = 'Edited title' where id = 't01';
-select pg_temp.check((select count(*) = 2 from public.tests), 'admin sees hidden tests');
+select pg_temp.check((select count(*) = (select count(*) from public.tests where published) + 1 from public.tests), 'admin sees hidden tests');
 reset role;
 
 -- 11-12. tests & attempts for normal users
 select pg_temp.as_user('11111111-1111-1111-1111-111111111111');
-select pg_temp.check((select count(*) = 1 from public.tests), 'user does not see hidden test');
+select pg_temp.check((select bool_and(published) and count(*) >= 1 and not bool_or(id = 't99') from public.tests), 'user does not see hidden test');
 select pg_temp.check((select title = 'Edited title' from public.tests where id = 't01'), 'user sees admin edit');
 update public.tests set title = 'hacked' where id = 't01';
 select pg_temp.check((select title = 'Edited title' from public.tests where id = 't01'), 'user cannot edit tests');
