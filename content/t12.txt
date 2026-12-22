@@ -1,0 +1,298 @@
+@title Practice Test 12
+@speakers Narrator:N Elena:F Marcus:M Receptionist:F Jin:M Amira:F Instructor:M Reporter:F Chloe:F Dev:M Sam:M Host:F Gareth:M Wendy:F
+
+== L1
+#ctx You will hear a conversation between a man and a receptionist at a dental clinic.
+#sec
+Receptionist: Good morning, Bayside Dental. How can I help you?
+Marcus: Hi, this is Marcus Bell. I have a cleaning booked for Thursday at two, but something came up at work. Is it possible to move it?
+Receptionist: Let me look. Thursday at two with Dr. Fong. What days are better for you?
+Marcus: Anything early in the morning would be best. I start work at nine.
+Receptionist: Our first appointment is at seven-thirty. Dr. Fong has one open next Tuesday, or the following Monday.
+Marcus: Tuesday is perfect.
+#q Why is the man calling? | To change his appointment | To cancel his appointment | To book a new patient | To ask about his bill
+#q Why does the man want an early appointment? | He starts work at nine. | He has a meeting in the afternoon. | The clinic is busy later. | Dr. Fong only works mornings.
+#q! When is the new appointment? | Next Tuesday at seven-thirty | Thursday at two | Next Monday at seven-thirty | Next Tuesday at nine
+#sec
+Receptionist: Great, I've moved you. While I have you on the phone, I see we don't have your new insurance information. Your old plan ended in March.
+Marcus: Oh, right. I changed jobs. My new company uses Pacific Health.
+Receptionist: Could you bring your card on Tuesday? If we have it before the appointment, we can bill them directly, and you won't have to pay anything up front.
+Marcus: And if I forget?
+Receptionist: Then you'd pay the full amount, about one hundred and eighty dollars, and send the receipt to your insurance yourself. It usually takes them two or three weeks to pay you back.
+Marcus: I'll take a photo of the card and email it to you today. That way I can't forget.
+#q What does the clinic need from the man? | His new insurance information | His work schedule | A payment for his last visit | A referral from his doctor
+#q What happens if the clinic has the information before the visit? | He will not need to pay at the appointment. | He will receive a discount. | His appointment will be shorter. | He can see a different dentist.
+#q What will the man do today? | Email a photo of his insurance card | Call his insurance company | Visit the clinic | Pay one hundred and eighty dollars
+#sec
+Receptionist: Perfect. One last thing. Dr. Fong noted last time that you should have an X-ray this year. Would you like us to do it on Tuesday?
+Marcus: Does that take long?
+Receptionist: About ten extra minutes. Your appointment would end at about eight-thirty instead of eight-twenty.
+Marcus: That's still fine. Let's do it.
+Receptionist: Wonderful. You'll get a text reminder the day before. If you need to cancel, please let us know at least forty-eight hours in advance.
+#q How long will the X-ray add to the appointment? | About ten minutes | About thirty minutes | About an hour | About forty-eight minutes
+#q What will the clinic send the day before the appointment? | A text reminder | An email with the bill | A form to fill out | A letter from Dr. Fong
+
+== L2
+#ctx You will hear a conversation between two friends.
+Chloe: Dev, you know about bikes, right? I'm thinking of buying a used one to ride to work.
+Dev: Sure. Where are you looking?
+Chloe: There's one online for two hundred dollars. It's a road bike, about five years old. The seller says it's in great condition.
+Dev: That's a decent price. But how far is your commute?
+Chloe: About eight kilometres. Mostly flat, but there's a big hill near the bridge.
+Dev: Then think about a hybrid instead of a road bike. Road bikes are fast, but the tires are thin, and you sit leaning forward. For commuting, especially in the rain, a hybrid is more comfortable, and you can add a rack for your bag.
+Chloe: Hmm, I hadn't thought about that. What should I check when I see a bike?
+Dev: Ask to ride it. Check that the gears change smoothly and that the brakes work well. And ask for the serial number before you go. You can check it on the police website to make sure it isn't stolen.
+Chloe: I didn't know you could do that. Would you come with me?
+Dev: Sure, I'm free Saturday morning.
+#q Why does Chloe want a bike? | To ride to work | To exercise on weekends | To join a cycling club | To sell it later
+#q What does Dev suggest Chloe consider? | A different type of bike | A more expensive bike | A bus pass | A new bike
+#q! According to Dev, what is one advantage of a hybrid bike? | It is more comfortable for commuting. | It is faster. | It is lighter. | It costs less.
+#q Why should Chloe get the serial number? | To check that the bike is not stolen | To order new parts | To register for insurance | To compare prices online
+#q What will Dev do on Saturday? | Go with Chloe to see the bike | Sell Chloe his bike | Fix Chloe's gears | Ride to work with Chloe
+
+== L3
+#ctx You will hear an instructor speaking to new members at a fitness centre.
+Instructor: Welcome to Northside Fitness, everyone. I'm Gareth, and I'll be giving you a quick tour and explaining how things work here before your first workout.
+Instructor: Let's start with the front desk. Every time you come in, scan the barcode on your membership app. If you forget your phone, staff can look you up, but please bring photo ID.
+Instructor: The main gym floor is open from five in the morning until eleven at night. The busiest times are from five to seven in the evening, so if you prefer a quieter gym, try mid-morning or after eight.
+Instructor: Group classes, like yoga and spin, are included in your membership, but you have to book through the app. Spots open forty-eight hours before each class, and the popular ones fill up within minutes. If you book and can't come, cancel at least two hours before. Three no-shows in one month and you won't be able to book classes for two weeks.
+Instructor: The pool requires a swim cap. They're sold at the front desk for five dollars if you don't have one.
+Instructor: Finally, every new member gets one free session with a personal trainer. It's a great way to learn how to use the machines safely. You can book it at the front desk today.
+#q What must members do each time they arrive? | Scan a barcode on the app | Sign a paper form | Show photo ID | Pay a daily fee
+#q When is the gym usually busiest? | Early evening | Early morning | Mid-morning | Late at night
+#q How do members book group classes? | Through the app | At the front desk | By phone | With the instructor
+#q What happens if a member misses three booked classes in a month? | They cannot book classes for two weeks. | They must pay a fine. | Their membership is cancelled. | They lose their free training session.
+#q What is required in the pool? | A swim cap | Goggles | A booking | A swim test
+#q What do all new members receive? | One free session with a trainer | A free swim cap | A month of free classes | A gym bag
+
+== L4
+#ctx You will hear a news report.
+Reporter: Shoppers at the Northgate Mall in Prince George got a surprise on Wednesday morning when a young moose wandered through the automatic doors of the main entrance.
+Reporter: Security staff say the animal walked past a coffee shop and a shoe store before stopping in front of a children's play area, which was empty at the time.
+Reporter: Mall managers quickly closed the nearby stores and asked shoppers to move away calmly. No one was injured.
+Reporter: Conservation officers arrived about forty minutes later. Instead of using a tranquilizer, they opened a set of emergency doors and used a large board to slowly guide the moose back outside, where it ran toward a wooded area behind the parking lot.
+Reporter: Officers say young moose are sometimes separated from their mothers in early summer and can become confused near towns. They remind residents never to approach a moose, which can be dangerous, and to report sightings to the conservation hotline.
+#q Where did the moose stop inside the mall? | In front of a play area | In a coffee shop | Inside a shoe store | Near the parking lot
+#q What did mall managers do? | Closed nearby stores and moved shoppers away | Called the police | Locked all the doors | Fed the moose
+#q How did officers remove the moose? | They guided it out with a board. | They used a tranquilizer. | They put it in a truck. | They waited for it to leave.
+#q Why do young moose sometimes enter towns, according to officers? | They are separated from their mothers. | They are looking for food. | Their forests have been cut down. | They are attracted by lights.
+#q What are residents told to do? | Report moose sightings | Feed moose they see | Take photos of moose | Close their windows
+
+== L5
+#ctx You will hear a discussion among three roommates about household chores.
+Amira: Okay, I think we need to talk about the kitchen. It's been a mess for two weeks, and I'm tired of washing everyone's dishes.
+Sam: Sorry, that's partly me. I've had exams, and I've been eating at weird hours.
+Jin: Me too, honestly. So what do we do? A chore chart?
+Amira: We had one last year, remember? Nobody looked at it after the first week.
+Sam: That's because it was on paper on the fridge. What if we used an app? There are free ones that send reminders and let you check off tasks.
+Jin: I'd use that. But I think the bigger problem is the dishes. Maybe the rule is simple: you wash your own dishes the same day.
+Amira: I like that. And for things like the bathroom and taking out the garbage, we could rotate weekly.
+Sam: What about groceries? We keep running out of shared things like dish soap and toilet paper.
+Jin: Let's each put twenty dollars a month into a shared fund. Whoever goes shopping uses it, and keeps the receipt.
+Amira: Good. And I can set up the app tonight, since I'm the one who complained.
+Sam: Ha. Fair enough. Let's try it for a month and then talk again.
+#q Why is Amira unhappy? | She has been washing other people's dishes. | Her roommates are too noisy. | The rent has gone up. | The kitchen is too small.
+#q Why does Sam say he has been messy? | He has been busy with exams. | He works late shifts. | He was travelling. | He has been sick.
+#q Why didn't last year's chore chart work? | People stopped looking at it. | It was too complicated. | It was unfair. | It was lost.
+#q What rule does Jin suggest for dishes? | Wash your own dishes the same day | Take turns washing all the dishes | Buy a dishwasher | Use paper plates
+#q How will the roommates handle the bathroom and garbage? | They will take turns each week. | Amira will do them. | They will hire a cleaner. | Sam will do them on weekends.
+#q What problem does Sam raise? | Running out of shared supplies | The cost of the app | Noise at night | The broken fridge
+#q How will shared items be paid for? | With a monthly shared fund | By whoever uses them most | By Amira | By the landlord
+#q What do the roommates agree to do after a month? | Discuss how the plan is working | Move to a bigger apartment | Stop using the app | Hire a cleaner
+
+== L6
+#ctx You will hear a discussion on a radio program about free public transit.
+Host: Several cities around the world have made buses and trains completely free. Should Canadian cities do the same? I'm joined by urban planner Elena Petrova and Gareth Lewis, a city councillor in Halifax.
+Elena: Thanks for having me. I support free transit, mainly for fairness. Transit fares take a much bigger share of income from low-income families than from wealthier ones. When fares are removed, people can get to jobs, appointments, and school without worrying about the cost.
+Gareth: I share the goal, but I'm worried about the money. In our city, fares pay for about a third of the transit budget. If we remove them, that money has to come from somewhere, probably property taxes.
+Elena: That's true, but some of that cost is balanced by savings. You don't need fare machines or staff to check tickets, and buses load faster when no one is paying.
+Gareth: Maybe. But what riders tell me they want most is more frequent service, not free service. A free bus that comes every forty minutes doesn't help much.
+Elena: I agree that frequency matters. Ideally we'd do both, but if I had to choose, I'd start with free fares for students, seniors, and low-income riders.
+Gareth: That's an approach I could support. It's targeted, and it's much cheaper.
+#q What is Elena's main reason for supporting free transit? | It is fairer for low-income families. | It reduces pollution. | It is cheaper for cities. | It brings tourists.
+#q What is Gareth concerned about? | How free transit would be paid for | Crowded buses | Safety on buses | Bus drivers losing jobs
+#q According to Elena, what is one saving from free transit? | No need for fare machines | Lower fuel costs | Fewer bus routes | Cheaper buses
+#q What do riders want most, according to Gareth? | More frequent buses | Cleaner buses | Free transit | Newer trains
+#q What does Elena suggest as a first step? | Free fares for certain groups | Raising property taxes | Reducing bus routes | Free transit on weekends
+#q How does Gareth respond to Elena's suggestion? | He could support it. | He thinks it is too expensive. | He wants more research. | He completely disagrees.
+
+== R1
+#passage
+Dear Kofi,
+I'm so glad you're coming to visit us at the cottage next month! I wanted to send you some information so you know what to expect, because it's not exactly a hotel.
+The cottage is on Clearwater Lake, about three hours north of Toronto. The last twenty minutes are on a gravel road, and there's no sign at our driveway, so look for a green mailbox with the number 118. If you're driving a small car, go slowly. The road has some big holes after the spring rain.
+There's no cell signal at the cottage itself, but if you walk up to the top of the driveway, you can usually get one bar. We do have Wi-Fi, but it's slow, so don't plan on watching movies.
+Please bring warm clothes. Even in July, the evenings by the lake can be cold. Also bring a good bug spray, because the mosquitoes are terrible at sunset.
+We have a canoe and two kayaks, and you're welcome to use them. Just remember that everyone has to wear a life jacket on the water. Those are the rules, even for strong swimmers like you!
+Let me know what day you'll arrive and whether you have any food allergies. My husband is planning to cook fish on the barbecue.
+See you soon,
+Rosa
+#q What is the main purpose of Rosa's letter? | To give Kofi information about his visit | To invite Kofi to a wedding | To ask Kofi for directions | To describe a new cottage she bought
+#q How can Kofi recognize Rosa's driveway? | By a green mailbox | By a large sign | By the gravel road | By a white fence
+#q Why should Kofi drive slowly? | The road is in poor condition. | There are many animals. | The road is very narrow. | There is a speed limit.
+#q Where can Kofi probably use his phone? | At the top of the driveway | Inside the cottage | By the lake | In the canoe
+#q What rule does Rosa mention? | Everyone must wear a life jacket on the water. | No one may swim alone. | Kayaks can only be used in the morning. | Guests must bring their own boats.
+#q What does Rosa want Kofi to tell her? | His arrival day and any food allergies | What fish he likes | How long he will stay | Whether he can cook
+#resp
+Hi Rosa,
+Thanks so much for all the details. I'm really looking forward to it!
+I'll arrive on Friday the twelfth, probably in the late afternoon. I'm borrowing my brother's car, which is quite [7], so I'll be very careful on the gravel road.
+I don't have any food allergies, and I love fish, so tell your husband I'm [8].
+I'm glad you mentioned the mosquitoes. I'll [9] some bug spray on my way. And don't worry about the life jackets. I always [10] one, even in a pool!
+Is there anything I can bring for you? Maybe some fresh bread from the bakery near my place? I know it's hard to [11] good bread up north.
+See you soon,
+Kofi
+#b 7 | small | new | fast | dirty
+#b 8 | excited | worried | sorry | nervous
+#b 9 | pick up | put off | give away | look up
+#b 10 | wear | bring | sell | need
+#b 11 | find | bake | carry | eat
+
+== R2
+#diagram
+<div class="dg"><h3>Coastal Ferries — Horseshoe Bay to Bowen Island (Summer Schedule)</h3>
+<table><tr><th>Departs Horseshoe Bay</th><th>Arrives Bowen</th><th>Days</th><th>Notes</th></tr>
+<tr><td>6:00 a.m.</td><td>6:20 a.m.</td><td>Mon–Fri</td><td>Commuter sailing, no café</td></tr>
+<tr><td>8:15 a.m.</td><td>8:35 a.m.</td><td>Daily</td><td></td></tr>
+<tr><td>11:30 a.m.</td><td>11:50 a.m.</td><td>Daily</td><td>Bikes free on this sailing</td></tr>
+<tr><td>3:45 p.m.</td><td>4:05 p.m.</td><td>Daily</td><td>Most popular — arrive early</td></tr>
+<tr><td>7:30 p.m.</td><td>7:50 p.m.</td><td>Fri–Sun only</td><td></td></tr>
+</table><p>Fares: Adult $13.50 · Child (5–11) $6.75 · Under 5 free · Car $41 · Bicycle $2.<br>Vehicles: reservations recommended. Foot passengers: no reservations needed.</p></div>
+#email
+Hi Priya,
+We're all set for our day trip to Bowen on Saturday! Since we're not bringing the car, we don't need a [1].
+I'd like to take the [2] sailing so we have the whole day on the island.
+We're bringing our bikes, which will cost [3] each.
+For the kids, Maya is seven, so she'll pay [4], and Leo is four, so he's free.
+We'll come back on the 7:30 sailing, since it runs on [5].
+See you at the terminal!
+Ines
+#b 1 | reservation | ticket | bike | map
+#b 2 | 8:15 | 6:00 | 11:30 | 3:45
+#b 3 | $2 | nothing | $6.75 | $13.50
+#b 4 | $6.75 | $13.50 | nothing | $2
+#b 5 | weekends | weekdays | holidays | Mondays
+#q A cyclist wants to take a bike for free. Which sailing should they take? | 11:30 a.m. | 8:15 a.m. | 3:45 p.m. | 6:00 a.m.
+#q Which sailing does not operate on Saturdays? | 6:00 a.m. | 7:30 p.m. | 11:30 a.m. | 8:15 a.m.
+#q What advice is given about the 3:45 p.m. sailing? | Arrive early | Book online | Bring food | Take a bike
+
+== R3
+#passage
+A. Community fridges are appearing in neighbourhoods across Canada. The idea is simple: a refrigerator is placed outside a business or community centre, and anyone can leave food or take what they need. There are no forms and no questions asked. The first ones in Canada appeared in Montreal and Toronto around 2020.
+B. Supporters say the fridges help reduce two problems at once: food insecurity and food waste. Restaurants and grocery stores often have extra food at the end of the day, and home gardeners may grow more vegetables than they can eat. Instead of throwing it away, they can share it with neighbours who need it.
+C. Running a fridge takes work. Volunteers usually check it several times a day, clean it, and remove anything that has spoiled. Most fridges have clear rules posted on the door: no raw meat, no alcohol, and all prepared food must be labelled with the date. The electricity is often paid for by the business that hosts the fridge.
+D. Some public health officials have raised concerns about food safety, since there is no way to know how food was prepared or stored before it arrived. In response, some cities have created guidelines rather than banning the fridges. Organizers say that most problems can be avoided with good communication and regular cleaning.
+#s Businesses often pay to keep the fridges running. | C
+#s The fridges help prevent food from being thrown away. | B
+#s Some cities have made guidelines for the fridges. | D
+#s People do not need to fill out forms to take food. | A
+#s Raw meat is not allowed in the fridges. | C
+#s Gardeners may share extra vegetables. | B
+#s Community fridges began in Europe. | E
+#s Some officials are worried about how food was handled. | D
+#s The first Canadian fridges opened in two large cities. | A
+
+== R4
+#passage
+Can Video Games Keep Older Brains Sharp?
+For years, video games were seen mainly as entertainment for children and teenagers. Today, more than a third of Canadians over sixty-five play games on a phone, tablet, or computer. Researchers are now asking whether those games might also benefit the brain.
+Several studies suggest they might. In one experiment at a university in Montreal, adults aged sixty to eighty played a 3D adventure game for thirty minutes a day over six months. Brain scans showed growth in an area linked to memory, and participants performed better on memory tests than a group that took piano lessons or did nothing.
+However, researchers caution against overstatement. Many popular "brain training" apps promise to prevent dementia, but there is little evidence that improvements in one game transfer to everyday life. In 2016, one company was fined in the United States for making such claims without proof.
+Experts also note that games are most helpful when they are new and challenging. Playing the same simple puzzle every day may be relaxing, but the brain quickly adapts. Social games, where people play with friends or family, may offer an extra benefit by reducing loneliness, a known risk for memory decline.
+Dr. Hélène Roy, a geriatrician, puts it simply: "Games can be one part of a healthy routine, along with exercise, sleep, and staying connected. They're not a magic solution."
+#q What did the Montreal study find? | Game players improved on memory tests. | Piano lessons helped memory the most. | Games caused poor sleep. | There was no difference between groups.
+#q Why was one company fined? | It made claims it could not prove. | Its game was too violent. | It sold personal data. | Its app was too expensive.
+#q According to experts, what kind of games are most helpful? | New and challenging ones | Simple puzzles | Fast action games | Games played alone
+#q What extra benefit might social games offer? | Less loneliness | Better eyesight | More exercise | Faster reactions
+#q What is Dr. Roy's view of games? | They can be one part of a healthy routine. | They are a magic solution. | They are harmful for seniors. | They should replace exercise.
+#comment
+My father is seventy-eight, and last year my daughter taught him to play an online word game. Now he plays with her every evening, even though she lives in another [6]. I don't know if it has improved his memory, but it has definitely improved his [7]. He used to feel lonely after my mother died, and now he looks [8] to their games. I agree with Dr. Roy that games are not a [9] solution, but they have been really [10] for our family.
+#b 6 | city | game | house | school
+#b 7 | mood | eyesight | spelling | memory
+#b 8 | forward | back | away | down
+#b 9 | complete | cheap | modern | simple
+#b 10 | good | difficult | expensive | strange
+
+== W1
+#title A Disappointing Hotel Stay
+#info You recently stayed for three nights at a hotel for a family celebration. Several things went wrong during your stay.
+#task Write an email to the hotel manager in about 150-200 words. Your email should do the following things:
+#point Explain why you chose this hotel.
+#point Describe the problems you experienced.
+#point Say what you would like the hotel to do.
+#sample
+Dear Ms. Laurent,
+I am writing about my stay at the Harbourview Hotel from June 6 to June 9. I chose your hotel because it was close to my sister's wedding venue, and your website advertised quiet rooms with a view of the water and a free breakfast.
+Unfortunately, my stay did not match the description. First, our room faced the parking lot, not the water, even though I had paid extra for a water view. Second, the room was extremely noisy, as it was directly above the hotel bar, which played loud music until 1 a.m. on two nights. Since we had to get up early for the wedding, this was very frustrating. Finally, the breakfast was closed on Saturday morning for a private event, and no one had told us in advance.
+I would like a refund of the extra $60 per night that I paid for the water view, as well as some compensation for the inconvenience. I was a loyal customer in the past, and I hope you can resolve this fairly.
+I look forward to your reply.
+Sincerely,
+Ayesha Malik
+== W2
+#title Employee Benefit
+#info Your company has money to offer one new benefit to employees. Employees have been asked to choose between two options.
+#optA A free membership at a local gym for every employee.
+#optB One extra paid vacation day every year.
+#sample
+I would choose Option B, an extra paid vacation day every year.
+The main reason is that every employee would benefit equally. Not everyone likes going to the gym. Some people prefer running outside, swimming, or doing yoga at home, and others have health conditions or family responsibilities that make it hard to go to a gym regularly. A free membership would be valuable for some people, but many would never use it. An extra vacation day, on the other hand, would be useful for everyone.
+Another reason is that rest is important for productivity. Many of us feel tired by the end of the year, and one more day off gives us time to recover, take care of family, or deal with personal appointments without using sick days. Rested employees usually work better and make fewer mistakes.
+I agree that exercise is important, and perhaps the company could encourage it in cheaper ways, such as organizing walking groups at lunch. However, as a benefit, I believe an extra vacation day is the fairest and most valuable choice for all employees.
+
+== S1
+#text A friend of yours is moving to a city in Canada where winters are very cold. They have never experienced a real winter. Give your friend some advice.
+#sample
+Moving somewhere with a real winter can be a shock, but you'll be fine if you prepare. The most important thing is to buy the right clothes. Get a long, warm winter coat, ideally down-filled, and waterproof boots with good grip so you don't slip on ice. Don't forget a hat, a scarf and good gloves, because your ears and fingers get cold fast. The trick is to dress in layers, so you can take something off when you go inside. Second, if you're going to drive, get winter tires. In some provinces they're even required. Also keep a small emergency kit in the car with a blanket and a snow brush. Third, try to stay active. Many people feel down in winter because the days are short, so go outside during daylight, maybe try skating or snowshoeing. It's actually a lot of fun. Finally, check the weather every morning, including the wind chill. It can feel much colder than the temperature says.
+== S2
+#text Talk about a trip you took that did not go as planned. Describe what happened.
+#sample
+A few years ago, my partner and I planned a weekend trip to Victoria. We booked a ferry, a nice hotel, and a dinner reservation at a popular restaurant. But on the morning we left, our car wouldn't start. The battery was completely dead. By the time a tow truck helped us, we had missed our ferry. The next ferry was full, so we had to wait almost four hours at the terminal. At first we were really frustrated, because we were losing our first day. But then we decided to make the best of it. We walked to a little beach near the terminal, bought fish and chips, and watched the boats. It was actually very relaxing. We arrived in Victoria too late for our dinner reservation, so we found a small Greek restaurant instead, and it turned out to be one of the best meals of the trip. Now, when people ask about that weekend, the problems are the part we laugh about the most.
+== S3
+#scene bg=beach
+☀️ 84 8 34
+⛵ 30 26 40
+🏐 52 62 26
+🧑‍🤝‍🧑 60 70 50
+🏖️ 18 72 54
+🧒 30 84 36
+🏰 40 86 30
+🍦 78 76 28
+👨‍🦳 86 68 40 Lifeguard
+🌊 12 44 40
+#sample
+This picture shows a beach on a hot, sunny day. The sun is shining in the top right corner, and the water is calm. Out on the water, on the left, there's a sailboat. On the sand in the middle of the picture, two friends are playing beach volleyball, and the ball is in the air. On the left side, there's a big beach umbrella and a chair, so someone is probably relaxing in the shade. At the bottom, near the umbrella, a little child is building a sandcastle. It looks like they're concentrating very hard. On the right side, there's an ice cream cone, so maybe someone is selling ice cream or a person just bought one. Next to it, there's an older man who is the lifeguard, and he's watching the people in the water to make sure everyone is safe. Overall, it's a relaxed summer scene, and it looks like everyone is enjoying their day at the beach.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=snow
+🌲 10 22 60
+🌲 90 26 56
+🛷 46 50 40
+🧒 40 44 40
+🌳 58 74 60
+🧍 76 80 40
+#sample
+In this picture, a child is sliding down a snowy hill on a sled. The hill looks quite steep, and the child is going fast. At the bottom of the hill, there's a big tree, and the sled seems to be heading right toward it. Next to the tree, there's an adult, maybe the child's father, standing in the snow. I think the father will notice that the sled is going toward the tree and shout to the child to turn or roll off the sled. The child will probably lean to one side and fall into the soft snow before reaching the tree. They'll be covered in snow but not hurt. Then the father will run over to check that everything is okay, and they'll probably laugh about it. After that, I think the father will tell the child to use a different part of the hill, away from the trees, and they'll keep sledding for the rest of the afternoon.
+== S5
+#scenario You and your partner are choosing a new apartment. You have found two options. Choose the one you prefer.
+#a Downtown Studio | Small, 450 square feet. Ten-minute walk to work. $1,900/month.
+#b Suburban Two-Bedroom | 850 square feet with balcony. Forty-five minutes by train. $2,000/month.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know the downtown studio is close to work, and that's really convenient. But I think the two-bedroom in the suburbs is a much better choice for us. First, think about the space. The studio is only four hundred and fifty square feet. That's basically one room for two people. We both work from home sometimes, and we'd be on top of each other all day. In the two-bedroom, we could use the second room as an office, or for guests when your parents visit. Second, the price difference is only a hundred dollars a month, and we get almost twice the space plus a balcony. That's great value. I agree the train ride is longer, but forty-five minutes on a train isn't wasted time. I could read, and you could catch up on your podcasts. And honestly, I think we'd be happier coming home to a quieter neighbourhood with more room to breathe.
+== S6
+#situation A co-worker borrowed two hundred dollars from you two months ago and promised to pay it back in two weeks. They have not mentioned it since, and you need the money for your rent.
+#a Talk to your co-worker and ask for the money back.
+#b Talk to your family member and ask to borrow money for your rent.
+#sample
+Hi Jordan, do you have a couple of minutes? This is a bit awkward, but I wanted to talk to you about the two hundred dollars I lent you back in March. I know things have been busy, and I'm sure you didn't forget on purpose. The thing is, my rent is due on the first, and I'm a little short this month because I had to pay for a car repair. So I really need that money back. I don't want to make things difficult for you, so if you can't pay it all at once, maybe you could give me half by Friday and the rest with your next paycheque? Or if you prefer, you can just e-transfer it to me, whatever is easiest. I hope you understand. I'm happy to help when I can, but this month it's important for me. Let me know what works for you.
+== S7
+#q Some people believe that university education should be free for everyone. Others think students should pay tuition. What is your opinion? Explain your reasons.
+#sample
+In my opinion, university education should be free, or at least much cheaper than it is now. My first reason is fairness. Right now, many talented students from low-income families don't go to university because they're afraid of large debts. Free tuition would give everyone the same opportunity, based on their ability, not their family's money. Second, an educated population benefits the whole country. Graduates usually earn more and pay more taxes, and we need doctors, engineers and teachers. So investing in education is investing in the future. Third, student debt causes stress and delays important life decisions. Many young people wait years to buy a home or start a family because they're paying off loans. Of course, free tuition would be expensive for governments, and I understand people worry about taxes. But countries like Germany and Norway manage it successfully, so I believe Canada could find a way too.
+== S8
+#text You are shopping for a lamp for your friend's new apartment. You found the lamp below in a store. Call your friend and describe it in detail so they can decide whether they want it. Your friend cannot see the lamp.
+#scene bg=plain
+💡 50 30 60
+🪵 50 66 70
+#sample
+Hey, I'm at the furniture store, and I think I found a lamp you'll like for your living room. It's a floor lamp, about a metre and a half tall, so it would fit nicely next to your sofa. The base and the pole are made of light-coloured wood, kind of like oak, with three thin legs at the bottom, like a tripod. At the top there's a round white fabric shade, so the light is soft and warm, not too bright. The switch is on the cord, near the floor, so you can turn it on with your foot, which is handy. It also comes with a bulb that you can dim. It's a simple, modern style, and I think it would match your wooden coffee table really well. It costs eighty-nine dollars, but it's on sale this week for sixty-five. It comes in a flat box, so you'd have to put it together, but it looks easy. Should I get it?

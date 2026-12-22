@@ -1,0 +1,297 @@
+@title Practice Test 11
+@speakers Narrator:N Nadia:F Kevin:M Agent:F Paul:M Sofia:F Host:M Reporter:F Ben:M Mira:F Raj:M Coach:M Expert:F
+
+== L1
+#ctx You will hear a conversation between a woman and a man at a moving company office.
+#sec
+Nadia: Hi, I booked a move for next Saturday, and I need to change a few things. The booking is under Nadia Rahman.
+Kevin: Sure, let me pull that up. Okay, a two-bedroom apartment on Fraser Street to a house in Burnaby, starting at eight in the morning. What would you like to change?
+Nadia: Well, first, the building manager just told me the freight elevator is booked until ten that day. Another tenant is moving out.
+Kevin: Ah, that's a problem. Our crew charges by the hour from the moment they arrive, so if they wait two hours, you'd pay for that time.
+Nadia: That's what I was afraid of. Can we start at ten instead?
+Kevin: Let me check. Hmm, the ten o'clock crew is already busy, but we have one free at eleven. Would that work?
+#q Why does the woman need to change her booking? | The elevator is reserved in the morning. | Her new house is not ready. | Her building manager will be away. | Another moving company is coming.
+#q What would happen if the crew arrived at eight? | She would pay for the time they wait. | They would leave and come back later. | They would use the stairs instead. | They would charge a cancellation fee.
+#q What time does the man offer? | Eleven o'clock | Ten o'clock | Eight o'clock | Twelve o'clock
+#sec
+Nadia: Eleven is fine. The other thing is that I'm also bringing my piano. I forgot to mention it when I booked.
+Kevin: Okay. Is it an upright piano or a grand?
+Nadia: An upright. It's old, but it was my grandmother's, so I really want it moved carefully.
+Kevin: Of course. Pianos need a special trolley and at least three movers, so I'll add a third person to the crew. There's also a flat fee of one hundred and fifty dollars for pianos.
+Nadia: That's fine. Will your insurance cover it if something happens?
+Kevin: Our basic coverage pays by weight, which wouldn't be much for an old piano. If it has sentimental value, I'd suggest our full-value protection. It's an extra forty dollars.
+#q Why is the piano important to the woman? | It belonged to her grandmother. | It is very expensive. | She plays it professionally. | She just bought it.
+#q What change will the man make because of the piano? | Add another mover | Send a larger truck | Start the move earlier | Use a different crew
+#q What does the man recommend? | Buying extra insurance | Moving the piano separately | Getting the piano tuned | Selling the piano
+#sec
+Nadia: Okay, let's add the full-value protection. Is there anything I should do before the movers arrive?
+Kevin: Just make sure all the boxes are closed and labelled with the room they're going to. And please measure the front door of the new house. Some older houses have narrow doors, and pianos can be tricky.
+Nadia: Good point. My sister is at the house today, so I'll ask her to measure it.
+Kevin: Great. I'll email you the updated quote this afternoon. Just reply to confirm, and you're all set.
+#q What does the man ask the woman to measure? | The front door of the new house | The piano | The freight elevator | The moving truck
+#q What will the woman probably do next? | Contact her sister | Visit the new house | Pack the piano | Call her building manager
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Sofia: Paul, do you have a minute? I wanted to ask you about the language class you're taking.
+Paul: Sure. The French class? It's through the city's continuing education program. Tuesday and Thursday evenings.
+Sofia: Is it hard? I took French in high school, but I've forgotten almost everything.
+Paul: They give you a short test online before you register, so you end up at the right level. I started in Level Two because I remembered some basics.
+Sofia: That sounds good. How much does it cost?
+Paul: Three hundred dollars for ten weeks. But here's the best part. Our company pays for courses that are related to your job, as long as you pass.
+Sofia: Really? I had no idea. But is French related to my job? I work in accounting.
+Paul: We have a lot of clients in Quebec, right? I just wrote that in my request, and the manager approved it in a day. You have to send the form to Human Resources before the course starts, though. They won't pay for it afterwards.
+Sofia: When does the next session start?
+Paul: In about three weeks, I think. Registration fills up fast, so I wouldn't wait.
+#q What does Sofia want to know about? | A French class | A new job in Quebec | A city program for accountants | A high school course
+#q How are students placed in the right level? | They take an online test. | They speak with the teacher. | They show their high school grades. | They start at Level One.
+#q What must employees do for the company to pay for a course? | Pass the course | Take the course on weekends | Work in the Quebec office | Pay half the fee
+#q How did Paul show that the course was related to his job? | He mentioned the company's Quebec clients. | He asked a client to write a letter. | He explained that he would move to Quebec. | He showed his manager his test results.
+#q What does Paul advise Sofia to do? | Register soon | Talk to the teacher first | Wait for the next session | Take Level Two
+
+== L3
+#ctx You will hear a coordinator explaining a new recycling program to residents of an apartment building.
+Mira: Good evening, everyone. Thanks for coming down to the lobby. I'm Mira from Greenway Waste Services, and I'm here to explain the changes to recycling in your building, which start on the first of next month.
+Mira: Right now, everything goes into one big blue bin. Starting next month, there will be three bins in the garbage room: blue for containers, yellow for paper and cardboard, and green for food scraps.
+Mira: The biggest change is the green bin. Each apartment will receive a small kitchen container with a lid. You can put fruit and vegetable peels, coffee grounds, and even meat and bones in it. Please don't use plastic bags, even ones that say they are compostable. Wrap scraps in newspaper instead.
+Mira: For cardboard, flatten all boxes before you put them in the yellow bin. Last year, unflattened boxes filled the bins in a single day, and that's why we had overflowing bins in December.
+Mira: Glass jars and bottles will no longer go in the blue bin. You'll need to take them to the depot on Commercial Drive, which is open every day except Monday.
+Mira: Your building manager will hand out the kitchen containers next week. If you're not home, he'll leave it outside your door with an information sheet.
+#q What is the main purpose of the talk? | To explain changes to the building's recycling | To ask residents to clean the garbage room | To announce a new building manager | To collect a new garbage fee
+#q What should residents use to wrap food scraps? | Newspaper | Compostable bags | Plastic bags | Paper towels
+#q Why did bins overflow last December? | Boxes were not flattened. | Too much food was thrown out. | The truck did not come. | There were not enough bins.
+#q! Where must residents take glass bottles? | To a depot | To the blue bin | To the yellow bin | To the grocery store
+#q When is the depot closed? | On Mondays | On weekends | In the evenings | On holidays
+#q What will happen if residents are not home when containers are handed out? | The container will be left at their door. | They must pick it up at the office. | They will receive it next month. | They must call Greenway.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A small-town bakery in Nova Scotia has become an unexpected internet sensation after a customer posted a video of its owner singing while she kneads bread.
+Reporter: Seventy-two-year-old Margaret Doyle has run Doyle's Bakery in the village of Port Ellis for more than forty years. Every morning at four, she starts the ovens and sings old folk songs her father taught her.
+Reporter: Last week, a tourist from Ontario filmed her through the kitchen window and posted the clip online. It has since been viewed more than three million times.
+Reporter: The attention has brought long lines of visitors to the tiny village. On Saturday, the bakery sold out of bread by nine in the morning, something Doyle says has never happened before.
+Reporter: Not everyone is happy. Some residents say they can no longer buy their daily loaf. Doyle has responded by setting aside twenty loaves each day for locals, which can be reserved by phone. As for the singing, she says she has no plans to stop, though she has been asked to record an album.
+#q Why did the bakery become famous? | A video of the owner singing was shared online. | It won a national baking competition. | It is the oldest bakery in Canada. | A famous singer visited it.
+#q! How long has Margaret Doyle run the bakery? | More than forty years | Seventy-two years | Since last week | About four years
+#q What happened on Saturday? | The bakery sold out early. | The bakery closed for the day. | A tourist filmed a second video. | Doyle recorded an album.
+#q Why are some residents unhappy? | They cannot buy bread anymore. | The singing is too loud. | Prices have increased. | Visitors park on their streets.
+#q What has Doyle done for local residents? | Kept some bread aside for them | Opened a second store | Started baking later in the morning | Stopped selling to tourists
+
+== L5
+#ctx You will hear a discussion among three parents organizing a school fundraiser.
+Ben: Okay, so the goal is to raise four thousand dollars for new playground equipment. Last year's bake sale only made about eight hundred, so we need a bigger idea.
+Mira: What about a fun run? Kids collect pledges from family and friends for every lap they run. My cousin's school raised over five thousand dollars that way.
+Raj: I like that it's active, but pledges put pressure on families. Not everyone has relatives who can donate money. Some kids would feel left out.
+Mira: That's true. We could make it so that every child gets the same prize no matter how much they raise.
+Ben: Or we could do the fun run without pledges and charge a small entry fee, like five dollars, and then sell food and drinks.
+Raj: Five dollars times three hundred students is fifteen hundred. Plus food, maybe two thousand. Still not enough.
+Mira: What if we also ask local businesses to sponsor the event? Their logo goes on the event T-shirts. The hardware store on Main Street already sponsored our soccer team.
+Ben: That could work. Businesses like the publicity. Raj, you know a lot of the store owners from your restaurant, don't you?
+Raj: I do. I could visit five or six of them next week. But we'd need to tell them how many people will see the shirts.
+Mira: Every student, plus parents. Probably around six hundred people on the day.
+Ben: Great. So, fun run, five-dollar entry, food sales, and business sponsors. I'll talk to the principal about a date in May.
+Raj: And let's keep it simple. Last year the bake sale needed thirty volunteers. We should plan for fewer.
+#q How much did last year's fundraiser make? | About eight hundred dollars | About four thousand dollars | About five thousand dollars | About fifteen hundred dollars
+#q Why does Raj object to pledges? | They may make some families feel pressured. | They take too long to collect. | They are against school rules. | They do not raise much money.
+#q What does Ben suggest instead of pledges? | An entry fee | A raffle | A second bake sale | A business donation
+#q Why does Raj think the entry fee is not enough? | It will not reach the fundraising goal. | Families cannot afford it. | Many students will not attend. | The school must keep half.
+#q What will sponsors receive? | Their logos on T-shirts | Free food at the event | A thank-you letter | Advertising in the newsletter
+#q Why is Raj a good person to contact businesses? | He knows many store owners. | He owns a hardware store. | He works at the school. | He organized last year's event.
+#q What will Ben do? | Speak to the principal about a date | Order the T-shirts | Visit local businesses | Find volunteers
+#q What concern does Raj mention at the end? | Needing too many volunteers | The weather in May | The cost of T-shirts | The number of students
+
+== L6
+#ctx You will hear a discussion on a radio program about daylight saving time.
+Host: Twice a year, Canadians change their clocks, and twice a year, people complain about it. Today we're asking whether it's time to stop. With me are sleep researcher Dr. Sofia Marin and Paul Desrochers, who owns a golf course near Kelowna.
+Sofia: Thanks. From a health point of view, the spring change is the hardest. Losing one hour of sleep may not sound like much, but studies show more car accidents and more heart attacks in the days after the clocks move forward. Our body clocks don't adjust as quickly as our phones do.
+Paul: I don't doubt the research, but for my business, summer evenings are everything. When it stays light until nine-thirty, people come out after work for a round of golf. Without daylight saving time, it would be dark an hour earlier.
+Sofia: That's an important point, and actually, many researchers agree we should stop changing the clocks. The question is which time to keep. Most sleep scientists prefer permanent standard time, because morning light is better for our health.
+Paul: But permanent standard time means sunset at eight-thirty in July. And in winter it wouldn't change much anyway. Permanent daylight time would give us brighter evenings all year.
+Sofia: Except that in winter, it would stay dark until nearly nine in the morning in some cities. Children would walk to school in the dark.
+Host: So you both agree the switching should stop, but not on which time to keep.
+Paul: Exactly. I just want to stop changing the clock on my microwave.
+#q Why does Sofia think the spring change is a problem? | It is linked to more accidents and health problems. | People forget to change their clocks. | It affects businesses negatively. | It makes winters darker.
+#q Why does Paul like daylight saving time? | More customers come in the evenings. | He likes to wake up early. | His employees prefer it. | It saves energy at his business.
+#q Which time do most sleep scientists prefer? | Permanent standard time | Permanent daylight time | Changing the clocks twice a year | A different time in each province
+#q What is Sofia's concern about permanent daylight time? | Mornings would be dark in winter. | Summer evenings would be too long. | It would confuse travellers. | Businesses would lose money.
+#q What do both speakers agree on? | Changing the clocks should stop. | Daylight time is better for health. | Golf courses need more light. | Children should start school later.
+#q How does Paul feel at the end of the discussion? | Tired of changing his clocks | Angry with the researchers | Worried about his business | Interested in moving provinces
+
+== R1
+#passage
+Hi Theo,
+I hope your trip to Calgary went well! I'm writing because I have a favour to ask, and I also wanted to give you some news.
+First, the news. I finally decided to leave the restaurant. As you know, I've been unhappy there for a while, mostly because of the late nights. Last week I was offered a job as the kitchen manager at a seniors' residence in North Vancouver. The pay is a little lower, but I'll work from seven to three, and I'll have weekends off for the first time in ten years.
+Now the favour. My new job starts on the fifteenth, and they've asked me for two references. Would you be willing to be one of them? You were my supervisor at the catering company for three years, so you know my work better than almost anyone. The human resources person, Ms. Alvarez, will probably call you sometime next week. If it's easier for you, she said she could also send you a short form by email.
+I know you're busy with your own business, so please be honest if you don't have time. I can ask someone else.
+Also, once I start my new job, I'd love to finally have that dinner we keep talking about. My treat this time!
+Take care,
+Lucia
+#q What is the main reason Lucia is leaving the restaurant? | She does not like working late. | She was offered more money. | She had a problem with her manager. | The restaurant is closing.
+#q What is one advantage of Lucia's new job? | She will not work on weekends. | It pays more. | It is closer to her home. | She will manage a large team.
+#q How does Theo know Lucia's work? | He used to be her supervisor. | He is a customer at the restaurant. | He works at the seniors' residence. | He was her cooking teacher.
+#q What does Lucia say about Ms. Alvarez? | She may contact Theo by phone or email. | She will visit Theo's business. | She wants three references. | She was Lucia's former employer.
+#q What does Lucia say Theo should do if he is too busy? | Tell her honestly | Send a short email to Ms. Alvarez | Ask another person to help | Call her next week
+#q What does Lucia offer to do? | Pay for dinner | Help with Theo's business | Cook for Theo's family | Visit Theo in Calgary
+#resp
+Hi Lucia,
+Congratulations on the new job! I know how tired you were of the late nights, so I'm really [7] for you.
+Of course I'll be a reference. You were one of the most [8] people I ever worked with, and I'll be happy to tell Ms. Alvarez that.
+This week is very busy for me, though. I'm catering two weddings, so I might not be able to answer my phone during the day. It would probably be [9] if she sent me the form by email. Could you give her my address?
+And yes to dinner! Since you'll have your [10] free now, how about a Saturday?
+I'm [11] to it.
+Theo
+#b 7 | happy | sorry | worried | surprised
+#b 8 | reliable | difficult | quiet | expensive
+#b 9 | easier | harder | cheaper | later
+#b 10 | weekends | mornings | evenings | holidays
+#b 11 | looking forward | going back | getting used | coming down
+
+== R2
+#diagram
+<div class="dg"><h3>Lakeview Public Library — Room Bookings</h3>
+<table><tr><th>Room</th><th>Capacity</th><th>Equipment</th><th>Cost (non-profit groups)</th><th>Cost (businesses)</th><th>Notes</th></tr>
+<tr><td>Study Room A</td><td>4</td><td>Whiteboard</td><td>Free</td><td>Free</td><td>Max. 2 hours per day</td></tr>
+<tr><td>Study Room B</td><td>6</td><td>Screen, whiteboard</td><td>Free</td><td>$10/hour</td><td>Max. 2 hours per day</td></tr>
+<tr><td>Maple Room</td><td>20</td><td>Projector, sound system</td><td>$15/hour</td><td>$40/hour</td><td>Kitchenette available</td></tr>
+<tr><td>Cedar Hall</td><td>80</td><td>Projector, microphones, stage</td><td>$50/hour</td><td>$120/hour</td><td>Book 2 weeks ahead</td></tr>
+</table><p>All rooms: book online with your library card. Evening bookings end at 8:45 p.m.<br>No food in Study Rooms. Cancel at least 24 hours ahead or pay the full fee.</p></div>
+#email
+Hi Fatima,
+I looked into rooms at the library for our book club. There are twelve of us now, so the study rooms are too [1] for us.
+The Maple Room would be perfect. Since we're a non-profit group, it would cost [2] per hour.
+I also like that it has a [3], so we can make tea during our meetings.
+We usually meet from seven to nine, but the library says evening bookings end at [4], so we'll have to finish a bit earlier.
+Also, if anyone can't come, we need to tell the library at least [5] before, or we'll still have to pay.
+Let me know what you think!
+Dana
+#b 1 | small | expensive | busy | far
+#b 2 | $15 | $40 | $10 | $50
+#b 3 | kitchenette | projector | stage | whiteboard
+#b 4 | 8:45 | 9:00 | 8:00 | 7:00
+#b 5 | 24 hours | 2 weeks | 2 hours | 1 week
+#q A small business wants a room for six people with a screen. How much will it pay per hour? | $10 | Nothing | $15 | $40
+#q Which room should a group book two weeks in advance? | Cedar Hall | Maple Room | Study Room B | Study Room A
+#q What is true about all rooms? | They are booked online with a library card. | Food is allowed. | They can be used until 9:00 p.m. | They are free for non-profit groups.
+
+== R3
+#passage
+A. For decades, the typical Canadian lawn has been a carpet of short green grass. Keeping it that way takes a lot of effort: regular mowing, watering in summer, and often fertilizer and weed killer. In some cities, lawn watering can make up more than a third of household water use during hot months.
+B. A growing number of homeowners are now replacing part or all of their lawns with native plants. These are species that grew in the area before European settlement, such as wild strawberry, purple coneflower, and various prairie grasses. Because they are adapted to local rain and soil, they usually need no watering once they are established.
+C. Native plant gardens also provide food and shelter for birds, butterflies, and bees. A study in Ottawa found that yards with native plants had more than twice as many species of insects as yards with only grass. Supporters say that even a small patch of native plants can make a difference to local wildlife.
+D. However, switching is not always simple. Some municipal bylaws limit how tall plants can grow in front yards, and neighbours sometimes complain that the gardens look messy. Experts recommend starting small, adding a clear border such as stones or a low fence, and putting up a small sign to explain the purpose of the garden.
+#s Native plants usually do not need extra water after they grow. | B
+#s Some cities have rules about plant height. | D
+#s Watering lawns uses a large share of water in summer. | A
+#s Yards with native plants attract more insects. | C
+#s Native plant gardens cost more to start than lawns. | E
+#s A sign can help neighbours understand a garden. | D
+#s Traditional lawns often require chemicals. | A
+#s Wildlife can benefit from a small native garden. | C
+#s Native plants were here before Europeans arrived. | B
+
+== R4
+#passage
+Should Grocery Stores Stop Selling Food by Its Best-Before Date?
+Every year, Canadian households throw away millions of tonnes of food. A surprising amount of it is still safe to eat. One reason, according to food waste researchers, is confusion about best-before dates.
+In Canada, a best-before date tells you how long an unopened product will keep its freshness, taste, and nutritional value. It is not a safety date. Yogurt, cheese, and many packaged foods can be eaten days or even weeks after the date if they have been stored properly. Only a few products, such as baby formula and some nutritional supplements, have true expiry dates.
+Some countries have started to change their rules. In the United Kingdom, several large supermarkets removed best-before dates from fresh fruit and vegetables, asking shoppers to use their own judgement. Early reports suggest that customers adjusted quickly.
+Not everyone thinks Canada should follow. Some food safety experts worry that people may not know how to judge whether food is still good, especially older adults with a weaker sense of smell. Grocers also point out that dates help them rotate stock.
+Researcher Dr. Ana Kowalski believes education is the first step. "If more people understood that best-before is about quality, not safety, we could reduce waste without changing any laws," she says.
+#q What is the main cause of food waste discussed in the article? | Confusion about best-before dates | Poor storage in stores | Large package sizes | Expensive fresh food
+#q What does a best-before date tell consumers? | How long unopened food stays fresh | The last safe day to eat the food | When food was packaged | How long food lasts after opening
+#q What did some UK supermarkets do? | Removed dates from fresh produce | Lowered prices on old food | Added expiry dates to all products | Gave away food after the date
+#q Why are some experts worried about removing dates? | Some people may not judge food correctly. | Stores will make less money. | Fruit will spoil faster. | Shoppers will complain.
+#q What does Dr. Kowalski recommend? | Teaching people what the dates mean | Changing the law immediately | Removing all dates | Giving food to charities
+#comment
+I used to throw out yogurt the day after its best-before date. After reading this, I feel a bit [6]! Last week I tested an "old" container that was three days past the date, and it was [7] fine. I agree with Dr. Kowalski that people need more [8]. My mother still thinks the date means the food is dangerous, and she won't [9] me when I explain. Maybe stores could put a small sign near the dairy section. It would be a simple way to [10] waste.
+#b 6 | silly | proud | hungry | angry
+#b 7 | perfectly | hardly | badly | rarely
+#b 8 | information | money | storage | choice
+#b 9 | believe | feed | visit | pay
+#b 10 | reduce | increase | create | measure
+
+== W1
+#title A Problem with a Car Repair
+#info Last week you took your car to a repair shop to fix a problem with the brakes. Two days after you picked it up, the same problem started again.
+#task Write an email to the manager of the repair shop in about 150-200 words. Your email should do the following things:
+#point Describe the original problem and the repair.
+#point Explain what has happened since then.
+#point Say what you would like the shop to do.
+#sample
+Dear Mr. Novak,
+I am writing about the brake repair your shop completed on my 2016 Honda Civic last Tuesday. I brought the car in because the brakes were making a loud grinding noise whenever I stopped. Your mechanic replaced the front brake pads, and I paid $340 for the work.
+Unfortunately, two days after I picked up the car, the grinding noise came back. It is now just as loud as before, and the car also pulls slightly to the left when I brake. I am worried that the problem was not fixed properly, and frankly, I do not feel safe driving my children to school.
+I would like you to inspect the car again as soon as possible and repair it at no extra cost, since the original work should have solved the problem. I am available to drop the car off any morning this week. If the repair will take more than one day, I would appreciate a loaner car, as I need a vehicle for work.
+Please call me at 604-555-0119 to arrange a time.
+Sincerely,
+Daniel Ortiz
+== W2
+#title Downtown Street Plan
+#info Your city is planning to change one busy downtown street. The city is asking residents which plan they prefer.
+#optA Close the street to cars and make it a pedestrian area with benches and trees.
+#optB Keep the street open to cars but add wide, protected bike lanes.
+#sample
+I prefer Option A, closing the street to cars and turning it into a pedestrian area.
+My main reason is that it would bring life back to downtown. At the moment, the street is noisy and crowded with traffic, so people walk through it quickly and don't stop. If there were benches, trees and more space, people would stay longer, sit at cafés and visit small shops. Many cities, such as Montreal, have done this with great success, and local businesses usually make more money, not less.
+Another reason is safety. The street is very busy, and crossing it with children can be stressful. Without cars, families, seniors and people with wheelchairs could move around freely and safely.
+I understand that bike lanes are also a good idea, and cyclists need safe routes. However, a bike lane would still leave the street noisy and full of cars. In addition, bike lanes could be built on nearby side streets that are less busy. For these reasons, I believe a pedestrian area would benefit the most people and make downtown a place where people actually want to spend time.
+
+== S1
+#text A friend of yours is nervous about a job interview next week. Give your friend some advice to help them prepare.
+#sample
+It's completely normal to feel nervous, but there's a lot you can do to feel ready. First, research the company. Look at their website, find out what they do, and think about why you want to work there, because they will almost certainly ask you that. Second, practise your answers out loud. Common questions are things like "Tell me about yourself" and "What's your biggest weakness?" If you practise with me or in front of a mirror, the words will come more easily on the day. Third, prepare a couple of examples from your past jobs that show your skills, like a time you solved a problem or helped a customer. Interviewers love specific stories. Also, plan your route the day before and aim to arrive ten minutes early, so you're not rushing. Finally, prepare one or two questions to ask them at the end, like what a typical day looks like. It shows you're interested. You'll be great.
+== S2
+#text Talk about a time when you learned a new skill as an adult. Describe what you learned and how it went.
+#sample
+About three years ago, I decided to learn how to swim properly. I could stay above water, but I had never learned real strokes, and I always felt a bit embarrassed at the beach. So I signed up for adult lessons at my local pool. The first class was honestly a little stressful. Everyone else seemed more confident, and I swallowed a lot of water. But the instructor was very patient. She broke everything into small steps, like breathing to one side while holding the edge of the pool. After about six weeks, I could swim a full length of front crawl without stopping. That was a really proud moment for me. Now I swim twice a week before work, and it has become my favourite way to relax. The experience taught me that it's never too late to learn something new, and that feeling like a beginner is uncomfortable, but it doesn't last forever.
+== S3
+#scene bg=kitchen
+🪟 50 16 60
+🧑‍🍳 30 48 56
+🍲 46 58 36
+🔥 46 68 22
+👧 70 56 44
+🥕 62 66 24
+🔪 56 70 22
+🐈 86 78 34
+🕰️ 82 18 30
+🍞 18 70 30
+#sample
+This picture shows a cozy family kitchen. In the middle of the picture, there's a man wearing a chef's hat, and he's standing next to a large pot of soup that's cooking on the stove. You can see the flame under the pot, so it's probably almost ready. To the right of him, there's a young girl, maybe his daughter, who seems to be helping. In front of her there's a carrot and a knife, so I think she's cutting vegetables for the soup. On the left side of the counter there's a loaf of bread, maybe to eat with the soup. On the floor in the bottom right corner, there's a cat, and it's probably hoping someone will drop some food. Behind them there's a big window, and on the wall there's a clock. Overall, it looks like a warm, happy moment where a family is cooking dinner together.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🏠 20 26 60
+🚚 60 54 70
+📦 40 70 36
+📦 46 76 28
+🧔 30 60 44
+🐕 74 76 34
+🌧️ 80 10 40
+#sample
+In this picture, a man is moving into a house, and a big truck is parked on the street with boxes beside it. I think a few things will happen next. First, I can see rain clouds in the corner of the sky, so it will probably start raining soon. The man will need to hurry and carry the boxes inside before they get wet. Second, there's a dog standing near the truck. It might be a neighbour's dog that is curious about the new person. Maybe the dog's owner will come out to get it and then introduce himself to the man. They might even help him carry the last boxes inside to keep them dry. I think the man will end the day tired, but happy to have met his new neighbour.
+== S5
+#scenario Your workplace is planning a team-building activity. Two options have been suggested. Choose the one you prefer.
+#a Volunteer Day | Spend a day helping at a food bank. No cost. Full day on a Friday.
+#b Bowling Night | Evening at a bowling alley with pizza. $25 per person, paid by the company.
+#persuade Your manager prefers the other option. Persuade your manager that your choice is better.
+#sample
+I understand why the bowling night is appealing. It's fun and relaxed. But I really think the volunteer day is a better choice for our team. First, it costs nothing, so the twenty-five dollars per person could be saved or used for something else, like new equipment. Second, it happens during work hours. A lot of our team members have young children or long commutes, and an evening event means some people won't come. With a Friday volunteer day, everyone can take part. Third, working together on a real task, like sorting food or packing boxes, actually builds teamwork. We have to communicate and help each other, which is exactly what team-building should do. At bowling, people usually just stay with their close friends. And finally, it's good for the community and for the company's image. People feel proud when they help others. Maybe we could even get pizza together afterwards to finish the day.
+== S6
+#situation Your neighbour has asked you to look after their cat for two weeks while they travel. You agreed, but now you have found out that you are allergic to cats.
+#a Talk to your neighbour and explain that you cannot look after the cat.
+#b Talk to your friend and ask them to look after the cat instead.
+#sample
+Hi Ana, sorry to call so late, but I need to talk to you about something. You know I promised to take care of your cat, Pepper, while you're away. Well, last weekend I visited my sister, who just got a cat, and within an hour my eyes were red and I couldn't stop sneezing. I went to the doctor on Monday, and it turns out I'm allergic to cats. I had no idea. I feel terrible, because I know you're leaving on Saturday and I don't want to cause you any stress. I can't go into your apartment every day without getting sick, but I'd still like to help you find someone else. My friend Joel has had cats his whole life, and he lives just two blocks away. I've already asked him, and he said he'd be happy to do it. I could bring him over tomorrow evening so you can meet him and show him where everything is. Would that work for you?
+== S7
+#q Some people think it is better to live in a big city, while others prefer a small town. Which do you prefer? Explain your reasons.
+#sample
+Personally, I prefer living in a big city, for a few reasons. The first is opportunity. In a city there are many more jobs, especially in my field, which is technology. If I lose my job or want a change, I have many options without needing to move. Second, cities offer more services. There are hospitals with specialists, good public transit, and many schools and colleges. In a small town, you might have to drive an hour to see a specialist. Third, I enjoy the variety. In my city I can try food from twenty different countries, go to concerts, and meet people from all over the world. That diversity makes life interesting. Of course, cities have disadvantages, like higher rent and more traffic, and I understand why some people prefer the quiet and community of a small town. But for me, at this stage of my life, the opportunities and energy of a city are worth it.
+== S8
+#text You are helping a friend find a gift for a child's birthday. You found the toy below in a store. Call your friend and describe it so they can decide whether to buy it. Your friend cannot see the toy.
+#scene bg=plain
+🦕 40 52 90
+🔋 74 62 40
+#sample
+Hi, I'm at the toy store and I found something I think Leo would love. It's a toy dinosaur, about the size of a small cat, maybe forty centimetres long. It's green with darker green spots on its back, and it has a long neck and a long tail, like a brachiosaurus. The cool thing is that it walks by itself. There's a switch under its belly, and when you turn it on, the legs move slowly and it makes a roaring sound. Its eyes also light up yellow. It uses batteries, four double-A, and they're not included, so we'd need to buy those too. It's made of hard plastic, so it seems strong enough for a six-year-old. The price is thirty-five dollars. I think it's a good gift because Leo is crazy about dinosaurs, but it might be a bit noisy for his parents. What do you think?

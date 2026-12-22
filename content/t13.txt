@@ -1,0 +1,297 @@
+@title Practice Test 13
+@speakers Narrator:N Hana:F Clerk:M Lucas:M Priya:F Guide:F Reporter:M Ivy:F Noah:M Grace:F Host:M Martin:M Leila:F
+
+== L1
+#ctx You will hear a conversation between a woman and a clerk at an electronics store.
+#sec
+Hana: Hi, I'd like to return this laptop. I bought it here about two weeks ago.
+Clerk: Sure. Do you have the receipt?
+Hana: Yes, here it is. And I have the box and everything that came with it.
+Clerk: Great. Can I ask what the problem is?
+Hana: There's nothing wrong with it, exactly. It's just much heavier than I expected. I take it to university every day, and after an hour of walking, my shoulder hurts.
+Clerk: I understand. Our return period for laptops is fifteen days, and you bought it on the third, so you're just within the time limit.
+#q Why does the woman want to return the laptop? | It is too heavy to carry. | It stopped working. | It was too expensive. | It is missing some parts.
+#q! How long is the return period for laptops? | Fifteen days | Two weeks | Thirty days | Three days
+#q What does the woman bring with her? | The receipt and the original box | A note from her university | A repair report | Her credit card statement
+#sec
+Clerk: Since the box has been opened, there's normally a ten percent restocking fee. But if you exchange it for another laptop instead of getting a refund, we don't charge that fee.
+Hana: Oh, I'd be happy to exchange it. I still need a laptop. What would you recommend for something lighter?
+Clerk: This model here weighs just over one kilogram, compared with two and a half for yours. The battery also lasts longer, about fifteen hours.
+Hana: That sounds perfect. Is it more expensive?
+Clerk: It's about one hundred dollars more. But it's on sale this week, so the difference would only be about thirty dollars.
+#q When will the woman avoid the restocking fee? | If she exchanges the laptop | If she pays in cash | If she returns it today | If she has a student card
+#q What is one advantage of the laptop the clerk recommends? | It has a longer battery life. | It has a bigger screen. | It is cheaper. | It comes with a free bag.
+#q How much more will the woman probably pay? | About thirty dollars | About one hundred dollars | About ten percent | Nothing
+#sec
+Hana: Okay, let's do that. Is there anything else I need to know?
+Clerk: Just that the new laptop doesn't have a regular USB port, only the smaller kind. If you use a USB mouse or memory stick, you'll need an adapter.
+Hana: Oh, I do use a memory stick for my classes. How much is the adapter?
+Clerk: Twelve dollars. Since you're exchanging today, I can give you twenty percent off it.
+Hana: Perfect. I'll take one.
+#q What does the clerk warn the woman about? | She may need an adapter. | The new laptop has no warranty. | The battery is not included. | She cannot return the new laptop.
+#q What will the woman most likely buy as well? | An adapter | A mouse | A laptop bag | A memory stick
+
+== L2
+#ctx You will hear a conversation between two friends.
+Priya: Lucas, I've been thinking about signing up for one of those weekly vegetable boxes from a local farm. Have you ever tried one?
+Lucas: Yeah, I did it for a year. You pay at the beginning of the season, and then you pick up a box every Thursday.
+Priya: How much was it?
+Lucas: About six hundred dollars for twenty weeks, so thirty dollars a week. It was a lot of food, though. Honestly, it was too much for one person. Half the time I couldn't finish the vegetables before the next box came.
+Priya: That's my worry too. I live alone.
+Lucas: Why don't we share one? We could split the cost and the vegetables. I'd do it again if I didn't have to eat kale every day.
+Priya: Ha, that's a good idea. But how would we divide everything?
+Lucas: We could just take turns choosing. Or you could pick it up one week and I'll pick it up the next, and whoever picks it up gets first choice.
+Priya: I like that. Where is the pickup?
+Lucas: At the farmers' market on Fifth Avenue, between four and seven.
+#q What is Priya interested in? | A weekly vegetable box | A cooking class | A job at a farm | A farmers' market stall
+#q What problem did Lucas have last year? | There were too many vegetables for him. | The vegetables were not fresh. | The pickup time was inconvenient. | The box was too expensive.
+#q What does Lucas suggest? | Sharing a box with Priya | Buying from a grocery store | Getting a smaller box | Growing their own vegetables
+#q How might they decide who chooses vegetables first? | The person who picks up the box chooses first | They will flip a coin | Priya will always choose first | They will divide everything equally
+#q Where is the pickup? | At a farmers' market | At the farm | At Lucas's house | At a grocery store
+
+== L3
+#ctx You will hear a guide speaking to visitors at the start of a tour of a maple syrup farm.
+Guide: Welcome to Sugarwood Farm! My name is Leila, and my family has been making maple syrup here for four generations. Today's tour will take about an hour and a half.
+Guide: We'll start by walking through the sugar bush, which is what we call a forest of maple trees. The path is about one kilometre, and it can be muddy this time of year, so stay on the boardwalk where you can.
+Guide: Maple sap only runs for a few weeks each spring, when the nights are below freezing and the days are above freezing. Today you'll see the blue tubes that connect hundreds of trees and carry the sap downhill to our sugar shack.
+Guide: In the sugar shack, you'll see the evaporator, where we boil the sap. It takes about forty litres of sap to make just one litre of syrup, which is why real maple syrup is expensive.
+Guide: After the tour, everyone is invited to try maple taffy on snow. We pour hot syrup onto a tray of clean snow, and you roll it up on a stick. It's included in your ticket.
+Guide: Our shop is open until five if you'd like to buy syrup or maple candy. And please don't feed the chickens near the parking lot. They're on a special diet.
+#q How long has the guide's family made maple syrup? | For four generations | For forty years | For one season | For a few weeks
+#q Why should visitors stay on the boardwalk? | The path can be muddy. | The trees are fragile. | It is the shortest route. | Animals live in the forest.
+#q When does maple sap run? | When nights are freezing and days are warmer | During the hottest part of summer | Only after heavy rain | All year round
+#q Why is maple syrup expensive, according to the guide? | A large amount of sap is needed. | Only a few farms make it. | The equipment is imported. | It must be aged for years.
+#q! What is included in the ticket? | Maple taffy on snow | A bottle of syrup | A meal in the sugar shack | A bag of candy
+#q What are visitors asked not to do? | Feed the chickens | Touch the tubes | Enter the shop | Pick up snow
+
+== L4
+#ctx You will hear a news report.
+Reporter: A team of high school students from Moose Jaw, Saskatchewan, has won first place at a national robotics competition in Toronto, beating more than sixty teams from across the country.
+Reporter: The six students from Riverside Secondary designed a robot that could sort recyclable materials, separating plastic, glass, and metal using cameras and a small mechanical arm.
+Reporter: Their teacher, Mr. Adebayo, says the team started the project after noticing that their school's recycling bins were often full of mixed waste. The students spent eight months building the robot, mostly after school and on weekends.
+Reporter: The win comes with a prize of ten thousand dollars, which the team plans to use to buy new equipment for the school's technology lab.
+Reporter: A local recycling company has also contacted the students to discuss testing a larger version of the robot at its facility next year.
+#q What did the students' robot do? | Sorted recyclable materials | Cleaned classrooms | Built other robots | Collected garbage on streets
+#q What gave the students the idea for the project? | Mixed waste in the school's recycling bins | A request from a recycling company | A science class assignment | A news story about pollution
+#q! How long did the students work on the robot? | Eight months | Six months | Ten months | One year
+#q What will the team do with the prize money? | Buy equipment for the school | Travel to another competition | Give it to charity | Start a company
+#q What has a local company done? | Contacted the students about testing the robot | Offered the students jobs | Bought the robot | Sponsored the competition
+
+== L5
+#ctx You will hear a discussion among three siblings planning their parents' anniversary.
+Ivy: So Mom and Dad's fortieth anniversary is in six weeks. We need to decide what to do.
+Noah: I was thinking a big party. Invite all the relatives, rent a hall, hire a DJ. Forty years is a big deal.
+Grace: It is, but you know Dad hates being the centre of attention. At his sixtieth birthday party, he hid in the kitchen for half the night.
+Ivy: That's true. And Mom said last year that she'd rather travel than have a party.
+Noah: Okay, so a trip? We could pay for them to go somewhere. Where have they always wanted to go?
+Grace: Mom has talked about Newfoundland forever. She wants to see icebergs.
+Ivy: Icebergs are usually best in late May and June. Their anniversary is at the beginning of June, so the timing is perfect.
+Noah: How much would that cost?
+Ivy: Flights and a week in a nice inn, maybe four thousand dollars. Split three ways, that's around thirteen hundred each.
+Noah: That's a lot for me right now. I just paid for my car repairs.
+Grace: What if we also asked the cousins and aunts to contribute? Instead of gifts, they could add to the trip fund.
+Ivy: Good idea. And we could still do a small family dinner before they leave, just us.
+Noah: Okay, I'm in. I'll set up an online fundraiser for the relatives.
+Grace: And I'll start looking for inns near Twillingate. That's supposed to be the best place for icebergs.
+#q Why does Grace think a big party is a bad idea? | Their father does not like attention. | It would be too expensive. | Their relatives live far away. | Their mother is ill.
+#q What did their mother say she would prefer? | To travel | To have a quiet dinner | To get new furniture | To visit relatives
+#q Why is the timing good for a trip to Newfoundland? | It is the best season for icebergs. | Flights are cheaper in June. | The siblings have holidays then. | The weather is warmest then.
+#q Why is Noah concerned about the cost? | He recently paid for car repairs. | He is saving for a house. | He lost his job. | He is planning his own trip.
+#q What does Grace suggest? | Asking relatives to contribute | Choosing a cheaper destination | Having a party as well | Reducing the trip to three days
+#q What will the siblings also do? | Have a small family dinner | Throw a surprise party | Go on the trip with their parents | Buy their parents a gift
+#q What will Noah do? | Set up an online fundraiser | Book the flights | Find a place to stay | Call their parents
+#q Why does Grace want to look at Twillingate? | It is known for icebergs. | It is close to the airport. | Their relatives live there. | It is cheaper than other places.
+
+== L6
+#ctx You will hear a discussion on a radio program about gas-powered leaf blowers.
+Host: Several Canadian cities are considering banning gas-powered leaf blowers. Today I'm speaking with Martin Gauthier, who owns a landscaping company, and Dr. Leila Haddad, an environmental health researcher.
+Leila: The case against gas leaf blowers is quite strong. They're extremely loud, often over ninety decibels, which can damage hearing over time, especially for the workers using them. They also produce a surprising amount of air pollution. One hour of use can create as much pollution as driving a car hundreds of kilometres.
+Martin: I don't disagree about the noise. My workers wear hearing protection. But the electric versions aren't ready for professional use. A battery lasts maybe forty minutes, and we work eight-hour days. We'd need to buy dozens of batteries, and they're expensive.
+Leila: That's a fair point, and that's why most cities that ban them give businesses time to adjust. Some also offer rebates to help buy electric equipment.
+Martin: A rebate would help. But my bigger worry is that a ban would apply only to businesses. Homeowners can use old gas blowers whenever they want.
+Leila: Actually, most of the proposed bans would apply to everyone, not just landscapers. And honestly, a rake still works quite well for most home gardens.
+Host: So, Martin, could you live with a ban?
+Martin: If it's gradual, applies to everyone, and comes with real support for small businesses, then yes, I could.
+#q What is one of Leila's concerns about gas leaf blowers? | They create a lot of air pollution. | They are too expensive. | They do not work well. | They damage gardens.
+#q Why does Martin think electric blowers are a problem for his business? | The batteries do not last long enough. | They are too heavy. | They are not powerful enough. | His workers do not know how to use them.
+#q According to Leila, how do many cities help businesses? | By giving them time and rebates | By banning blowers immediately | By offering free batteries | By hiring landscapers
+#q What is Martin's concern about who a ban would apply to? | It might apply only to businesses. | It would affect only homeowners. | It would not apply in his city. | It would apply only in summer.
+#q What does Leila suggest homeowners could use? | A rake | An electric blower | A lawn mower | A professional service
+#q Under what conditions would Martin accept a ban? | If it is gradual and fair | If it starts immediately | If it applies only in cities | If it includes a tax cut
+
+== R1
+#passage
+Dear Mr. Kowalczyk,
+Welcome to Maple Leaf Logistics! We are very pleased that you have accepted our offer for the position of warehouse supervisor, and we are looking forward to your first day on Monday, September 9.
+Please arrive at 8:00 a.m. at the main office, not the warehouse entrance. The main office is in the brick building at the front of the property, and visitor parking is available on the left side. On your first day, you will spend the morning with me completing paperwork and receiving your ID card. In the afternoon, your manager, Jasmine Ortiz, will give you a tour of the warehouse and introduce you to your team.
+Please bring two pieces of identification, a void cheque or direct deposit form from your bank, and your safety boots. Because you will be working on the warehouse floor, safety boots are required at all times, and we are unable to lend them. You will be reimbursed up to $150 for the cost of the boots if you submit your receipt within your first month.
+During your first two weeks, you will also complete an online forklift safety course. You can do this during work hours.
+If you have any questions before Monday, please contact me at the number below.
+Best regards,
+Teresa Wong
+Human Resources Coordinator
+#q What is the main purpose of the letter? | To welcome a new employee and explain the first day | To offer Mr. Kowalczyk a job interview | To explain the company's safety policy | To ask Mr. Kowalczyk to change his start date
+#q Where should Mr. Kowalczyk go on his first day? | To the main office | To the warehouse entrance | To the parking lot | To the manager's office
+#q What will happen in the afternoon? | He will tour the warehouse and meet his team. | He will complete a safety course. | He will receive his ID card. | He will meet Teresa Wong.
+#q Why must Mr. Kowalczyk bring safety boots? | The company cannot lend them. | They are part of the uniform. | He will drive a forklift. | They will be checked by Teresa.
+#q How can he get money back for his boots? | Submit his receipt within a month | Buy them from the company | Show them to his manager | Wait until his first paycheque
+#q What will he do during his first two weeks? | Complete an online course | Work only in the office | Train other employees | Attend evening meetings
+#resp
+Dear Ms. Wong,
+Thank you for your welcome letter. I'm excited to [7] the team on Monday.
+I have a quick question about the safety boots. I already own a pair from my previous job, but they are about two years old and the soles are quite [8]. Would it be better to buy a new pair before I start? If so, I'll make sure to keep the [9].
+I also wanted to let you know that I'll be taking the bus on my first day, so I won't need [10].
+Finally, I have a medical appointment on the afternoon of Thursday, September 12. Would it be possible to [11] it with Ms. Ortiz once I start?
+Best regards,
+Adam Kowalczyk
+#b 7 | join | leave | lead | call
+#b 8 | worn | new | thick | clean
+#b 9 | receipt | box | shoes | form
+#b 10 | parking | lunch | a tour | an ID card
+#b 11 | discuss | forget | cancel | avoid
+
+== R2
+#diagram
+<div class="dg"><h3>Westside Aquatic Centre — Children's Swimming Lessons (Fall Session)</h3>
+<table><tr><th>Level</th><th>Age</th><th>Day &amp; time</th><th>Class size</th><th>Fee (8 weeks)</th></tr>
+<tr><td>Parent &amp; Tot</td><td>1–3</td><td>Sat 9:00–9:30</td><td>8 pairs</td><td>$72</td></tr>
+<tr><td>Starfish</td><td>3–5</td><td>Sat 10:00–10:30</td><td>4</td><td>$88</td></tr>
+<tr><td>Swimmer 1</td><td>6–8</td><td>Tue 5:00–5:45</td><td>6</td><td>$96</td></tr>
+<tr><td>Swimmer 2</td><td>6–10</td><td>Thu 5:00–5:45</td><td>6</td><td>$96</td></tr>
+<tr><td>Swimmer 3</td><td>8–12</td><td>Sat 11:00–11:45</td><td>8</td><td>$104</td></tr>
+</table><p>Swimmer 2 and 3: must have passed the previous level.<br>Residents of Westside save 15%. Lessons missed due to illness cannot be made up.</p></div>
+#email
+Hi Marco,
+I signed the kids up for swimming lessons! Sofia is four, so she's in [1] on Saturday mornings. The classes are small, only [2] children, so she'll get lots of attention.
+Mateo is seven and passed Swimmer 1 last spring, so he can do [3] on Thursdays.
+Because we live in Westside, we'll get [4] off both fees.
+One thing to remember: if the kids are sick and miss a class, we [5] make it up later.
+Ana
+#b 1 | Starfish | Parent & Tot | Swimmer 1 | Swimmer 3
+#b 2 | four | six | eight | ten
+#b 3 | Swimmer 2 | Swimmer 1 | Swimmer 3 | Starfish
+#b 4 | 15% | 10% | $15 | half
+#b 5 | can't | can | must | should
+#q Which class is on a weekday for children aged six to eight who have never taken lessons? | Swimmer 1 | Swimmer 2 | Swimmer 3 | Starfish
+#q Which class has the highest fee? | Swimmer 3 | Swimmer 2 | Starfish | Parent & Tot
+#q What is required for Swimmer 3? | Passing Swimmer 2 | Being a Westside resident | Attending with a parent | Being at least ten years old
+
+== R3
+#passage
+A. If you walk through almost any Canadian neighbourhood, you may notice a small wooden box on a post, about the size of a dollhouse, filled with books. These are known as little free libraries. The idea is "take a book, leave a book," and they are open to anyone, any time of day.
+B. The movement began in 2009 in the United States, when a man built a model of a one-room schoolhouse in memory of his mother, a teacher, and filled it with books. Today there are more than 150,000 of these libraries worldwide, and thousands are in Canada.
+C. Building one is a popular family or community project. Most are made from wood or recycled materials, and they need a door that closes well to keep books dry. Some owners register their library on an online map so that book lovers can find it. Others decorate their boxes to match their houses or paint them in bright colours.
+D. Owners say the libraries do more than share books. They often become a reason for neighbours to stop and talk. During the pandemic, when public libraries closed, many boxes were used to share puzzles, seeds, and even food. However, some owners say they must regularly remove books that are damaged, out of date, or inappropriate for children.
+#s A door helps protect the books from rain. | C
+#s The first box was built to honour a family member. | B
+#s The libraries can encourage conversation between neighbours. | D
+#s The boxes can be used at any hour. | A
+#s Some owners have to take away certain books. | D
+#s Some libraries are listed on a website map. | C
+#s Cities pay for most of these libraries. | E
+#s There are now over 150,000 of these libraries. | B
+#s The boxes are similar in size to a toy house. | A
+
+== R4
+#passage
+Why Second-Hand Clothing Is Going Mainstream
+Ten years ago, many people shopped at thrift stores only to save money. Today, buying used clothing has become popular with people of all incomes, especially young adults. Online resale platforms have grown rapidly, and some large retailers have started selling second-hand items alongside new ones.
+There are several reasons for the change. One is cost: as prices rise, used clothing offers good quality at a fraction of the price. Another is the environment. The fashion industry produces a large share of the world's carbon emissions and uses huge amounts of water. Buying used extends the life of clothing and keeps it out of landfills.
+For some shoppers, though, it is simply about style. Vintage clothing allows people to find unique pieces that no one else is wearing, unlike items from fast-fashion chains.
+Not everyone in the industry is enthusiastic. Some charity thrift stores say that the best donations are now being bought quickly by resellers who sell them online at much higher prices. This means that low-income shoppers, who depend on thrift stores, have fewer good options.
+Economist Dr. Paul Nguyen says the trend is positive overall, but warns that buying too many used items still leads to waste. "The most sustainable piece of clothing," he says, "is the one already in your closet."
+#q How has second-hand shopping changed? | It is now popular with many types of people. | It is now only for young adults. | It has become more expensive than new clothing. | It is now mostly done in stores.
+#q What environmental benefit of buying used clothing is mentioned? | It keeps clothing out of landfills. | It reduces shipping costs. | It uses recycled materials. | It encourages local factories.
+#q Why do some people buy vintage clothing? | To find unique items | To support charities | Because it is warmer | Because it lasts longer
+#q What problem do some charity thrift stores describe? | Resellers are buying the best items. | They receive too many donations. | Customers are stealing items. | Online stores are cheaper.
+#q What is Dr. Nguyen's main message? | Using what you already own is best. | Everyone should buy used clothing. | Thrift stores should raise prices. | Fast fashion should be banned.
+#comment
+I've been buying most of my clothes second-hand for three years, and I [6] go back. I've found brand-name jackets for a [7] of their original price. But I agree with the point about resellers. At my local thrift store, the good items [8] within an hour of being put out. It's [9] for people who really need affordable clothes. Maybe stores could limit how many items one person can buy. Dr. Nguyen is right, too. I've started buying [10] and only replacing things when they're worn out.
+#b 6 | won't | can | used to | might
+#b 7 | fraction | double | part | change
+#b 8 | disappear | arrive | improve | appear
+#b 9 | unfair | lucky | helpful | easy
+#b 10 | less | more | online | new
+
+== W1
+#title Request for a Flexible Schedule
+#info You have decided to take an evening college course that will help you in your career. However, the class starts at 5:30 p.m. on Tuesdays and Thursdays, and you normally work until 6:00 p.m.
+#task Write an email to your manager in about 150-200 words. Your email should do the following things:
+#point Explain what course you want to take and why.
+#point Describe the problem with your schedule.
+#point Suggest a solution.
+#sample
+Dear Ms. Henderson,
+I am writing to ask for a small change to my work schedule. This fall, I would like to take an evening course in project management at Columbia College. I believe this course will help me in my current role, especially as our team is taking on larger client projects, and it could prepare me for more responsibility in the future.
+The problem is that the class starts at 5:30 p.m. on Tuesdays and Thursdays, and my shift usually ends at 6:00 p.m. The college is about twenty minutes from the office, so I would need to leave work at around 5:00 p.m. on those days.
+I would like to suggest starting work an hour earlier, at 8:00 a.m., on Tuesdays and Thursdays. This way, I would still work my full hours, and I could finish my main tasks before the afternoon. I am also happy to check my email in the evening if anything urgent comes up. The course runs for twelve weeks, from September to early December.
+Thank you for considering my request. I would be happy to discuss it at your convenience.
+Sincerely,
+Ravi Singh
+== W2
+#title School Day Schedule
+#info A local high school is considering changing its daily schedule. Parents and students have been asked to vote on two options.
+#optA A longer lunch break, from 45 minutes to 75 minutes, with clubs and activities during lunch.
+#optB End the school day 30 minutes earlier, with no change to lunch.
+#sample
+I would vote for Option A, a longer lunch break with clubs and activities.
+My first reason is that many students cannot take part in after-school activities. Some have part-time jobs, some take a bus that leaves right after classes, and others have to look after younger brothers and sisters. A longer lunch would give these students a chance to join a club, play sports, or get extra help from teachers without staying late.
+Second, a longer break would help students focus better in the afternoon. Forty-five minutes is barely enough time to stand in line at the cafeteria and eat. With seventy-five minutes, students could eat properly, get some fresh air, and come back to class more relaxed and ready to learn.
+Some people may prefer to finish school earlier, and I understand that it would give students more free time. However, an earlier finish would not necessarily be used well, and many students would probably just spend the time on their phones. A longer lunch, on the other hand, would build school community and offer opportunities to everyone.
+
+== S1
+#text A friend of yours wants to save money but always seems to run out before the end of the month. Give your friend some advice.
+#sample
+I know how frustrating that is, but there are some simple things that really help. First, figure out where your money is actually going. For one month, write down everything you spend, even coffee. Most people are surprised. Usually it's small things like takeout and online shopping that add up. Second, make a budget. Decide how much you can spend on groceries, transportation and fun, and stick to it. There are free apps that make this easy. Third, save first, not last. On payday, set up an automatic transfer of even fifty dollars to a savings account. If you wait to save what's left at the end of the month, there's never anything left. Fourth, cook more at home and bring lunch to work. That alone can save hundreds of dollars a month. And finally, check your subscriptions, like streaming services and gym memberships. Cancel the ones you don't really use. Small changes make a big difference over time.
+== S2
+#text Talk about a person who has had an important influence on your life. Describe who they are and how they influenced you.
+#sample
+One person who had a big influence on me is my high school chemistry teacher, Mr. Okoro. When I was sixteen, I was failing chemistry and honestly, I didn't care much about school. Mr. Okoro noticed and asked me to stay after class one day. Instead of lecturing me, he asked what I was interested in. I told him I liked cooking, and he started explaining chemistry using examples from the kitchen, like why bread rises or why onions make you cry. Suddenly it made sense. He also offered to help me at lunch twice a week. By the end of the year, I had one of the highest marks in the class. But the bigger lesson was that he believed in me when I didn't believe in myself. He showed me that one patient person can change someone's direction. Today I work as a lab technician, and whenever I train new staff, I try to be patient the way he was with me.
+== S3
+#scene bg=store
+🛒 22 64 50
+👩 30 52 46
+🍎 50 40 30 Fruit
+🥖 66 40 30 Bakery
+🧀 82 40 30
+👨‍💼 72 60 44 Cashier
+🧾 82 66 22
+👶 18 54 28
+🏷️ 48 72 24 Sale
+#sample
+This picture shows the inside of a grocery store. On the left side, there's a woman pushing a shopping cart, and there's a baby sitting in the seat of the cart. She seems to be shopping for the family. In the middle of the picture, there's a fruit section with apples, and a little further right there's the bakery with fresh bread. On the far right, there's some cheese on display. In front of the cheese, there's a cashier standing at the counter, and he's printing a receipt, so I think someone just paid for their groceries. Near the bottom of the picture, there's a sign that says "Sale," so maybe some items are on special this week. The store looks clean and well organized, and it seems like a normal weekday afternoon. The woman will probably check out with the cashier soon after she finishes choosing her fruit.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+🖥️ 40 44 50
+☕ 56 54 24
+📄 48 60 30
+🧑‍💼 26 56 46
+🐈 66 48 34
+🪟 80 20 40
+#sample
+In this picture, a man is working at his desk in front of his computer. Next to the keyboard, there's a full cup of coffee and some important-looking papers. The man is looking at the screen, and he doesn't seem to notice that a cat has jumped onto the desk right next to his coffee cup. I think the cat will walk across the desk and knock the coffee over. The coffee will spill onto the papers and maybe even onto the keyboard. The man will jump up in surprise and try to save his documents. He'll probably grab some paper towels to clean up the mess, and the cat will run away. Since this looks like a home office, the man will probably have to print his papers again, and he might decide to keep his coffee on a different table from now on, away from the cat.
+== S5
+#scenario You are buying a used car. Two cars have been suggested. Choose the one you prefer.
+#a Compact Hatchback | Eight years old, 90,000 km. Very good fuel economy. $9,500.
+#b Small SUV | Five years old, 120,000 km. All-wheel drive, more cargo space. $14,000.
+#persuade Your friend, who is helping you, prefers the other option. Persuade your friend that your choice is better.
+#sample
+I can see why you like the SUV. It's newer and has more space. But I really think the hatchback is the smarter choice for me. First, the price. It's four thousand five hundred dollars cheaper, and that's a lot of money. I could use that difference to pay off my credit card or keep it for emergencies. Second, the kilometres. The hatchback is older, but it has thirty thousand fewer kilometres, so the engine has actually done less work. Third, think about fuel. I drive to work every day, about fifty kilometres in total, and the hatchback uses much less gas. That will save me hundreds of dollars every year. I agree that all-wheel drive is nice in winter, but I live in the city, where the roads are cleared quickly, and I'll put good winter tires on the car. And I don't really need more cargo space. It's just me and my bike. So for my situation, the hatchback makes much more sense.
+== S6
+#situation You promised to attend a close friend's birthday dinner on Friday night. Today, your co-worker invited you to their farewell party on the same night, because they are moving to another country.
+#a Talk to your friend and explain why you want to go to the farewell party instead.
+#b Talk to your co-worker and explain why you cannot come to the farewell party.
+#sample
+Hey, Sam, I'm so sorry I didn't reply sooner about your farewell party. I really wish I could come, but I can't make it on Friday. Weeks ago I promised my best friend I'd be at her birthday dinner that night. She's planned it for a long time, it's a small group, and she's already booked the restaurant. I know she'd be really hurt if I cancelled. But I don't want you to leave without saying goodbye properly. Could we have lunch together this week, maybe Wednesday or Thursday? It'd be my treat. I'd really like to hear about your plans and wish you good luck. I've loved working with you these past three years, and the office won't be the same without you. Also, I'd like to stay in touch, so please send me your new address or add me online. Again, I'm sorry about Friday. I hope it's a great party.
+== S7
+#q Some people think it is better to rent a home, while others believe it is better to buy one. What is your opinion? Explain your reasons.
+#sample
+In my opinion, buying a home is better in the long term, if you can afford it. My main reason is that when you pay rent, the money is gone forever. When you pay a mortgage, you're slowly building something that belongs to you. After twenty or twenty-five years, you own the home, and your monthly costs drop a lot, which is very helpful in retirement. Second, owning gives you stability and freedom. Landlords can sell the building or raise the rent, and you might have to move. When you own, you can stay as long as you want, and you can paint the walls, renovate the kitchen or get a dog without asking permission. That said, renting does have advantages. It's more flexible if you might move for work, and you don't pay for repairs. So for young people or newcomers, renting makes sense at first. But once your life is more settled, I believe buying is the better choice.
+== S8
+#text You are buying a backpack for your friend's son, who is starting high school. You found the backpack below. Call your friend and describe it in detail so they can decide whether it is a good choice. Your friend cannot see it.
+#scene bg=plain
+🎒 44 50 90
+💻 76 56 40
+#sample
+Hi, I'm at the sports store, and I found a backpack I think would be great for Ethan. It's dark blue with grey zippers and a small orange stripe across the front, so it's not too childish. It's a medium size, big enough for a few textbooks, but not so big that it looks like he's going hiking. The best part is the inside. There's a padded section at the back for a laptop up to fifteen inches, so his computer would be protected. There are also two smaller pockets inside for pens and a calculator. On the outside, there's a front pocket for his phone and keys, and a mesh pocket on each side for a water bottle. The straps are wide and padded, and there's a strap across the chest, which helps with heavy loads. It's made of a waterproof material, which is good for rainy days. It's fifty-five dollars and comes with a two-year warranty. What do you think?

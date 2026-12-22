@@ -1,0 +1,293 @@
+@title Practice Test 15
+@speakers Narrator:N Felix:M Advisor:F Zoe:F Arjun:M Counsellor:F Reporter:M Neha:F Gordon:M Ines:F Host:F Brandon:M Ellen:F
+
+== L1
+#ctx You will hear a conversation between a man and a service advisor at a car dealership.
+#sec
+Advisor: Good afternoon, Lakeshore Toyota service department. How can I help you?
+Felix: Hi, I'd like to book an appointment to put my winter tires on.
+Advisor: Sure. Are your winter tires stored here with us, or will you bring them in?
+Felix: I'll bring them. They're in my garage.
+Advisor: Okay. We're very busy this time of year. The first opening I have is next Wednesday at ten.
+Felix: Hmm, it's supposed to snow this weekend. Is there anything sooner?
+#q Why is the man calling? | To book a tire change | To buy new tires | To report an accident | To ask about car insurance
+#q Where are the man's winter tires? | In his garage | At the dealership | In his car | At a friend's house
+#q Why does the man want an earlier appointment? | Snow is expected soon. | He is going on a trip. | His tires are damaged. | He works on Wednesday.
+#sec
+Advisor: Let me see. I could put you on our waiting list for tomorrow. People often cancel. Or, if you can come in at seven-thirty on Saturday morning, we have one spot left.
+Felix: Seven-thirty is early, but I'll take it.
+Advisor: Great. The tire change is sixty-five dollars. While your car is here, would you like us to do an oil change? Your file says your last one was eight months ago.
+Felix: Oh, has it been that long? Sure, let's do both. How long will it take?
+Advisor: About an hour and a half for both. You're welcome to wait in our lounge. There's free coffee and Wi-Fi.
+#q! What time is the new appointment? | Seven-thirty on Saturday | Ten on Wednesday | Tomorrow morning | Ten on Saturday
+#q What does the advisor suggest adding to the appointment? | An oil change | A car wash | A brake inspection | A new battery
+#q What can the man do while he waits? | Use the lounge | Borrow a car | Take a shuttle home | Watch the mechanics work
+#sec
+Felix: Perfect. One more question. Can you store my summer tires for me? My garage is getting full.
+Advisor: Yes. Storage is eighty dollars per season, and we'll clean them and check their condition before we put them away.
+Felix: That sounds worth it. Please add that too.
+Advisor: Will do. Please bring your tires on Saturday, and if possible, mark which position each tire was in, like front left or rear right. It helps the tires wear evenly.
+Felix: I'll do that with some tape tonight.
+#q Why does the man want the dealership to store his summer tires? | He doesn't have space at home. | His tires are old. | It is free. | He is moving soon.
+#q What does the advisor ask the man to do? | Mark the position of each tire | Clean his tires | Bring his receipt | Arrive early
+
+== L2
+#ctx You will hear a conversation between two friends.
+Zoe: Arjun, did you hear? The Northern Lights band is playing in Vancouver in March!
+Arjun: No way! We have to go. Have tickets gone on sale yet?
+Zoe: Tomorrow at ten in the morning. But they'll sell out fast. Last time, they were gone in fifteen minutes.
+Arjun: I have a meeting at ten. Can you try to buy them?
+Zoe: Sure. How much are you willing to pay? Floor tickets are about one hundred and fifty dollars, and seats in the upper level are about seventy.
+Arjun: Hmm. On the floor, you have to stand for three hours, right? My back isn't great.
+Zoe: True. And from the upper level, you can actually see the stage better. Let's get the upper level.
+Arjun: Okay. And please don't buy from those resale websites if they sell out. People pay double and sometimes the tickets are fake.
+Zoe: Don't worry, I won't. I'll send you the payment request once I get them.
+#q What are the friends talking about? | Buying concert tickets | Joining a band | Planning a trip to March | Starting a music class
+#q Why can't Arjun buy the tickets himself? | He has a meeting. | He doesn't have a credit card. | He will be travelling. | He forgot the time.
+#q Why does Arjun prefer the upper level? | He doesn't want to stand for a long time. | Floor tickets are sold out. | He likes the sound better. | His friends will sit there.
+#q What is one advantage of the upper level, according to Zoe? | It has a better view of the stage. | It is closer to the exit. | It includes free drinks. | It is quieter.
+#q What does Arjun warn Zoe about? | Resale websites | Paying by phone | Waiting too long | Buying too many tickets
+
+== L3
+#ctx You will hear a career counsellor speaking at a job fair for newcomers to Canada.
+Counsellor: Hello, everyone, and welcome to the Newcomer Career Fair. My name is Amara Singh, and I'm a career counsellor at the Settlement Services Centre. Before you visit the employer booths, I'd like to share a few tips.
+Counsellor: First, your résumé. In Canada, résumés usually don't include a photo, your age, or your marital status. Employers aren't supposed to make decisions based on those things, so leave them out. Keep it to two pages at most.
+Counsellor: Second, when you talk to employers today, have a short introduction ready, about thirty seconds. Say your name, your field, and what kind of job you're looking for. Practise it a few times before you go to the booths.
+Counsellor: Third, many jobs in Canada are never advertised. They're filled through connections. That's why networking matters. Ask employers for a business card, and send a short thank-you email within a day or two.
+Counsellor: If your profession is regulated, such as nursing, engineering, or teaching, you'll need to get your credentials recognized. Our centre has advisors who can explain the process for each profession.
+Counsellor: Finally, our centre offers free résumé reviews and practice interviews every Tuesday. You can sign up at our table near the entrance.
+#q What should newcomers leave off their résumés? | Their photo and age | Their education | Their work experience | Their phone number
+#q How long should a résumé be, according to the speaker? | No more than two pages | One page exactly | Three pages | As long as needed
+#q What does the counsellor suggest preparing before visiting booths? | A short introduction | A list of questions | A portfolio | Business cards
+#q Why does the counsellor say networking is important? | Many jobs are not advertised. | Employers prefer people they know. | It is required for regulated jobs. | It helps improve English.
+#q What should people do after meeting an employer? | Send a thank-you email | Call the next day | Visit the office | Send their résumé again
+#q What does the centre offer on Tuesdays? | Free résumé reviews and practice interviews | Job fairs | English classes | Credential assessments
+
+== L4
+#ctx You will hear a news report.
+Reporter: The small town of Elkford, British Columbia, has something new to celebrate. Its tap water has been named the best-tasting in Canada at an annual competition held by a national water industry association.
+Reporter: Judges tasted water samples from twenty-three communities without knowing where each one came from. They scored them on clarity, smell, and taste.
+Reporter: Elkford's water comes from deep underground wells in the Rocky Mountains, and it receives only minimal treatment. The town's water manager, Linda Brooks, says the secret is simple: good natural sources and careful maintenance of old pipes.
+Reporter: This is the first time Elkford has entered the competition. The mayor joked that the town will now put the trophy in the town hall, right next to the water fountain.
+Reporter: Elkford will represent Canada at an international competition in the United States next spring.
+#q What did Elkford win? | A prize for the best-tasting tap water | A prize for the cleanest town | A national sports trophy | Money to fix its pipes
+#q How did judges test the water? | Without knowing its source | By visiting each town | By testing it in a lab only | By asking residents
+#q Where does Elkford's water come from? | Underground wells | A large lake | A river | Melted glaciers
+#q What does Linda Brooks say is important? | Good sources and maintaining pipes | New treatment technology | Adding minerals | Large investments
+#q What will happen next spring? | Elkford will compete internationally. | The town will replace its pipes. | The trophy will be returned. | The competition will be held in Elkford.
+
+== L5
+#ctx You will hear three teachers planning a school field trip.
+Neha: So, for the grade five trip, I was thinking of the science centre downtown. They have a new exhibit on the human body that fits our unit perfectly.
+Gordon: That sounds great, but last year the bus cost almost nine hundred dollars to go downtown. Our budget this year is smaller.
+Ines: Could we take public transit instead? The science centre is right next to a train station.
+Gordon: With sixty ten-year-olds? That makes me nervous. We'd need a lot more volunteers.
+Neha: Actually, the science centre has a program where they come to the school. They bring some of the exhibits and do workshops in the gym.
+Ines: Oh, I've heard of that. It's cheaper, right?
+Neha: About four hundred dollars for the whole day. And no bus.
+Gordon: But the kids love going somewhere. Part of the value of a field trip is getting out of the school.
+Ines: What if we did both? The science centre visit at school in the fall, and then a trip to the nature park in the spring. The nature park is close enough to walk.
+Neha: That's a nice idea. The walk is about twenty minutes. We'd just need permission forms and a few parent volunteers.
+Gordon: Okay, I'm convinced. I'll contact the science centre about dates.
+Ines: And I'll write the permission form for the park trip.
+#q Why is Ms. Patel interested in the science centre? | It has an exhibit related to their unit. | It is free for schools. | It is close to the school. | The students asked to go.
+#q What problem does Mr. Grant mention? | The bus is expensive. | The science centre is closed. | There are too many students. | The trip is too long.
+#q Why does Mr. Grant dislike the idea of public transit? | He is worried about managing many children. | It is too slow. | It is more expensive than a bus. | The train station is far away.
+#q What is one advantage of the science centre's school program? | It is cheaper. | It lasts longer. | Students can choose exhibits. | It includes lunch.
+#q What does Mr. Grant think is valuable about field trips? | Leaving the school | Meeting scientists | Learning outside of class | Spending time with parents
+#q What does Ines suggest? | Doing two different activities | Cancelling the trip | Asking parents for money | Going to the park in the fall
+#q How will students get to the nature park? | On foot | By bus | By train | By car
+#q What will Mr. Grant do? | Contact the science centre | Write the permission form | Find volunteers | Book the bus
+
+== L6
+#ctx You will hear a discussion on a radio program about robots in restaurants.
+Host: Some restaurants in Canada are now using robots to deliver food to tables and even to cook simple dishes. Is this the future of dining? I'm joined by Brandon Leduc, who owns two restaurants in Montreal, and Dr. Ellen Cho, a labour economist.
+Brandon: We introduced two serving robots last year. They carry food from the kitchen to the tables, and the servers do everything else: take orders, talk to guests, check that everything is okay. Honestly, my staff love them. They walk much less, and they have more time to actually serve people.
+Ellen: That's a good example of technology helping workers. But I worry about where this leads. Restaurants have very small profit margins. Once robots become cheaper, many owners will be tempted to replace staff, not just help them.
+Brandon: I understand that concern, but finding staff has been very difficult since the pandemic. For us, robots fill a gap. We haven't laid anyone off.
+Ellen: That's true right now, while there's a labour shortage. But restaurants are often the first job for young people and newcomers. If those jobs disappear, where will they get their first work experience?
+Brandon: I'd argue that guests still want human contact. No one goes out for dinner to be served by a machine. The robots are a novelty, but the experience comes from people.
+Ellen: I hope you're right. I think governments should study this closely and help workers learn new skills if jobs change.
+#q What do Brandon's robots do? | Carry food to tables | Take orders | Cook all the food | Clean the restaurant
+#q How have Brandon's staff reacted to the robots? | They like them. | They are worried about their jobs. | They refuse to use them. | They find them confusing.
+#q What is Dr. Cho's main concern? | Robots may replace workers in the future. | Robots are too expensive. | Robots are unsafe. | Customers dislike robots.
+#q Why does Brandon say robots have been useful? | It has been hard to find staff. | They are cheaper than workers. | Customers asked for them. | They cook faster.
+#q Why are restaurant jobs important, according to Dr. Cho? | They are often people's first jobs. | They pay very well. | They help the economy grow. | They teach cooking skills.
+#q What does Brandon believe about customers? | They want human contact. | They prefer robots. | They do not notice robots. | They will pay more for robots.
+
+== R1
+#passage
+Dear Lightning Soccer Families,
+Welcome to the fall season! I'm Coach Rob, and I'll be coaching the under-ten girls' team this year. I'm excited to meet all of you and your daughters at our first practice next Tuesday, September 10, at Greenwood Park, field number three.
+Practices will be every Tuesday and Thursday from 5:30 to 6:45 p.m. Games are on Saturday mornings, and the schedule will be posted on the club website by the end of this week. Please arrive fifteen minutes early for games so the girls can warm up.
+Every player needs shin guards, soccer cleats, and a water bottle with her name on it. Team jerseys will be handed out at the first practice. Please wash them at home after each game and bring them back clean.
+I'm also looking for two parent volunteers. One person to be the team manager, who will send reminders and organize snacks, and one assistant coach to help me during practices. No soccer experience is needed for either role, but all volunteers must complete a background check through the club.
+If your child has any medical conditions, such as asthma or allergies, please let me know privately before the first practice.
+See you on the field!
+Coach Rob
+#q What is the main purpose of this letter? | To welcome families and give season information | To announce the end of the season | To ask parents for money | To explain a change in coaches
+#q When will the game schedule be available? | By the end of the week | At the first practice | Next Tuesday | On Saturday morning
+#q What will players receive at the first practice? | Team jerseys | Soccer cleats | Water bottles | Shin guards
+#q What is true about the volunteer roles? | Volunteers do not need soccer experience. | Volunteers must have coached before. | Volunteers will be paid. | Only one volunteer is needed.
+#q What must all volunteers do? | Complete a background check | Attend every game | Buy team snacks | Take a coaching course
+#q What should parents tell the coach privately? | About their child's medical conditions | About their work schedules | About their child's past teams | About their contact information
+#resp
+Hi Coach Rob,
+Thank you for the welcome letter. My daughter, Mei, is very excited to [7] the team.
+I'd like to volunteer as the team [8]. I'm not much of a soccer player myself, but I'm very organized, and I already [9] reminders for her school's parent group.
+I also wanted to let you know [10] that Mei has a peanut allergy. She carries an EpiPen in her backpack, and I'll show you how to use it at the first practice.
+Unfortunately, Mei will [11] the Thursday practices in October because of her swimming lessons. I hope that won't be a problem.
+Best regards,
+Helen Zhou
+#b 7 | join | coach | leave | watch
+#b 8 | manager | captain | referee | doctor
+#b 9 | send | ignore | receive | forget
+#b 10 | privately | loudly | quickly | finally
+#b 11 | miss | attend | enjoy | organize
+
+== R2
+#diagram
+<div class="dg"><h3>Roadway Truck Rentals — Local Moves</h3>
+<table><tr><th>Truck size</th><th>Best for</th><th>Daily rate</th><th>Per km</th><th>Notes</th></tr>
+<tr><td>Cargo van</td><td>Studio apartment</td><td>$39</td><td>$0.59</td><td>Car licence OK</td></tr>
+<tr><td>12-foot truck</td><td>1-bedroom</td><td>$49</td><td>$0.69</td><td>Car licence OK</td></tr>
+<tr><td>16-foot truck</td><td>2–3 bedrooms</td><td>$69</td><td>$0.79</td><td>Car licence OK, ramp included</td></tr>
+<tr><td>26-foot truck</td><td>4+ bedrooms</td><td>$99</td><td>$0.89</td><td>Requires special licence</td></tr>
+</table><p>Add-ons: furniture blankets $10/dozen, hand trolley $15/day.<br>Weekend rates are 20% higher. Drivers must be 21 or older.</p></div>
+#email
+Hi Tomás,
+Thanks for offering to help me move! I'm renting a truck from Roadway. Since I'm moving from a two-bedroom, I'll get the [1] truck, which costs $69 a day.
+Luckily it comes with a [2], so loading the heavy furniture should be easier.
+I wanted to move on Saturday, but weekend rates are [3] higher, so I'll move on Friday instead.
+I'll also rent a [4] for the fridge and some furniture blankets.
+I'm the one driving, but you could drive too, since you're over [5].
+Thanks again,
+Maya
+#b 1 | 16-foot | 12-foot | 26-foot | cargo van
+#b 2 | ramp | trolley | blanket | driver
+#b 3 | 20% | $20 | 10% | $10
+#b 4 | hand trolley | ramp | cargo van | special licence
+#b 5 | 21 | 18 | 25 | 16
+#q Which vehicle cannot be driven with a regular car licence? | The 26-foot truck | The 16-foot truck | The 12-foot truck | The cargo van
+#q How much would two dozen furniture blankets cost? | $20 | $10 | $15 | $24
+#q What is the cheapest option for someone moving from a studio apartment? | Cargo van | 12-foot truck | 16-foot truck | 26-foot truck
+
+== R3
+#passage
+A. Across Canada, outdoor skating has become much more than a simple rink in a park. Cities have been building skating trails that wind through forests, along rivers, and around parks. In Ottawa, the Rideau Canal Skateway stretches almost eight kilometres through the downtown core and is often used by commuters skating to work.
+B. These trails are popular because they offer a different experience from a traditional rink. Instead of going around in circles, skaters can travel a distance and enjoy the scenery. Some trails are lit at night, and some have music, warming huts, and food stands, making them popular for dates and family outings.
+C. However, outdoor skating depends on the weather. Warmer winters have shortened the skating season in many cities. The Rideau Canal, for example, has had some recent seasons with only a few days of skating. To deal with this, some cities have built refrigerated trails, which use cooling pipes under the ice to keep it frozen even when temperatures rise above zero.
+D. Refrigerated trails are expensive to build and operate, and critics say the money could be spent on other services. Supporters argue that outdoor skating keeps people active during the long winter and attracts tourists. Many trails are free to use, and some rent skates at low cost.
+#s Some trails have lights so people can skate in the evening. | B
+#s Some people use a skating trail to get to their jobs. | A
+#s Cooling systems can keep ice frozen in warmer weather. | C
+#s Some critics question the cost of special trails. | D
+#s Skating trails are used for car racing in summer. | E
+#s Warmer weather has made skating seasons shorter. | C
+#s Many skating trails can be used without paying. | D
+#s Trails give skaters a chance to enjoy their surroundings. | B
+#s One trail is almost eight kilometres long. | A
+
+== R4
+#passage
+Why Are Restaurants So Loud?
+If you've ever left a restaurant with a sore throat from shouting across the table, you're not alone. Surveys show that noise is now one of the most common complaints diners have, often ranking above poor service.
+Part of the reason is design. Many modern restaurants have high ceilings, concrete floors, large windows, and metal chairs. These hard surfaces look stylish, but they reflect sound instead of absorbing it. Older restaurants, with carpets, curtains, and tablecloths, were often much quieter.
+Some owners also believe that noise is good for business. A loud room feels busy and exciting, and some studies suggest that people eat and drink faster when music is loud, which allows restaurants to serve more customers.
+However, the noise can be a real problem for people with hearing loss and for older diners, who may avoid restaurants altogether. Staff can also be affected, since they spend hours in loud environments.
+Some restaurants are now responding. Sound-absorbing panels can be added to ceilings or hidden under tables, and they are relatively inexpensive. A few cities have even created apps where diners can record and share noise levels, helping others find quieter places to eat.
+#q What does the survey show about restaurant noise? | It is one of the most common complaints. | It rarely bothers diners. | It is less important than service. | It has decreased recently.
+#q Why are many modern restaurants loud? | Hard surfaces reflect sound. | They have more customers. | They play music at night. | Their kitchens are open.
+#q Why might some owners prefer a loud room? | It feels lively and may increase customer turnover. | It hides kitchen noise. | It saves money on decorations. | It attracts older diners.
+#q Who is especially affected by loud restaurants? | People with hearing loss | Children | Tourists | Restaurant owners
+#q What is one solution mentioned in the article? | Adding sound-absorbing panels | Banning music | Reducing the number of tables | Closing earlier
+#comment
+My husband has hearing aids, and loud restaurants are a real [6] for us. Last month we left a new place before our food even [7], because he couldn't hear anything I said. Now we check reviews for [8] before we go out. I was happy to learn that sound panels are not very [9]. I wish more owners would install them. I think they would [10] a lot of customers who now stay home.
+#b 6 | problem | pleasure | surprise | reward
+#b 7 | arrived | cooled | finished | started
+#b 8 | noise | price | parking | service
+#b 9 | expensive | effective | heavy | modern
+#b 10 | attract | lose | annoy | ignore
+
+== W1
+#title Lost Luggage
+#info You recently flew home from a vacation. When you arrived, your suitcase did not arrive with you. It has been five days, and you still have not received it.
+#task Write an email to the airline's customer service department in about 150-200 words. Your email should do the following things:
+#point Give details about your flight and your suitcase.
+#point Explain how this situation has affected you.
+#point Say what you want the airline to do.
+#sample
+Dear Customer Service,
+I am writing about a suitcase that was lost on my flight from Mexico City to Calgary on May 14, flight number 832. When I arrived in Calgary, my suitcase did not appear on the baggage belt. I reported it immediately at your baggage office, and my file number is CAL-55823. The suitcase is a large red hard-shell case with a black strap and my name tag on the handle.
+It has now been five days, and I have not received any update, even though I have called three times. This situation has caused me serious problems. The suitcase contains my work clothes and the medication I take every day, which I had to buy again at a cost of $85. I also had to buy several items of clothing for work, which cost about $200.
+I would like you to locate my suitcase and deliver it to my home as soon as possible. I would also like to be reimbursed for the expenses I have had because of the delay. I have kept all my receipts and can send copies.
+I look forward to your prompt reply.
+Sincerely,
+Carlos Mendoza
+== W2
+#title New Park Feature
+#info Your town has a budget to add one new feature to the main park. The town council has asked residents to choose between two options.
+#optA A fenced dog park where dogs can run off-leash.
+#optB A skatepark for skateboarders and young people.
+#sample
+I would choose Option B, a skatepark for young people.
+My first reason is that teenagers in our town have very few places to go. The community centre closes early, and there is no mall or cinema nearby. Many teenagers end up hanging around parking lots, which creates problems with residents and businesses. A skatepark would give them a safe, healthy place to spend time with friends and stay active.
+Second, at the moment, skateboarders use sidewalks, stairs and benches in the downtown area, which can be dangerous for pedestrians and damages public property. If they had a proper skatepark, they would be less likely to skate in these areas.
+I understand that many residents have dogs and would like a place for them to run. However, there are already several walking trails in town where people can exercise their dogs, and dog owners could use large open spaces at certain hours. Teenagers, on the other hand, have nothing designed for them. Investing in young people is investing in the future of our town, so I strongly support the skatepark.
+
+== S1
+#text A friend of yours is starting university next month and is nervous about it. Give your friend some advice.
+#sample
+It's totally normal to be nervous, but you're going to do great. My first piece of advice is to go to the orientation events. They seem a bit silly, but that's where everyone is new and looking for friends, so it's the easiest time to meet people. Second, get organized from the first week. Put all your assignment deadlines and exam dates into a calendar, because in university nobody reminds you. Third, go to your professors' office hours. Many students never do, but professors really appreciate it, and it helps a lot when you're confused. Fourth, don't try to do everything alone. If you're struggling, use the free services, like the writing centre, tutoring, or counselling. That's what they're there for. And finally, take care of yourself. Try to sleep, eat real food, and get some exercise. It's easy to stay up all night, but it makes everything harder. And call me if you need anything!
+== S2
+#text Talk about a celebration or special event that you attended and enjoyed. Describe what happened.
+#sample
+One celebration I really enjoyed was my cousin's wedding in Punjab, India, three years ago. I flew there with my parents, and the celebrations lasted almost a week. Every day there was a different event. One evening was the mehndi, where the women had beautiful henna designs painted on their hands, and there was music and dancing until late at night. On the wedding day, my cousin arrived on a white horse, surrounded by family members dancing in the street to drums. The ceremony itself was very peaceful and meaningful. Afterwards there was a huge dinner with so many different dishes I couldn't try them all. What I loved most was seeing relatives I hadn't seen since I was a child. Everyone was so welcoming, and I felt very connected to my family's culture. I came home exhausted, but it's still one of my favourite memories.
+== S3
+#scene bg=office
+🪟 50 14 60
+💻 24 48 40
+👩‍💼 18 58 40
+📊 50 34 40 Sales
+👨‍💼 50 58 44
+🪴 86 62 40
+☕ 34 60 20
+🖨️ 76 60 36
+#sample
+This picture shows a busy office. At the back, there's a big window, and in the middle of the room, there's a screen or a board with a chart that says "Sales." In front of the chart, there's a man in a suit who seems to be giving a presentation, maybe about the company's sales results. On the left side, a woman is sitting at her desk with a laptop, and there's a cup of coffee next to her. She looks like she's working on something, maybe taking notes. On the right side, there's a printer, and next to it, a large green plant in a pot, which makes the office look more welcoming. Overall, it looks like a normal workday in a modern office. People seem focused and professional, and I think they're probably in the middle of a meeting about how the business is doing.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🌳 14 20 60
+🦆 54 60 30
+🦆 64 66 26
+🦆 46 70 24
+👧 30 62 44
+🍞 38 60 22
+🪧 80 50 40 No feeding
+#sample
+In this picture, a young girl is standing near the ducks in a park, and she's holding a piece of bread. Three ducks are coming toward her because they can see the food. On the right side of the picture, there's a sign that says "No feeding." I think the girl hasn't noticed the sign. Next, she will probably start throwing bread to the ducks, and more ducks might come running. Then her parent, or maybe a park worker, will notice and point out the sign. They'll explain that bread isn't healthy for ducks and that feeding them can cause problems in the park. The girl might be a little disappointed, but she'll probably put the bread away and just watch the ducks swimming instead. Maybe her parent will suggest finishing the bread themselves at a picnic table.
+== S5
+#scenario Your family is planning a one-week summer vacation. Two options have been suggested. Choose the one you prefer.
+#a Camping Trip | A week in a national park. Hiking, canoeing, campfires. About $600 in total.
+#b All-Inclusive Resort | A week in Mexico. Beach, pool, all meals included. About $5,000 in total.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know the resort sounds relaxing, and you deserve a break. But I really think camping is the better choice this summer. First, the cost. The resort is about five thousand dollars, and camping is around six hundred. That's a huge difference. With the money we save, we could finally fix the roof or even save for a bigger trip next year. Second, the kids. They're at a perfect age for camping. They'll learn to paddle a canoe, roast marshmallows and see wild animals. At a resort, they'll probably spend most of the day in the pool or on their tablets. Third, it's quality family time. No phones, no work emails, just us. And I promise you won't have to do all the cooking. I'll plan easy meals, and we'll book a site near the lake, with showers nearby. Let's do camping this year, and maybe Mexico for our anniversary.
+== S6
+#situation You borrowed a friend's expensive camera for a weekend trip. While you were hiking, you dropped it, and the lens cracked.
+#a Talk to your friend and explain what happened.
+#b Talk to a camera repair shop employee and ask about fixing it quickly.
+#sample
+Hi Maria, I'm afraid I have some bad news, and I feel terrible about it. On Saturday, while we were hiking up to the waterfall, I slipped on some wet rocks and dropped your camera. The camera itself still works, but the lens cracked. I'm so sorry. I know how much that camera means to you, and I was really trying to be careful. Of course, I'll pay for the repair or the replacement, whatever you prefer. I already took it to the camera shop on Granville Street this morning, and they said a new lens would cost around four hundred dollars, but they can order it this week. If you'd rather choose the lens yourself or go to a different store, that's totally fine too. I just want to make this right. Again, I'm really sorry. Let me know what you'd like me to do.
+== S7
+#q Some people think social media helps friendships, while others think it harms them. What is your opinion? Explain your reasons.
+#sample
+In my opinion, social media helps friendships in some ways, but overall it can harm them if we're not careful. On the positive side, it makes it easy to stay in touch with people who live far away. I have friends in four different countries, and without social media, I probably would have lost contact with them. However, I think it often replaces real connection. People like each other's photos but don't actually talk. You might feel like you know what your friend is doing, but you don't really know how they're feeling. Also, social media can create jealousy and misunderstandings. People usually post only the best parts of their lives, and it's easy to feel left out when you see friends at a party you weren't invited to. So my view is that social media is a useful tool, but it shouldn't replace phone calls and meeting face to face, which are what make friendships strong.
+== S8
+#text Your friend wants to buy a coffee machine for their office. You found the one below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+☕ 60 64 40
+🫖 40 48 80
+#sample
+Hi, I'm at the appliance store, and I think I found a good coffee machine for your office. It's about the size of a large toaster standing up, so it won't take too much space on the counter. It's black and silver, and it looks quite modern. On the top, there's a container where you put the coffee beans, because it grinds them fresh, which I know you'd like. On the front there's a small screen with buttons, so you can choose between espresso, regular coffee or a latte. It also has a steam wand on the side for frothing milk. The water tank holds almost two litres and slides out from the back, so it's easy to refill. It makes one cup in about thirty seconds, and it has a cleaning program that you start with one button. It's priced at three hundred and fifty dollars, but there's a hundred-dollar discount this week. Should I get it?

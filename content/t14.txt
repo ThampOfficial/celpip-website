@@ -1,0 +1,296 @@
+@title Practice Test 14
+@speakers Narrator:N Omar:M Clerk:F Tessa:F Hugo:M Nurse:F Reporter:M Jade:F Liam:M Rosa:F Host:F Victor:M Anika:F
+
+== L1
+#ctx You will hear a conversation between a man and a clerk at a city parks office.
+#sec
+Clerk: City Parks, this is Kim speaking.
+Omar: Hi, I'd like to book a picnic shelter for a family reunion in August. We're expecting around sixty people.
+Clerk: Okay. Our largest shelters are at Riverbend Park and Hillcrest Park. Both hold up to seventy-five people. Do you have a date in mind?
+Omar: Saturday, August seventeenth, if possible.
+Clerk: Let me check. Riverbend is already booked that day, but Hillcrest is available.
+Omar: Hillcrest is fine. My parents live nearby, so it's actually more convenient.
+#q Why is the man calling? | To reserve a picnic shelter | To ask about park hours | To complain about a park | To cancel a booking
+#q! How many people does the man expect? | About sixty | About seventy-five | About seventeen | About forty
+#q Why is Hillcrest Park convenient for the man? | His parents live nearby. | It is larger than Riverbend. | It is cheaper. | It has more parking.
+#sec
+Clerk: Great. The fee for a full day is one hundred and twenty dollars. That includes the shelter, picnic tables, and use of the barbecue pits. Electricity is an extra twenty-five.
+Omar: We'll need electricity. My cousin wants to bring a coffee maker and some speakers for music.
+Clerk: No problem. Just so you know, amplified music has to be kept at a reasonable volume, and it must end by eight in the evening. Park staff will ask you to turn it off if there are complaints.
+Omar: That's fine. We'll probably wrap up around six anyway.
+Clerk: And are you planning to serve alcohol?
+Omar: Maybe some beer for the adults.
+Clerk: Then you'll need a special event permit. It's free, but you have to apply at least three weeks before the event.
+#q What does the full-day fee include? | Use of the barbecue pits | Electricity | A coffee maker | Garbage bags
+#q What rule about music does the clerk mention? | It must end by eight p.m. | It is not allowed at all. | It needs a separate permit. | Only acoustic music is allowed.
+#q What is needed if the family serves alcohol? | A free permit | An extra fee | A security guard | A licensed bartender
+#sec
+Omar: Okay, I'll apply for that. How do I pay for the booking?
+Clerk: I can take a credit card over the phone. Full payment is required to hold the date. If you cancel at least thirty days before, you'll get a full refund minus a ten-dollar fee.
+Omar: That sounds reasonable. Let me get my card.
+Clerk: Sure. And I'll email you the confirmation with a map showing where to park. The lot near the shelter is small, so I'd suggest people use the overflow lot on Hill Road.
+#q What happens if the man cancels thirty days before the event? | He will get most of his money back. | He will lose the full fee. | He will pay an extra fee. | He can change the date for free.
+#q What does the clerk suggest about parking? | Guests should use another lot. | Guests should park on the street. | Guests should take the bus. | Parking must be reserved.
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Tessa: Hugo, didn't you say you live near Cedar Station?
+Hugo: Yeah, about five minutes from there. Why?
+Tessa: I just moved two blocks from the station. I was wondering if you'd be interested in carpooling. My car just sits there all week.
+Hugo: Huh. I usually take the train, but it's crowded, and I have to transfer twice. It takes me almost an hour.
+Tessa: Driving takes about thirty-five minutes if we leave before seven-thirty. And the company gives a free reserved parking spot to anyone who carpools.
+Hugo: Really? I didn't know that. What time do you usually leave work?
+Tessa: Five o'clock, most days. Sometimes later on Thursdays because of the team meeting.
+Hugo: Five works for me. On Thursdays I could just take the train home if you're late.
+Tessa: Perfect. And we could split the gas.
+Hugo: Sure. Or maybe I could drive one week a month? My car's old, but it runs fine.
+Tessa: That's fair. Let's try it next week and see how it goes.
+#q What does Tessa suggest? | Sharing rides to work | Taking the train together | Moving closer to work | Changing their work hours
+#q Why does Hugo dislike taking the train? | It is crowded and requires transfers. | It is too expensive. | It is often late. | The station is far from his home.
+#q What does the company offer carpoolers? | A free parking spot | A gas allowance | Flexible hours | A transit pass
+#q What will Hugo do on Thursdays if Tessa is late? | Take the train home | Wait for her | Drive himself | Work late too
+#q How will Hugo help with the costs? | By sharing gas and sometimes driving | By paying for parking | By buying Tessa lunch | By paying for car repairs
+
+== L3
+#ctx You will hear a nurse speaking to people at a blood donation clinic.
+Nurse: Good morning, everyone, and thank you for coming in today. My name is Anika, and I'm going to explain what will happen during your visit.
+Nurse: First, you'll complete a short questionnaire on one of the tablets. It asks about your health, travel, and any medication you take. It's important to answer honestly. Your answers are private.
+Nurse: Next, you'll meet a nurse in a private room. We'll check your temperature, blood pressure, and iron level with a small finger prick. If your iron is low, you won't be able to donate today, but we'll tell you how to improve it.
+Nurse: The donation itself takes only about ten minutes. Most people feel fine, but if you feel dizzy or warm, tell a staff member right away.
+Nurse: After you donate, please stay in the refreshment area for at least fifteen minutes. Have some juice and a snack. It helps your body recover.
+Nurse: For the rest of today, drink extra water and avoid heavy lifting or intense exercise. And please don't remove your bandage for at least four hours. You can donate again in about eight weeks.
+#q What is the first step for donors? | Completing a questionnaire | Having their iron tested | Meeting a doctor | Having a snack
+#q Why might some people not be able to donate today? | Their iron level is low. | They arrived late. | They did not eat breakfast. | They have donated before.
+#q! How long does the donation itself take? | About ten minutes | About fifteen minutes | About four hours | About eight minutes
+#q What should donors do right after donating? | Stay in the refreshment area | Go home immediately | Do light exercise | Remove their bandage
+#q What should donors avoid for the rest of the day? | Heavy lifting | Drinking water | Eating snacks | Driving
+#q When can people donate again? | In about eight weeks | In four hours | In fifteen days | Next month
+
+== L4
+#ctx You will hear a news report.
+Reporter: A dog that went missing during a family camping trip in northern Ontario has been found safe, more than two hundred kilometres from where it disappeared.
+Reporter: Biscuit, a three-year-old beagle, ran into the woods near Lake Nipigon in late July after being frightened by a thunderstorm. His owners, the Fournier family, searched for four days before returning home to Thunder Bay.
+Reporter: Last Tuesday, a truck driver spotted a thin beagle at a gas station on the Trans-Canada Highway and took him to a nearby animal shelter. Staff scanned the dog and found a microchip, which led them to the Fourniers.
+Reporter: It is still not clear how Biscuit travelled so far. Shelter staff believe he may have followed the highway or jumped into a vehicle.
+Reporter: The family says Biscuit lost several kilograms but is otherwise healthy. They are reminding pet owners to keep their microchip contact information up to date, since that is how they were reached.
+#q Why did the dog run away? | It was frightened by a storm. | It chased a wild animal. | It was left at a gas station. | It escaped from a car.
+#q! How long did the family search before going home? | Four days | Two weeks | One day | Three days
+#q Who found the dog? | A truck driver | A camper | A police officer | A shelter worker
+#q How were the owners identified? | Through a microchip | Through a collar tag | Through social media | Through a newspaper ad
+#q What advice does the family give? | Keep microchip details current | Never take dogs camping | Keep dogs on a leash | Train dogs not to fear storms
+
+== L5
+#ctx You will hear three friends planning a road trip.
+Jade: Okay, so we have five days in September. I really want to drive through the Rockies, from Calgary to Jasper.
+Liam: Me too. But I don't want to spend the whole time in the car. Last road trip, we drove eight hours a day and barely got out.
+Rosa: Agreed. Calgary to Jasper is only about five hours if you drive straight. We could take three days and stop a lot.
+Jade: Where should we stay? I was thinking camping. It's much cheaper than hotels.
+Liam: In September? It can go below zero at night in the mountains. I don't have a warm enough sleeping bag.
+Rosa: What about a mix? Camp for two nights at Lake Louise if the weather is good, and stay in a cabin in Jasper.
+Jade: That works. And we could rent sleeping bags in Calgary.
+Liam: What about the park pass? Do we need one?
+Rosa: Yes, you need a pass for national parks. A group pass for a car is about twenty-two dollars a day, or we could just buy the annual one for around one hundred and fifty.
+Jade: For five days, the daily pass makes more sense.
+Liam: Okay. I'll look up campsites. They book up fast, even in September.
+Rosa: And I'll find a cabin in Jasper. Jade, can you plan the hikes? You're the one who loves hiking.
+Jade: Happily.
+#q What does Liam not want to do on the trip? | Spend too much time driving | Go camping | Visit Jasper | Go hiking
+#q Why does Liam object to camping every night? | It may be too cold. | It is too expensive. | He doesn't like the outdoors. | The campsites are full.
+#q What does Rosa suggest for accommodation? | Camping and a cabin | Hotels every night | Camping every night | Staying with friends
+#q How will they solve the sleeping bag problem? | Rent sleeping bags | Buy new ones | Borrow them from friends | Stay in hotels
+#q Why does Jade prefer the daily park pass? | It is cheaper for a short trip. | It includes camping. | It can be bought online. | The annual pass is sold out.
+#q What will Liam do? | Look up campsites | Plan the hikes | Book a cabin | Rent a car
+#q Why does Liam need to act quickly? | Campsites fill up quickly. | Prices will rise soon. | The park will close in September. | He is leaving town.
+#q Why will Jade plan the hikes? | She loves hiking. | She has been there before. | She has a hiking guidebook. | She is the best driver.
+
+== L6
+#ctx You will hear a discussion on a radio program about giving children an allowance.
+Host: Should children receive a weekly allowance? And should they have to earn it by doing chores? I'm speaking with Victor Chen, a financial educator, and Anika Bose, a family counsellor.
+Victor: I strongly believe children should get an allowance, starting around age six. Managing even a few dollars teaches them about choices. If they spend everything on candy, they can't buy the toy they want next week. That's a lesson you can't learn from a textbook.
+Anika: I agree that children need experience with money. Where I disagree is tying it to chores. Things like making your bed or setting the table should be part of being in a family, not a job. If you pay for them, some children start asking, "What will you pay me?" for everything.
+Victor: That's a fair concern. In my own home, regular chores are expected and unpaid. But I do pay for extra jobs, like washing the car or raking leaves. That teaches them that extra work can earn extra money.
+Anika: I could support that. Another thing I'd add is that parents should let children make mistakes. If a child wastes their allowance, the parent shouldn't step in and buy the thing anyway.
+Victor: Absolutely. A small mistake at eight is much cheaper than a big mistake at twenty-five.
+Host: It sounds like you agree more than you disagree.
+Anika: I think we do.
+#q At what age does Victor recommend starting an allowance? | Around six | Around ten | Around eight | Around twelve
+#q What is Victor's main reason for an allowance? | It teaches children about choices. | It rewards good grades. | It helps parents save money. | It prepares children for jobs.
+#q Why does Anika disagree with paying for chores? | Regular chores should be part of family life. | Children do chores badly. | It costs parents too much. | Children should not have money.
+#q What does Victor pay his children for? | Extra jobs | Making their beds | Good behaviour | Setting the table
+#q What does Anika say parents should do when children waste money? | Let them experience the result | Give them more money | Take away their allowance | Buy the item for them
+#q What is the relationship between the speakers' views? | They mostly agree. | They completely disagree. | They agree only on chores. | They have no opinions.
+
+== R1
+#passage
+To all residents of Parkview Towers,
+The building's two elevators are now more than thirty years old, and after several breakdowns this year, the condo board has approved a full replacement. We know this work will be inconvenient, and we want to explain the plan in advance.
+Work will be done on one elevator at a time, so one elevator will remain in service throughout the project. Elevator A will be replaced from October 7 to November 15. Elevator B will be replaced from November 18 to December 27. Each replacement will take about six weeks.
+Since there will be only one working elevator, waiting times will be longer, especially in the mornings between 7:30 and 9:00. Residents who are able to use the stairs are encouraged to do so, particularly those living on lower floors.
+Moving in or out of the building will not be allowed during the project, except in emergencies. Large deliveries, such as furniture, must be booked with the building manager at least 48 hours in advance.
+Residents with mobility challenges who are worried about access should contact the building manager. We will try to arrange help, such as scheduled elevator times.
+The new elevators will be faster, quieter, and more energy-efficient. We thank you for your patience.
+Parkview Towers Condo Board
+#q Why are the elevators being replaced? | They are old and have broken down. | They are too small. | The city requires it. | Residents complained about the noise.
+#q How will the work be organized? | One elevator will be replaced at a time. | Both elevators will be closed for six weeks. | The work will be done only at night. | Residents will vote on the dates.
+#q When will waiting times probably be longest? | In the morning | At lunchtime | In the evening | On weekends
+#q What is not allowed during the project? | Moving in or out | Receiving deliveries | Using the stairs | Having guests
+#q What should residents with mobility challenges do? | Contact the building manager | Use the stairs | Stay with family | Apply for a rent reduction
+#q What is one benefit of the new elevators? | They will use less energy. | They will be larger. | They will need fewer repairs. | They will be cheaper to run.
+#resp
+Dear Condo Board,
+Thank you for the detailed notice. I live on the fourteenth floor, so using the stairs is not really [7] for me, but I understand the work is necessary.
+I have one concern. I recently [8] a new sofa, and the store has scheduled delivery for October 21. Since this is during the project, I will [9] the building manager this week to book the elevator.
+Also, my elderly mother will be [10] with me in November. She uses a walker. Would it be possible to arrange a time when the elevator could be [11] for her when she arrives?
+Thank you,
+Grace Liang, Unit 1407
+#b 7 | possible | necessary | dangerous | allowed
+#b 8 | ordered | sold | repaired | moved
+#b 9 | contact | avoid | replace | visit
+#b 10 | staying | working | arguing | travelling
+#b 11 | reserved | replaced | repaired | closed
+
+== R2
+#diagram
+<div class="dg"><h3>Northlink Home Internet Plans</h3>
+<table><tr><th>Plan</th><th>Speed</th><th>Data</th><th>Monthly price</th><th>Contract</th><th>Extras</th></tr>
+<tr><td>Basic</td><td>50 Mbps</td><td>200 GB</td><td>$45</td><td>None</td><td>—</td></tr>
+<tr><td>Plus</td><td>300 Mbps</td><td>Unlimited</td><td>$65</td><td>1 year</td><td>Free modem rental</td></tr>
+<tr><td>Max</td><td>1 Gbps</td><td>Unlimited</td><td>$85</td><td>2 years</td><td>Free modem, streaming service included</td></tr>
+<tr><td>Student</td><td>150 Mbps</td><td>Unlimited</td><td>$40</td><td>None</td><td>Valid student ID required</td></tr>
+</table><p>Installation: $60 (free with Plus or Max). Modem rental (Basic and Student): $8/month.<br>Cancelling a contract early: $20 for each remaining month.</p></div>
+#email
+Hi Jun,
+I finally chose an internet plan for our new place. Since we're both students, I picked the [1] plan. It's only $40 a month, and there's no contract, which is good because we might move next year.
+We'll need to pay [2] for installation, and we'll also have to rent a modem for [3] a month.
+I thought about the Plus plan, because installation is free, but it requires a [4] contract.
+We'll just need to show our [5] when we sign up.
+Kai
+#b 1 | Student | Basic | Plus | Max
+#b 2 | $60 | nothing | $8 | $20
+#b 3 | $8 | $20 | $60 | $40
+#b 4 | one-year | two-year | monthly | six-month
+#b 5 | student ID | lease | credit card | modem
+#q Which plan includes a streaming service? | Max | Plus | Basic | Student
+#q What is the only plan with limited data? | Basic | Student | Plus | Max
+#q A customer on the Max plan cancels with ten months left. How much will they pay? | $200 | $20 | $85 | $850
+
+== R3
+#passage
+A. Every winter, thousands of Canadians head out onto frozen lakes to go ice fishing. They drill a hole in the ice, drop in a line, and wait. For many, the activity is less about catching fish and more about spending time outdoors with friends and family during the long, cold months.
+B. Safety is the most important part of ice fishing. Experts recommend at least ten centimetres of clear, solid ice for walking, and much more for vehicles. Ice thickness can vary greatly on the same lake, especially near rivers, docks, and areas with moving water. Many anglers carry ice picks, which can help them pull themselves out if they fall through.
+C. Some people fish in the open, but many use ice huts, small shelters that block the wind. Some huts are simple tents, while others are permanent wooden cabins with heaters, benches, and even small kitchens. In some popular spots, entire villages of huts appear on the ice each winter.
+D. Ice fishing is regulated like other fishing. Anglers need a licence, and there are limits on the number and size of fish they can keep. In many areas, huts must be removed by a certain date in spring, before the ice begins to melt. Owners who leave huts behind can be fined.
+#s Ice thickness may be different in different parts of a lake. | B
+#s Some shelters on the ice have heating. | C
+#s Huts must be taken off the ice before spring. | D
+#s Many people go ice fishing mainly to enjoy time with others. | A
+#s Special tools can help someone who falls through the ice. | B
+#s A licence is needed to go ice fishing. | D
+#s Groups of huts can look like small communities. | C
+#s Ice fishing is more popular than summer fishing. | E
+#s Anglers fish through a hole they make in the ice. | A
+
+== R4
+#passage
+Borrowing a Drill: The Rise of Tool Libraries
+Most people who own a power drill use it for only a few minutes over its entire life. That simple fact has inspired a growing number of Canadian communities to open tool libraries, places where members can borrow tools instead of buying them.
+Tool libraries work much like book libraries. Members pay a small annual fee, often between thirty and sixty dollars, and can borrow items such as ladders, saws, lawn mowers, and sewing machines for a week at a time. Some also offer workshops where volunteers teach basic repair and woodworking skills.
+Supporters say tool libraries save money and space, especially for people living in apartments. They also reduce waste. Fewer tools need to be manufactured, and broken items are often repaired by volunteers instead of being thrown away.
+The model has challenges. Many tool libraries depend on volunteers and donations, and some have closed after losing their space or key organizers. Tools can also be damaged or not returned on time, although most libraries report that these problems are rare.
+"Our members take care of things because they know their neighbours will use them next," says Rachel Kim, who runs a tool library in Winnipeg. She hopes more cities will offer space in public buildings so that libraries can grow.
+#q What fact inspired tool libraries? | Most tools are rarely used. | Tools are becoming more expensive. | People do not know how to use tools. | Hardware stores are closing.
+#q What do some tool libraries offer besides tools? | Workshops | Free delivery | Discounts at stores | Storage space
+#q How do tool libraries reduce waste? | Fewer tools are made and many are repaired. | They sell used tools. | They recycle broken tools. | They use less packaging.
+#q What problem have some tool libraries faced? | Losing space or organizers | Too many members | High insurance costs | Theft of tools
+#q What does Rachel Kim hope for? | That cities will provide space | That members will pay higher fees | That stores will donate tools | That libraries will stay small
+#comment
+I joined our local tool library last year when I wanted to build a garden bed. Instead of [6] two hundred dollars on a saw I'd use once, I borrowed one for a week. A volunteer even showed me how to use it [7]. I've since borrowed a carpet cleaner and a ladder. The fee was only forty dollars, so I've [8] saved a lot. I agree with the writer that the biggest problem is space. Ours is in a church basement, and it's very [9]. I hope the city will [10] Rachel Kim's idea.
+#b 6 | spending | saving | earning | lending
+#b 7 | safely | quickly | rarely | badly
+#b 8 | already | never | hardly | still
+#b 9 | crowded | expensive | modern | quiet
+#b 10 | support | reject | forget | question
+
+== W1
+#title Missing an Exam
+#info You are taking an evening course at a local college. On the day of the midterm exam, you were unable to attend because of an emergency.
+#task Write an email to your instructor in about 150-200 words. Your email should do the following things:
+#point Explain why you missed the exam.
+#point Describe how this affects you.
+#point Ask what options you have.
+#sample
+Dear Professor Martin,
+My name is Lina Haddad, and I am a student in your Tuesday evening Introduction to Accounting course. I am writing because I missed the midterm exam last night, and I would like to explain what happened.
+Yesterday afternoon, my father was taken to the hospital with chest pains. As I am his only family member in the city, I had to go with him and stay until the doctors had done several tests. I did not leave the hospital until almost midnight. I am happy to say he is now stable, and I can provide a note from the hospital if needed.
+I am very concerned because the midterm is worth thirty percent of the final grade, and I had studied hard for it. I would not like this situation to affect my chances of passing the course, especially since I need it for my program.
+Could you please let me know if it is possible to write the exam on another date? I am available any evening this week or next. If a make-up exam is not possible, I would appreciate knowing whether the weight could be moved to the final exam.
+Thank you for your understanding.
+Sincerely,
+Lina Haddad
+== W2
+#title Office Layout
+#info Your company is moving to a new office. Employees have been asked which office design they prefer.
+#optA An open-plan office, where everyone works at shared tables in one large room.
+#optB An office with small private cubicles for each employee.
+#sample
+I would prefer Option B, an office with small private cubicles.
+The main reason is concentration. Much of my work involves reading reports and checking numbers carefully. In an open office, there are constant interruptions: phone calls, conversations and people walking past. Research has shown that people in open offices are often less productive because of noise and distractions. A cubicle, even a small one, would give each person a quieter space to focus.
+Another reason is privacy. Many of us make phone calls to clients about personal matters, such as payments or health benefits. It is uncomfortable for both the employee and the client when everyone nearby can hear. Private cubicles would make these conversations more professional.
+I understand that open offices can encourage teamwork and make it easier to share ideas. However, the company could provide a few meeting rooms and a common area for team discussions. This way, employees could collaborate when they need to and still have a quiet place to work the rest of the time. For these reasons, I believe cubicles are the better choice.
+
+== S1
+#text A friend of yours is thinking about adopting a dog. Give your friend some advice before they decide.
+#sample
+That's exciting, but it's a big decision, so think carefully first. My first piece of advice is to consider your schedule. Dogs need attention every day. They need walks at least twice a day, and they shouldn't be left alone for nine or ten hours. If you work long hours, you might need a dog walker, which costs money. Second, think about the costs. Besides food, there are vet visits, vaccines, insurance, grooming and toys. It can easily be over a thousand dollars a year. Third, choose the right dog for your lifestyle. If you live in a small apartment, a calm, smaller dog might be better than a high-energy breed. Shelters are great places to look, and the staff can help you find a dog with the right personality. Also check your lease, because some buildings don't allow pets. And finally, sign up for a training class. It helps you bond with your dog and avoids problems later.
+== S2
+#text Talk about a time when you had to make a difficult decision. Describe the situation and what you decided.
+#sample
+One of the hardest decisions I've made was whether to leave my job and go back to school. About four years ago, I was working in a bank. The job was stable and paid well, but I wasn't happy. I had always wanted to become a nurse. The problem was that the nursing program took three years, and I would have to live on much less money. My family was worried, and honestly, so was I. I spent months thinking about it. I talked to nurses, visited the college, and made a budget to see if I could manage. In the end, I decided to do it. I kept a part-time job at the bank on weekends, which helped. The three years were really tough, but I graduated last spring, and now I work in a children's hospital. I'm so glad I took the risk. It taught me that being comfortable isn't the same as being happy.
+== S3
+#scene bg=street
+🏢 16 22 60
+🏪 48 26 50 Café
+🚌 74 50 60
+🚶‍♀️ 30 70 40
+🐕 38 76 28
+🚴 58 74 40
+🚦 88 36 40
+🌧️ 52 6 32
+☂️ 22 64 34
+#sample
+This picture shows a busy city street on a rainy day. At the top of the picture, you can see a rain cloud, so it's probably drizzling. On the left side, there's a tall office building, and in the middle there's a café. On the sidewalk at the bottom left, there's a woman walking with an umbrella, and she has a dog on a leash next to her. In the middle of the street, a cyclist is riding past, even though it's raining. On the right side, there's a city bus, and it looks like it's stopped, maybe to pick up passengers. Next to the bus, at the corner, there's a traffic light. It looks like a typical weekday in the city. People are going about their business even though the weather isn't great. I imagine the café is busy with people trying to get out of the rain.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=kitchen
+🍝 44 52 36
+🔥 44 64 24
+💨 44 36 30
+📱 76 60 34
+🧑 72 46 46
+🚨 84 14 30
+#sample
+In this picture, a pot of pasta is cooking on the stove, and I can see a lot of steam coming out of it. The flame is still on high. The person who is cooking is standing on the other side of the kitchen, looking at their phone, and doesn't seem to be paying attention. In the top corner of the room there's a smoke detector. I think the water will boil over and spill onto the stove, and the steam and smoke will set off the smoke alarm. The person will be surprised by the loud noise and drop their phone on the counter. Then they'll rush over to turn off the heat and move the pot. They'll probably open a window and wave a towel under the smoke detector to stop the noise. The pasta might be a bit overcooked, but dinner will probably still be okay.
+== S5
+#scenario You and your sibling want to give your mother a special gift for her 60th birthday. Two ideas have been suggested. Choose the one you prefer.
+#a Spa Day | A full day at a luxury spa, with a massage and lunch. $280.
+#b Cooking Class | A six-week Italian cooking class at a local school, one evening per week. $300.
+#persuade Your sibling prefers the other option. Persuade your sibling that your choice is better.
+#sample
+I know you like the spa day idea, and Mom would definitely enjoy it. But I really think the cooking class is the better gift. First, it lasts much longer. A spa day is wonderful, but it's over in a few hours. The cooking class is six weeks, so she'll have something to look forward to every week. Second, Mom loves trying new recipes, and she always talks about our trip to Italy. Learning to make real pasta and sauces would mean a lot to her, and she'd keep using those skills for years. Third, it's social. Since Dad retired, she's been looking for ways to meet new people. A class is a great way to make friends. The prices are almost the same, only twenty dollars more. And here's a bonus: once she learns, she'll probably cook us an amazing Italian dinner, so the gift is good for us too!
+== S6
+#situation Your friend has started a small business and has asked you to invest five thousand dollars. You like your friend, but you are not sure the business will succeed.
+#a Talk to your friend and explain that you do not want to invest.
+#b Talk to your spouse and explain why you think you should invest.
+#sample
+Hey Nina, thanks for meeting me. I've been thinking a lot about your bakery and your offer to invest. First, I want to say that I really admire you for starting your own business. It takes a lot of courage. But I've decided not to invest the five thousand dollars. It's not because I don't believe in you. It's just that right now, that money is my emergency savings, and I can't afford to take a risk with it. I also don't know much about the food business, so I wouldn't be a very useful partner. But I'd still love to support you in other ways. I can help you with your social media, since that's what I do at work, and I'll definitely tell all my friends and co-workers about the bakery. Maybe once you're more established, we could talk again. I really hope you understand, and that this doesn't change anything between us.
+== S7
+#q Some people think stores should be allowed to open on statutory holidays, while others think they should stay closed so workers can rest. What is your opinion? Explain your reasons.
+#sample
+In my opinion, most stores should stay closed on statutory holidays. My first reason is fairness to workers. Retail employees often work evenings and weekends already, and holidays are one of the few times when families can be together. Many of these workers earn low wages and might feel they can't refuse a holiday shift. Second, I think it's healthy for a society to have a few days when everyone slows down. If stores are closed, people spend time with family, go outside or relax instead of shopping. We don't really need to buy things every single day of the year. Of course, some services must stay open, like hospitals, pharmacies and gas stations, and that makes sense. And tourists might find it inconvenient. But for regular stores, closing for a handful of days a year is a small price to pay to give workers a real break.
+== S8
+#text You are shopping for a winter coat for your sister, who is moving to a cold city. You found the coat below. Call your sister and describe it in detail so she can decide whether to buy it. She cannot see the coat.
+#scene bg=plain
+🧥 46 50 90
+❄️ 80 30 36
+#sample
+Hi, it's me. I'm at the outdoor store, and I found a winter coat I think would be perfect for you. It's a long parka that comes down to just above the knees, so it will keep your legs warm too. The colour is dark green, which you like, and it has a hood with fake fur around the edge that you can take off. It's filled with down, and the tag says it's rated for minus thirty degrees, so it should be fine even in the worst cold. The outside is waterproof, so you won't get wet in the snow. There are two big front pockets with fleece inside to keep your hands warm, and a pocket inside for your phone. It has a zipper and snaps on top, so the wind can't get through. It's a bit heavy, but not too bad. The price is two hundred and forty dollars, but it's twenty percent off this week. Want me to buy it?
