@@ -1,0 +1,1291 @@
+{
+ "id": "t19",
+ "title": "Practice Test 19",
+ "speakers": {
+  "Narrator": "N",
+  "Joyce": "F",
+  "Plumber": "M",
+  "Amir": "M",
+  "Beth": "F",
+  "Advisor": "F",
+  "Reporter": "M",
+  "Kate": "F",
+  "Jamal": "M",
+  "Sun": "F",
+  "Host": "M",
+  "Yusuf": "M",
+  "Claire": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a plumber.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Plumber",
+        "Good morning, Rapid Plumbing. This is Dave."
+       ],
+       [
+        "Joyce",
+        "Hi, Dave. I have a leak under my kitchen sink. There's water on the floor of the cabinet every morning."
+       ],
+       [
+        "Plumber",
+        "Okay. Is it a slow drip, or is water spraying out?"
+       ],
+       [
+        "Joyce",
+        "It's slow. I put a bowl under it, and it fills about halfway overnight."
+       ],
+       [
+        "Plumber",
+        "That's not an emergency, which is good. Have you turned off the water valve under the sink?"
+       ],
+       [
+        "Joyce",
+        "I didn't know there was one."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the woman's problem?",
+        "opts": [
+         "A leak under her sink",
+         "No hot water",
+         "A broken dishwasher",
+         "A blocked toilet"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How serious is the leak?",
+        "opts": [
+         "Water is spraying out.",
+         "It only leaks when it rains.",
+         "It is a slow leak.",
+         "The kitchen is flooded."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What didn't the woman know?",
+        "opts": [
+         "Her pipes were old.",
+         "Plumbers work on weekends.",
+         "There is a valve to turn off the water.",
+         "Leaks can cause mould."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Plumber",
+        "There should be two small handles on the pipes under the sink. Turn them clockwise until they stop. That will stop the leak until I can get there."
+       ],
+       [
+        "Joyce",
+        "Okay, I'll do that. When can you come?"
+       ],
+       [
+        "Plumber",
+        "I can come tomorrow between one and three. Our call-out fee is eighty-five dollars, which includes the first half hour of work. After that, it's ninety dollars per hour plus parts."
+       ],
+       [
+        "Joyce",
+        "Tomorrow afternoon works. I'll be working from home."
+       ],
+       [
+        "Plumber",
+        "Great. One question: how old is the house?"
+       ],
+       [
+        "Joyce",
+        "About fifty years old, I think."
+       ],
+       [
+        "Plumber",
+        "Then the pipes might be original. I'll bring parts in case they need replacing."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How can the woman stop the leak for now?",
+        "opts": [
+         "Use tape on the pipe",
+         "Turn off the main power",
+         "Call another plumber",
+         "Turn the handles under the sink"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the call-out fee include?",
+        "opts": [
+         "A follow-up visit",
+         "The first half hour of work",
+         "One full hour of work",
+         "All parts"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why will the plumber bring extra parts?",
+        "opts": [
+         "He is not sure of the address.",
+         "The woman asked him to.",
+         "The pipes may be old.",
+         "He always does."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Joyce",
+        "Is there anything I should do before you come?"
+       ],
+       [
+        "Plumber",
+        "Just empty the cabinet under the sink so I have room to work, and keep the bowl there in case. Also, if the floor of the cabinet is soft or smells like mould, let me know. Sometimes the wood gets damaged."
+       ],
+       [
+        "Joyce",
+        "Actually, it does smell a little."
+       ],
+       [
+        "Plumber",
+        "Then I'll take a look. If the cabinet floor needs replacing, I can recommend a carpenter."
+       ],
+       [
+        "Joyce",
+        "Thanks. See you tomorrow."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What should the woman do before the plumber arrives?",
+        "opts": [
+         "Empty the cabinet",
+         "Call a carpenter",
+         "Remove the sink",
+         "Buy new pipes"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What might the woman need later?",
+        "opts": [
+         "A cleaner",
+         "An electrician",
+         "A new kitchen",
+         "A carpenter"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Beth",
+        "Amir, are you doing the charity bike ride in June?"
+       ],
+       [
+        "Amir",
+        "I'm thinking about it. Which route are you doing, the fifty-kilometre or the hundred?"
+       ],
+       [
+        "Beth",
+        "The fifty. I'm not ready for a hundred. Why don't you join our office team? There are eight of us so far."
+       ],
+       [
+        "Amir",
+        "I'd like to, but each rider has to raise at least three hundred dollars. I'm not great at asking people for money."
+       ],
+       [
+        "Beth",
+        "Neither am I. But the company is matching every dollar we raise this year, so you'd only need to collect one fifty yourself."
+       ],
+       [
+        "Amir",
+        "Oh, that helps a lot. What's the ride for?"
+       ],
+       [
+        "Beth",
+        "It raises money for the children's hospital. Last year, it paid for a new playroom."
+       ],
+       [
+        "Amir",
+        "That's a good cause. But I haven't ridden a long distance in years."
+       ],
+       [
+        "Beth",
+        "We're doing group practice rides on Sunday mornings, starting next weekend. Just twenty kilometres at first."
+       ],
+       [
+        "Amir",
+        "Okay, I'm in. Send me the registration link."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What are the co-workers discussing?",
+        "opts": [
+         "A new office team",
+         "A cycling race for money prizes",
+         "A hospital visit",
+         "A charity bike ride"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is Amir hesitant?",
+        "opts": [
+         "He doesn't have a bike.",
+         "He is busy in June.",
+         "He doesn't like his co-workers.",
+         "He doesn't like asking for donations."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How will the company help?",
+        "opts": [
+         "By paying the registration fee",
+         "By giving riders a day off",
+         "By buying bikes",
+         "By matching donations"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What did last year's ride pay for?",
+        "opts": [
+         "New bikes",
+         "A hospital wing",
+         "A playroom",
+         "Medical equipment"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the team do on Sunday mornings?",
+        "opts": [
+         "Hold meetings",
+         "Practise riding together",
+         "Visit the hospital",
+         "Collect donations"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an advisor speaking to new students at a university residence.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Advisor",
+        "Welcome to Harbour Hall, everyone! I'm Claire, one of the residence advisors. I live on the third floor, room 312, and I'm here to help you settle in."
+       ],
+       [
+        "Advisor",
+        "Let's start with your key cards. They open the main door, your floor, and your room. If you lose your card, report it at the front desk right away. A replacement costs twenty-five dollars."
+       ],
+       [
+        "Advisor",
+        "Quiet hours are from eleven p.m. to seven a.m. on weeknights, and from one a.m. on weekends. During exam periods, quiet hours are twenty-four hours a day."
+       ],
+       [
+        "Advisor",
+        "Guests are welcome, but they must sign in at the front desk and leave by midnight. Overnight guests are allowed only on weekends, and you have to get permission from your roommate first."
+       ],
+       [
+        "Advisor",
+        "The kitchen on each floor is shared. Please clean up immediately after you cook and label your food in the fridge. Every Friday, anything unlabelled is thrown out."
+       ],
+       [
+        "Advisor",
+        "Finally, I'll be holding a floor meeting on Wednesday at eight p.m. in the common room. We'll talk about roommate agreements, and there will be free pizza."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What should students do if they lose their key card?",
+        "opts": [
+         "Ask their roommate for theirs",
+         "Report it at the front desk",
+         "Email the advisor",
+         "Wait until Friday"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When are quiet hours twenty-four hours a day?",
+        "opts": [
+         "On holidays",
+         "On weekends",
+         "During exams",
+         "In the first week"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is required for overnight guests?",
+        "opts": [
+         "Permission from the roommate",
+         "Approval from the university",
+         "A fee",
+         "A guest card"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens to unlabelled food every Friday?",
+        "opts": [
+         "It is thrown out.",
+         "It is moved to the common room.",
+         "It is given away.",
+         "It is labelled by the advisor."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will happen on Wednesday?",
+        "opts": [
+         "A floor meeting",
+         "Room inspections",
+         "A party",
+         "A fire drill"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will be provided at the meeting?",
+        "opts": [
+         "Textbooks",
+         "Room keys",
+         "Free pizza",
+         "Key cards"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "Boaters in Halifax Harbour got a rare sight on Monday morning when a humpback whale appeared just a few hundred metres from the downtown waterfront."
+       ],
+       [
+        "Reporter",
+        "The whale, believed to be a young male, spent about three hours feeding on small fish near the ferry terminal before swimming back toward the open ocean."
+       ],
+       [
+        "Reporter",
+        "Hundreds of people gathered along the boardwalk to watch, and the harbour ferry slowed down and changed its route to avoid the animal."
+       ],
+       [
+        "Reporter",
+        "Marine scientists say humpback whales are sometimes seen near the mouth of the harbour, but it is unusual for one to come this close to the city. They believe large schools of fish brought it in."
+       ],
+       [
+        "Reporter",
+        "Officials are reminding boaters that it is illegal to approach within one hundred metres of a whale, and that drones should also be kept at a safe distance."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did people see in the harbour?",
+        "opts": [
+         "A humpback whale",
+         "A seal",
+         "A group of dolphins",
+         "A shark"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long did the whale stay near the ferry terminal?",
+        "opts": [
+         "About three hours",
+         "All day",
+         "About one hour",
+         "About thirty minutes"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What did the harbour ferry do?",
+        "opts": [
+         "Took passengers to see it",
+         "Followed the whale",
+         "Slowed down and changed its route",
+         "Stopped running"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why do scientists think the whale came close to the city?",
+        "opts": [
+         "It was looking for other whales.",
+         "It was lost.",
+         "It was following fish.",
+         "It was injured."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What are boaters reminded about?",
+        "opts": [
+         "They must not use the harbour.",
+         "They must stay at least one hundred metres away.",
+         "They should feed whales.",
+         "They must report sightings."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing office coverage during the holidays.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Kate",
+        "So, the office will be open between Christmas and New Year's, but only with a small team. We need at least two people each day."
+       ],
+       [
+        "Jamal",
+        "I'm happy to work the twenty-seventh and twenty-eighth. My family celebrates on the twenty-fifth, and the rest of the week is pretty quiet for us."
+       ],
+       [
+        "Sun",
+        "That's great. I'm flying to Vancouver to see my parents on the twenty-third and coming back on the thirtieth, so I can't do those days. But I could work the thirty-first."
+       ],
+       [
+        "Kate",
+        "The thirty-first is usually very quiet. Most clients are on holiday. Maybe we could close at noon that day."
+       ],
+       [
+        "Jamal",
+        "I'd support that. Can we ask the director?"
+       ],
+       [
+        "Kate",
+        "I'll ask. Now, who can work with Jamal on the twenty-seventh and twenty-eighth? I could do the twenty-seventh, but I have a family dinner on the twenty-eighth."
+       ],
+       [
+        "Sun",
+        "What about Leo? He said he wasn't travelling this year."
+       ],
+       [
+        "Jamal",
+        "True. And he mentioned wanting to save his vacation days for the summer."
+       ],
+       [
+        "Kate",
+        "Okay, I'll ask Leo about the twenty-eighth. Also, whoever works those days gets an extra day off in January. That's company policy."
+       ],
+       [
+        "Sun",
+        "Nice. In that case, maybe I'll work the thirty-first and take a long weekend in January."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many people must work each day?",
+        "opts": [
+         "Four",
+         "Only one",
+         "At least three",
+         "At least two"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is Jamal happy to work after Christmas?",
+        "opts": [
+         "His family celebrates earlier and the week is quiet.",
+         "He has no family.",
+         "He needs extra money.",
+         "He prefers working holidays."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When will Sun be away?",
+        "opts": [
+         "All of December",
+         "From the twenty-seventh to the twenty-eighth",
+         "From Christmas to New Year's",
+         "From the twenty-third to the thirtieth"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Kate suggest for the thirty-first?",
+        "opts": [
+         "Closing all day",
+         "Closing at noon",
+         "Having a party",
+         "Working from home"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why can't Kate work the twenty-eighth?",
+        "opts": [
+         "She is travelling.",
+         "She is sick.",
+         "She has a family dinner.",
+         "She is working on the thirty-first."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why might Leo agree to work?",
+        "opts": [
+         "He needs money.",
+         "He wants to save vacation days for summer.",
+         "He likes quiet offices.",
+         "He is new at the company."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do people who work those days receive?",
+        "opts": [
+         "An extra day off in January",
+         "A gift card",
+         "Double pay",
+         "A bonus"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Kate do?",
+        "opts": [
+         "Close the office",
+         "Ask the director and talk to Leo",
+         "Book flights",
+         "Work on the thirty-first"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about advertising junk food to children.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Should advertising of unhealthy food and drinks to children be banned? Quebec has had restrictions since the 1980s, and the federal government has proposed new rules. I'm joined by Dr. Claire Dubois, a pediatrician, and Yusuf Rahimi, a marketing consultant."
+       ],
+       [
+        "Claire",
+        "Children are very easily influenced by advertising. Studies show that young children can't always tell the difference between an ad and a regular program. When they see colourful cartoon characters promoting sugary cereal, they ask their parents for it. Since childhood obesity rates have risen, I think restrictions are necessary."
+       ],
+       [
+        "Yusuf",
+        "I don't disagree that children are vulnerable. But I think the responsibility is mainly with parents. They're the ones buying the food. Banning ads could hurt businesses and the TV channels and websites that depend on advertising money."
+       ],
+       [
+        "Claire",
+        "Parents do play the main role, but they're up against companies that spend billions of dollars. And today, advertising isn't just on TV. It's in games, videos, and social media, where parents can't always see it."
+       ],
+       [
+        "Yusuf",
+        "That's a fair point about online ads. They're much harder to control. My worry is how we define unhealthy. Is a granola bar junk food? What about juice?"
+       ],
+       [
+        "Claire",
+        "Clear rules are important, and health experts have already proposed specific limits for sugar, salt, and fat."
+       ],
+       [
+        "Yusuf",
+        "If the rules are clear and fair to all companies, I could accept restrictions, especially online."
+       ],
+       [
+        "Host",
+        "So you see some common ground?"
+       ],
+       [
+        "Claire",
+        "I think we do."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Claire support restrictions?",
+        "opts": [
+         "Parents asked for them.",
+         "Companies requested them.",
+         "Children are easily influenced by ads.",
+         "Ads are too expensive."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Yusuf believe?",
+        "opts": [
+         "Junk food is healthy.",
+         "Ads should be banned completely.",
+         "Parents are mainly responsible.",
+         "Children do not watch ads."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What point does Claire make about modern advertising?",
+        "opts": [
+         "It appears in games and social media.",
+         "It is less effective than before.",
+         "It is only on television.",
+         "It is cheaper than before."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What concern does Yusuf raise about the rules?",
+        "opts": [
+         "Whether parents will agree",
+         "How to define unhealthy food",
+         "When they will start",
+         "Who will pay for them"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What has already been proposed, according to Claire?",
+        "opts": [
+         "Specific limits for sugar, salt, and fat",
+         "Free healthy snacks at school",
+         "Bans on all food ads",
+         "A tax on junk food"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is Yusuf willing to accept?",
+        "opts": [
+         "Clear and fair restrictions",
+         "Restrictions only on TV",
+         "A complete ban",
+         "No restrictions"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Ms. Harrington,",
+    "Thank you for contacting Northern Shield Insurance about the water damage in your basement on February 12. Your claim number is NS-448210. This letter explains the next steps.",
+    "An adjuster, Mr. Leon Park, will contact you within two business days to arrange an inspection. He will need to see the damaged areas, so please do not throw away damaged items such as carpets or furniture until he has visited. If you have already removed items for safety reasons, please keep photos and receipts.",
+    "Your policy covers sudden and accidental water damage, such as a burst pipe. It does not cover damage caused by slow leaks over a long period of time or by groundwater flooding. After the inspection, the adjuster will confirm what is covered.",
+    "If your home needs drying or cleaning to prevent mould, you may hire a professional restoration company before the inspection. These costs are usually covered, but please keep all invoices.",
+    "Your policy has a deductible of $1,000. This means that the first $1,000 of the repair cost will be your responsibility.",
+    "Please contact me if you have any questions.",
+    "Sincerely,",
+    "Brenda Kowalski",
+    "Claims Representative"
+   ],
+   "resp": [
+    "Dear Ms. Kowalski,",
+    "Thank you for your letter. The damage was [7] by a pipe that burst on a very cold night, so I believe it should be covered.",
+    "Before I received your letter, I had to [8] the wet carpet, because it was starting to smell. I took photos of it first, and I still have it in my garage if Mr. Park would like to [9] it.",
+    "I have also hired a restoration company, which has placed fans and machines in the basement to [10] the area. I will keep their invoice.",
+    "I am available any day this week after 2 p.m. I look forward to [11] from Mr. Park.",
+    "Sincerely,",
+    "Gail Harrington"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask for a payment",
+      "To deny an insurance claim",
+      "To explain the next steps of an insurance claim",
+      "To sell a new insurance policy"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why should Ms. Harrington keep damaged items?",
+     "opts": [
+      "The adjuster needs to see them.",
+      "The insurance company will collect them.",
+      "She can sell them later.",
+      "They might be repaired."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What type of damage does the policy cover?",
+     "opts": [
+      "All types of water damage",
+      "Slow leaks",
+      "Groundwater flooding",
+      "Sudden and accidental water damage"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What can Ms. Harrington do before the inspection?",
+     "opts": [
+      "Hire a company to dry and clean her home",
+      "Cancel her policy",
+      "Replace her furniture",
+      "Start major renovations"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does the deductible mean?",
+     "opts": [
+      "The claim is limited to $1,000.",
+      "She will receive $1,000 immediately.",
+      "She must pay the first $1,000.",
+      "The insurance pays $1,000 extra."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who will contact Ms. Harrington within two business days?",
+     "opts": [
+      "An adjuster",
+      "A restoration company",
+      "Brenda Kowalski",
+      "A plumber"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "caused",
+      "reported",
+      "fixed",
+      "stopped"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "buy",
+      "clean",
+      "repair",
+      "remove"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "see",
+      "install",
+      "buy",
+      "throw away"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "heat",
+      "dry",
+      "flood",
+      "paint"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "hearing",
+      "calling",
+      "meeting",
+      "paying"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Metro Transit — Fare Options</h3>\n<table><tr><th>Fare type</th><th>Price</th><th>Valid for</th><th>Notes</th></tr>\n<tr><td>Single ride</td><td>$3.25</td><td>90 minutes, transfers included</td><td>—</td></tr>\n<tr><td>Day pass</td><td>$11.00</td><td>Unlimited rides until end of service</td><td>—</td></tr>\n<tr><td>Monthly pass</td><td>$105</td><td>Unlimited rides for one calendar month</td><td>—</td></tr>\n<tr><td>Student monthly pass</td><td>$62</td><td>Unlimited rides for one calendar month</td><td>Ages 13–24, valid student ID</td></tr>\n<tr><td>Senior monthly pass</td><td>$45</td><td>Unlimited rides for one calendar month</td><td>Ages 65+</td></tr>\n</table><p>Children under 12 ride free with a paying adult (up to 3 children).<br>Airport line: $5 extra for single rides, included in monthly passes.</p></div>",
+   "email": [
+    "Hi Lucas,",
+    "I've worked out the best transit option for our visit. Since we're staying for five days and we'll travel a lot, I'll buy [1] for each day. That's cheaper than paying for four or five single rides.",
+    "The kids are both under twelve, so they'll ride [2] with us.",
+    "Your mom is seventy, but she'll only be here for a week, so the [3] pass isn't worth it.",
+    "When we take the airport line, single riders pay an extra [4], so I'll make sure we have day passes that day too.",
+    "Also, your cousin Emma is twenty and a student, so if she stays all month, she should get the [5] pass for $62.",
+    "Talk soon,",
+    "Nadia"
+   ],
+   "qs": [
+    {
+     "q": "How long can a passenger use a single-ride ticket?",
+     "opts": [
+      "90 minutes",
+      "One full day",
+      "Until the end of service",
+      "One month"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who can buy the student monthly pass?",
+     "opts": [
+      "People aged 13 to 24 with a student ID",
+      "Anyone under 30",
+      "All university students",
+      "Children under 12"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is included in monthly passes?",
+     "opts": [
+      "Free rides for friends",
+      "Parking at stations",
+      "Use of the airport line at no extra cost",
+      "Bike rental"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "a monthly pass",
+      "a student pass",
+      "a single ride",
+      "a day pass"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "for $11",
+      "free",
+      "for $3.25",
+      "half price"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "single",
+      "student",
+      "day",
+      "senior monthly"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "$5",
+      "$45",
+      "$3.25",
+      "$11"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "single",
+      "senior",
+      "day",
+      "student monthly"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Canada has one of the longest coastlines in the world, and for more than two hundred years, lighthouses helped ships travel safely along it. At one time, there were hundreds of staffed lighthouses, where keepers and their families lived and worked, often in very isolated places.",
+    "B. Since the 1980s, most lighthouses have been automated. Modern GPS and electronic navigation systems mean that ships no longer depend on them as much. Today, only a small number of lighthouses in British Columbia and Newfoundland still have keepers, who also report weather conditions and sometimes help with rescues.",
+    "C. As lighthouses lost their original purpose, many fell into poor condition. In 2010, the federal government passed a law to protect historic lighthouses, allowing communities and non-profit groups to take ownership of them. Groups must show that they have a plan and money to maintain the buildings.",
+    "D. Many lighthouses have found new lives. Some have become museums, cafés, or small inns where visitors can spend the night. Others host art exhibitions and weddings. Supporters say these projects bring tourists to small coastal towns and keep an important part of Canadian history alive."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some lighthouses now offer overnight stays.",
+     "ans": "D"
+    },
+    {
+     "s": "Only a few lighthouses still have keepers.",
+     "ans": "B"
+    },
+    {
+     "s": "A law made it possible for communities to own lighthouses.",
+     "ans": "C"
+    },
+    {
+     "s": "Lighthouse keepers' families often lived far from other people.",
+     "ans": "A"
+    },
+    {
+     "s": "Groups must prove they can pay for upkeep.",
+     "ans": "C"
+    },
+    {
+     "s": "Electronic systems have reduced ships' need for lighthouses.",
+     "ans": "B"
+    },
+    {
+     "s": "Lighthouse projects can attract visitors to small towns.",
+     "ans": "D"
+    },
+    {
+     "s": "Lighthouses guided ships for over two centuries.",
+     "ans": "A"
+    },
+    {
+     "s": "Most lighthouses are now owned by private families.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "No More Late Fees: Libraries Change Their Rules",
+    "For decades, returning a library book late meant paying a few cents for every day it was overdue. In the past few years, however, many Canadian public libraries, including those in Toronto, Calgary, and Vancouver, have eliminated late fees.",
+    "Library leaders say the change is about access. Fines can create a barrier for low-income families. When a family owes money, children may stop using the library completely because their cards are blocked or because they feel embarrassed. In some cities, many of the blocked accounts belonged to children.",
+    "Some people worried that without fines, books would never come back. But the evidence so far suggests otherwise. Several libraries report that return rates stayed about the same, and in some cases, more borrowers returned. Libraries still charge for items that are lost or badly damaged.",
+    "Fines also brought in less money than many people assumed, and collecting them took staff time. Some libraries say that eliminating fines allowed staff to focus on helping visitors instead of handling small payments.",
+    "\"A library should be a place where everyone feels welcome,\" says Rania Haddad, a librarian in Ottawa. \"Late fees sent the opposite message.\""
+   ],
+   "comment": [
+    "When I was a child, I owed the library almost twenty dollars, and my parents couldn't [6] to pay it. I stopped going for years because I was [7]. So when I read that our city had removed late fees, I was really [8]. Last month, I took my own children to get library cards, and we now go [9] week. I'm glad libraries finally [10] that fines kept people like me away."
+   ],
+   "qs": [
+    {
+     "q": "What change have many libraries made?",
+     "opts": [
+      "They stopped charging late fees.",
+      "They opened longer hours.",
+      "They stopped lending books.",
+      "They raised late fees."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why did libraries make this change?",
+     "opts": [
+      "Books were returned too early.",
+      "Staff asked for it.",
+      "They wanted to save paper.",
+      "Fines prevented some people from using the library."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happened to return rates in several libraries?",
+     "opts": [
+      "They fell sharply.",
+      "They are unknown.",
+      "They doubled.",
+      "They stayed about the same."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What do libraries still charge for?",
+     "opts": [
+      "Library cards",
+      "Renewing books",
+      "Lost or damaged items",
+      "Using computers"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What other benefit of removing fines is mentioned?",
+     "opts": [
+      "More books are bought.",
+      "Libraries earn more money.",
+      "Staff can spend more time helping visitors.",
+      "Fewer staff are needed."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "decide",
+      "remember",
+      "afford",
+      "refuse"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "ashamed",
+      "bored",
+      "busy",
+      "proud"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "angry",
+      "worried",
+      "pleased",
+      "confused"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "next",
+      "every",
+      "one",
+      "last"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "forgot",
+      "realized",
+      "denied",
+      "ignored"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your purchase.",
+    "Explain how the cancellation affected you.",
+    "Say what you want the company to do."
+   ],
+   "title": "A Cancelled Concert",
+   "info": "You bought tickets to a concert three months ago. The concert was cancelled one day before the event, and you have not received a refund.",
+   "task": "Write an email to the ticket company in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ticket Services Team,\nI am writing about four tickets I bought through your website on July 2 for the Silver Coast concert at Rogers Arena on October 14. The total cost was $412, and my order number is TK-90215.\nOn October 13, just one day before the event, I received an email saying the concert had been cancelled. The email said that refunds would be processed automatically within ten business days. However, it has now been three weeks, and I have not received any money back.\nThe cancellation caused me several problems. My sister and her husband had travelled from Kamloops for the concert, and they had already booked a hotel for two nights, which they could not cancel. We were all very disappointed, as the tickets were a birthday gift for my sister.\nI would like you to process my full refund of $412 immediately, including the service fees. I would also appreciate an explanation for the delay. If I do not receive a refund within one week, I will contact my credit card company to dispute the charge.\nI look forward to your quick response.\nSincerely,\nMichelle Dubé"
+  },
+  "t2": {
+   "title": "Employee Training Format",
+   "info": "Your company is planning training for all employees next year. Employees are being asked which format they prefer.",
+   "options": [
+    "Online training that employees can complete on their own schedule.",
+    "In-person workshops held at the office twice a month."
+   ],
+   "sample": "I would prefer Option B, in-person workshops at the office.\nMy first reason is that in-person training is more engaging. When I take online courses, I often get distracted by emails and phone calls, and I sometimes just click through the slides without really learning. In a workshop, there is a trainer who can explain difficult points, answer questions and check that everyone understands.\nSecond, workshops allow employees to learn from each other. In our company, people from different departments rarely work together. Training sessions would give us a chance to share experiences, discuss real problems and build relationships across teams. This could improve communication in the whole company.\nI understand that online training is more flexible, especially for employees with busy schedules or those who work part-time. However, the company could record the workshops for people who cannot attend. Overall, I believe in-person workshops would make training more effective and help us become a stronger team."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is thinking about changing careers but is afraid of starting over. Give your friend some advice.",
+   "sample": "Changing careers is scary, but many people do it successfully, even later in life. First, explore before you jump. Talk to people who work in the field you're interested in. Ask them what a typical day is like and what they like and dislike. You might even be able to shadow someone for a day. Second, take a short course or a part-time class while you still have your current job. That way you can see if you really enjoy it without taking a big risk. Third, think about the skills you already have. Many skills, like communication, organization and problem-solving, transfer to almost any job. You're not really starting from zero. Fourth, make a financial plan. If you'll earn less at first, try to save a few months of expenses before you make the change. And finally, remember that it's okay to be a beginner. It's better to try than to always wonder \"what if.\""
+  },
+  "t2": {
+   "text": "Talk about a time when you felt very proud of yourself. Describe what happened.",
+   "sample": "I felt very proud when I passed my citizenship test and became a Canadian citizen, about two years ago. When I first moved here, my English was very basic, and I didn't know much about Canadian history or government. I studied for months. Every evening after work, I read the study guide and practised with an app. My daughter quizzed me at dinner, which became a fun family game. On the day of the test, I was so nervous my hands were shaking, but I knew most of the answers. A few weeks later, I attended the citizenship ceremony. When I said the oath with all the other new citizens, people from about thirty different countries, I almost cried. My family was there taking photos. It wasn't just about passing a test. It reminded me of everything I'd worked for since arriving here, and how far I'd come."
+  },
+  "t3": {
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🪑",
+      "x": 20.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧓",
+      "x": 20.0,
+      "y": 52.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🤧",
+      "x": 46.0,
+      "y": 54.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👩‍⚕️",
+      "x": 74.0,
+      "y": 46.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🗂️",
+      "x": 84.0,
+      "y": 60.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🕒",
+      "x": 50.0,
+      "y": 12.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🪴",
+      "x": 92.0,
+      "y": 74.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "📰",
+      "x": 30.0,
+      "y": 70.0,
+      "s": 24.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a waiting room at a medical clinic. At the top of the picture, there's a clock on the wall, so people can see how long they've been waiting. On the left, an older man is sitting in a chair, and there's a newspaper near him, so maybe he's reading while he waits. In the middle, there's a person who looks sick. They're sneezing or blowing their nose, so they probably have a cold. On the right side, there's a nurse or receptionist standing near a desk with some files, maybe calling the next patient. In the bottom right corner, there's a plant, which makes the room feel a little more comfortable. Overall, it looks like a normal, quiet clinic. I imagine the patients are waiting patiently, and the nurse is about to call someone in to see the doctor."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🏠",
+      "x": 50.0,
+      "y": 30.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🪟",
+      "x": 60.0,
+      "y": 30.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "⚽",
+      "x": 44.0,
+      "y": 64.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "👦",
+      "x": 30.0,
+      "y": 70.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🧓",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 44.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a young boy is playing soccer in front of a house. He's about to kick the ball, and directly behind the ball, there's a large window in the house. I think the boy is going to kick the ball too hard, and it will fly toward the house and hit the window. The glass might crack or even break. The boy will probably be shocked and look around, wondering if anyone saw. On the right side, there's an older man, maybe the owner of the house or a neighbour, and he will probably come over to see what happened. The boy might be scared, but I hope he'll be honest and apologize. Then the man might talk to the boy's parents, and they'll probably agree to pay for the repair. Maybe the boy will learn to play in the park next time."
+  },
+  "t5": {
+   "scenario": "Your cousin is visiting your city for one day. You want to plan a special activity. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Hockey Game",
+    "desc": "Evening NHL game downtown. Exciting atmosphere. $120 per ticket."
+   },
+   "b": {
+    "name": "Mountain Gondola",
+    "desc": "Ride to the top of a mountain, short hike, lunch with a view. $65 per person."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know the hockey game would be exciting, and your cousin loves sports. But I think the mountain gondola is a better choice for her visit. First, she's only here for one day, and the gondola lets her see the whole city from above, the ocean, the mountains, everything. It's something she can't do anywhere else. She can watch hockey on TV at home. Second, it's almost half the price. The game is a hundred and twenty dollars per ticket, while the gondola is sixty-five, and that includes the ride. We could use the savings for a nice dinner afterward. Third, it gives us time to talk. At a hockey game it's so loud that we'd barely be able to have a conversation, and she came here to spend time with us. And we'll have amazing photos to remember the day. Let's do the gondola in the daytime, and maybe watch the hockey game together at a pub that night."
+  },
+  "t6": {
+   "situation": "Your neighbour is having a loud party on a weeknight, and it is already midnight. You have an important job interview early tomorrow morning.",
+   "a": "Talk to your neighbour and ask them to make less noise.",
+   "b": "Talk to your building manager about the noise.",
+   "sample": "Hi, sorry to bother you. I'm Sam, from apartment 204, right below yours. It sounds like a great party, and I'm sorry to be the one to interrupt. The thing is, I have a very important job interview tomorrow morning at eight, and I really need to get some sleep. The music and the noise are coming straight through my ceiling, and I can't fall asleep. Would you mind turning the music down, or maybe moving the party away from the living room? I know it's not easy when friends are over. I'm not trying to ruin your evening, and on a weekend I wouldn't mind at all. It's just that tomorrow is really important for me. Thanks so much for understanding. And maybe next time, if you let me know in advance, I can plan to be out or bring earplugs. Have a good night."
+  },
+  "t7": {
+   "q": "Some people prefer to have many friends, while others prefer to have a few close friends. Which do you prefer? Explain your reasons.",
+   "sample": "Personally, I prefer to have a few close friends rather than many casual ones. My first reason is trust. With close friends, I can share personal problems and know that they'll listen and keep it private. You can't have that kind of trust with fifty people. Second, close friendships take time and energy. I work full-time and have a family, so I don't have time to keep up with a large group. I'd rather spend my free time with people who really matter to me. Third, close friends support you in difficult times. When my father was sick last year, my two best friends brought meals and drove me to the hospital. Acquaintances sent messages, which was nice, but my close friends were really there for me. That said, having a wider social circle can be good for networking and meeting new people, so I'm happy to have both. But if I had to choose, I'd choose quality over quantity."
+  },
+  "t8": {
+   "text": "Your friend wants to start making smoothies at home. You found the blender below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🫙",
+      "x": 46.0,
+      "y": 46.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🍓",
+      "x": 76.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the kitchen store, and I found a blender I think would be good for your smoothies. It's about forty centimetres tall, so it should fit under your kitchen cabinets. The jar is clear plastic, very strong, and it holds about one and a half litres, enough for four big smoothies. It has measurement lines on the side, which is useful. The base is black and quite heavy, so it won't move around on the counter. On the front, there are four buttons: low, medium and high speed, and a special smoothie button that blends for exactly one minute and then stops. It has very strong blades, and the box says it can crush ice and frozen fruit easily. It also comes with two small travel cups with lids, so you can blend directly in the cup and take it to work. The jar is dishwasher-safe. It's one hundred and twenty-nine dollars with a three-year warranty. What do you think?"
+  }
+ }
+}

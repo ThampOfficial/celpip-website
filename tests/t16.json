@@ -1,0 +1,1297 @@
+{
+ "id": "t16",
+ "title": "Practice Test 16",
+ "speakers": {
+  "Narrator": "N",
+  "Lina": "F",
+  "Instructor": "M",
+  "Carlos": "M",
+  "Wei": "F",
+  "Trainer": "F",
+  "Reporter": "M",
+  "Dana": "F",
+  "Kyle": "M",
+  "Farah": "F",
+  "Host": "M",
+  "Simone": "F",
+  "Pierre": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and an instructor at a driving school.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Lina",
+        "Hi, I'd like some information about lessons. I have my learner's licence, and my road test is in six weeks."
+       ],
+       [
+        "Instructor",
+        "Great. Have you done much driving so far?"
+       ],
+       [
+        "Lina",
+        "Some, with my husband. But we argue every time, so I think a professional would be better."
+       ],
+       [
+        "Instructor",
+        "Ha, you're not the first person to say that. We have a package of eight lessons for four hundred and eighty dollars. Each lesson is ninety minutes."
+       ],
+       [
+        "Lina",
+        "Can you pick me up from home?"
+       ],
+       [
+        "Instructor",
+        "Yes, pickup is included if you live within ten kilometres of our office. Otherwise, there's a fifteen-dollar charge each time."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the woman want professional lessons?",
+        "opts": [
+         "She has failed her road test before.",
+         "Her husband does not have a licence.",
+         "Practising with her husband causes arguments.",
+         "Her insurance requires it."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long is each lesson?",
+        "opts": [
+         "Eight hours",
+         "One hour",
+         "Six weeks",
+         "Ninety minutes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When is pickup from home free?",
+        "opts": [
+         "If she takes lessons in the morning",
+         "If she books all eight lessons",
+         "If she lives within ten kilometres",
+         "If she pays in advance"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Lina",
+        "I live about six kilometres away, so that's fine. When are lessons available?"
+       ],
+       [
+        "Instructor",
+        "Weekdays from eight to six. Evenings and weekends are full for the next month, I'm afraid."
+       ],
+       [
+        "Lina",
+        "I work during the day, but I could take long lunch breaks on Tuesdays and Thursdays."
+       ],
+       [
+        "Instructor",
+        "That works. With two lessons a week, you'd finish all eight before your test. And on the day of your road test, you can use our car. It's sixty dollars extra, and it includes a thirty-minute warm-up lesson right before the test."
+       ],
+       [
+        "Lina",
+        "That sounds helpful. I get nervous easily."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why can't the woman have lessons in the evenings?",
+        "opts": [
+         "The school is closed in the evening.",
+         "Evening times are fully booked.",
+         "She works evenings.",
+         "Her husband needs the car."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When will the woman take lessons?",
+        "opts": [
+         "Every morning",
+         "On weekends",
+         "In the evenings",
+         "During lunch on Tuesdays and Thursdays"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is included with the test-day option?",
+        "opts": [
+         "A short warm-up lesson",
+         "Free pickup",
+         "A practice test",
+         "A discount on lessons"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Instructor",
+        "Most people do. One tip: we'll practise parallel parking a lot, because that's where most students lose points on the test here."
+       ],
+       [
+        "Lina",
+        "Oh no, that's exactly what I'm worst at."
+       ],
+       [
+        "Instructor",
+        "Don't worry. By lesson five, you'll be fine. I'll just need a copy of your learner's licence before the first lesson, and you can pay half now and half after lesson four."
+       ],
+       [
+        "Lina",
+        "Perfect. I'll email you a photo of my licence tonight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the instructor say about parallel parking?",
+        "opts": [
+         "It is taught in the last lesson.",
+         "It is easy to learn.",
+         "Many students lose points on it.",
+         "It is not on the road test."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How can the woman pay?",
+        "opts": [
+         "Half now and half later",
+         "After her road test",
+         "After each lesson",
+         "All at once"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Wei",
+        "Carlos, hi. Can I ask you something? Is the construction next door bothering you too?"
+       ],
+       [
+        "Carlos",
+        "Bothering me? It's driving me crazy. They start before seven every morning, even on Saturdays."
+       ],
+       [
+        "Wei",
+        "That's what I thought. I work night shifts at the hospital, so I sleep during the day. I haven't slept properly in two weeks."
+       ],
+       [
+        "Carlos",
+        "That's terrible. I think there are rules about construction hours in the city. I'm pretty sure they're not supposed to start until seven-thirty on weekdays, and nine on Saturdays."
+       ],
+       [
+        "Wei",
+        "Really? So they're breaking the rules?"
+       ],
+       [
+        "Carlos",
+        "It seems like it. We could call the city's bylaw office. But maybe we should talk to the builder first. He might not even know he's bothering anyone."
+       ],
+       [
+        "Wei",
+        "I'm not great at that kind of conversation. Would you come with me?"
+       ],
+       [
+        "Carlos",
+        "Sure. He's usually there around eight. How about tomorrow?"
+       ],
+       [
+        "Wei",
+        "Tomorrow works. Thank you. If that doesn't work, then we'll call the city."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the problem?",
+        "opts": [
+         "Construction work starts too early.",
+         "The street is blocked.",
+         "A building is unsafe.",
+         "A neighbour's dog is noisy."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is the noise especially hard for Wei?",
+        "opts": [
+         "She works from home.",
+         "She is sick.",
+         "She sleeps during the day.",
+         "She has a baby."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Carlos think about construction hours?",
+        "opts": [
+         "Weekend work is not allowed.",
+         "The builder may be breaking city rules.",
+         "There are no rules.",
+         "Work can start at any time."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Carlos suggest doing first?",
+        "opts": [
+         "Talking to the builder",
+         "Calling the police",
+         "Writing a letter to the city",
+         "Moving to another room"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will they do tomorrow?",
+        "opts": [
+         "Speak to the builder together",
+         "Call the bylaw office",
+         "Meet the other neighbours",
+         "Visit the city hall"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a trainer speaking at the start of a first-aid course.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Trainer",
+        "Good morning, everyone, and welcome to Standard First Aid. My name is Farah, and I'll be your instructor for the next two days."
+       ],
+       [
+        "Trainer",
+        "Let me go over a few things. The course runs from nine to five both days, with an hour for lunch. There's a microwave and fridge in the staff room, but no cafeteria in the building, so bring your own lunch or plan to walk to the shops on Main Street."
+       ],
+       [
+        "Trainer",
+        "To receive your certificate, you need to attend both full days and pass a short written test at the end of tomorrow. You'll also need to show the skills in practice, for example, giving CPR to a training mannequin. Don't worry; we'll practise a lot."
+       ],
+       [
+        "Trainer",
+        "You'll be kneeling on the floor quite often, so wear comfortable clothes. Some people bring a small cushion for their knees."
+       ],
+       [
+        "Trainer",
+        "Your certificate will be valid for three years. Many workplaces require it, so check with your employer whether they'll pay you back for the course fee."
+       ],
+       [
+        "Trainer",
+        "Finally, if at any point today a topic is upsetting for you, for example, if you've experienced an emergency in the past, feel free to step out for a few minutes. That's completely fine."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the trainer say about lunch?",
+        "opts": [
+         "Lunch is provided.",
+         "Lunch is thirty minutes.",
+         "Participants should bring food or go to nearby shops.",
+         "There is a cafeteria in the building."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What must participants do to get a certificate?",
+        "opts": [
+         "Practise at home",
+         "Pass an online test",
+         "Attend one day",
+         "Attend both days and pass a test"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should participants wear comfortable clothes?",
+        "opts": [
+         "They will run.",
+         "They will go outside.",
+         "The room is cold.",
+         "They will often kneel on the floor."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How long is the certificate valid?",
+        "opts": [
+         "Two years",
+         "Five years",
+         "One year",
+         "Three years"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the trainer suggest asking employers?",
+        "opts": [
+         "Whether they will pay for the course",
+         "Whether they need first-aid staff",
+         "Whether they have a first-aid kit",
+         "Whether they can give time off"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can participants do if a topic upsets them?",
+        "opts": [
+         "Talk to another trainer",
+         "Go home early",
+         "Leave the room for a while",
+         "Skip the test"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A farmer from Prince Edward Island has set a new Canadian record for the heaviest pumpkin, with a giant squash weighing more than one thousand one hundred kilograms."
+       ],
+       [
+        "Reporter",
+        "Gordon MacLeod, a retired schoolteacher, has been growing giant pumpkins as a hobby for fifteen years. He says the secret is in the soil, which he prepares with compost from his own farm, and plenty of water. At its peak, the pumpkin was growing more than twenty kilograms a day."
+       ],
+       [
+        "Reporter",
+        "Moving the pumpkin to the weigh-off in Charlottetown was not easy. MacLeod needed a tractor, a special lifting harness, and the help of six neighbours."
+       ],
+       [
+        "Reporter",
+        "The pumpkin will be displayed at a local farm market until the end of October. After that, MacLeod plans to save its seeds, which can sell for over one hundred dollars each to other growers."
+       ],
+       [
+        "Reporter",
+        "He says he is already preparing his garden for next year, and hopes to break the world record."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did the farmer achieve?",
+        "opts": [
+         "A world record",
+         "The largest farm in PEI",
+         "A Canadian record for the heaviest pumpkin",
+         "The best soil award"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does MacLeod say is important for growing giant pumpkins?",
+        "opts": [
+         "Growing them indoors",
+         "Good soil and lots of water",
+         "Special seeds from overseas",
+         "Warm weather"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How did he move the pumpkin?",
+        "opts": [
+         "By rolling it",
+         "By cutting it into pieces",
+         "With a tractor and help from neighbours",
+         "With a truck from the city"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will happen to the pumpkin after October?",
+        "opts": [
+         "It will be made into pies.",
+         "Its seeds will be saved.",
+         "It will be sold to a restaurant.",
+         "It will be sent to a museum."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is MacLeod's goal for next year?",
+        "opts": [
+         "To retire from growing",
+         "To teach a class",
+         "To set a world record",
+         "To open a farm market"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing how to reduce paper use in their office.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Dana",
+        "So management wants us to cut paper use by half this year. Any ideas?"
+       ],
+       [
+        "Kyle",
+        "The biggest problem is the printer. People print every email and then leave the pages sitting there. I find stacks of paper nobody picked up every evening."
+       ],
+       [
+        "Simone",
+        "We could set up the printer so you have to tap your ID card before it prints. Then nothing prints unless the person is actually standing there."
+       ],
+       [
+        "Dana",
+        "That's a good idea. My last company did that, and paper use dropped a lot."
+       ],
+       [
+        "Kyle",
+        "What about meetings? Everyone prints the agenda and the slides."
+       ],
+       [
+        "Simone",
+        "We could send everything digitally and have a big screen in the meeting room. Most people bring laptops anyway."
+       ],
+       [
+        "Dana",
+        "True. But some of the older staff really prefer paper. I don't want them to feel left out."
+       ],
+       [
+        "Kyle",
+        "Then we let people print if they really need to, but make digital the default. Nobody's forced."
+       ],
+       [
+        "Simone",
+        "Another thing is the invoices. We still mail paper invoices to clients. Most of them would probably accept email."
+       ],
+       [
+        "Dana",
+        "That would also save money on stamps. Simone, could you contact our biggest clients and ask?"
+       ],
+       [
+        "Simone",
+        "Sure. I'll start with the top twenty."
+       ],
+       [
+        "Kyle",
+        "And I'll talk to IT about the ID card printing."
+       ],
+       [
+        "Dana",
+        "Great. I'll present the plan to management on Friday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is management's goal?",
+        "opts": [
+         "To reduce mailing costs",
+         "To stop printing completely",
+         "To cut paper use by half",
+         "To buy a new printer"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What problem does Kyle describe?",
+        "opts": [
+         "People print too slowly.",
+         "Printed pages are left uncollected.",
+         "The printer is often broken.",
+         "There is not enough paper."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How would ID cards help?",
+        "opts": [
+         "People would pay for printing.",
+         "Pages would only print when the person is there.",
+         "Only managers could print.",
+         "Printing would be faster."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern does Dana raise?",
+        "opts": [
+         "Screens are hard to read.",
+         "Meetings will take longer.",
+         "Some staff prefer paper.",
+         "Laptops are too expensive."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Kyle suggest about printing for meetings?",
+        "opts": [
+         "Make digital the default but allow printing",
+         "Print only the agenda",
+         "Hold fewer meetings",
+         "Ban printing for meetings"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What other benefit of emailing invoices does Dana mention?",
+        "opts": [
+         "Fewer mistakes",
+         "Getting paid faster",
+         "Happier clients",
+         "Saving money on stamps"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Simone do?",
+        "opts": [
+         "Contact major clients",
+         "Talk to IT",
+         "Buy a screen",
+         "Present the plan"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When will the plan be presented?",
+        "opts": [
+         "Tomorrow",
+         "At the end of the year",
+         "On Friday",
+         "Next month"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about banning plastic bags.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Several Canadian cities have banned single-use plastic bags, and some stores charge for paper bags. Has it worked? I'm joined by Pierre Lavoie, who owns three grocery stores, and Simone Ford, from an environmental group."
+       ],
+       [
+        "Simone",
+        "Overall, the results are positive. In cities with bans, we see far fewer bags littering parks, beaches, and waterways. Most shoppers adjusted within a few months and now bring reusable bags."
+       ],
+       [
+        "Pierre",
+        "I agree that people adjusted. But I've noticed something else. Many customers now buy plastic garbage bags, because they used to reuse the grocery bags for garbage. So the plastic didn't disappear. It just moved to a different shelf."
+       ],
+       [
+        "Simone",
+        "That's a real effect, and studies have found it too. But the new garbage bags are thicker and replace only some of the old ones. The total amount of plastic still goes down."
+       ],
+       [
+        "Pierre",
+        "Maybe. My other concern is reusable bags themselves. Some are made of heavy plastic or cotton, and you'd have to use them dozens or even hundreds of times to make up for the resources used to make them."
+       ],
+       [
+        "Simone",
+        "Exactly, which is why the key is to use the same bags for years. The problem is when people forget their bags and buy a new one every time."
+       ],
+       [
+        "Pierre",
+        "In my stores, about a third of customers still forget them."
+       ],
+       [
+        "Host",
+        "So what's the answer?"
+       ],
+       [
+        "Simone",
+        "Keep the ban, but encourage people to keep bags in their car or by the door."
+       ],
+       [
+        "Pierre",
+        "And I'd add a small deposit system, so people can return bags they don't need."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "According to Simone, what is one positive result of bag bans?",
+        "opts": [
+         "Less plastic litter",
+         "Lower prices",
+         "Faster checkout",
+         "More jobs"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Pierre say customers are buying more of?",
+        "opts": [
+         "Food containers",
+         "Cotton bags",
+         "Paper bags",
+         "Plastic garbage bags"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What point does Pierre make about reusable bags?",
+        "opts": [
+         "They are too small.",
+         "They must be used many times to be worthwhile.",
+         "They wear out quickly.",
+         "They are too expensive."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What problem do both speakers mention?",
+        "opts": [
+         "Customers forget their bags.",
+         "Bags are poorly made.",
+         "Stores run out of bags.",
+         "Bans are not enforced."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Simone recommend?",
+        "opts": [
+         "Charging more for paper bags",
+         "Keeping bags in a convenient place",
+         "Banning reusable bags",
+         "Ending the ban"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Pierre add as a solution?",
+        "opts": [
+         "Bigger bags",
+         "A tax on garbage bags",
+         "A deposit system for bags",
+         "Free bags for seniors"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Tenant,",
+    "I am writing to inform you of two changes to your rental unit at 22 Linden Avenue, Unit 3.",
+    "First, as permitted under the provincial Residential Tenancy Act, your monthly rent will increase by 3.5 percent, from $1,800 to $1,863, starting on April 1. This increase is within the maximum allowed this year. Please update any automatic payments before that date.",
+    "Second, I am planning to renovate the bathrooms in all units this spring. The work in your unit is scheduled for March 11 to March 15. During this time, the bathroom will not be usable. To make up for this, I have arranged for you to use the bathroom in Unit 1, which is currently empty, and you will receive a credit of $150 on your March rent.",
+    "Workers will be in your unit between 8:00 a.m. and 4:00 p.m. You do not need to be home, but please remove personal items from the bathroom and make sure any pets are kept in another room or out of the unit.",
+    "The new bathroom will include a new shower, better ventilation, and a larger storage cabinet.",
+    "If you have any questions or concerns, please call me at 778-555-0162.",
+    "Sincerely,",
+    "Martin Brooks",
+    "Landlord"
+   ],
+   "resp": [
+    "Dear Mr. Brooks,",
+    "Thank you for letting me know about the changes. I will [7] my automatic rent payment before April.",
+    "I am happy to hear about the renovation. The current bathroom gets very [8] after a shower, so better ventilation will help.",
+    "I work from home, so I'll be [9] during the work. Is that a problem for the workers?",
+    "Also, I have a cat who is very [10] of strangers. I'll keep her in the bedroom with the door closed.",
+    "Finally, could you [11] that Unit 1 will be unlocked during those days?",
+    "Regards,",
+    "Priya Nair"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask the tenant to move out",
+      "To introduce a new landlord",
+      "To announce a rent increase and a renovation",
+      "To ask about a late payment"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does the landlord say about the rent increase?",
+     "opts": [
+      "It is temporary.",
+      "It follows provincial rules.",
+      "It is higher than usual.",
+      "It starts immediately."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Where can the tenant use a bathroom during the work?",
+     "opts": [
+      "At a neighbour's house",
+      "In the building office",
+      "In Unit 1",
+      "At a nearby gym"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What will the tenant receive because of the work?",
+     "opts": [
+      "A hotel stay",
+      "A new cabinet for free",
+      "A rent credit",
+      "A lower rent increase"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What must the tenant do before the work?",
+     "opts": [
+      "Pay a deposit",
+      "Remove personal items from the bathroom",
+      "Stay home all day",
+      "Leave the apartment"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one improvement in the new bathroom?",
+     "opts": [
+      "A bathtub",
+      "A second sink",
+      "Heated floors",
+      "Better ventilation"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "delay",
+      "update",
+      "cancel",
+      "double"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "steamy",
+      "cold",
+      "small",
+      "dark"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "busy",
+      "asleep",
+      "home",
+      "away"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "fond",
+      "afraid",
+      "proud",
+      "tired"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "forget",
+      "confirm",
+      "deny",
+      "doubt"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Little Oaks Child Care Centre — Monthly Fees</h3>\n<table><tr><th>Program</th><th>Ages</th><th>Hours</th><th>Full-time (5 days)</th><th>Part-time (3 days)</th></tr>\n<tr><td>Infant</td><td>6–18 months</td><td>7:30–5:30</td><td>$1,150</td><td>$750</td></tr>\n<tr><td>Toddler</td><td>18 months–3 yrs</td><td>7:30–5:30</td><td>$980</td><td>$640</td></tr>\n<tr><td>Preschool</td><td>3–5 yrs</td><td>7:30–5:30</td><td>$820</td><td>$540</td></tr>\n<tr><td>After School</td><td>5–12 yrs</td><td>3:00–6:00</td><td>$420</td><td>$290</td></tr>\n</table><p>Registration fee: $75 per family (one-time). Late pick-up: $1 per minute after closing.<br>Families with two children enrolled receive 10% off the lower fee.</p></div>",
+   "email": [
+    "Hi Sam,",
+    "I visited Little Oaks today, and I think it's the right place for the kids. Ella is two, so she'd be in the [1] program. I'd like her to go three days a week, which would cost [2] a month.",
+    "Noah is in kindergarten, so he would join the [3] program five days a week.",
+    "Since we'd have two children there, we'd get 10% off [4] fee.",
+    "One thing to remember: they close at [5] for the younger children, and they charge for late pick-ups, so we'll need to leave work on time!",
+    "Jess"
+   ],
+   "qs": [
+    {
+     "q": "How much would a parent pay if they picked up a preschooler at 5:45?",
+     "opts": [
+      "$1",
+      "$5",
+      "$45",
+      "$15"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Which program is the least expensive full-time?",
+     "opts": [
+      "After School",
+      "Preschool",
+      "Infant",
+      "Toddler"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much is the registration fee for a family with two children?",
+     "opts": [
+      "$75",
+      "$0",
+      "$37.50",
+      "$150"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "After School",
+      "Infant",
+      "Toddler",
+      "Preschool"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "$750",
+      "$640",
+      "$980",
+      "$540"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "After School",
+      "Preschool",
+      "Infant",
+      "Toddler"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "both children's",
+      "the registration",
+      "Ella's",
+      "Noah's"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "6:00",
+      "5:30",
+      "3:00",
+      "7:30"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. In many Canadian cities, a small but growing group of people ride their bicycles all year, even in snow and freezing temperatures. In Montreal and Ottawa, bike counters on some routes now record thousands of trips on winter days. Cyclists say that once they have the right equipment, winter riding is surprisingly comfortable.",
+    "B. Equipment matters. Many winter cyclists use studded tires, which have small metal spikes that grip ice. Fenders keep slush and salt off clothing, and bright lights are essential because winter days are short. Cyclists also learn to dress in layers, since they warm up quickly once they start pedalling.",
+    "C. Salt and wet roads are hard on bicycles. Chains can rust and brakes can wear out quickly. For this reason, many riders use an older or cheaper bike in winter, and clean and oil the chain regularly. Some bike shops offer winter maintenance packages.",
+    "D. Cities play an important role. Winter cycling increases sharply when bike lanes are cleared of snow as quickly as roads. In Oulu, Finland, a city with long winters, bike paths are often cleared before car lanes, and many residents cycle year-round. Several Canadian cities have recently started following this approach on main routes."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Clearing bike lanes quickly encourages more winter cycling.",
+     "ans": "D"
+    },
+    {
+     "s": "Some riders keep a separate bike for winter.",
+     "ans": "C"
+    },
+    {
+     "s": "Winter cyclists often feel warm once they are moving.",
+     "ans": "B"
+    },
+    {
+     "s": "Many winter trips are recorded in some cities.",
+     "ans": "A"
+    },
+    {
+     "s": "Metal spikes on tires help with icy roads.",
+     "ans": "B"
+    },
+    {
+     "s": "In one foreign city, bike paths may be cleared before roads.",
+     "ans": "D"
+    },
+    {
+     "s": "Winter cycling is banned on some highways.",
+     "ans": "E"
+    },
+    {
+     "s": "Shops may offer services to keep bikes working in winter.",
+     "ans": "C"
+    },
+    {
+     "s": "Cyclists find winter riding more pleasant than expected with good gear.",
+     "ans": "A"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Workplaces Encourage Napping?",
+    "For many workers, the mid-afternoon slump is familiar: around two or three o'clock, energy drops and concentration fades. Some companies have decided not to fight it. Instead, they offer nap rooms where employees can rest for twenty minutes.",
+    "Sleep research supports the idea. Short naps of ten to twenty minutes have been shown to improve alertness, mood, and memory for several hours afterwards. Longer naps can be less helpful, because people may wake up from deep sleep feeling groggy.",
+    "Companies that have tried nap rooms report fewer mistakes and happier staff. Some airlines even allow pilots to take planned naps during long flights, as long as another pilot is in control, because rested pilots make better decisions during landing.",
+    "Critics worry that napping at work could be seen as laziness, especially in workplaces where long hours are valued. Others point out that nap rooms do not solve the real problem: many workers simply do not get enough sleep at night because of long hours, commuting, or stress.",
+    "Sleep specialist Dr. Ingrid Bauer agrees. \"A short nap can be a useful tool,\" she says, \"but it's not a replacement for seven to nine hours of sleep. If people need a nap every day, employers should ask why.\""
+   ],
+   "comment": [
+    "Our office added a nap room last year, and at first people were [6] to use it. Nobody wanted their manager to think they were lazy. Then our director started taking a short nap after lunch [7] week, and everyone relaxed. Now the room is often [8]. Personally, I find twenty minutes makes me much more [9] in the afternoon. But I agree with Dr. Bauer. Some of my colleagues are tired because they have two-hour commutes. A nap room won't [10] that."
+   ],
+   "qs": [
+    {
+     "q": "What do some companies offer to help with afternoon tiredness?",
+     "opts": [
+      "Free coffee",
+      "Longer lunch breaks",
+      "Later start times",
+      "Rooms for short naps"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "According to research, why are long naps sometimes less helpful?",
+     "opts": [
+      "People may wake up feeling groggy.",
+      "They cause headaches.",
+      "They are hard to schedule.",
+      "They make people hungry."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why do some airlines allow pilots to nap?",
+     "opts": [
+      "Pilots work at night.",
+      "It is required by law.",
+      "Rested pilots make better decisions.",
+      "Flights are very boring."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is one criticism of nap rooms?",
+     "opts": [
+      "They are too expensive.",
+      "They do not fix the cause of poor sleep.",
+      "They spread illness.",
+      "They are too noisy."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Dr. Bauer suggest?",
+     "opts": [
+      "Naps should be longer.",
+      "Nap rooms should be banned.",
+      "Employers should ask why workers need daily naps.",
+      "Everyone should nap every day."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "excited",
+      "forced",
+      "allowed",
+      "embarrassed"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "every",
+      "last",
+      "next",
+      "one"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "locked",
+      "empty",
+      "dirty",
+      "full"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "focused",
+      "sleepy",
+      "nervous",
+      "hungry"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "cause",
+      "fix",
+      "explain",
+      "measure"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the problem with the tree.",
+    "Explain why you are concerned.",
+    "Suggest what could be done."
+   ],
+   "title": "A Tree Problem with a Neighbour",
+   "info": "A large tree in your neighbour's yard has branches hanging over your property. Leaves block your gutters, and you are worried a branch could fall on your car during a storm.",
+   "task": "Write an email to your neighbour in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Fischer,\nI hope you are doing well. I am writing about the large maple tree in your back yard, near the fence between our properties. Over the past few years, several of its branches have grown quite far over my side, and some now hang directly above my driveway.\nI have two concerns. First, in the fall, the leaves completely block my gutters. Last November, rainwater overflowed and leaked into my basement, which cost me about $400 to repair. Second, one of the larger branches looks dead, and I am worried that it could break and fall on my car, or even on someone walking by, during a windy storm.\nI would like to suggest that we hire an arborist to trim the branches that hang over my property and check the health of the tree. I know a reliable company that did good work for another neighbour, and I would be happy to share the cost with you, since we would both benefit. Of course, if you prefer a different company, that is fine with me.\nPlease let me know what you think. You can reach me at 604-555-0177.\nBest regards,\nAmanda Ruiz"
+  },
+  "t2": {
+   "title": "Public Library Budget",
+   "info": "Your city library has extra money this year. The library is asking residents how the money should be used.",
+   "options": [
+    "Extend opening hours to 10 p.m. on weekdays.",
+    "Buy more e-books and audiobooks that people can borrow online."
+   ],
+   "sample": "I would choose Option B, buying more e-books and audiobooks.\nFirst, digital books can reach many more people. Not everyone can get to the library easily. Seniors with mobility problems, parents with young children and people who work long hours or live far from a branch would all benefit from being able to borrow books from home at any time. Longer opening hours would only help those who can travel to the library in the evening.\nSecond, the waiting lists for popular e-books are currently very long. I recently waited four months for a novel. If the library bought more copies, people would not have to wait so long, and more residents might start using the digital collection.\nI understand that the library is also an important place for studying, using computers and meeting people, and longer hours would help students. However, staying open until 10 p.m. would require extra staff, heating and security every night, which is expensive. In comparison, e-books are a one-time purchase that can be used for years. For these reasons, I believe more e-books and audiobooks would be the best use of the money."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is learning to drive and is very nervous behind the wheel. Give your friend some advice.",
+   "sample": "Feeling nervous is totally normal, and actually it means you're taking it seriously, which is good. My first advice is to practise in quiet places first, like an empty parking lot on a Sunday morning. Get comfortable with the basics, like starting, stopping and turning, before you go on busy roads. Second, take lessons with a professional instructor. Their cars have a brake on the passenger side, so you'll feel much safer, and they know how to explain things calmly. Third, drive a little bit often instead of a lot at once. Even twenty minutes three times a week is better than two hours once a month. Fourth, before you drive, adjust your seat and mirrors properly and take a few deep breaths. And don't let other drivers rush you. If someone honks, that's their problem. Finally, remember that everyone was a beginner once. In a few months, it will feel natural."
+  },
+  "t2": {
+   "text": "Talk about a time when you got lost. Describe what happened and how you found your way.",
+   "sample": "A few years ago, I went hiking alone near Squamish. The trail was supposed to be an easy two-hour loop. About halfway, I took a photo of a waterfall and then followed what I thought was the trail, but it was actually a path made by animals. After twenty minutes, the path disappeared, and I realized I had no idea where I was. My phone had no signal, and it was starting to get late. I'll admit I panicked a little. But then I remembered something a friend had told me: stop, stay calm, and think. I listened carefully and could hear the waterfall, so I walked slowly back toward the sound. Eventually I found the real trail again, with its orange markers on the trees. I got back to my car just before dark. Since then, I always download an offline map and tell someone where I'm going before a hike."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "🛫",
+      "x": 78.0,
+      "y": 14.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🧳",
+      "x": 30.0,
+      "y": 70.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🧍‍♀️",
+      "x": 24.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🪑",
+      "x": 56.0,
+      "y": 70.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👦",
+      "x": 60.0,
+      "y": 58.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🖥️",
+      "x": 84.0,
+      "y": 40.0,
+      "s": 36.0,
+      "label": "Departures"
+     },
+     {
+      "e": "☕",
+      "x": 44.0,
+      "y": 60.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "🛂",
+      "x": 10.0,
+      "y": 30.0,
+      "s": 34.0,
+      "label": "Security"
+     }
+    ]
+   },
+   "sample": "This picture shows the waiting area at an airport. Through the window at the top right, you can see a plane taking off. On the right side, there's a big screen showing the departures, so people can check their flight times. On the left, near the bottom, a woman is standing next to her suitcase. She looks like she's waiting for her flight or maybe looking for her gate. In the middle of the picture, there's a family of three sitting on chairs, probably waiting to board their plane. There's a coffee cup near them, so maybe they bought something to drink while they wait. In the top left corner, there's a sign for security, which is where passengers check their bags before going to their gates. Overall, it seems like a normal, busy day at the airport, with travellers waiting patiently for their flights."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🌳",
+      "x": 84.0,
+      "y": 20.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 32.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🍦",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 58.0,
+      "y": 66.0,
+      "s": 38.0,
+      "label": ""
+     },
+     {
+      "e": "☀️",
+      "x": 14.0,
+      "y": 10.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🪑",
+      "x": 70.0,
+      "y": 58.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a little boy is walking in the park holding an ice cream cone. It's a very hot, sunny day, so the ice cream is probably starting to melt. Next to him, there's a dog that is looking up at the ice cream with a lot of interest. I think the dog will jump up, and the boy will be surprised and drop his ice cream on the ground. The dog will happily start eating it. The boy will probably start crying, because he only had a few bites. Then the dog's owner, who might be sitting on the bench, will run over to apologize and pull the dog away. To make the boy feel better, the dog owner might offer to buy him another ice cream. In the end, the boy will probably be happy again, and maybe he'll even pet the dog."
+  },
+  "t5": {
+   "scenario": "You want to take a weekend course to learn a new hobby. Two courses are available. Choose the one you prefer.",
+   "a": {
+    "name": "Photography Course",
+    "desc": "Four Saturdays. Learn to use a camera and edit photos. $220. You need your own camera."
+   },
+   "b": {
+    "name": "Pottery Course",
+    "desc": "Four Saturdays. Make bowls and cups on a pottery wheel. $260. All materials included."
+   },
+   "persuade": "Your friend, who wants to take the course with you, prefers the other option. Persuade your friend that your choice is better.",
+   "sample": "I know you're excited about photography, but I think the pottery course would be more fun for both of us. First, everything is included. The photography course costs less, but we'd need our own cameras, and a decent camera costs hundreds of dollars. The pottery course includes clay, glazes and the use of the wheel, so there are no surprise costs. Second, pottery is something completely new and hands-on. We already take photos every day with our phones. Working with clay is relaxing, and it gets us away from screens for a few hours. Third, at the end of the course, we'll actually have something to show for it: bowls and cups we made ourselves. We could even make gifts for our families for the holidays. And honestly, I think it'll be funny to watch each other's first attempts on the wheel. Let's try pottery, and if we love creative courses, we can do photography next."
+  },
+  "t6": {
+   "situation": "You rented a car for a weekend trip. When you returned it, you noticed a small scratch on the door that you think happened in a parking lot. The rental company has not noticed it yet.",
+   "a": "Talk to the rental company employee and tell them about the scratch.",
+   "b": "Talk to your friend, who was with you, and ask whether you should report it.",
+   "sample": "Excuse me, before I leave, I need to mention something about the car. When I was parking it just now, I noticed a small scratch on the driver's side door, about ten centimetres long. I didn't see it happen, so I think another car may have hit it in a parking lot on Saturday, when we were shopping in Kelowna. I wanted to tell you right away because I'd rather be honest than have you find it later. I did buy the extra damage coverage when I rented the car, so I hope that covers it, but could you check my contract? If there's a form I need to fill out, I'm happy to do it now. I also took a few photos of the scratch with my phone a few minutes ago, if that helps. Please let me know what happens next and whether there will be any charges."
+  },
+  "t7": {
+   "q": "Some people think zoos are important for protecting animals, while others believe animals should not be kept in captivity. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, modern zoos can be important, but only if they focus on conservation and animal welfare. My first reason is that many species are endangered, and some zoos run breeding programs that have saved animals from extinction. For example, some animals that disappeared from the wild were later returned there thanks to zoos. Second, zoos educate people, especially children. Seeing a real elephant or tiger can make people care much more about protecting nature than a video ever could. However, I don't support zoos that keep large animals in small cages just for entertainment. Animals like elephants and whales need huge spaces and complex social lives, and many suffer in captivity. So I think we need strict rules. Zoos should give animals large, natural habitats, focus on endangered species, and work with conservation groups. If they do that, they can play a positive role."
+  },
+  "t8": {
+   "text": "Your friend is travelling next month and needs a new suitcase. You found the suitcase below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧳",
+      "x": 46.0,
+      "y": 52.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🔒",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the department store, and I found a suitcase that might be perfect for your trip. It's a medium-sized hard-shell suitcase, about seventy centimetres tall, so it's big enough for a week or ten days, but it should still be under the weight limit for checked bags. The colour is dark navy blue, and the shell has thin lines on it, so scratches won't show much. It has four wheels that turn in all directions, so you can push it beside you instead of pulling it behind. The handle extends to two different heights, and there's also a handle on the top and one on the side. It has a built-in lock with a three-number code, and the lock is the kind that airport security can open without breaking it. Inside, there are two sections with straps and a zipper divider. It costs one hundred and thirty dollars and has a five-year warranty. Should I get it?"
+  }
+ }
+}

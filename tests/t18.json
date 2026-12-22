@@ -1,0 +1,1307 @@
+{
+ "id": "t18",
+ "title": "Practice Test 18",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "F",
+  "Ravi": "M",
+  "Olivia": "F",
+  "Marcus": "M",
+  "Guide": "F",
+  "Reporter": "M",
+  "Anna": "F",
+  "Peter": "M",
+  "Mei": "F",
+  "Host": "F",
+  "Doug": "M",
+  "Nora": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a clerk at a post office.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Next, please. How can I help you?"
+       ],
+       [
+        "Ravi",
+        "Hi, I'd like to send this package to my mother in Kerala, in India. It's a birthday present."
+       ],
+       [
+        "Clerk",
+        "Sure. Let me weigh it. It's two point three kilograms. What's inside?"
+       ],
+       [
+        "Ravi",
+        "Some clothes, two books, and a box of maple cookies."
+       ],
+       [
+        "Clerk",
+        "Okay. Food can be a problem for some countries. Are the cookies in their original sealed packaging?"
+       ],
+       [
+        "Ravi",
+        "Yes, they're unopened."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the man sending the package?",
+        "opts": [
+         "To return an item",
+         "For his mother's birthday",
+         "For a friend's wedding",
+         "For a business"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much does the package weigh?",
+        "opts": [
+         "Two kilograms",
+         "Three point two kilograms",
+         "Two point three kilograms",
+         "Five kilograms"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does the clerk ask about the cookies?",
+        "opts": [
+         "They might break.",
+         "Food can be restricted in some countries.",
+         "They cost extra to send.",
+         "Cookies are heavy."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Then it should be fine, but you'll need to list everything on this customs form, with the value of each item."
+       ],
+       [
+        "Ravi",
+        "All right. What are my shipping options?"
+       ],
+       [
+        "Clerk",
+        "Standard takes about four to six weeks and costs forty-two dollars. Express takes about one week and costs one hundred and five dollars. Both include tracking."
+       ],
+       [
+        "Ravi",
+        "Her birthday is in twelve days. Hmm, that's a lot more for express."
+       ],
+       [
+        "Clerk",
+        "There's also a priority option in between: about two weeks, for sixty-eight dollars."
+       ],
+       [
+        "Ravi",
+        "Two weeks might be a little late. I'll take express. I don't want to miss her birthday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What must the man complete?",
+        "opts": [
+         "An insurance claim",
+         "A customs form",
+         "A tracking request",
+         "A delivery receipt"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does the man choose express?",
+        "opts": [
+         "It is the cheapest option.",
+         "His mother asked for it.",
+         "It includes tracking.",
+         "He wants the package to arrive before the birthday."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How long does the priority option take?",
+        "opts": [
+         "Twelve days",
+         "About two weeks",
+         "Four to six weeks",
+         "About one week"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Good choice. Would you like insurance? Express includes coverage up to one hundred dollars. If the contents are worth more, you can add extra coverage."
+       ],
+       [
+        "Ravi",
+        "Everything is worth about one hundred and fifty dollars."
+       ],
+       [
+        "Clerk",
+        "Then extra coverage would be three dollars."
+       ],
+       [
+        "Ravi",
+        "Sure, I'll add that."
+       ],
+       [
+        "Clerk",
+        "Here's your receipt with the tracking number. You can also sign up for text updates on our website so you'll know exactly when it arrives."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is the extra insurance?",
+        "opts": [
+         "One hundred and fifty dollars",
+         "Three dollars",
+         "Fifty dollars",
+         "One hundred dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What can the man do on the website?",
+        "opts": [
+         "Change the delivery address",
+         "Book a pickup",
+         "Get a refund",
+         "Sign up for text updates"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Olivia",
+        "Marcus, did you see the email about the team leader position?"
+       ],
+       [
+        "Marcus",
+        "I did. Are you going to apply?"
+       ],
+       [
+        "Olivia",
+        "I'm thinking about it, but I'm not sure. I've only been here a year and a half."
+       ],
+       [
+        "Marcus",
+        "So what? You know the work better than anyone. Everyone comes to you with questions already."
+       ],
+       [
+        "Olivia",
+        "That's true. But I've never managed people before. What if I'm not good at it?"
+       ],
+       [
+        "Marcus",
+        "The company offers a leadership training course for new team leaders. My friend in Accounting took it last year and said it was really useful."
+       ],
+       [
+        "Olivia",
+        "I didn't know that. The other thing is that team leaders have to work some weekends."
+       ],
+       [
+        "Marcus",
+        "Only one Saturday a month, I think. And it's a pretty big raise."
+       ],
+       [
+        "Olivia",
+        "Hmm. I'll talk to Linda first. She was the team leader before she moved to Marketing. She'll tell me honestly what it's like."
+       ],
+       [
+        "Marcus",
+        "Good idea. The deadline is next Friday, though, so don't wait too long."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What are the co-workers discussing?",
+        "opts": [
+         "A conflict with a manager",
+         "A job opening",
+         "A new project",
+         "A training course"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is Olivia unsure about applying?",
+        "opts": [
+         "The pay is too low.",
+         "She doesn't like her team.",
+         "She has never managed people.",
+         "She plans to leave the company."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Marcus say about the leadership course?",
+        "opts": [
+         "Someone he knows found it useful.",
+         "It takes place on weekends.",
+         "It is very expensive.",
+         "It is required before applying."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is one disadvantage of the position?",
+        "opts": [
+         "Travelling often",
+         "Taking a pay cut",
+         "Moving to another office",
+         "Working some weekends"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Olivia do next?",
+        "opts": [
+         "Talk to the former team leader",
+         "Contact Accounting",
+         "Ask for a raise",
+         "Apply immediately"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking to visitors at a wildlife rescue centre.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Guide",
+        "Hi, everyone, and welcome to the Coastal Wildlife Rescue Centre. My name is Nora, and I've been a volunteer here for six years. Each year, we care for about three thousand injured or orphaned animals, from tiny songbirds to bald eagles."
+       ],
+       [
+        "Guide",
+        "Today you'll see our outdoor recovery area. Please keep your voices low. These are wild animals, and stress can slow their recovery. That's also why photos with flash are not allowed."
+       ],
+       [
+        "Guide",
+        "Most of our patients are hurt by human activities. Birds fly into windows, animals are hit by cars, and many get tangled in fishing line. One simple thing you can do at home is put stickers on large windows so birds can see them."
+       ],
+       [
+        "Guide",
+        "People often bring us baby animals they think are abandoned. But in many cases, the parents are nearby and will return. If you find a baby animal, call us first before you move it."
+       ],
+       [
+        "Guide",
+        "Our goal is always to release animals back into the wild. Animals that can't survive on their own, like an owl with a permanent wing injury, sometimes stay with us as education animals."
+       ],
+       [
+        "Guide",
+        "We don't receive government funding, so we depend on donations. There's a donation box at the gift shop, and if you're interested, we're always looking for volunteers."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many animals does the centre care for each year?",
+        "opts": [
+         "About six thousand",
+         "About three thousand",
+         "About three hundred",
+         "About six hundred"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why should visitors keep their voices low?",
+        "opts": [
+         "The animals are sleeping.",
+         "Other tours are happening.",
+         "The guide is recording.",
+         "Stress can slow animals' recovery."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What can people do at home to help birds?",
+        "opts": [
+         "Remove trees",
+         "Leave out food",
+         "Put stickers on windows",
+         "Build nest boxes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should people do if they find a baby animal?",
+        "opts": [
+         "Take it home",
+         "Call the centre first",
+         "Give it water",
+         "Bring it to the centre immediately"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happens to animals that cannot survive in the wild?",
+        "opts": [
+         "Some stay as education animals.",
+         "They are given to volunteers.",
+         "They are released anyway.",
+         "They are sent to zoos."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How is the centre funded?",
+        "opts": [
+         "By ticket sales only",
+         "By the government",
+         "Through donations",
+         "By a large company"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "Canada's first fully electric passenger ferry has started service in British Columbia, carrying passengers and vehicles between two small islands."
+       ],
+       [
+        "Reporter",
+        "The ferry can carry up to forty-seven cars and four hundred passengers. It charges its batteries at the terminal during the ten minutes it spends loading and unloading."
+       ],
+       [
+        "Reporter",
+        "The ferry company says the new vessel will cut fuel use on the route by about ninety percent and greatly reduce noise. Residents living near the terminal have already noticed the difference."
+       ],
+       [
+        "Reporter",
+        "However, the project has faced delays. The ferry was delivered more than a year late, and the charging equipment at one of the terminals was not finished until last month. During that time, the ferry ran on a backup diesel generator."
+       ],
+       [
+        "Reporter",
+        "The company plans to add six more electric ferries over the next eight years."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is special about the new ferry?",
+        "opts": [
+         "It is free to ride.",
+         "It is fully electric.",
+         "It runs at night only.",
+         "It is the largest ferry in Canada."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When does the ferry charge its batteries?",
+        "opts": [
+         "During the trip",
+         "Overnight only",
+         "Once a week",
+         "While loading and unloading"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What have residents near the terminal noticed?",
+        "opts": [
+         "Less noise",
+         "Lower prices",
+         "More traffic",
+         "Longer waits"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What problem did the project have?",
+        "opts": [
+         "Delays",
+         "Too few passengers",
+         "Safety concerns",
+         "High ticket prices"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many more electric ferries does the company plan to add?",
+        "opts": [
+         "Forty-seven",
+         "Six",
+         "Eight",
+         "Four"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three family members discussing how to care for their elderly father.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Anna",
+        "Thanks for calling, both of you. After Dad's fall last week, I really think we need to make some decisions."
+       ],
+       [
+        "Peter",
+        "I agree. The doctor said he's okay, but he shouldn't be climbing the stairs in that house anymore."
+       ],
+       [
+        "Mei",
+        "He'll never agree to move, though. He's lived there for forty years."
+       ],
+       [
+        "Anna",
+        "What if we didn't move him? The main floor has the den. We could turn it into a bedroom and add a small shower to the powder room."
+       ],
+       [
+        "Peter",
+        "That could work. I know a contractor who does accessibility renovations. It might cost around fifteen thousand dollars."
+       ],
+       [
+        "Mei",
+        "That's a lot, but it's much cheaper than a care home. And there's a provincial grant for home safety changes for seniors. I read about it last month."
+       ],
+       [
+        "Anna",
+        "That would help. But the bigger issue is that he's alone all day. What if he falls again and nobody knows?"
+       ],
+       [
+        "Peter",
+        "We could get him one of those emergency buttons he wears on his wrist. If he falls, it calls for help."
+       ],
+       [
+        "Mei",
+        "And maybe a home care worker could come in the mornings, to help with breakfast and medication."
+       ],
+       [
+        "Anna",
+        "I can visit every Wednesday and Sunday, since I live closest."
+       ],
+       [
+        "Peter",
+        "I'll call the contractor this week and get a quote."
+       ],
+       [
+        "Mei",
+        "And I'll look into the grant and the emergency button."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened to the father?",
+        "opts": [
+         "He had surgery.",
+         "He lost his licence.",
+         "He fell.",
+         "He got lost."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What did the doctor say?",
+        "opts": [
+         "He needs more exercise.",
+         "He should stop driving.",
+         "He should not use the stairs anymore.",
+         "He must move to a care home."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Mei think moving would be difficult?",
+        "opts": [
+         "Care homes are full.",
+         "Their father has lived in the house a long time.",
+         "The house is hard to sell.",
+         "He lives far from the city."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Anna suggest?",
+        "opts": [
+         "Changing the main floor of the house",
+         "Moving him in with her",
+         "Selling the house",
+         "Building an elevator"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can help pay for the renovations?",
+        "opts": [
+         "A bank loan",
+         "A provincial grant",
+         "Their father's pension",
+         "Selling the car"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Peter suggest to help if their father falls?",
+        "opts": [
+         "Moving his bed",
+         "An emergency button",
+         "A dog",
+         "Cameras in the house"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Anna do?",
+        "opts": [
+         "Visit twice a week",
+         "Call the contractor",
+         "Apply for the grant",
+         "Hire a care worker"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Peter do?",
+        "opts": [
+         "Buy an emergency button",
+         "Talk to the doctor",
+         "Visit on weekends",
+         "Get a quote from a contractor"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about backyard chickens.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "More Canadian cities are allowing residents to keep a few chickens in their back yards. Is it a good idea? I'm joined by Doug Brennan, who keeps four hens in Calgary, and Dr. Nora Lafleur, a veterinarian."
+       ],
+       [
+        "Doug",
+        "For my family, it's been wonderful. We get fresh eggs almost every day, and my kids have learned a lot about responsibility. They feed the hens before school and clean the coop on weekends."
+       ],
+       [
+        "Nora",
+        "I'm glad it's working for you. My concern is that many people don't realize how much care chickens need. They need protection from predators like raccoons and coyotes, and in winter they need a coop that stays above freezing. Many vets also don't treat chickens, so owners may have trouble finding medical care."
+       ],
+       [
+        "Doug",
+        "That's true. I had to drive forty minutes to find a vet who would see one of my hens."
+       ],
+       [
+        "Nora",
+        "Another issue is what happens when hens get older. They stop laying eggs after a few years but can live for eight or ten. Some owners abandon them or bring them to shelters."
+       ],
+       [
+        "Doug",
+        "I think that's why cities have rules. In Calgary, you need a licence and you have to take a short course first."
+       ],
+       [
+        "Nora",
+        "I support that. Education and licensing make a big difference. I'd also like to see more vets trained to care for poultry."
+       ],
+       [
+        "Host",
+        "So, Nora, you're not against backyard chickens?"
+       ],
+       [
+        "Nora",
+        "Not at all. I just want people to go in with realistic expectations."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What benefit does Doug mention for his children?",
+        "opts": [
+         "Making friends",
+         "Learning to cook",
+         "Learning responsibility",
+         "Getting exercise"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is one of Nora's concerns?",
+        "opts": [
+         "Chickens are too noisy.",
+         "Chickens need protection from predators.",
+         "Eggs are unsafe.",
+         "Chickens are expensive to buy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What problem did Doug have?",
+        "opts": [
+         "Keeping his coop warm",
+         "Neighbour complaints",
+         "Finding a vet for his hen",
+         "Getting a licence"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What happens to some older hens, according to Nora?",
+        "opts": [
+         "They lay more eggs.",
+         "They become aggressive.",
+         "Some owners abandon them.",
+         "They are sold to farms."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is required in Calgary?",
+        "opts": [
+         "A large back yard",
+         "A licence and a course",
+         "A vet's approval",
+         "A neighbour's signature"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is Nora's overall position?",
+        "opts": [
+         "She supports it with realistic expectations.",
+         "She has no opinion.",
+         "She is completely against it.",
+         "She thinks it should be banned in winter."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Parents and Guardians,",
+    "As winter approaches, I want to remind you of our procedures for snow days and other weather-related closures at Maplewood Elementary.",
+    "School closures are decided by the school district, not by individual schools. Decisions are usually made by 6:00 a.m. and are posted on the district website, its social media accounts, and local radio stations. We will also send a text message to all families who have signed up for alerts. If you have not signed up, please do so through the parent portal.",
+    "Sometimes the school will remain open, but school buses will be cancelled. On these days, students who come to school will be supervised and will have regular classes. Parents who choose to keep their children home should call the attendance line so that we do not worry about their absence.",
+    "If weather gets worse during the day, the district may decide to close schools early. In this case, we will contact families by text and phone. Students will only be released to a parent or an adult listed on their emergency contact form. Please make sure your emergency contacts are up to date.",
+    "Finally, please send your child to school with warm clothing, including boots, mittens, and a hat. Students go outside for recess unless the temperature falls below minus twenty-five with wind chill.",
+    "Thank you,",
+    "Ms. Rebecca Holt",
+    "Principal"
+   ],
+   "resp": [
+    "Dear Ms. Holt,",
+    "Thank you for the information about snow days. I signed up for text alerts last year, but I recently changed my phone number, so I'll [7] it in the parent portal tonight.",
+    "I also want to add my sister to my son's emergency contact list. She lives near the school and could pick him up if there is an [8] closure while I'm at work. What do I need to [9] to do this?",
+    "Lastly, my son often forgets his mittens. Would it be possible for the school to keep a few [10] pairs in the office? I'd be happy to [11] some.",
+    "Kind regards,",
+    "Aisha Mohammed"
+   ],
+   "qs": [
+    {
+     "q": "Who decides when schools close?",
+     "opts": [
+      "Parents",
+      "The principal",
+      "Individual teachers",
+      "The school district"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How can families get text alerts?",
+     "opts": [
+      "By visiting the district office",
+      "By listening to the radio",
+      "By calling the school",
+      "By signing up through the parent portal"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happens when buses are cancelled but school is open?",
+     "opts": [
+      "Students who attend have regular classes.",
+      "Classes are cancelled.",
+      "Students must stay home.",
+      "Only older students may attend."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What should parents do if they keep their child home on such a day?",
+     "opts": [
+      "Do nothing",
+      "Send a note the next day",
+      "Call the attendance line",
+      "Email the teacher"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who can pick up students during an early closure?",
+     "opts": [
+      "Any adult",
+      "A parent or listed emergency contact",
+      "Older siblings",
+      "Bus drivers"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "When do students stay inside for recess?",
+     "opts": [
+      "When it is snowing",
+      "When buses are cancelled",
+      "Whenever it is below zero",
+      "When it is colder than minus twenty-five with wind chill"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "check",
+      "delete",
+      "share",
+      "update"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "late",
+      "early",
+      "expected",
+      "annual"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "forget",
+      "sell",
+      "provide",
+      "avoid"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "expensive",
+      "spare",
+      "broken",
+      "matching"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "borrow",
+      "lose",
+      "donate",
+      "wash"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Lakeside Inn — Room Rates (per night)</h3>\n<table><tr><th>Room type</th><th>Beds</th><th>View</th><th>Sun–Thu</th><th>Fri–Sat</th><th>Features</th></tr>\n<tr><td>Standard</td><td>1 queen</td><td>Garden</td><td>$139</td><td>$169</td><td>—</td></tr>\n<tr><td>Deluxe</td><td>2 queens</td><td>Garden</td><td>$169</td><td>$199</td><td>Mini fridge</td></tr>\n<tr><td>Lake View</td><td>1 king</td><td>Lake</td><td>$209</td><td>$249</td><td>Balcony</td></tr>\n<tr><td>Family Suite</td><td>1 king + sofa bed</td><td>Lake</td><td>$259</td><td>$299</td><td>Kitchenette, balcony</td></tr>\n</table><p>All rooms: free breakfast and parking. Pets allowed in Standard and Deluxe rooms only ($25/night).<br>Free cancellation up to 72 hours before arrival.</p></div>",
+   "email": [
+    "Hi Tom,",
+    "I found a great place for our weekend at the lake. Since we're bringing the kids and want to cook some of our own meals, I think the [1] is the best choice. It has a kitchenette and a balcony with a lake view.",
+    "We'll arrive on Friday and leave on Sunday, so we'll pay [2] for each night.",
+    "The only problem is Biscuit. Dogs are only allowed in Standard and [3] rooms, so we'll need to ask your parents to look after him.",
+    "The good news is that [4] is included, so we won't have to buy food in the morning.",
+    "If our plans change, we can cancel for free until [5] before we arrive.",
+    "Love,",
+    "Sara"
+   ],
+   "qs": [
+    {
+     "q": "Which room is cheapest on a Wednesday for a guest who wants a lake view?",
+     "opts": [
+      "Standard",
+      "Lake View",
+      "Family Suite",
+      "Deluxe"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is included in all rooms?",
+     "opts": [
+      "Free parking",
+      "A balcony",
+      "A mini fridge",
+      "A kitchenette"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much would a guest pay for a Standard room with a dog on a Saturday?",
+     "opts": [
+      "$164",
+      "$194",
+      "$169",
+      "$139"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Lake View",
+      "Standard",
+      "Family Suite",
+      "Deluxe"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "$199",
+      "$249",
+      "$259",
+      "$299"
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "Deluxe",
+      "Family Suite",
+      "King",
+      "Lake View"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "dinner",
+      "lunch",
+      "breakfast",
+      "a boat tour"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "48 hours",
+      "24 hours",
+      "72 hours",
+      "one week"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. In empty lots and along highways in Canadian cities, a new kind of forest is appearing. These are called tiny forests, or Miyawaki forests, after the Japanese botanist Akira Miyawaki, who developed the method in the 1970s. A tiny forest can be as small as a tennis court.",
+    "B. The method involves planting many native trees and shrubs very close together, usually three to five per square metre. The soil is prepared carefully with compost and mulch. Because the plants compete for sunlight, they grow quickly upward. Supporters say these forests can grow much faster than forests planted in the traditional way.",
+    "C. Tiny forests offer several benefits. They provide homes for birds and insects, absorb rainwater, and help cool hot city neighbourhoods in summer. They can also be educational. Many tiny forests are planted with the help of schools and community groups, giving residents a sense of ownership.",
+    "D. Some scientists say more research is needed. While early results are promising, there is limited long-term data in Canadian climates, and some of the trees planted so closely may die as the forest matures. Experts recommend careful monitoring, and they note that tiny forests should add to, not replace, the protection of existing natural areas."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "The forests are named after a scientist from Japan.",
+     "ans": "A"
+    },
+    {
+     "s": "Trees grow faster because they compete for light.",
+     "ans": "B"
+    },
+    {
+     "s": "Residents often help plant the forests.",
+     "ans": "C"
+    },
+    {
+     "s": "There is not much long-term information about these forests in Canada.",
+     "ans": "D"
+    },
+    {
+     "s": "A tiny forest may be the size of a sports court.",
+     "ans": "A"
+    },
+    {
+     "s": "The forests can help lower temperatures.",
+     "ans": "C"
+    },
+    {
+     "s": "Existing natural areas should still be protected.",
+     "ans": "D"
+    },
+    {
+     "s": "Soil is prepared with compost before planting.",
+     "ans": "B"
+    },
+    {
+     "s": "Tiny forests require less water than lawns.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Restaurants Show Calories on Their Menus?",
+    "In Ontario, restaurant chains with twenty or more locations have been required since 2017 to post calorie counts on their menus. Some health experts want the rule to apply across Canada and to smaller restaurants too.",
+    "Supporters argue that customers have a right to know what they are eating. Many people are surprised to learn that a salad with dressing and toppings can contain more calories than a burger. With calorie information, they say, people can make healthier choices.",
+    "Research on the effects is mixed. Some studies found that customers ordered slightly fewer calories after labels were introduced, while others found almost no change. Interestingly, some restaurants changed their recipes to reduce calories after labelling became required, perhaps to avoid looking bad.",
+    "Critics raise several concerns. For small restaurants, calculating calories for every dish can be expensive, especially if the menu changes often. Some dietitians also worry that focusing only on calories ignores other important factors, like protein, fibre, and salt. For people recovering from eating disorders, calorie counts can also be upsetting.",
+    "Dietitian Monique Tremblay suggests a balanced approach. \"Calorie information can be useful,\" she says, \"but it should be one tool among many. Menus could also show simple symbols for vegetarian, low-salt, or high-fibre options.\""
+   ],
+   "comment": [
+    "I own a small café, and we change our menu every week depending on what's [6] at the market. If I had to calculate calories for every dish, I would need to [7] a dietitian, and I simply can't afford it. I agree with the dietitian that calories aren't the whole [8]. My customers care more about where the food comes from and whether it's [9]. I like her idea of simple symbols. That would be much [10] for a business like mine."
+   ],
+   "qs": [
+    {
+     "q": "What has Ontario required since 2017?",
+     "opts": [
+      "Restaurants must offer healthy options.",
+      "Large chains must post calories.",
+      "Restaurants must list ingredients.",
+      "All restaurants must post calories."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What surprises many customers, according to supporters?",
+     "opts": [
+      "Prices are higher for healthy food.",
+      "Burgers are healthier than expected.",
+      "Calories are not listed accurately.",
+      "Some salads have more calories than burgers."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does research show about calorie labels?",
+     "opts": [
+      "They increase sales.",
+      "They have no effect at all.",
+      "The results are mixed.",
+      "They greatly reduce calories eaten."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How did some restaurants respond to labelling?",
+     "opts": [
+      "They closed some locations.",
+      "They raised prices.",
+      "They removed salads.",
+      "They changed recipes to reduce calories."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Monique Tremblay suggest?",
+     "opts": [
+      "Banning calorie labels",
+      "Teaching cooking classes",
+      "Using calorie information along with other symbols",
+      "Requiring calorie labels only in chains"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "popular",
+      "expensive",
+      "fresh",
+      "cheap"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "become",
+      "fire",
+      "hire",
+      "visit"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "story",
+      "price",
+      "meal",
+      "menu"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "local",
+      "spicy",
+      "frozen",
+      "large"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "easier",
+      "rarer",
+      "harder",
+      "slower"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Remind the teacher who you are.",
+    "Describe the job you are applying for.",
+    "Ask for the reference and explain what the teacher would need to do."
+   ],
+   "title": "Asking for a Reference",
+   "info": "You are applying for a new job, and the employer has asked for a reference. You would like to ask a former teacher or instructor who taught you a few years ago.",
+   "task": "Write an email to your former teacher in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Bergeron,\nI hope you are doing well. My name is Kenji Watanabe, and I was a student in your Business Communication course at Langara College in 2022. You may remember that I gave the final presentation on customer service at small businesses, and you encouraged me to continue studying marketing.\nI am writing because I am applying for a position as a marketing coordinator at GreenLeaf Foods, a company that sells organic products across Western Canada. The job involves writing social media posts, preparing presentations and working with suppliers, so many of the skills I learned in your class are very relevant.\nThe company has asked me for two references, and I would be very grateful if you would agree to be one of them. If you accept, the hiring manager, Mr. Daniel Fraser, would contact you by email next week with a short questionnaire. It should only take about fifteen minutes to complete. I can also send you my résumé and the job description so you have some background.\nThank you very much for considering my request. I understand if you are too busy.\nBest regards,\nKenji Watanabe"
+  },
+  "t2": {
+   "title": "New Weekend Market",
+   "info": "Your city wants to start a new weekly market to bring more people downtown. Residents have been asked to choose between two types of markets.",
+   "options": [
+    "A Saturday morning farmers' market selling local food and products.",
+    "A Friday night market with food trucks, music, and crafts."
+   ],
+   "sample": "I would choose Option B, a Friday night market with food trucks, music and crafts.\nThe main reason is that the downtown area is very quiet in the evenings. Most shops close at six, and the streets become empty, which makes people feel unsafe. A night market would bring life and activity to the area at the time it needs it most. Families, young people and seniors could all come out after work or school to eat, listen to music and meet neighbours.\nSecond, a night market would support local businesses. Restaurants and bars nearby would probably have more customers before and after the market, and local artists would have a place to sell their crafts. It would also attract visitors from nearby towns.\nI agree that a farmers' market is a good idea, and fresh local food is important. However, there is already a farmers' market on Sundays in the east end of the city. A Friday night market would offer something new and different. For these reasons, I believe a night market would do more to bring people downtown."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours has a child who is starting kindergarten soon. Your friend is worried about it. Give your friend some advice.",
+   "sample": "It's normal to feel nervous, but kids usually adapt faster than parents do. First, talk about school in a positive way at home. Read some picture books about the first day of school, and tell your child what a normal day will look like, like circle time, snacks and playing outside. Second, visit the school before the first day if you can. Walk around the playground and, if possible, meet the teacher. Familiar places feel less scary. Third, start the school routine a week or two early. Put your child to bed at the same time every night and practise waking up early, so the first week isn't exhausting. Fourth, on the first morning, keep your goodbye short and cheerful. If you look worried or stay too long, your child may get more upset. Finally, give it time. Some children cry for the first few days, and that's okay. Most of them are fine within a couple of weeks."
+  },
+  "t2": {
+   "text": "Talk about a time when you received excellent customer service. Describe what happened.",
+   "sample": "A couple of years ago, I bought a laptop online just before starting a new job. Two days before my first day, the screen suddenly stopped working. I was really stressed, because I needed it for training. I called the store, expecting to be told I'd have to send it away for a few weeks. Instead, the customer service agent, whose name was Andre, was incredibly helpful. He listened carefully, apologized, and checked if any stores near me had the same model in stock. There was one about twenty minutes away. He called the store himself and arranged for me to exchange it that same afternoon, without any extra paperwork. When I got there, the manager already had the new laptop ready for me. The whole thing took less than an hour. I was so impressed that I wrote a review online and mentioned Andre by name. Since then, I've bought all my electronics from that store."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "⛺",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🔥",
+      "x": 54.0,
+      "y": 66.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🪵",
+      "x": 60.0,
+      "y": 72.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🤝‍🧑",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🌲",
+      "x": 10.0,
+      "y": 22.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🌲",
+      "x": 90.0,
+      "y": 20.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🛶",
+      "x": 84.0,
+      "y": 82.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌙",
+      "x": 70.0,
+      "y": 8.0,
+      "s": 28.0,
+      "label": ""
+     },
+     {
+      "e": "🦉",
+      "x": 14.0,
+      "y": 16.0,
+      "s": 28.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a campsite in the forest at night. In the top right, you can see the moon, so it's evening. On the left side, there's a tent, and in front of it, a small campfire with some logs next to it. On the right side, there are two people sitting by the fire, probably talking, roasting marshmallows or just enjoying the warmth. Around the campsite, there are tall pine trees on both sides. In the top left corner, there's an owl sitting in one of the trees, maybe watching the campers. In the bottom right, near what's probably a lake, there's a canoe resting on the shore, so maybe they went paddling earlier in the day. Overall, it looks like a peaceful and relaxing camping trip. I think the two people are friends or a couple enjoying a quiet night in nature, away from the city."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚗",
+      "x": 44.0,
+      "y": 56.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🛞",
+      "x": 30.0,
+      "y": 68.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧍‍♀️",
+      "x": 66.0,
+      "y": 54.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 74.0,
+      "y": 50.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "🌆",
+      "x": 50.0,
+      "y": 14.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🚙",
+      "x": 86.0,
+      "y": 70.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman's car is stopped at the side of the road, and one of the tires looks completely flat. She's standing next to the car, holding her phone, and it looks like the sun is going down, so it's getting late. I think she's going to call roadside assistance or maybe a family member for help. While she's on the phone, another car, which you can see on the right side of the picture, might stop to help. Maybe the driver will offer to change the tire for her, or at least wait with her until help arrives. If she has a spare tire in the trunk, they'll probably take it out and replace the flat one. After that, she'll drive slowly to a tire shop the next day to get a proper replacement. She'll probably feel grateful and relieved, but also a bit late for wherever she was going."
+  },
+  "t5": {
+   "scenario": "Your family has decided to get a pet. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "A Cat",
+    "desc": "Independent, can stay alone during the day. Litter box needed. About $1,000 per year."
+   },
+   "b": {
+    "name": "A Dog",
+    "desc": "Needs walks twice a day and training. Very affectionate. About $2,000 per year."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know you love dogs, and I do too. But I really think a cat makes more sense for our family right now. First, think about our schedules. We both work full-time, and the kids are at school until three-thirty. A dog would be alone all day, which isn't fair to it, and we'd probably need to pay a dog walker. A cat is much more independent and is happy to sleep while we're out. Second, the cost. A cat costs about half as much per year as a dog, and that doesn't even include the dog walker or kennels when we travel. Third, our apartment is fairly small, and we don't have a yard. Cats are perfect for apartments. And cats can be very affectionate too, especially if we adopt one that's used to children. Maybe when the kids are older and we have a house with a yard, we could think about a dog."
+  },
+  "t6": {
+   "situation": "At work, you accidentally deleted a shared folder of files that your team uses. Some of the files may not be recoverable.",
+   "a": "Talk to your manager and explain what happened.",
+   "b": "Talk to the IT department and ask for help recovering the files.",
+   "sample": "Hi Rachel, do you have a few minutes? I need to tell you about a mistake I made this morning. I was cleaning up my files on the shared drive, and I accidentally deleted the whole \"Client Projects\" folder. I didn't realize it was the shared one until about half an hour later, when Tom asked me why he couldn't find it. I feel terrible about it. As soon as I realized, I contacted IT. They said they have a backup from last night, so they can probably restore almost everything, but any changes made this morning might be lost. I've already sent the team a message explaining what happened, so nobody works on the wrong versions. I'll also check with each person to find out if they saved anything important this morning, and I'll help them redo it. From now on, I'll be much more careful and double-check before deleting anything. Again, I'm really sorry."
+  },
+  "t7": {
+   "q": "Some people think all students should be required to learn a second language at school. Others think it should be optional. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, all students should be required to learn a second language at school. My first reason is that it opens doors. In a country like Canada, knowing both English and French can lead to more job opportunities, especially in government and international companies. Second, learning a language is good for the brain. Research shows that bilingual people often have better memory and problem-solving skills, and learning a language when you're young is much easier than learning as an adult. Third, it builds understanding of other cultures. When you learn a language, you also learn about the people who speak it, their traditions and their ways of thinking, which makes students more open-minded. Of course, some students find languages difficult, and schools should offer support. But I believe the benefits are so important that every student should have the chance to learn at least one other language."
+  },
+  "t8": {
+   "text": "You are looking for a gift for your father's birthday. You found the watch below. Call your sibling and describe the watch in detail so they can decide whether you should buy it together. Your sibling cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "⌚",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🎁",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the mall, and I think I found a great birthday gift for Dad. It's a watch, and it's quite classic, which I think he'd like. The face is round and fairly large, so it'll be easy for him to read without his glasses. The background is dark blue, and the numbers and hands are silver. There's also a small window that shows the date. The case is made of stainless steel, and the band is brown leather, so it looks elegant but not too fancy. It's water-resistant up to fifty metres, so he doesn't have to take it off when he washes the dishes or goes fishing. It doesn't need batteries, because it charges from light. The store will engrave a short message on the back for free. It's two hundred and twenty dollars, so a hundred and ten each if we split it. It comes in a nice wooden gift box. What do you think?"
+  }
+ }
+}

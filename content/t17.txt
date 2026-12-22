@@ -1,0 +1,298 @@
+@title Practice Test 17
+@speakers Narrator:N Maria:F Receptionist:M Tariq:M Jenna:F Director:F Reporter:M Helen:F Ahmed:M Lucy:F Host:M Professor:F Ethan:M
+
+== L1
+#ctx You will hear a conversation between a woman and a receptionist at an eye clinic.
+#sec
+Receptionist: ClearView Eye Care, good morning.
+Maria: Hi, I'd like to book an eye exam. I've been getting headaches when I read, and I think I might need glasses.
+Receptionist: Of course. Have you been to our clinic before?
+Maria: No, this would be my first time.
+Receptionist: Okay. For new patients, the first exam takes about forty-five minutes, because we do a few extra tests. Our first available appointment with Dr. Lee is a week from Friday at three.
+Maria: That's a long wait. Is there anything sooner?
+#q Why does the woman want an eye exam? | She gets headaches when reading. | Her old glasses broke. | Her doctor told her to. | She needs a form for work.
+#q Why does the first exam take longer? | New patients have extra tests. | Dr. Lee is very busy. | The equipment is old. | She needs two appointments.
+#q How does the woman feel about the first available appointment? | It is too far away. | It is perfect. | It is too early. | It is too expensive.
+#sec
+Receptionist: Dr. Shah has a cancellation tomorrow at eleven-fifteen. She's newer, but very good.
+Maria: Tomorrow is great. Is the exam covered by my health card?
+Receptionist: In our province, adults between nineteen and sixty-four aren't covered for routine eye exams. The fee is one hundred and ten dollars. But many workplace insurance plans cover it.
+Maria: I'll check with my insurance. Should I bring anything?
+Receptionist: Bring any glasses you already own, even old ones, and a list of any medications you take. Also, we may put drops in your eyes to look at the back of the eye. Your vision might be blurry for a few hours, so you shouldn't drive afterward.
+Maria: Oh. I usually drive. I'll take the bus then.
+#q! Who will the woman see tomorrow? | Dr. Shah | Dr. Lee | The receptionist | Her family doctor
+#q What does the receptionist say about the fee? | It may be covered by workplace insurance. | It is covered by her health card. | It is free for new patients. | It must be paid in advance.
+#q Why should the woman not drive after the exam? | Her vision may be blurry. | The clinic has no parking. | She will be tired. | The exam ends late.
+#sec
+Maria: If I need glasses, can I buy them at your clinic?
+Receptionist: Yes, we have a large selection of frames. If you order glasses on the same day as your exam, you'll get twenty percent off the frames.
+Maria: That's good to know. Thank you.
+Receptionist: You're welcome. I'll send you a text with the appointment details and a link to fill out a health form before you come in. It saves about ten minutes at the front desk.
+#q What discount does the clinic offer? | Twenty percent off frames on the same day | Twenty percent off the exam | Free lenses for new patients | A discount for bus riders
+#q What will the receptionist send the woman? | A text with a link to a form | A paper form by mail | An email with the price list | A bus schedule
+
+== L2
+#ctx You will hear a conversation between two university students.
+Jenna: Tariq, have you started your part of the group project yet? The presentation is next Thursday.
+Tariq: I've done some research, but I'm a bit stuck. Our topic is so broad. "Climate and cities" could mean anything.
+Jenna: I know. I think we should focus on one thing, like how cities deal with flooding. There's a lot of good information on that.
+Tariq: That's a good idea. And it fits with what the professor said in class about case studies.
+Jenna: Exactly. Each of us could choose one city. I'll take Rotterdam. They've done amazing things with water.
+Tariq: Then I'll do Vancouver, since we live here and I can maybe interview someone from the city.
+Jenna: Perfect. What about Sam? He hasn't answered any of our messages this week.
+Tariq: He told me his grandmother is in the hospital. I think we should give him something smaller to do, like designing the slides.
+Jenna: That's fair. Let's meet in the library on Monday at two to put everything together.
+Tariq: Monday at two works. I'll message Sam.
+#q What problem does Tariq have? | The topic is too broad. | He lost his notes. | He can't find the library. | He has too many classes.
+#q What does Jenna suggest? | Focusing on how cities handle flooding | Changing the project topic | Asking the professor for more time | Working separately
+#q Why does Tariq choose Vancouver? | He lives there and could interview someone. | He has visited it before. | There is more information about it. | The professor suggested it.
+#q Why hasn't Sam answered messages? | A family member is in the hospital. | He dropped the class. | He is travelling. | His phone is broken.
+#q What will Sam probably do? | Design the slides | Present the whole project | Research Rotterdam | Book the library room
+
+== L3
+#ctx You will hear a camp director speaking to new counsellors at a summer camp.
+Director: Welcome, everyone, to Pine Ridge Camp! I'm Helen, the camp director. Before the campers arrive on Sunday, I want to go over the most important rules.
+Director: First, safety. Every counsellor must know where their campers are at all times. We use a buddy system: every child has a partner, and you'll count your group at every activity change. If a child is ever missing, radio the office immediately. Don't wait.
+Director: Second, the lake. No one swims unless a lifeguard is on duty and the swim flag is up. Even if you're a strong swimmer, that applies to you too.
+Director: Third, phones. Campers are not allowed to have phones, and counsellors may use theirs only during breaks, away from campers. We want the kids to experience camp, not screens.
+Director: Homesickness is common, especially in the first two nights. Keep kids busy, listen to them, and avoid promising that they can call home. Talk to the office first.
+Director: Finally, you'll each get one evening off per week. The schedule is posted in the staff cabin. If you want to switch with someone, both of you need to tell me in advance.
+#q What is the purpose of the buddy system? | To keep track of campers | To make campers more independent | To organize meals | To reduce the number of counsellors
+#q What should counsellors do if a child is missing? | Contact the office right away | Search the woods | Wait ten minutes | Ask the other campers
+#q When can people swim in the lake? | When a lifeguard is there and the flag is up | Any time during the day | Only in the morning | Only with a counsellor
+#q What is the rule about counsellors' phones? | They can use them only during breaks away from campers. | They cannot bring phones. | They must keep them in the office. | They can use them anytime.
+#q What should counsellors avoid with homesick campers? | Promising they can call home | Keeping them busy | Listening to them | Talking to the office
+#q What must counsellors do to switch their evening off? | Both tell the director in advance | Post a note in the cabin | Ask the campers | Pay another counsellor
+
+== L4
+#ctx You will hear a news report.
+Reporter: A remote First Nations community in northern Manitoba has begun receiving medical supplies by drone, in a pilot project that could change how health care reaches isolated areas.
+Reporter: The community, which has about nine hundred residents, can only be reached by plane or, in winter, by ice road. Until now, prescriptions and test kits often took several days to arrive, especially when bad weather grounded planes.
+Reporter: The drones fly from a regional hospital about one hundred and twenty kilometres away and can carry up to four kilograms. A delivery takes about ninety minutes.
+Reporter: The local health centre says the drones have already been used to deliver urgent medication to an elderly patient during a snowstorm, when no plane could land.
+Reporter: The project will run for one year. If it is successful, health officials hope to expand it to other northern communities.
+#q How is the community usually reached? | By plane or winter road | By train | By ferry | By highway
+#q What was the problem before the project? | Supplies could take days to arrive. | The hospital was closed. | There were no doctors. | Medicine was too expensive.
+#q! How long does a drone delivery take? | About ninety minutes | About four hours | About one day | About twenty minutes
+#q What happened during a snowstorm? | A drone delivered urgent medication. | The drones could not fly. | A plane delivered supplies. | The health centre closed.
+#q What will happen if the project succeeds? | It may expand to other communities. | The ice road will close. | A new hospital will be built. | Drones will replace doctors.
+
+== L5
+#ctx You will hear three neighbours planning a street party.
+Ahmed: So, we all agree we want a block party this summer. The question is when and how.
+Lucy: I'd suggest a Saturday in late July. Most families are home, and the weather's usually good.
+Ethan: Late July is fine with me. But don't we need permission to close the street?
+Ahmed: Yes. I looked it up. You apply to the city at least thirty days in advance, and you need signatures from most of the households on the street.
+Lucy: How many households are there? Around forty?
+Ahmed: Forty-two. We need at least two-thirds to sign.
+Ethan: I can go door to door with the form. I know most people already.
+Lucy: What about food? Last time someone tried this on the next street, one family ended up paying for everything.
+Ahmed: Let's make it a potluck. Everyone brings one dish, and we'll set up the tables.
+Ethan: And we could ask each household to contribute ten dollars for things like plates, ice, and renting a bouncy castle for the kids.
+Lucy: A bouncy castle needs insurance, though. That might complicate things.
+Ahmed: Good point. Maybe we keep it simple this year, with sidewalk chalk and a water balloon fight.
+Lucy: The kids would love that. I'll organize the games.
+Ahmed: And I'll fill out the city application.
+#q Why does Lucy suggest late July? | Families are usually home and the weather is good. | It is a long weekend. | The city requires it. | The school year has ended.
+#q! How far in advance must the application be sent? | At least thirty days | At least two weeks | At least two months | At least forty days
+#q What is needed for the application? | Signatures from most households | A deposit | Proof of insurance | A police permit
+#q What will Ethan do? | Collect signatures | Organize the games | Fill out the application | Rent equipment
+#q What problem happened on another street? | One family paid for everything. | The city refused permission. | It rained all day. | Too few people came.
+#q How will food be handled? | Everyone will bring a dish. | A caterer will be hired. | The city will provide it. | Ahmed will cook.
+#q Why might a bouncy castle be a problem? | It requires insurance. | It is too expensive. | The street is too narrow. | The children are too old.
+#q What will Lucy do? | Organize the games | Fill out the application | Collect money | Buy plates
+
+== L6
+#ctx You will hear a discussion on a radio program about lowering the voting age to sixteen.
+Host: Should sixteen-year-olds be allowed to vote? A few countries already allow it, and some Canadian politicians have proposed it. I'm joined by political science professor Dr. Lucy Abara and Ethan Ross, a high school teacher.
+Professor: I support lowering the voting age. Research from countries like Austria shows that people who start voting at sixteen are more likely to keep voting throughout their lives. At sixteen, most young people still live at home and attend school, so it's easier to teach them about voting and help them register.
+Ethan: I see that argument, but my concern is pressure. Many sixteen-year-olds are strongly influenced by their parents or by what's popular on social media. I'm not sure they're ready to make independent decisions.
+Professor: But adults are influenced by their families and social media too. We don't test adults before they vote. And sixteen-year-olds can already work, pay taxes, and drive in most provinces. Decisions about climate, education, and housing affect them directly.
+Ethan: That's a fair point about taxes. What I'd like to see first is better civic education in schools. Right now, many students graduate without understanding how government works.
+Professor: I completely agree that civic education needs improvement. In fact, I think the two go together. If students knew they would vote at sixteen, schools would take civic education more seriously.
+Host: So, Ethan, would you support it with better education?
+Ethan: I'd be more open to it, yes.
+#q What does research from Austria suggest, according to the professor? | Early voters tend to continue voting. | Young voters choose different parties. | Voting rates fell after the change. | Sixteen-year-olds rarely vote.
+#q What is Ethan's main concern? | Teenagers may be influenced by others. | Teenagers are too busy with school. | Voting would cost too much. | Teenagers are not interested.
+#q How does the professor respond to Ethan's concern? | Adults are also influenced by others. | Teenagers are more independent than adults. | Parents should decide for teenagers. | Social media is not influential.
+#q What does Ethan want to see first? | Better civic education | A national survey | A trial in one province | Online voting
+#q What does the professor believe about civic education? | Voting at sixteen would make schools take it more seriously. | It is already good enough. | It should be taught only at university. | It is not related to voting.
+#q How has Ethan's position changed by the end? | He is more open to the idea. | He strongly opposes it. | He fully supports it. | He has no opinion.
+
+== R1
+#passage
+Dear Participants,
+Thank you for registering for the Harbourfront 10K and Half Marathon on Sunday, May 18. We are expecting more than four thousand runners this year, and we want everyone to have a safe and enjoyable race. Please read the following information carefully.
+Race kits, including your bib number and timing chip, must be picked up on Friday or Saturday at the Convention Centre, Hall B, between 10:00 a.m. and 7:00 p.m. There will be no race-day pickup. If you cannot attend, another person may collect your kit with a signed note and a copy of your ID.
+On race day, the half marathon starts at 7:30 a.m. and the 10K starts at 8:15 a.m. Roads near the start line will close at 6:00 a.m., so we strongly recommend public transit. Trains will run every ten minutes starting at 5:30 a.m., and runners wearing their bibs can ride for free.
+Water stations will be located every three kilometres. Energy gels will be available at kilometres 9 and 15 of the half marathon. To reduce waste, we will not provide paper cups this year. Please bring a reusable cup or soft flask that you can refill.
+Bag check is available near the finish line. Bags must be clear plastic and no larger than the one provided in your kit.
+We look forward to seeing you at the start line!
+Harbourfront Race Committee
+#q When can runners pick up their race kits? | On the two days before the race | On race day | Any day that week | Only on Saturday
+#q How can another person collect a runner's kit? | With a signed note and a copy of the runner's ID | By showing the runner's email | By paying a fee | By calling the committee
+#q Why does the committee recommend public transit? | Roads will be closed. | Parking is expensive. | It is faster than driving. | It is required for runners.
+#q What is different about the water stations this year? | No paper cups will be provided. | They will be every kilometre. | They will offer energy drinks. | They will close at noon.
+#q What kind of bag can runners check? | A clear plastic bag of a certain size | Any small backpack | A cloth bag | A bag bought at the event
+#q What benefit do runners get on the train? | They can ride for free with their bibs. | They get a reserved car. | Trains start earlier for them. | They receive a discount on tickets.
+#resp
+Dear Race Committee,
+Thank you for the information. I have a question about kit pickup. I am travelling for work and won't [7] back in the city until late Saturday night.
+My sister has [8] to pick up my kit for me. I'll give her a signed note and a [9] of my driver's licence. Is that enough?
+Also, I've never run with a soft flask before. Will there be any for [10] at the Convention Centre? I'd prefer not to [11] my own cup for the whole race.
+Thank you,
+Owen Tremblay
+#b 7 | be | come | run | stay
+#b 8 | offered | refused | forgotten | decided
+#b 9 | copy | picture frame | receipt | ticket
+#b 10 | sale | rent | free | water
+#b 11 | carry | buy | wash | drink
+
+== R2
+#diagram
+<div class="dg"><h3>Royal Prairie Museum — Admission</h3>
+<table><tr><th>Ticket</th><th>Price</th><th>Includes</th></tr>
+<tr><td>Adult (18–64)</td><td>$22</td><td>Permanent galleries</td></tr>
+<tr><td>Senior (65+)</td><td>$17</td><td>Permanent galleries</td></tr>
+<tr><td>Youth (6–17)</td><td>$12</td><td>Permanent galleries</td></tr>
+<tr><td>Child (under 6)</td><td>Free</td><td>Permanent galleries</td></tr>
+<tr><td>Family (2 adults + up to 3 youth)</td><td>$60</td><td>Permanent galleries</td></tr>
+<tr><td>Dinosaur Special Exhibit</td><td>+$8 per person</td><td>Timed entry, book online</td></tr>
+</table><p>Thursday evenings (5–9 p.m.): admission by donation, permanent galleries only.<br>Annual membership: $95 per adult, unlimited visits and free special exhibits.</p></div>
+#email
+Hi Rob,
+I'm planning our museum visit for Saturday. With the two of us and our three kids (ages 7, 10 and 13), the [1] ticket is the best deal at $60.
+The kids really want to see the dinosaurs, so that will be an extra [2] for each of us. We'll need to book it [3] because entry is timed.
+I also looked at the membership. It costs [4] per adult, and special exhibits are free, so if we go more than a few times this year, it might be worth it.
+Another option would be to go on a [5] evening, when you can pay what you want, but the kids wouldn't see the dinosaurs.
+Let me know what you think.
+Jen
+#b 1 | Family | Adult | Youth | Senior
+#b 2 | $8 | $12 | $22 | $17
+#b 3 | online | at the door | by phone | in advance by mail
+#b 4 | $95 | $60 | $22 | $8
+#b 5 | Thursday | Saturday | Friday | Sunday
+#q How much would a 70-year-old pay to visit the permanent galleries on a Saturday? | $17 | $22 | $12 | Nothing
+#q What does an annual membership include? | Unlimited visits and free special exhibits | Free parking | A guided tour | Free entry for children
+#q What is not available on Thursday evenings? | The dinosaur exhibit | The permanent galleries | Donation-based admission | Late opening hours
+
+== R3
+#passage
+A. During the early months of the pandemic, millions of people around the world started baking bread at home, especially sourdough. Flour shelves emptied in many Canadian grocery stores, and social media filled with photos of homemade loaves. For many, it was a way to fill time and reduce stress.
+B. Sourdough is different from most store-bought bread because it does not use commercial yeast. Instead, it relies on a "starter," a mixture of flour and water that captures natural yeast and bacteria from the air. The starter must be fed with fresh flour and water regularly, almost like a pet. Some bakers have kept the same starter alive for decades.
+C. Many people who started baking have continued. Bakers say the process teaches patience, since a loaf can take more than a day from start to finish. Some have turned their hobby into small businesses, selling bread at farmers' markets or to neighbours.
+D. Nutrition researchers note that the long fermentation of sourdough may make bread easier to digest for some people, although it is not safe for people with celiac disease. They also caution that sourdough is still bread, and portion size matters.
+#s A loaf of sourdough may take over a day to make. | C
+#s Flour was hard to find in some stores. | A
+#s Some bakers sell their bread to others. | C
+#s Sourdough does not use yeast bought in stores. | B
+#s People with celiac disease should not eat sourdough. | D
+#s Some starters have been kept for many years. | B
+#s Baking helped some people feel calmer. | A
+#s The long rising process may help digestion. | D
+#s Sourdough bread costs less to make than regular bread. | E
+
+== R4
+#passage
+Getting Kids Back Outside
+Canadian children today spend far less time playing outdoors than their parents did. According to a recent national report card on children's physical activity, fewer than half of children meet the recommendation of at least sixty minutes of active play each day. Meanwhile, screen time has steadily increased.
+Experts point to several causes. Many parents worry about traffic and strangers, even though crime rates are lower than they were thirty years ago. Organized activities, like music lessons and sports teams, fill after-school hours. And screens offer entertainment that is always available.
+The effects matter. Outdoor play helps children develop physical skills, creativity, and the ability to judge risk. Studies also link time in nature to lower stress and better attention.
+Some schools and cities are trying to change the trend. A number of schools have added "loose parts" playgrounds, where children play with logs, tires, and boards instead of fixed equipment. Some neighbourhoods close streets to traffic for a few hours a week so children can play safely.
+Child development specialist Dr. Natalie Ford offers simple advice to parents: "Give children some unstructured time outside every day, and try not to step in too quickly. A few scrapes and a little boredom are part of growing up."
+#q According to the report card, how many children get enough active play? | Fewer than half | Most children | About a quarter | Almost all
+#q What do many parents worry about? | Traffic and strangers | The cost of activities | Bad weather | School grades
+#q What is one benefit of outdoor play mentioned in the article? | Learning to judge risk | Better sleep | Improved math skills | Making more friends online
+#q What are "loose parts" playgrounds? | Areas where children play with movable materials | Playgrounds with no supervision | Indoor play areas | Playgrounds for very young children
+#q What does Dr. Ford advise parents? | Allow some unstructured outdoor time | Sign children up for more sports | Stay close to children at all times | Limit outdoor play in winter
+#comment
+When I was a kid, my friends and I spent every evening riding bikes until it got [6]. My children, on the other hand, would stay inside all day if I let them. This article made me [7] about my own fears. I don't let them go to the park alone, even though it's only two blocks [8]. Starting this weekend, I'll let them go together for an hour. I agree with Dr. Ford that a little [9] is not a bad thing. Maybe they'll even [10] new games like we used to.
+#b 6 | dark | cold | late | boring
+#b 7 | think | laugh | forget | complain
+#b 8 | away | long | wide | high
+#b 9 | boredom | danger | homework | money
+#b 10 | invent | buy | download | lose
+
+== W1
+#title A Faulty Washing Machine
+#info Two months ago, you bought a new washing machine from an appliance store. It has stopped working properly, and you have already called the store once.
+#task Write an email to the store's customer service manager in about 150-200 words. Your email should do the following things:
+#point Describe the washing machine and when you bought it.
+#point Explain what is wrong with it.
+#point Say what you want the store to do.
+#sample
+Dear Customer Service Manager,
+I am writing about a washing machine I bought from your Burnaby store on March 3. It is a front-loading Whirlwind model W500, which cost $899, and it came with a one-year warranty.
+For the past two weeks, the machine has not been working properly. It stops in the middle of the rinse cycle and shows an error code, E21, and the clothes are left full of soapy water. I have tried restarting it and checking the drain filter, as the manual suggests, but nothing has helped. I called your store on April 28 and was told that a technician would contact me within three days, but I have not heard from anyone.
+This is very inconvenient, as I have two young children and need to do laundry almost every day. I have been paying to use a laundromat, which has cost me about $40 so far.
+Since the machine is under warranty, I would like you to replace it with a new one. If that is not possible, please send a technician this week and cover the cost of my laundromat visits.
+Thank you for your prompt attention.
+Sincerely,
+Marcus Lee
+== W2
+#title Flexible Work Option
+#info Your company wants to offer employees more flexibility. Employees have been asked to choose between two options.
+#optA A four-day work week with longer days (ten hours per day).
+#optB Working from home two days per week, with normal eight-hour days.
+#sample
+I would prefer Option B, working from home two days a week.
+My first reason is that ten-hour days would be very tiring. By the end of a normal eight-hour day, many of us already feel our concentration dropping. Two extra hours every day would probably lead to more mistakes, and for parents, it would be very difficult to pick up children from school or daycare.
+Second, working from home saves time and money. Many employees, including me, spend over an hour commuting each way. Two days at home would give us back more than four hours a week, which we could use to rest, exercise or spend time with family, without making our workdays longer. We would also save on gas, parking and lunches.
+I understand that a three-day weekend sounds attractive, and it could be useful for travel. However, with Option B, we would still see our colleagues in the office three days a week, which is important for teamwork and communication. Overall, I believe working from home two days a week offers the best balance between flexibility, productivity and well-being.
+
+== S1
+#text A friend of yours is planning a wedding but has a small budget. Give your friend some advice.
+#sample
+Congratulations again! A wedding doesn't have to be expensive to be beautiful. My first piece of advice is to keep the guest list small. Every guest adds to the cost of food, drinks and the venue, so invite only the people you really want there. Second, think about the day and time. Venues are much cheaper on Fridays or Sundays, or in the off-season, like October or April, compared with Saturdays in summer. A lunch reception is also cheaper than a dinner. Third, look for non-traditional venues, like a community hall, a park, or a relative's back yard. Fourth, ask for help from talented friends. Maybe someone can take photos, make the cake or play music. And finally, set your budget first and decide what matters most to you. If photos are your priority, spend more there and save on flowers or decorations. Your guests will remember the happy moments, not how much things cost.
+== S2
+#text Talk about a meal that was memorable for you. Describe where you were, what you ate, and why you remember it.
+#sample
+One meal I'll never forget was my first Thanksgiving dinner in Canada, about five years ago. I had just moved here and didn't know many people. A co-worker, Linda, heard that I'd be alone for the long weekend and invited me to her family's house. I was a bit nervous because I didn't know the traditions. When I arrived, the house smelled amazing. There was a huge roast turkey, mashed potatoes, stuffing, cranberry sauce and, for dessert, pumpkin pie, which I had never tasted before. Before eating, everyone said one thing they were thankful for. When it was my turn, I said I was thankful for being welcomed by strangers, and Linda's mother actually hugged me. The food was delicious, but what made it memorable was the warmth of that family. Now every year, I host my own Thanksgiving dinner and invite people who might be alone.
+== S3
+#scene bg=street
+⛺ 20 40 50 Fruit
+⛺ 50 40 50 Honey
+⛺ 80 40 50 Flowers
+🍎 20 50 24
+🍯 50 50 24
+💐 80 50 26
+👩‍🌾 36 66 40
+👨‍👧 62 70 44
+🎸 88 74 36
+🐕 12 76 30
+#sample
+This picture shows an outdoor farmers' market, probably on a weekend morning. There are three tents in a row. The one on the left is selling fruit, like apples. The one in the middle sells honey, and on the right, there's a stand with colourful flowers. In front of the stands, there are some people. On the left, there's a woman who looks like a farmer, maybe she's the one selling the fruit. In the middle, a father is walking with his daughter, and they're probably shopping for fresh food. In the bottom right corner, there's a musician playing a guitar, which makes the market feel lively and fun. On the far left, there's also a dog, maybe waiting for its owner. Overall, it looks like a cheerful community event where people come to buy local products and enjoy a relaxing morning.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=indoor
+🪜 46 54 70
+🧑‍🎨 46 32 40
+🪣 56 46 24
+🐈 66 80 34
+🛋️ 18 74 50
+#sample
+In this picture, a man is standing on a ladder, painting the wall of his living room. On the top of the ladder, there's a can of paint balanced next to him. At the bottom of the picture, there's a cat walking toward the ladder. I think the cat will bump into the ladder or try to climb it, and the ladder will shake. The paint can will probably fall off and spill all over the floor, and maybe some will splash onto the cat. The man will be shocked and climb down quickly. He'll have to catch the cat before it runs across the room and leaves paint footprints everywhere, especially on the sofa. After that, he'll spend a long time cleaning the floor and giving the cat a bath. Next time, I think he'll close the door and keep the cat in another room while he paints.
+== S5
+#scenario Your team is choosing a restaurant for an end-of-year dinner. Two restaurants have been suggested. Choose the one you prefer.
+#a Steakhouse | Downtown, elegant atmosphere. Limited vegetarian options. About $70 per person.
+#b Family-Style Lebanese Restaurant | Near the office. Shared dishes, many vegetarian options. About $40 per person.
+#persuade Your manager prefers the other option. Persuade your manager that your choice is better.
+#sample
+I understand that the steakhouse feels special, and it's a nice way to celebrate. But I think the Lebanese restaurant is a better fit for our team. First, we have three vegetarians and one person who doesn't eat beef. At the steakhouse, they'd only have one or two options, and they might feel left out. The Lebanese place has lots of delicious vegetarian dishes, so everyone can enjoy the meal. Second, the dishes are shared. Passing plates around the table gets people talking and laughing, which is exactly what we want at a team celebration. Third, it's about thirty dollars cheaper per person. With twelve people, that's over three hundred and fifty dollars we could use for something else, like a small gift for everyone. And finally, it's right near the office, so people can walk there after work instead of driving downtown and paying for parking.
+== S6
+#situation You completely forgot your best friend's birthday yesterday. You only remembered when you saw photos from the party online.
+#a Talk to your friend and apologize.
+#b Talk to another friend who was at the party and ask how your best friend is feeling.
+#sample
+Hi Jess. I'm calling because I owe you a huge apology. I completely forgot your birthday yesterday. I only realized when I saw the photos online this morning, and I felt awful. There's no good excuse. Work has been crazy this month, and I've been forgetting things, but that's not your fault, and you deserve better from your best friend. I know you probably felt hurt, and I understand if you're upset with me. I'd really like to make it up to you. Can I take you out for dinner this weekend, anywhere you like? It's my treat, of course. And I've already got your gift, I was just disorganized about when to give it to you. Also, I've set up a reminder on my phone for next year, so this won't happen again. Happy birthday, a day late. I hope the party was amazing.
+== S7
+#q Some people prefer to work for a large company, while others prefer a small business. Which do you prefer? Explain your reasons.
+#sample
+I would prefer to work for a small business, for a few reasons. First, in a small company, you usually have more responsibility and variety. Instead of doing one specific task every day, you might help with sales, customer service and planning. That helps you learn a lot of skills quickly. Second, your work is more visible. In a large company, it's easy to feel like a small part of a big machine. In a small business, the owner knows who you are and sees your contributions, so it's easier to be recognized and promoted. Third, the atmosphere is often more friendly and personal, like a family. Of course, large companies have advantages, like higher salaries, better benefits and more job security. But at this stage in my career, I value learning and feeling that my work matters, so I would choose a small business.
+== S8
+#text Your friend is working from home and needs a new office chair. You found the chair below in a store. Call your friend and describe it in detail. Your friend cannot see the chair.
+#scene bg=plain
+🪑 46 52 90
+🔧 80 66 34
+#sample
+Hey, I'm at the office supply store, and I think I found a great chair for you. It's an ergonomic office chair, all black, with a mesh back, so air goes through and you won't get too hot. The back is curved to support your lower back, and there's an extra cushion that you can move up or down. The seat is padded and quite wide. It has armrests that you can adjust in height, which is good since you said your shoulders hurt. Underneath, there's a lever to raise or lower the seat, and another one to let the back lean back or lock it straight. It has five wheels, and they're the soft kind, so they won't scratch your wooden floor. It comes in a box and you'd have to put it together, but it only takes about twenty minutes. It's one hundred and ninety dollars, with a five-year warranty. Should I buy it?

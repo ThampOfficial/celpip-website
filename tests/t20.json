@@ -1,0 +1,1297 @@
+{
+ "id": "t20",
+ "title": "Practice Test 20",
+ "speakers": {
+  "Narrator": "N",
+  "Erin": "F",
+  "Mechanic": "M",
+  "Dmitri": "M",
+  "Paula": "F",
+  "Guide": "F",
+  "Reporter": "M",
+  "Rachel": "F",
+  "Tom": "M",
+  "Aisha": "F",
+  "Host": "M",
+  "Bruno": "M",
+  "Leah": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a mechanic at a bike shop.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Mechanic",
+        "Hi there. What can I do for you?"
+       ],
+       [
+        "Erin",
+        "Hi. My bike's been making a clicking sound when I pedal, and yesterday the chain came off twice."
+       ],
+       [
+        "Mechanic",
+        "Okay. Let me take a look. When was the last time it had a tune-up?"
+       ],
+       [
+        "Erin",
+        "Honestly, never. I bought it used three years ago."
+       ],
+       [
+        "Mechanic",
+        "Ah. The chain looks quite worn, and it's stretched. That's probably why it keeps falling off. And the back gears are worn too."
+       ],
+       [
+        "Erin",
+        "Is that expensive to fix?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is wrong with the woman's bike?",
+        "opts": [
+         "The seat is broken.",
+         "The brakes don't work.",
+         "It makes a clicking sound and the chain falls off.",
+         "The tires are flat."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When did the bike last have a tune-up?",
+        "opts": [
+         "Last year",
+         "Never",
+         "Last month",
+         "Three years ago"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the mechanic say about the chain?",
+        "opts": [
+         "It needs oil only.",
+         "It is worn and stretched.",
+         "It is new.",
+         "It is too short."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Mechanic",
+        "A new chain and back gears would be about ninety dollars, including labour. But I'd recommend our basic tune-up as well. It's seventy-five dollars, and it includes adjusting the brakes and gears and checking everything else."
+       ],
+       [
+        "Erin",
+        "So about one hundred and sixty-five altogether?"
+       ],
+       [
+        "Mechanic",
+        "Right. If you do both together, we take fifteen dollars off the tune-up."
+       ],
+       [
+        "Erin",
+        "Okay, let's do both. When will it be ready?"
+       ],
+       [
+        "Mechanic",
+        "We're quite busy, so it would be ready Thursday afternoon. If you need it sooner, we have a rush service for an extra twenty-five dollars, ready tomorrow."
+       ],
+       [
+        "Erin",
+        "I ride it to work, but I can take the bus for a couple of days. Thursday is fine."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the basic tune-up include?",
+        "opts": [
+         "A new chain",
+         "Adjusting brakes and gears",
+         "A free lock",
+         "New tires"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What discount does the mechanic offer?",
+        "opts": [
+         "Twenty-five dollars off the chain",
+         "Fifteen percent off everything",
+         "Fifteen dollars off the tune-up",
+         "A free rush service"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How will the woman get to work for the next few days?",
+        "opts": [
+         "On foot",
+         "By borrowing a bike",
+         "By bus",
+         "By car"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Mechanic",
+        "Great. Can I get your phone number? We'll text you when it's ready."
+       ],
+       [
+        "Erin",
+        "Sure, it's 604-555-0193. Oh, and could you also check the lights? The front one has been flickering."
+       ],
+       [
+        "Mechanic",
+        "Of course. If it's just the battery, there's no charge. If the light needs replacing, I'll text you first with the price before I do anything."
+       ],
+       [
+        "Erin",
+        "Perfect. Thanks."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What else does the woman ask the mechanic to check?",
+        "opts": [
+         "The lock",
+         "The basket",
+         "The front light",
+         "The bell"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the mechanic do if the light needs replacing?",
+        "opts": [
+         "Remove it",
+         "Ask her to buy one",
+         "Text her with the price first",
+         "Replace it for free"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Paula",
+        "Dmitri, I saw you clearing your driveway this morning with a shovel. That looked exhausting."
+       ],
+       [
+        "Dmitri",
+        "It was. My back is still sore. I'm thinking about buying a snow blower."
+       ],
+       [
+        "Paula",
+        "I've been thinking the same thing. They're expensive, though. The good ones are around a thousand dollars."
+       ],
+       [
+        "Dmitri",
+        "What if we bought one together? Our driveways are right next to each other. We could share it."
+       ],
+       [
+        "Paula",
+        "That's a great idea. But where would we keep it?"
+       ],
+       [
+        "Dmitri",
+        "My garage has a lot of space. You could take it whenever you need it. I'll give you a key."
+       ],
+       [
+        "Paula",
+        "And what about gas and repairs?"
+       ],
+       [
+        "Dmitri",
+        "We could split those too. Let's keep a small notebook in the garage and write down what we spend."
+       ],
+       [
+        "Paula",
+        "Sounds fair. Actually, my son could clear both driveways when he's home on weekends. He'd love to use a machine like that."
+       ],
+       [
+        "Dmitri",
+        "Ha, even better. Want to go to the hardware store on Saturday and look at some models?"
+       ],
+       [
+        "Paula",
+        "Sure. Let's go in the morning before the stores get busy."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is Dmitri considering a snow blower?",
+        "opts": [
+         "His shovel broke.",
+         "His driveway is very long.",
+         "He wants to help other neighbours.",
+         "Shovelling hurt his back."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Dmitri suggest?",
+        "opts": [
+         "Sharing a shovel",
+         "Hiring a snow removal company",
+         "Borrowing a snow blower",
+         "Buying a snow blower together"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where will the snow blower be kept?",
+        "opts": [
+         "At the hardware store",
+         "Outside",
+         "In Dmitri's garage",
+         "In Paula's garage"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How will they keep track of costs?",
+        "opts": [
+         "By writing them in a notebook",
+         "By taking turns paying",
+         "By asking Paula's son",
+         "By using an app"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When will they go to the store?",
+        "opts": [
+         "Saturday afternoon",
+         "Saturday morning",
+         "Tomorrow evening",
+         "Next weekend"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking at the start of a tour of a chocolate factory.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Guide",
+        "Welcome to Northern Cocoa Chocolate Works! My name is Leah, and I'll be your guide for the next hour. Before we begin, I need to go over a few rules."
+       ],
+       [
+        "Guide",
+        "For food safety, everyone needs to wear one of these hairnets and wash their hands at the sinks just inside the door. Please also remove any rings or bracelets and put them in the bags provided."
+       ],
+       [
+        "Guide",
+        "Photos are allowed everywhere except in the packaging room, because some of our machines and recipes are confidential."
+       ],
+       [
+        "Guide",
+        "Our tour starts with the story of cocoa beans. We buy our beans from small farms in Ecuador and Ghana, and we pay above the market price so that farmers can earn a fair income."
+       ],
+       [
+        "Guide",
+        "Next, you'll see the roasting and grinding rooms. It gets quite warm in there, about thirty degrees, so you may want to take off your jacket."
+       ],
+       [
+        "Guide",
+        "At the end of the tour, you'll make your own chocolate bar and choose your toppings. It takes about twenty minutes to cool, so you can pick it up at the gift shop on your way out. And if anyone has nut allergies, please let me know now, because some of our equipment is shared."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What must visitors do for food safety?",
+        "opts": [
+         "Wear special shoes",
+         "Wear gloves",
+         "Leave their phones outside",
+         "Wear hairnets and wash their hands"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where are photos not allowed?",
+        "opts": [
+         "In the packaging room",
+         "Anywhere in the factory",
+         "In the gift shop",
+         "In the roasting room"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the company pay above the market price for beans?",
+        "opts": [
+         "Because of import taxes",
+         "To get the best beans",
+         "Because the beans are rare",
+         "So farmers can earn a fair income"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why might visitors want to remove their jackets?",
+        "opts": [
+         "Jackets are not allowed.",
+         "Some rooms are very warm.",
+         "They might get dirty.",
+         "They will be making chocolate."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will visitors do at the end of the tour?",
+        "opts": [
+         "Make their own chocolate bar",
+         "Watch a video",
+         "Buy cocoa beans",
+         "Meet the owner"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why should visitors mention nut allergies?",
+        "opts": [
+         "Nuts are used in all products.",
+         "It is a legal requirement.",
+         "Some equipment is shared.",
+         "The tour includes nut tasting."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A library book borrowed in 1964 has finally been returned to the public library in Kingston, Ontario, sixty years late."
+       ],
+       [
+        "Reporter",
+        "The book, a guide to birds of North America, was mailed to the library in a padded envelope last week with a handwritten letter."
+       ],
+       [
+        "Reporter",
+        "The letter was from a seventy-eight-year-old man now living in Alberta. He explained that he had borrowed the book as a teenager, before his family moved suddenly for his father's job. He found it recently while cleaning out his basement."
+       ],
+       [
+        "Reporter",
+        "He also included a cheque for one hundred dollars, which he said was to cover his late fees. However, the library stopped charging late fees several years ago, so the money will be donated to the library's children's reading program."
+       ],
+       [
+        "Reporter",
+        "Library staff say the book is in good condition and will be put on display for the next month."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When was the book borrowed?",
+        "opts": [
+         "Sixty years ago in Alberta",
+         "In the 1980s",
+         "Last year",
+         "In 1964"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How was the book returned?",
+        "opts": [
+         "By a friend",
+         "By mail",
+         "Through a book drop",
+         "In person"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why wasn't the book returned on time?",
+        "opts": [
+         "He lent it to a friend.",
+         "He forgot about the library.",
+         "He lost it in a flood.",
+         "His family moved suddenly."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will happen to the money he sent?",
+        "opts": [
+         "It will be returned to him.",
+         "It will be used to buy new bird books.",
+         "It will pay his fines.",
+         "It will go to a children's reading program."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will the library do with the book?",
+        "opts": [
+         "Display it",
+         "Throw it away",
+         "Send it back to him",
+         "Sell it"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers planning a welcome for a new employee.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rachel",
+        "So, Jamal starts on Monday. I'd like to make his first day a bit more welcoming than mine was. Nobody even showed me where the kitchen was."
+       ],
+       [
+        "Tom",
+        "Same here. What if we put together a small welcome package? A mug with the company logo, a notebook, and a list of good lunch spots nearby."
+       ],
+       [
+        "Aisha",
+        "That's nice. I could also write a short guide with things like how to book meeting rooms and who to ask about IT problems."
+       ],
+       [
+        "Rachel",
+        "Great idea. Those were the things I wish I'd known."
+       ],
+       [
+        "Tom",
+        "What about lunch on his first day? We could take him out as a team."
+       ],
+       [
+        "Aisha",
+        "I like that, but maybe not on Monday. He'll have orientation with HR all morning, and he might feel overwhelmed. How about Wednesday?"
+       ],
+       [
+        "Rachel",
+        "Good point. Wednesday works for me. Should we choose somewhere?"
+       ],
+       [
+        "Tom",
+        "Let's ask him what kind of food he likes. I don't want to take him to a steakhouse if he's vegetarian."
+       ],
+       [
+        "Aisha",
+        "True. Also, should we assign him a buddy? Someone he can go to with small questions during his first month."
+       ],
+       [
+        "Rachel",
+        "I'd be happy to do that, since we'll be working on the same projects."
+       ],
+       [
+        "Tom",
+        "Perfect. I'll order the mug and notebook today."
+       ],
+       [
+        "Aisha",
+        "And I'll finish the guide by Friday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Rachel want to welcome the new employee?",
+        "opts": [
+         "Her manager asked her to.",
+         "Her own first day was not welcoming.",
+         "He is a friend of hers.",
+         "He is moving from another city."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will the welcome package include?",
+        "opts": [
+         "A gift card",
+         "A laptop",
+         "A mug, notebook, and list of lunch spots",
+         "Company shares"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Aisha write?",
+        "opts": [
+         "A short guide",
+         "An email to HR",
+         "A job description",
+         "A welcome speech"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Aisha suggest lunch on Wednesday?",
+        "opts": [
+         "He will be busy with orientation on Monday.",
+         "Wednesday is a holiday.",
+         "She is busy on Monday.",
+         "The restaurant is closed on Monday."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Tom want to ask about food preferences?",
+        "opts": [
+         "He may have allergies.",
+         "He may not like spicy food.",
+         "He may be vegetarian.",
+         "He may want to choose the restaurant."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is the purpose of a buddy?",
+        "opts": [
+         "To evaluate his work",
+         "To answer small questions",
+         "To show him the city",
+         "To train him officially"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who will be the buddy?",
+        "opts": [
+         "Tom",
+         "Rachel",
+         "Aisha",
+         "The manager"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Tom do today?",
+        "opts": [
+         "Book the restaurant",
+         "Write the guide",
+         "Order the mug and notebook",
+         "Meet with HR"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about shared e-scooters.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Shared electric scooters, which you can rent with an app, have appeared in several Canadian cities. Some people love them, others want them gone. I'm joined by Bruno Silva, who manages a scooter-sharing company, and Leah Thompson, a disability advocate."
+       ],
+       [
+        "Bruno",
+        "E-scooters fill an important gap. They're great for short trips, like getting from the train station to your office. In cities where we operate, about a third of scooter trips replace car trips. That means less traffic and less pollution."
+       ],
+       [
+        "Leah",
+        "I understand the benefits, but for people with disabilities, scooters have created real problems. Riders often leave them in the middle of sidewalks. For someone who uses a wheelchair or someone who is blind, a scooter lying across the sidewalk is a serious hazard."
+       ],
+       [
+        "Bruno",
+        "That's a valid concern, and we take it seriously. Our newest scooters use GPS, so riders can only end their trip in approved parking areas. If they leave it somewhere else, the ride keeps charging them."
+       ],
+       [
+        "Leah",
+        "That helps. But I also hear complaints about people riding on sidewalks at high speed."
+       ],
+       [
+        "Bruno",
+        "Riding on sidewalks is against the rules in every city we work in. We can slow scooters down automatically in busy areas, and we suspend users who break the rules repeatedly."
+       ],
+       [
+        "Leah",
+        "I'd like to see cities enforce those rules better, and include people with disabilities when they design the programs."
+       ],
+       [
+        "Bruno",
+        "I agree completely. We'd welcome that kind of feedback."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What benefit of e-scooters does Bruno mention?",
+        "opts": [
+         "They help tourists.",
+         "They are safer than bikes.",
+         "They replace some car trips.",
+         "They are cheaper than buses."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What problem does Leah describe?",
+        "opts": [
+         "Scooters being stolen",
+         "Scooters left on sidewalks",
+         "Scooters being too expensive",
+         "Scooters breaking down"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How do the newest scooters encourage proper parking?",
+        "opts": [
+         "They lock automatically at night.",
+         "They give riders discounts.",
+         "They keep charging until parked in approved areas.",
+         "They send photos to the city."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What other complaint does Leah mention?",
+        "opts": [
+         "Scooters causing traffic",
+         "Scooters being too noisy",
+         "Scooters using too much electricity",
+         "People riding fast on sidewalks"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Bruno say his company does to rule-breakers?",
+        "opts": [
+         "Reports them to police",
+         "Suspends repeat offenders",
+         "Charges them double",
+         "Gives them a warning only"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Leah want cities to do?",
+        "opts": [
+         "Build more parking",
+         "Ban scooters completely",
+         "Lower scooter prices",
+         "Include people with disabilities in planning"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Member,",
+    "Thank you for being a member of Summit Fitness. We are writing to let you know about some changes to our memberships that will start on March 1.",
+    "First, the price of the Standard Membership will increase from $49 to $54 per month. This is our first increase in four years, and it will help us replace older equipment and extend our pool hours. Members who switch to an annual membership before February 28 can keep the current rate of $49 per month for the next twelve months.",
+    "Second, group fitness classes will now require booking through our app. Many members have told us that popular classes are often overcrowded, and booking will guarantee you a spot. You can book up to three days in advance.",
+    "Third, we are introducing a new Family Membership. For $120 per month, two adults and up to three children under eighteen can use all facilities. Children under twelve must be supervised by an adult at all times.",
+    "Finally, starting March 1, our weekday opening time will change from 5:30 a.m. to 5:00 a.m. Weekend hours will stay the same.",
+    "If you have any questions, please speak with our front desk staff.",
+    "Sincerely,",
+    "The Summit Fitness Team"
+   ],
+   "resp": [
+    "Dear Summit Fitness Team,",
+    "Thank you for the information about the changes. I have been a member for three years, and I'd like to [7] to an annual membership so I can keep the current rate.",
+    "I also have a question about the Family Membership. My husband and I have two children, aged nine and fifteen. Would our fifteen-year-old be [8] to use the gym without us?",
+    "Finally, I'm very happy about the earlier opening time. I usually go before work, and on many mornings I've had to [9] my workout because I didn't have enough time. Starting at 5:00 a.m. will make a big [10].",
+    "Could you tell me if I can make these changes online, or do I need to [11] the front desk?",
+    "Thank you,",
+    "Sophie Lam"
+   ],
+   "qs": [
+    {
+     "q": "Why is the gym raising its price?",
+     "opts": [
+      "To replace equipment and extend pool hours",
+      "Because of higher taxes",
+      "To build a new location",
+      "Because more members joined"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How can members keep the current rate?",
+     "opts": [
+      "By booking classes in the app",
+      "By switching to an annual membership before the end of February",
+      "By paying in cash",
+      "By referring a friend"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why will classes now need to be booked?",
+     "opts": [
+      "They are often too crowded.",
+      "It is required by law.",
+      "Instructors requested it.",
+      "The gym is reducing classes."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How far in advance can members book classes?",
+     "opts": [
+      "One month",
+      "Up to one week",
+      "Up to three days",
+      "One day"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is true about the Family Membership?",
+     "opts": [
+      "It includes four adults.",
+      "It costs $54 per month.",
+      "Young children must be supervised.",
+      "It is only for weekends."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What will change on weekdays?",
+     "opts": [
+      "Classes will be cancelled.",
+      "The gym will close earlier.",
+      "The pool will close.",
+      "The gym will open earlier."
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "return",
+      "travel",
+      "switch",
+      "complain"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "allowed",
+      "afraid",
+      "forced",
+      "expected"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "repeat",
+      "enjoy",
+      "shorten",
+      "extend"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "difference",
+      "problem",
+      "noise",
+      "mistake"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "close",
+      "avoid",
+      "phone",
+      "visit"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Balance Yoga Studio — Class Passes</h3>\n<table><tr><th>Pass</th><th>Price</th><th>Valid for</th><th>Notes</th></tr>\n<tr><td>Drop-in</td><td>$22</td><td>1 class</td><td>—</td></tr>\n<tr><td>5-class pass</td><td>$95</td><td>3 months</td><td>—</td></tr>\n<tr><td>10-class pass</td><td>$170</td><td>6 months</td><td>Can be shared with one family member</td></tr>\n<tr><td>Unlimited monthly</td><td>$140</td><td>1 month</td><td>Includes free mat rental</td></tr>\n<tr><td>New student intro</td><td>$40</td><td>2 weeks unlimited</td><td>First-time students only</td></tr>\n</table><p>Mat rental: $3 per class. Hot yoga classes: bring a towel.<br>Cancel at least 6 hours before class, or the class is counted as used.</p></div>",
+   "email": [
+    "Hi Monique,",
+    "I'm finally starting yoga! Since I've never been to Balance Yoga before, I'll begin with the [1] for $40, which gives me two weeks of unlimited classes.",
+    "After that, I'll probably buy the [2] pass so we can share it. That would be good because you only go about once a week.",
+    "I don't have my own mat yet, so I'll rent one for [3] each time.",
+    "If I sign up for a hot yoga class, I'll remember to bring a [4].",
+    "And I need to be careful to cancel at least [5] before a class if I can't go.",
+    "See you on the mat!",
+    "Diana"
+   ],
+   "qs": [
+    {
+     "q": "Which pass includes free mat rental?",
+     "opts": [
+      "Unlimited monthly",
+      "5-class pass",
+      "Drop-in",
+      "10-class pass"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How long is a 5-class pass valid?",
+     "opts": [
+      "1 month",
+      "3 months",
+      "2 weeks",
+      "6 months"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What happens if a student cancels three hours before class?",
+     "opts": [
+      "The class is counted as used.",
+      "They get a refund.",
+      "They pay a $3 fee.",
+      "They can choose another class."
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "drop-in",
+      "unlimited monthly",
+      "5-class pass",
+      "new student intro"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "unlimited monthly",
+      "10-class",
+      "5-class",
+      "drop-in"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "nothing",
+      "$3",
+      "$22",
+      "$5"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "water bottle",
+      "towel",
+      "friend",
+      "mat"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "one day",
+      "3 hours",
+      "24 hours",
+      "6 hours"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every January, thousands of Canadians run into freezing lakes and oceans for events often called polar bear dips. What was once a strange New Year's tradition has become part of a wider trend: regular cold-water swimming, sometimes in water just above zero degrees.",
+    "B. Fans say the benefits are worth the shock. Many report improved mood, better sleep, and a feeling of energy that lasts for hours. Some studies suggest cold water may reduce stress and inflammation, although researchers say more evidence is needed before making strong claims.",
+    "C. Cold water can also be dangerous. Sudden immersion causes a \"cold shock\" response, with rapid breathing that can lead to swallowing water. Experts advise people to enter slowly, never swim alone, and limit their time in the water. People with heart conditions should speak to a doctor first.",
+    "D. In several cities, groups of cold-water swimmers meet every weekend. These groups often provide safety equipment, share advice with beginners, and bring warm drinks for after the swim. Members say the social side is as important as the swim itself, especially during long, dark winters."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Swimmers should not go into cold water alone.",
+     "ans": "C"
+    },
+    {
+     "s": "Some swimmers say they sleep better.",
+     "ans": "B"
+    },
+    {
+     "s": "Many groups share hot drinks after swimming.",
+     "ans": "D"
+    },
+    {
+     "s": "Jumping into icy water is a New Year's tradition for some.",
+     "ans": "A"
+    },
+    {
+     "s": "Researchers want more proof of the health benefits.",
+     "ans": "B"
+    },
+    {
+     "s": "People with heart problems should get medical advice.",
+     "ans": "C"
+    },
+    {
+     "s": "The friendships formed are important to members.",
+     "ans": "D"
+    },
+    {
+     "s": "Cold-water swimming has become more common.",
+     "ans": "A"
+    },
+    {
+     "s": "Cold-water swimming is banned in most Canadian cities.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Employers Hire for Skills, Not Degrees?",
+    "For many years, a university degree was considered the ticket to a good job. But a growing number of employers in Canada and the United States are removing degree requirements from job postings, especially in technology, sales, and customer service.",
+    "Supporters of \"skills-based hiring\" argue that degrees are not always the best way to measure what someone can do. Many people learn valuable skills through work experience, online courses, or apprenticeships. Requiring a degree can exclude talented people, particularly those who could not afford university.",
+    "Companies that have made the change say they now receive applications from a wider range of candidates. Instead of checking for a degree, they use practical tests, such as writing a short report or solving a real problem the job involves.",
+    "However, critics say that degrees still provide important signals. They show that a person can complete long-term goals, think critically, and write well. Some also worry that without clear requirements, hiring could become less fair, since managers may rely more on personal connections.",
+    "Human resources expert Dr. Anjali Mehta believes both can work together. \"A degree is one way to show ability, but it shouldn't be the only way,\" she says. \"The key is to define the skills a job really needs and test for them fairly.\""
+   ],
+   "comment": [
+    "I didn't go to university because my family couldn't [6] it, and I started working at nineteen. For years, I couldn't even [7] for jobs I knew I could do well, because they all required a degree. Last year, a software company gave me a practical test instead, and I got the job. I agree with Dr. Mehta that testing skills is [8]. But I also understand the critics. Without clear rules, it could become [9] who you know. Companies need to make sure the process is [10]."
+   ],
+   "qs": [
+    {
+     "q": "What are some employers doing?",
+     "opts": [
+      "Hiring only university graduates",
+      "Paying for employees' degrees",
+      "Removing degree requirements",
+      "Requiring more degrees"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why do supporters prefer skills-based hiring?",
+     "opts": [
+      "It is required by law.",
+      "Degrees do not always show what people can do.",
+      "It is faster.",
+      "It costs less."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What do some companies use instead of checking degrees?",
+     "opts": [
+      "References from teachers",
+      "Phone interviews only",
+      "Personality quizzes",
+      "Practical tests"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What concern do critics raise?",
+     "opts": [
+      "Employees will leave quickly.",
+      "Salaries will decrease.",
+      "Hiring might rely more on personal connections.",
+      "There will be too many applicants."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Dr. Mehta recommend?",
+     "opts": [
+      "Hiring only people with degrees",
+      "Defining needed skills and testing them fairly",
+      "Ending all degree requirements",
+      "Letting managers decide freely"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "afford",
+      "find",
+      "enjoy",
+      "allow"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "train",
+      "apply",
+      "pay",
+      "wait"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "harder",
+      "stranger",
+      "fairer",
+      "slower"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "without",
+      "against",
+      "about",
+      "despite"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "secret",
+      "fast",
+      "fair",
+      "expensive"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe where the problem is and how long it has existed.",
+    "Explain why it is a concern for you and your neighbours.",
+    "Ask the city to take specific action."
+   ],
+   "title": "A Broken Streetlight",
+   "info": "A streetlight on your street has not worked for several weeks. The area is very dark at night, and you are worried about safety.",
+   "task": "Write an email to your city's public works department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Public Works Department,\nI am writing to report a broken streetlight on Elm Crescent, directly in front of house number 48, near the entrance to Willow Park. The light stopped working about five weeks ago, and I reported it through the city's online form on October 3, but nothing has been done so far.\nThis is a serious concern for our neighbourhood. Elm Crescent is the main path that many residents use to walk to the bus stop, and since it now gets dark before 6 p.m., the area is completely dark when people come home from work. Several neighbours, including seniors and teenagers, have told me they no longer feel safe walking there. Last week, an elderly neighbour tripped on an uneven part of the sidewalk that she could not see, and she hurt her wrist.\nI would like the city to repair the streetlight as soon as possible, ideally within the next week. I would also appreciate it if someone could check the other lights along the park path, as at least one more is flickering.\nThank you for your attention to this matter. I look forward to your reply.\nSincerely,\nGraham Okoye"
+  },
+  "t2": {
+   "title": "School Fundraising Money",
+   "info": "A local elementary school has raised $10,000 through fundraising. Parents are being asked to vote on how the money should be spent.",
+   "options": [
+    "Buy new computers and tablets for classrooms.",
+    "Start an after-school music program with instruments and a teacher."
+   ],
+   "sample": "I would vote for Option B, starting an after-school music program.\nMy main reason is that music offers benefits that are hard to get anywhere else. Learning an instrument teaches children patience, discipline and teamwork, and research shows it can also improve memory and concentration. Many families cannot afford private music lessons, which can cost over thirty dollars per lesson. A school program would give every child the chance to learn, regardless of their family's income.\nSecond, children already spend a lot of time on screens, both at school and at home. Many parents, including me, are worried about this. An after-school music program would give children a creative and social activity away from devices.\nI understand that technology is important, and students need computer skills for the future. However, the school already has a computer lab, and the school board usually provides funding for technology. Music programs, on the other hand, are often the first to be cut. For these reasons, I believe a music program would be the best use of the money."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours has been having trouble sleeping for several weeks. Give your friend some advice.",
+   "sample": "I'm sorry you're not sleeping well. That really affects everything. Here are a few things that helped me. First, try to go to bed and wake up at the same time every day, even on weekends. Your body likes routine. Second, stop using your phone or watching TV at least an hour before bed. The light from screens makes it harder to fall asleep. Read a book or listen to calm music instead. Third, be careful with caffeine. Don't drink coffee, tea or energy drinks after about two in the afternoon. Fourth, make your bedroom dark, quiet and a little cool. Earplugs or a sleep mask can help a lot. Also, try to get some exercise during the day, even a walk, but not right before bed. And if you lie awake for more than twenty minutes, get up and do something relaxing until you feel sleepy. If it continues for a long time, though, it's a good idea to talk to your doctor."
+  },
+  "t2": {
+   "text": "Talk about a time when bad weather affected your plans. Describe what happened.",
+   "sample": "Two winters ago, I was supposed to fly to Toronto for my best friend's wedding. The night before my flight, a huge snowstorm hit Vancouver, which almost never happens. By the morning, there was thirty centimetres of snow, and the airport cancelled almost every flight. I was devastated, because the wedding was the next day and I was one of the bridesmaids. I spent hours on the phone with the airline, and finally they put me on a flight the following morning, but it would land only three hours before the ceremony. I didn't sleep at all that night. Luckily, the flight left on time. I changed into my dress in the airport bathroom and took a taxi straight to the venue. I arrived just as the music started, and my friend cried when she saw me. Now it's a funny story we tell, but at the time, it was incredibly stressful."
+  },
+  "t3": {
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🧑‍🏫",
+      "x": 50.0,
+      "y": 30.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🎓",
+      "x": 22.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🎓",
+      "x": 46.0,
+      "y": 70.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🎓",
+      "x": 70.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🗺️",
+      "x": 82.0,
+      "y": 22.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "📚",
+      "x": 12.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🖍️",
+      "x": 34.0,
+      "y": 78.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "🍎",
+      "x": 60.0,
+      "y": 44.0,
+      "s": 22.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a classroom, probably in an elementary school. At the front, in the middle, there's a teacher who seems to be explaining something to the class. Next to the teacher, there's an apple on the desk, which is a typical symbol for teachers. In front of the teacher, there are three students sitting at their desks. They seem to be listening, and one of them has some crayons, so maybe they're doing an art activity or colouring a worksheet. On the left wall, there's a shelf with books, and on the right, there's a big map on the wall, so maybe the lesson is about geography. Overall, the classroom looks bright and organized, and the students seem focused. I think it's a normal school day, and the teacher is probably asking the students to find different countries on the map."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🧍‍♀️",
+      "x": 40.0,
+      "y": 52.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🛍️",
+      "x": 30.0,
+      "y": 62.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🛍️",
+      "x": 52.0,
+      "y": 62.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🍊",
+      "x": 58.0,
+      "y": 78.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "🍊",
+      "x": 64.0,
+      "y": 82.0,
+      "s": 18.0,
+      "label": ""
+     },
+     {
+      "e": "🚪",
+      "x": 82.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is walking toward her front door, carrying two heavy shopping bags, one in each hand. I can see a couple of oranges on the ground behind her, so it looks like one of the bags has a hole or has started to rip. I think the bag will tear completely in the next few seconds, and all her groceries will fall onto the sidewalk. The oranges will roll away, and maybe a carton of eggs will break. She'll probably put the other bag down and start picking everything up. A neighbour might see what happened and come to help her collect the groceries. In the end, she'll carry everything inside, maybe in her arms or in a box. I think next time she'll probably bring stronger reusable bags so this doesn't happen again."
+  },
+  "t5": {
+   "scenario": "Your parent is retiring after thirty years at the same company. You and your sibling want to celebrate. Two ideas have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Retirement Party",
+    "desc": "A party at a rented hall for 60 guests, including co-workers. About $2,500."
+   },
+   "b": {
+    "name": "Family Trip",
+    "desc": "A long weekend at a resort in the mountains, just the immediate family. About $2,000."
+   },
+   "persuade": "Your sibling prefers the other option. Persuade your sibling that your choice is better.",
+   "sample": "I know a big party sounds like a great way to celebrate thirty years, but I really think a family trip is better for Mom. First, think about her personality. She's quite shy, and she hates speeches and being the centre of attention. At a party with sixty people, she'd spend the whole night talking to everyone and wouldn't actually relax. Second, her company is already having a lunch for her, so her co-workers will have a chance to say goodbye there. Third, the trip is five hundred dollars cheaper, and it gives us real time together. With all of us so busy, when was the last time we spent three whole days as a family? We could go hiking, play cards and have long dinners. That's the kind of memory she'd really value. And retirement is about starting a new chapter of life, so a relaxing trip is a perfect way to begin it."
+  },
+  "t6": {
+   "situation": "Your close friend has asked you to become their roommate. You like your friend, but you prefer living alone, and you think living together could hurt your friendship.",
+   "a": "Talk to your friend and explain why you don't want to be roommates.",
+   "b": "Talk to your family member and ask for advice about how to answer your friend.",
+   "sample": "Hey, Mark. Thanks for asking me about getting an apartment together. I was really happy that you thought of me, and I've been thinking about it a lot. I've decided that I'm going to stay in my own place, and I wanted to tell you honestly why. It has nothing to do with you. You're one of my best friends. It's just that I've lived alone for five years, and I've realized that I really need my own space, especially after long days at work. I'm also pretty messy, and you're so organized. I'm worried that small things, like dishes or noise, could cause arguments, and I'd hate for that to hurt our friendship. I really value what we have. But I'd be happy to help you find a roommate or an apartment. I know a few people who are looking. I hope you understand."
+  },
+  "t7": {
+   "q": "Some people think people who do not recycle properly should be fined. Others think education is a better approach. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, education is a better approach than fines, at least at first. My first reason is that most people who don't recycle properly aren't doing it on purpose. Recycling rules are confusing. They're different in every city, and they change often. Many people honestly don't know whether pizza boxes or coffee cups go in the blue bin. Fining them would make them angry, not better at recycling. Second, education can be very effective. Clear labels on bins, simple guides and apps that tell you where things go can make a big difference. Some cities put stickers on bins with mistakes, explaining what was wrong, and that has improved recycling a lot. That said, I think fines could make sense for repeated, serious problems, like businesses that keep dumping garbage in recycling bins. But for most households, education is fairer and more effective."
+  },
+  "t8": {
+   "text": "Your friend has just moved into a house with a garden. You found the garden bench below. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see the bench.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🪑",
+      "x": 46.0,
+      "y": 54.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🌷",
+      "x": 80.0,
+      "y": 70.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hey, I'm at the garden centre, and I found a bench that I think would look perfect in your new garden. It's made of dark brown wood, which the tag says is acacia, and it's treated to resist rain and sun, so it can stay outside all year. It's about one metre twenty long, so two people can sit comfortably, or three if they're small. It has a curved back made of horizontal slats and two armrests, which are wide enough to put a cup of coffee on. The legs are solid and the bench feels very stable. It's not too heavy, though, so you could move it around the garden easily. The store also sells matching cushions in green or grey for twenty dollars. The bench itself is one hundred and sixty dollars, and it comes already put together, so there's no assembly needed. They can also deliver it for free this week. Should I order it for you?"
+  }
+ }
+}
