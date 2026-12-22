@@ -1,0 +1,1347 @@
+{
+ "id": "t01",
+ "title": "Practice Test 1",
+ "speakers": {
+  "Narrator": "N",
+  "Maya": "F",
+  "Daniel": "M",
+  "Clerk": "F",
+  "Priya": "F",
+  "Tom": "M",
+  "Host": "M",
+  "Reporter": "F",
+  "Grace": "F",
+  "Omar": "M",
+  "Lena": "F",
+  "Speaker": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a man at a community centre front desk.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Maya",
+        "Hi, excuse me. I think I left my phone in the gym yesterday evening. I was at the seven o'clock yoga class."
+       ],
+       [
+        "Daniel",
+        "Oh, okay. Let me check the lost and found box. What does it look like?"
+       ],
+       [
+        "Maya",
+        "It's a black phone in a bright green case. There's a little sticker of a cat on the back."
+       ],
+       [
+        "Daniel",
+        "Hmm, I don't see a green case here. We do have a few phones, but they're all in clear or grey cases. Did anyone from the class send you a message about it?"
+       ],
+       [
+        "Maya",
+        "No, nobody has. I called it a few times this morning, but it goes straight to voicemail. The battery was almost dead, so that makes sense."
+       ],
+       [
+        "Daniel",
+        "Right. Well, the evening cleaning staff sometimes put things in the office instead of the box. The office manager comes in at noon."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the woman's problem?",
+        "opts": [
+         "She cannot find her phone.",
+         "She missed her yoga class.",
+         "Her phone case is broken.",
+         "She lost her membership card."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the woman's phone go straight to voicemail?",
+        "opts": [
+         "Someone turned it off.",
+         "She blocked the number.",
+         "It is in a gym locker.",
+         "The battery was low."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where might the phone be?",
+        "opts": [
+         "In the gym",
+         "In the parking lot",
+         "In the yoga room",
+         "In the office"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Maya",
+        "So should I just come back at noon?"
+       ],
+       [
+        "Daniel",
+        "You could, but I can save you the trip. Leave me your email address and I'll ask the manager as soon as she arrives. If it's there, I'll put it in a sealed envelope with your name on it."
+       ],
+       [
+        "Maya",
+        "That would be great. Actually, could you call my husband instead? I don't check my email without my phone, obviously."
+       ],
+       [
+        "Daniel",
+        "Ha, of course. What's his number?"
+       ],
+       [
+        "Maya",
+        "It's 604-555-0182. His name is Marco."
+       ],
+       [
+        "Daniel",
+        "Got it. And if it isn't in the office, I'll check the security video from last night. We only keep it for forty-eight hours, though, so we'd have to do it today."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the man offer to do?",
+        "opts": [
+         "Ask the manager and contact her",
+         "Drive the phone to her home",
+         "Lend her a phone for the day",
+         "Call her phone company"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the woman ask him to call her husband?",
+        "opts": [
+         "She cannot read email without her phone.",
+         "Her husband works nearby.",
+         "Her husband owns the phone.",
+         "She does not have an email address."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why must the security video be checked today?",
+        "opts": [
+         "The manager is away tomorrow.",
+         "The camera will be repaired.",
+         "The centre closes early tomorrow.",
+         "It is only kept for two days."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Daniel",
+        "Oh, wait a second. My co-worker just texted me. She found a phone in the women's change room this morning. Black, green case."
+       ],
+       [
+        "Maya",
+        "The change room! I completely forgot I went in there to get my water bottle. Thank goodness."
+       ],
+       [
+        "Daniel",
+        "She's on her break, but she'll be back in ten minutes. You'll need to show some ID before we can give it to you. That's our policy."
+       ],
+       [
+        "Maya",
+        "No problem. I have my driver's licence. I'll grab a coffee from the café and come back."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why must the woman wait?",
+        "opts": [
+         "The phone is being charged.",
+         "The co-worker who has the phone is on a break.",
+         "She needs to bring her ID from home.",
+         "The office is locked."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will the woman probably do next?",
+        "opts": [
+         "Return to the change room",
+         "Buy a coffee",
+         "Go home to get her licence",
+         "Call her husband"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours about a community garden.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Priya",
+        "Tom! I heard you got a plot in the community garden this year. Congratulations."
+       ],
+       [
+        "Tom",
+        "Thanks! I've been on the waiting list for almost three years. I'd honestly forgotten about it until they called me last week."
+       ],
+       [
+        "Priya",
+        "Three years? Wow. What are you going to grow?"
+       ],
+       [
+        "Tom",
+        "Mostly tomatoes and beans. My daughter wants strawberries, but the plot is only two metres by three, and strawberries spread everywhere."
+       ],
+       [
+        "Priya",
+        "You could put them in a hanging basket on your balcony. That's what I did, and the birds can't reach them as easily."
+       ],
+       [
+        "Tom",
+        "That's a smart idea. The only thing that worries me is the water. The taps at the garden are only turned on in the mornings, and I work early shifts until July."
+       ],
+       [
+        "Priya",
+        "My plot is right next to yours, isn't it? Number fourteen? I'm there every morning with my dog anyway. I could water yours on weekdays."
+       ],
+       [
+        "Tom",
+        "Are you sure? That's a lot to ask."
+       ],
+       [
+        "Priya",
+        "Not at all. You can pay me in tomatoes."
+       ],
+       [
+        "Tom",
+        "Deal. And on weekends I'll do both of ours so you can sleep in."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long was the man on the waiting list?",
+        "opts": [
+         "About one year",
+         "Almost three years",
+         "One week",
+         "Since July"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why doesn't the man want to grow strawberries in the plot?",
+        "opts": [
+         "They need too much water.",
+         "His daughter does not like them.",
+         "Birds eat them.",
+         "They take up too much space."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What problem does the man have?",
+        "opts": [
+         "He cannot get to the garden when the water is on.",
+         "His plot is too far from his home.",
+         "He does not own a hose.",
+         "The taps in the garden are broken."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the woman offer?",
+        "opts": [
+         "To lend him her dog",
+         "To water his plot on weekdays",
+         "To buy his tomatoes",
+         "To share her plot with him"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do the speakers agree on?",
+        "opts": [
+         "They will walk their dogs together.",
+         "They will switch plots.",
+         "They will help each other with watering.",
+         "They will grow strawberries together."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a presentation at an information session for new library volunteers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Lena",
+        "Good evening, everyone, and welcome to the Westbrook Public Library volunteer program. My name is Lena, and I coordinate our volunteers. Tonight I want to go over the three main roles you can choose from."
+       ],
+       [
+        "Lena",
+        "The first role is the Homework Club. Twice a week, after school, volunteers help children in grades three to seven with reading and math. You don't need to be a teacher, but you do need patience, and you'll need a police information check, which the library pays for."
+       ],
+       [
+        "Lena",
+        "The second role is Tech Help. Many of our older visitors want to learn how to use tablets, send photos to their grandchildren, or book appointments online. These sessions are one-on-one and last about forty-five minutes. If you enjoy explaining things slowly and clearly, this is a great fit."
+       ],
+       [
+        "Lena",
+        "The third role is the Book Delivery Service. Volunteers bring library books to people who can't leave their homes because of illness or disability. You'll need your own car and a clean driving record, and we'll cover your gas with a small monthly payment."
+       ],
+       [
+        "Lena",
+        "All volunteers are asked to commit to at least three hours a week for six months. We know that's a real commitment, but our visitors build relationships with you, and it's hard on them when volunteers change too often."
+       ],
+       [
+        "Lena",
+        "Before you leave tonight, please fill in the yellow form at the back of the room. Mark your first and second choice. Training for all roles begins on the first Saturday of next month."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the main purpose of the session?",
+        "opts": [
+         "To introduce a new library",
+         "To explain volunteer roles",
+         "To raise money for programs",
+         "To recruit new teachers"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is required for the Homework Club?",
+        "opts": [
+         "Experience with computers",
+         "A university degree",
+         "A police information check",
+         "A teaching certificate"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who mainly uses the Tech Help service?",
+        "opts": [
+         "New immigrants",
+         "Children in grades three to seven",
+         "Older visitors",
+         "Library staff"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Book Delivery volunteers receive?",
+        "opts": [
+         "Money to help pay for gas",
+         "Free books",
+         "A library car",
+         "A parking permit"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the library ask for a six-month commitment?",
+        "opts": [
+         "The program has a long waiting list.",
+         "Volunteers must pass an exam.",
+         "Training is very expensive.",
+         "Visitors become attached to volunteers."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should people do before leaving?",
+        "opts": [
+         "Meet the volunteer coordinator individually",
+         "Sign up for a Saturday training session online",
+         "Pay a registration fee",
+         "Complete a form with their choices"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "Residents of Cedar Falls woke up to an unusual sight on Tuesday morning: hundreds of rubber ducks floating down the Maple River. The ducks were part of the town's annual charity duck race, which was supposed to take place on Saturday."
+       ],
+       [
+        "Reporter",
+        "According to organizers, a storage shed near the riverbank was damaged by strong winds overnight. The door blew open, and about eight hundred numbered ducks were carried into the water."
+       ],
+       [
+        "Reporter",
+        "Town volunteers spent the morning collecting the ducks with fishing nets, and a local kayak club offered to help. By noon, all but about forty ducks had been recovered."
+       ],
+       [
+        "Reporter",
+        "Event coordinator Janet Holt says the race will still go ahead as planned. Each duck has a number that matches a ticket sold to the public, and missing ducks will be replaced with new ones carrying the same numbers. Money raised this year will go to the Cedar Falls food bank."
+       ],
+       [
+        "Reporter",
+        "Holt added, with a laugh, that some residents have suggested the town make the early release a tradition, calling it a practice race."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened to the ducks?",
+        "opts": [
+         "They were stolen from a truck.",
+         "A flood carried them from a park.",
+         "Wind opened a shed and they floated away.",
+         "Children released them as a joke."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who helped collect the ducks?",
+        "opts": [
+         "The food bank",
+         "A kayak club",
+         "The police",
+         "Firefighters"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "By noon, about how many ducks were still missing?",
+        "opts": [
+         "About eighty",
+         "About eight hundred",
+         "About forty",
+         "About eight"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will happen to the missing ducks?",
+        "opts": [
+         "They will be left out of the race.",
+         "Residents will be asked to search for them.",
+         "Their ticket holders will get refunds.",
+         "They will be replaced with new ducks with the same numbers."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How did some residents react to the event?",
+        "opts": [
+         "They complained about the shed.",
+         "They asked for the race to be cancelled.",
+         "They found it funny.",
+         "They were angry."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear a discussion between three co-workers about planning an office event.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Grace",
+        "Okay, so we need to decide what to do for the team's end-of-year event. Last year we did the restaurant dinner, and honestly, half the people left after an hour."
+       ],
+       [
+        "Omar",
+        "That's because it was on a Thursday night. People have kids, and they had to get home. I think the timing matters more than the activity."
+       ],
+       [
+        "Lena",
+        "I agree with Omar. What if we do something during work hours? Like a long lunch on a Friday afternoon, and then everyone just goes home after?"
+       ],
+       [
+        "Grace",
+        "The managers might not love losing a whole afternoon of work."
+       ],
+       [
+        "Omar",
+        "Actually, I already asked Mr. Patel about that. He said one afternoon is fine as long as the customer service phones are covered."
+       ],
+       [
+        "Lena",
+        "We could ask for two volunteers to cover the phones and give them an extra day off later. People would probably jump at that."
+       ],
+       [
+        "Grace",
+        "Good idea. Now, what about the activity? I was thinking an escape room. There's a new one downtown that takes groups of up to twenty."
+       ],
+       [
+        "Lena",
+        "Escape rooms can be stressful. Not everybody likes being locked in a room solving puzzles under time pressure."
+       ],
+       [
+        "Omar",
+        "What about a cooking class? Everyone makes their own lunch together. It's active, but nobody feels tested."
+       ],
+       [
+        "Grace",
+        "Hmm. We have three people with food allergies, though. We'd need to check the menu carefully."
+       ],
+       [
+        "Lena",
+        "Most cooking schools can adjust the menu if you tell them a week in advance. I did one for my sister's birthday, and they were really flexible."
+       ],
+       [
+        "Grace",
+        "Alright. Then let's go with the cooking class. Omar, can you get prices from two or three places? Lena, can you collect the allergy information privately, so nobody has to share it in front of the group?"
+       ],
+       [
+        "Lena",
+        "Sure."
+       ],
+       [
+        "Omar",
+        "I'll have prices by Wednesday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did people leave last year's event early?",
+        "opts": [
+         "The restaurant was too far away.",
+         "The food was poor.",
+         "It was on a weeknight.",
+         "It started too late."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Lena suggest about timing?",
+        "opts": [
+         "Moving the event to a Saturday",
+         "Holding the event during a Friday afternoon",
+         "Starting the event earlier in the evening",
+         "Holding two separate events"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What did Mr. Patel say?",
+        "opts": [
+         "The budget has been reduced.",
+         "The event must be held off-site.",
+         "An afternoon off is fine if the phones are covered.",
+         "Managers must attend the event."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How does Lena suggest getting the phones covered?",
+        "opts": [
+         "Forward the calls to another office",
+         "Hire a temporary worker",
+         "Offer volunteers an extra day off later",
+         "Let the managers answer the phones"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Lena object to an escape room?",
+        "opts": [
+         "It is too expensive.",
+         "Some people find it stressful.",
+         "It only takes small groups.",
+         "It is too far from the office."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern does Grace raise about a cooking class?",
+        "opts": [
+         "It is not active enough.",
+         "There are no cooking schools nearby.",
+         "Some employees have food allergies.",
+         "It takes too long."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Omar do?",
+        "opts": [
+         "Speak to Mr. Patel again",
+         "Collect allergy information",
+         "Compare prices from a few cooking schools",
+         "Book the escape room"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should Lena collect the allergy information privately?",
+        "opts": [
+         "Because the managers asked her to",
+         "So people do not have to share it publicly",
+         "So she can choose the menu herself",
+         "Because she is the team's first-aid officer"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear part of a radio talk show about homework in elementary schools.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Welcome back. Today we're asking a simple question: should elementary schools stop giving homework? With me is Dr. Grace Liu, an education researcher, and Omar Haddad, a grade four teacher and father of two."
+       ],
+       [
+        "Grace",
+        "Thanks for having me. The research on homework for young children is actually quite clear. For students in elementary school, homework has very little effect on test scores. The benefits really only appear in high school. Meanwhile, homework can cause stress at home, and it takes time away from play, sleep, and family activities that matter for development."
+       ],
+       [
+        "Omar",
+        "I understand the research, and I agree that hours of worksheets don't help anyone. But I don't think the answer is zero. A small amount of reading at home builds a habit. When I give fifteen minutes of reading a night, I see students who start to love books."
+       ],
+       [
+        "Grace",
+        "Reading for pleasure is wonderful, and I would never call that harmful. My concern is when it becomes an assignment with a log that parents have to sign. Then it becomes another chore."
+       ],
+       [
+        "Omar",
+        "That's fair. I've stopped using reading logs myself. But I also hear from parents who want to know what their children are learning. Homework is one of the few windows they have into the classroom."
+       ],
+       [
+        "Grace",
+        "Schools could provide that window in other ways, like short weekly updates or student portfolios. We shouldn't use homework as a communication tool."
+       ],
+       [
+        "Host",
+        "So it sounds like you both agree that large amounts of homework aren't helpful."
+       ],
+       [
+        "Omar",
+        "Absolutely. Where we differ is whether a little bit has value."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Grace say about homework in elementary school?",
+        "opts": [
+         "It improves test scores slightly.",
+         "It should be replaced by tests.",
+         "It has little effect on test scores.",
+         "It helps students sleep better."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Omar think about reading at home?",
+        "opts": [
+         "It is less useful than math practice.",
+         "It should be replaced by worksheets.",
+         "It can help students develop a habit.",
+         "It should be done with a parent."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is Grace's concern about reading logs?",
+        "opts": [
+         "They take teachers too long to check.",
+         "They turn reading into a chore.",
+         "Students lie about their reading.",
+         "Parents forget to sign them."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why do some parents want homework, according to Omar?",
+        "opts": [
+         "To reduce screen time",
+         "To keep their children busy",
+         "To prepare for high school exams",
+         "To see what their children are learning"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What alternative does Grace suggest?",
+        "opts": [
+         "Monthly parent meetings",
+         "Weekly updates or portfolios",
+         "Longer school days",
+         "Online tests"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do the speakers agree on?",
+        "opts": [
+         "Test scores are the best measure of learning.",
+         "Large amounts of homework are not helpful.",
+         "Homework should be banned completely.",
+         "Reading logs are useful."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Ms. Okafor,",
+    "I hope you are settling into the neighbourhood. My name is Gerald Brandt, and I live in the yellow house to the left of yours, at number 41. I am writing about the wooden fence between our two back yards.",
+    "As you may have noticed, several boards near the garden shed have come loose, and part of the fence is leaning toward my side. My dog, Biscuit, has already squeezed through the gap twice. I apologize if he ran through your vegetable beds. He is friendly but very curious.",
+    "The previous owners of your house and I shared the cost of repairs whenever the fence needed work. I have received a quote of $1,200 from a local company, Ridgeline Fencing, to replace the damaged section. They have done good work for me before. If you agree, we could each pay half. If you would prefer to get your own quote, I completely understand.",
+    "Ridgeline can start next Monday, but they need an answer by Thursday. In the meantime, I have tied a piece of plywood across the gap, so Biscuit should stay on my side.",
+    "Please feel free to knock on my door any evening after six, or call me at 250-555-0147.",
+    "Warm regards,",
+    "Gerald Brandt"
+   ],
+   "resp": [
+    "Dear Mr. Brandt,",
+    "Thank you for your kind letter, and please don't worry about Biscuit. He has only [7] a few of my lettuce plants, and my children loved meeting him.",
+    "I agree that the fence needs repairs, and I am happy to [8] the cost with you. Since Ridgeline has done good work for you before, I don't see any need to get another [9].",
+    "I will be away on business until Wednesday night, so I won't be able to visit you in the evenings this week. Instead, I will [10] you on Wednesday at around nine to confirm.",
+    "By the way, I noticed the gap is still a little open at the bottom. You might want to add a brick or two so that Biscuit doesn't [11] under the plywood.",
+    "Best wishes,",
+    "Adaeze Okafor"
+   ],
+   "qs": [
+    {
+     "q": "Why did Gerald write the letter?",
+     "opts": [
+      "To discuss repairing a shared fence",
+      "To complain about a noisy dog",
+      "To ask for help with his garden",
+      "To welcome a new neighbour to a party"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What problem has the damaged fence caused?",
+     "opts": [
+      "Gerald's children have been hurt.",
+      "Ms. Okafor's vegetables have died.",
+      "Gerald's dog has gone into Ms. Okafor's yard.",
+      "The garden shed has fallen over."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How did Gerald and the previous owners handle repairs?",
+     "opts": [
+      "They did the work themselves.",
+      "Gerald paid for everything.",
+      "The city paid for repairs.",
+      "They divided the costs."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Gerald say about getting another quote?",
+     "opts": [
+      "Ms. Okafor is welcome to get one.",
+      "Ridgeline will not allow it.",
+      "He has already received three quotes.",
+      "It would cost too much."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What has Gerald done for now?",
+     "opts": [
+      "Removed the loose boards",
+      "Kept his dog inside the house",
+      "Blocked the gap with plywood",
+      "Built a new section of fence"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why does Ridgeline need an answer by Thursday?",
+     "opts": [
+      "Because prices will rise after Thursday",
+      "Because the city requires it",
+      "So they can start work on Monday",
+      "Because Gerald is leaving town"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "eaten",
+      "stepped on",
+      "painted",
+      "planted"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "avoid",
+      "share",
+      "double",
+      "refuse"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "dog",
+      "quote",
+      "neighbour",
+      "fence"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "email his company",
+      "meet",
+      "visit",
+      "call"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "sleep",
+      "bark",
+      "jump",
+      "dig"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Riverside Recreation Centre — Summer Day Camps (Ages 6–12)</h3>\n<table><tr><th>Camp</th><th>Dates</th><th>Hours</th><th>Ages</th><th>Price / week</th><th>Notes</th></tr>\n<tr><td>Splash &amp; Swim</td><td>July 3–7</td><td>9:00–3:00</td><td>6–9</td><td>$210</td><td>Must pass swim test on day 1</td></tr>\n<tr><td>Junior Chefs</td><td>July 10–14</td><td>9:00–12:00</td><td>8–12</td><td>$165</td><td>Ingredients included</td></tr>\n<tr><td>Nature Explorers</td><td>July 10–14</td><td>9:00–3:00</td><td>6–12</td><td>$190</td><td>Includes one bus trip to Bear Lake</td></tr>\n<tr><td>Robotics Lab</td><td>July 17–21</td><td>9:00–3:00</td><td>10–12</td><td>$240</td><td>Limited to 12 campers</td></tr>\n<tr><td>Art Studio</td><td>July 17–21</td><td>1:00–4:00</td><td>6–12</td><td>$150</td><td>Wear old clothes</td></tr>\n</table><p>Before-care (7:30–9:00): $25/week. After-care (3:00–5:30): $35/week.<br>Siblings: 10% off the second child's camp fee.<br>Register by June 15 — fees rise by $20 after this date.</p></div>",
+   "email": [
+    "Hi Laura,",
+    "Thanks for sending the camp schedule! I think we've figured out the summer. Jonah is only seven, so he can't join [1] yet, which is a shame because he loves building things. But he's a strong swimmer, so I've signed him up for Splash & Swim the first week.",
+    "For the second week, I was going to put Jonah in Junior Chefs, but he's too young. So he'll do [2] instead, and he's excited about the bus trip.",
+    "Ellie is eleven, so she'll join him in that camp, and we'll get [3] off her fee.",
+    "Since both of us work until five, we'll need to pay for [4] every week as well.",
+    "I'm trying to finish everything soon, because if we register after June 15, each camp will cost [5] more.",
+    "Talk soon,",
+    "Megan"
+   ],
+   "qs": [
+    {
+     "q": "Which camp would suit a child whose parent can only drop off after lunch?",
+     "opts": [
+      "Art Studio",
+      "Junior Chefs",
+      "Splash & Swim",
+      "Nature Explorers"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What must campers do on the first day of Splash & Swim?",
+     "opts": [
+      "Wear old clothes",
+      "Take a bus to Bear Lake",
+      "Pass a swim test",
+      "Bring their own ingredients"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why might a 12-year-old fail to get into Robotics Lab?",
+     "opts": [
+      "It runs only in the mornings.",
+      "It has a limited number of spaces.",
+      "It requires a swim test.",
+      "It is only for children aged 6 to 9."
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Junior Chefs",
+      "Nature Explorers",
+      "Robotics Lab",
+      "Art Studio"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "Nature Explorers",
+      "Robotics Lab",
+      "Splash & Swim",
+      "Art Studio"
+     ],
+     "ans": 0
+    },
+    "3": {
+     "opts": [
+      "$25",
+      "$20",
+      "20%",
+      "10%"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "before-care",
+      "after-care",
+      "lunch",
+      "the bus"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "10%",
+      "$35",
+      "$20",
+      "$25"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Across Canada, a growing number of city residents are keeping honeybees on rooftops, balconies, and in back yards. In Toronto alone, the number of registered urban hives has more than tripled over the past decade. Supporters say urban beekeeping helps people reconnect with nature and produces honey that reflects the flowers of a specific neighbourhood.",
+    "B. However, scientists have begun to raise concerns. Honeybees are not native to North America, and in cities with many hives, they may compete with wild bees for the same flowers. Canada has more than 800 species of native bees, many of which are solitary and nest in the ground or in hollow plant stems. Some researchers argue that if people want to help pollinators, planting native flowers is more effective than adding more honeybee colonies.",
+    "C. Keeping bees in a city also comes with rules. Most municipalities require hives to be registered, placed a minimum distance from property lines, and kept with a water source nearby so that bees do not visit neighbours' pools or bird baths. Beekeepers must also inspect hives regularly for diseases and parasites, such as the varroa mite, which can spread quickly between colonies.",
+    "D. Beginners are encouraged to take a course before buying equipment. Starter kits, including a hive box, protective suit, and tools, typically cost between $500 and $900, and a colony of bees is purchased separately. Many local beekeeping associations offer mentorship programs, pairing new beekeepers with experienced ones for their first season."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some types of native bees live alone.",
+     "ans": "B"
+    },
+    {
+     "s": "Bees should have access to water to avoid bothering neighbours.",
+     "ans": "C"
+    },
+    {
+     "s": "The number of hives in one Canadian city has increased greatly.",
+     "ans": "A"
+    },
+    {
+     "s": "The cost of equipment does not include the bees.",
+     "ans": "D"
+    },
+    {
+     "s": "Honey from city hives can taste different depending on the area.",
+     "ans": "A"
+    },
+    {
+     "s": "Growing certain plants may be a better way to support pollinators.",
+     "ans": "B"
+    },
+    {
+     "s": "Urban beekeepers have to pay an annual registration fee.",
+     "ans": "E"
+    },
+    {
+     "s": "Experienced beekeepers can guide newcomers.",
+     "ans": "D"
+    },
+    {
+     "s": "Some diseases can move from one hive to another.",
+     "ans": "C"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is the Four-Day Work Week Here to Stay?",
+    "When a mid-sized software company in Halifax announced last year that its employees would work four days a week for the same pay, many business owners were skeptical. Twelve months later, the company reports that productivity has stayed the same, sick days have fallen by nearly a third, and it has received three times as many job applications as before.",
+    "The idea is not new, but it has gained attention since several large trials in Europe reported similar results. Supporters argue that a shorter week forces teams to cut unnecessary meetings and focus on important work. Employees, they say, return on Monday rested and more motivated.",
+    "Critics point out that the model does not suit every industry. Hospitals, restaurants, and retail stores need staff present every day, and reducing hours would mean hiring more people. Small businesses, in particular, may not be able to afford that. Others worry that squeezing five days of work into four simply creates longer, more stressful days.",
+    "Labour economist Dr. Rachel Moreau suggests a middle path. \"Instead of debating four days versus five, companies should experiment with flexibility,\" she says. \"For some teams that may be a shorter week. For others, it might mean choosing their own hours or working from home on certain days.\" She warns, however, that any change should be tested carefully and measured, not introduced because it is fashionable."
+   ],
+   "comment": [
+    "I run a small bakery with six employees, and I read this article with interest. A four-day week would be [6] for us, because we are open seven days and I can't afford to hire more staff. Still, I agree with Dr. Moreau that we should [7] different ideas. Last spring, I let my bakers choose between early and late shifts, and they were much [8]. Two of them even told me they had stopped looking for other jobs. I think the real lesson is that workers want some [9] over their schedules. It doesn't have to be a [10] change to make a difference."
+   ],
+   "qs": [
+    {
+     "q": "What happened at the Halifax company after one year?",
+     "opts": [
+      "Salaries were reduced.",
+      "Productivity increased sharply.",
+      "Several employees quit.",
+      "Employees took fewer sick days."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "According to supporters, why can a four-day week work?",
+     "opts": [
+      "It allows companies to hire fewer workers.",
+      "It encourages teams to remove unneeded meetings.",
+      "It reduces the cost of office space.",
+      "It lets employees work longer hours."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why might hospitals find a four-day week difficult?",
+     "opts": [
+      "Their employees prefer longer shifts.",
+      "They need staff available every day.",
+      "They already have too many workers.",
+      "They are not allowed to change hours."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What concern do some critics have?",
+     "opts": [
+      "Employees will become lazy.",
+      "Workdays may become longer and more stressful.",
+      "Productivity will fall in Europe.",
+      "Fewer people will apply for jobs."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Dr. Moreau recommend?",
+     "opts": [
+      "Keeping the traditional five-day week",
+      "Adopting the four-day week everywhere",
+      "Testing different flexible arrangements",
+      "Letting the government decide"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "cheaper",
+      "difficult",
+      "required",
+      "perfect"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "ignore",
+      "try",
+      "ban",
+      "copy"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "angrier",
+      "slower",
+      "happier",
+      "busier"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "control",
+      "money",
+      "free time",
+      "training"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "sudden",
+      "temporary",
+      "small",
+      "huge"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the problem with the heating.",
+    "Explain how this problem is affecting you.",
+    "Say what you would like the manager to do, and by when."
+   ],
+   "title": "Problem with Your Apartment Heating",
+   "info": "It is the middle of winter. For the past week, the heating in your apartment has not been working properly. You have already told the building manager once, but nothing has been done.",
+   "task": "Write an email to your building manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Rossi,\nI am writing to follow up on the heating problem in Apartment 304, which I first reported to you last Monday. Since then, nothing has changed. The radiators in the living room and bedroom only become slightly warm for an hour in the morning, and the rest of the time they are completely cold. The temperature inside has dropped to about 15 degrees.\nThis situation is making daily life very difficult. I work from home three days a week, and I have had to wear my winter coat at my desk. My young son has also caught a cold, and our doctor told us that the cold apartment is not helping him recover. We have been running a small electric heater, which has increased our electricity bill.\nI would appreciate it if you could send a qualified technician to inspect the heating system by this Friday at the latest. If the repair will take longer, could you please provide a temporary heater for the bedroom in the meantime?\nThank you for your attention. I look forward to hearing from you soon.\nSincerely,\nHana Kim"
+  },
+  "t2": {
+   "title": "Community Centre Funding",
+   "info": "Your city has a small amount of money to improve the local community centre. Residents are being asked to vote on how the money should be spent.",
+   "options": [
+    "Build a new indoor playground for young children.",
+    "Renovate the old fitness room with new equipment."
+   ],
+   "sample": "I would prefer that the city use the money to renovate the old fitness room, for two main reasons.\nFirst, the fitness room would benefit people of all ages. Teenagers, working adults, and seniors could all use new treadmills, bikes, and weights. An indoor playground, on the other hand, would only serve families with children under about eight years old. Since the money comes from all taxpayers, I think it should be spent on something that most residents can enjoy.\nSecond, affordable exercise options are important for public health. Private gyms in our area charge more than fifty dollars a month, which many people cannot afford. A modern fitness room at the community centre would give low-income residents a safe and cheap place to stay active during our long winters. This could reduce health problems in the future.\nI understand that parents of young children need places to go in winter as well. However, our city already has two indoor play areas at the library and the shopping mall. Therefore, I believe renovating the fitness room is the better choice for the community as a whole."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to start running but has never exercised regularly before. Give your friend some advice about how to get started.",
+   "sample": "That's great that you want to start running! My first piece of advice is to start slowly. Many beginners try to run too far on the first day and then they get sore and give up. Try a walk-run plan: walk for two minutes, then run for one minute, and repeat that for about twenty minutes. Every week you can run a little longer. Second, get proper running shoes. Go to a sports store where they can watch you walk and recommend the right shoes, because the wrong shoes can hurt your knees. Third, make a schedule. Pick three days a week, like Monday, Wednesday and Saturday, and put them in your calendar like appointments. It also helps to find a running partner, because it's harder to skip a run when someone is waiting for you. And finally, don't worry about speed at all. Just focus on going regularly. In a couple of months you'll be surprised at how much easier it feels."
+  },
+  "t2": {
+   "text": "Talk about a time when you helped a stranger. Describe what happened and how you felt.",
+   "sample": "A couple of years ago I was waiting for the bus downtown when I noticed an elderly man who looked very confused. He was holding a piece of paper and looking at all the street signs. I asked him if he needed help, and he told me he had an appointment at a hospital clinic but he had gotten off the bus at the wrong stop. His English wasn't very strong and his phone battery was dead. I looked up the address on my phone and saw that the clinic was about fifteen minutes away on foot. Since my bus wasn't coming for twenty minutes anyway, I decided to walk with him. On the way, he told me about his grandchildren and how he had moved to Canada to be near them. When we arrived, he thanked me so many times and even tried to give me money, which I refused. I was late for my own plans that day, but I felt really good. It reminded me how much a small act of kindness can matter to someone."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🌳",
+      "x": 6.0,
+      "y": 18.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 88.0,
+      "y": 14.0,
+      "s": 64.0,
+      "label": ""
+     },
+     {
+      "e": "⛲",
+      "x": 48.0,
+      "y": 30.0,
+      "s": 54.0,
+      "label": ""
+     },
+     {
+      "e": "🧺",
+      "x": 22.0,
+      "y": 74.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👧",
+      "x": 30.0,
+      "y": 62.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 62.0,
+      "y": 72.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "⚽",
+      "x": 74.0,
+      "y": 80.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 82.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚲",
+      "x": 92.0,
+      "y": 52.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👵",
+      "x": 12.0,
+      "y": 46.0,
+      "s": 36.0,
+      "label": "Bench"
+     },
+     {
+      "e": "🌭",
+      "x": 58.0,
+      "y": 46.0,
+      "s": 34.0,
+      "label": "Food cart"
+     },
+     {
+      "e": "☀️",
+      "x": 74.0,
+      "y": 6.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a busy park on a sunny day. In the centre of the picture there's a large fountain, and around it people are enjoying the nice weather. On the left side, near the bottom, a family of three is sitting on the grass next to a picnic basket, probably having lunch together. Just behind them, an elderly woman is sitting on a bench, relaxing in the sun. On the right side, a boy is playing with a soccer ball, and a dog is running toward the ball as if it wants to join the game. Further back on the right, someone has parked a bicycle near the path. In the middle of the park there's a food cart selling hot dogs, so people can grab a snack. There are also tall trees on both sides of the picture, giving some shade. Overall, it looks like a peaceful and happy weekend afternoon where people of all ages are spending time outdoors."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🌳",
+      "x": 8.0,
+      "y": 20.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🧺",
+      "x": 40.0,
+      "y": 72.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🥪",
+      "x": 50.0,
+      "y": 74.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🍰",
+      "x": 32.0,
+      "y": 76.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👧",
+      "x": 44.0,
+      "y": 58.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🐿️",
+      "x": 70.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🌧️",
+      "x": 62.0,
+      "y": 10.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "☁️",
+      "x": 40.0,
+      "y": 8.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "☁️",
+      "x": 82.0,
+      "y": 12.0,
+      "s": 44.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a family is having a picnic in the park, but I think their afternoon is about to change. Dark rain clouds are moving in from the right side of the sky, so I think it will start raining in the next few minutes. The parents will probably notice the first drops and quickly start packing the sandwiches and the cake back into the basket. Meanwhile, I see a squirrel very close to their food. While the family is busy packing up, the squirrel will most likely run over and steal a piece of sandwich. The little girl will probably laugh or chase it. Then the family will run to their car or to a shelter nearby to stay dry. Even though their picnic will end early, I think they'll remember it as a funny day because of the rain and the squirrel."
+  },
+  "t5": {
+   "scenario": "Your family is planning a weekend trip. Two places have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Mountain Cabin",
+    "desc": "Two hours' drive. Hiking trails, a wood fireplace, no internet. $180/night."
+   },
+   "b": {
+    "name": "City Hotel",
+    "desc": "One hour by train. Museums, restaurants, a pool. $210/night."
+   },
+   "persuade": "Your family member prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know you like the city hotel, and it does sound comfortable, but I really think the mountain cabin is a better choice for this weekend. First of all, it's cheaper. The cabin is a hundred and eighty dollars a night, while the hotel is two hundred and ten, and in the city we'd also spend a lot on restaurants and museum tickets. At the cabin we can cook our own meals together. Second, the whole point of a weekend trip is to rest. In the city we'll be rushing from one museum to another, standing in lines and dealing with crowds. At the cabin we can go hiking, sit by the fireplace, and actually talk to each other. And honestly, I think having no internet is a good thing. We're all on our phones too much. The drive is a bit longer, but it's a beautiful drive through the mountains. Let's save the city for a rainy weekend."
+  },
+  "t6": {
+   "situation": "You recently agreed to help your close friend move to a new apartment this Saturday. However, your manager has just asked you to work an extra shift that day, and it would mean extra money that you really need.",
+   "a": "Talk to your friend and explain that you can no longer help with the move.",
+   "b": "Talk to your manager and explain why you can't work the extra shift.",
+   "sample": "Hi, Mr. Chen. Do you have a minute? Thank you so much for thinking of me for the shift this Saturday. I really appreciate it, and honestly, I could use the extra hours. Unfortunately, I won't be able to work that day. A few weeks ago, I promised a close friend that I would help her move to her new apartment. She's already rented a truck for the morning, and I'm one of only two people helping her, so if I cancel, she'll be in a really difficult situation. I hope you understand. I'd still like to help the team, though. Would it be possible for me to take an extra shift on Sunday instead, or anytime next week? I'm also happy to ask around and see if someone else on the team is available on Saturday. Please let me know if there's anything else I can do. Thanks for understanding."
+  },
+  "t7": {
+   "q": "Some people think that children should be allowed to use smartphones from a young age, while others think they should wait until they are teenagers. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should wait until they are around thirteen before they have their own smartphone. My first reason is mental health. Smartphones give children access to social media, and many studies show that social media can increase anxiety and harm self-esteem, especially for young kids who are still developing their identity. My second reason is that phones are designed to be addictive. Even adults struggle to put them down, so it's unfair to expect an eight-year-old to control their screen time. Without a phone, kids are more likely to play outside, read, and develop social skills face to face. That said, I understand that parents want to stay in touch with their children for safety reasons. A good compromise is a simple phone that can only make calls and send texts. That way, parents can reach their kids, but children don't have access to the internet all day. When they're teenagers and more mature, they can get a smartphone with clear family rules."
+  },
+  "t8": {
+   "text": "You and a friend are looking for an unusual gift for a mutual friend who loves cooking. You found the item below. Call your friend and describe it in detail so they understand exactly what it is. Your friend cannot see the item.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🥚",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "✂️",
+      "x": 66.0,
+      "y": 50.0,
+      "s": 70.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hey, I think I found the perfect gift for Sam. It's a little kitchen tool for cutting the top off eggs. It's about the size of a pair of small scissors, and it's made of shiny stainless steel. At one end there are two handles, just like scissors, and at the other end there's a round metal ring with tiny teeth on the inside. You put the ring over the top of a boiled egg, and when you squeeze the handles, the teeth cut a perfect circle through the shell. So instead of cracking the egg with a spoon and getting pieces of shell everywhere, you get a clean opening, like in a fancy restaurant. It comes in a small wooden box, so it looks nice as a gift. It's only about twenty-five dollars. Since Sam has a breakfast party every Sunday, I think he would actually use it and find it funny at the same time. What do you think?"
+  }
+ }
+}

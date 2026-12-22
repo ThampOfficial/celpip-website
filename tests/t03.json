@@ -1,0 +1,1315 @@
+{
+ "id": "t03",
+ "title": "Practice Test 3",
+ "speakers": {
+  "Narrator": "N",
+  "Hannah": "F",
+  "Raj": "M",
+  "Clerk": "M",
+  "Nora": "F",
+  "Ben": "M",
+  "Guide": "F",
+  "Reporter": "F",
+  "Carlos": "M",
+  "Julie": "F",
+  "Sam": "M",
+  "Host": "M",
+  "Expert": "F",
+  "Owner": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a man at a car rental office.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Hannah",
+        "Hi, I have a reservation under Hannah Clarke. It's for a compact car for five days."
+       ],
+       [
+        "Raj",
+        "Welcome. Let me pull that up. Yes, here it is. Compact car, picking up today, returning Sunday. Can I see your driver's licence and a credit card?"
+       ],
+       [
+        "Hannah",
+        "Here you go. Oh, wait, my licence is from Ontario. Is that okay here in Nova Scotia?"
+       ],
+       [
+        "Raj",
+        "Absolutely, any Canadian licence is fine. Hmm, I'm sorry, but it looks like we don't have any compact cars left today. A large group came in this morning."
+       ],
+       [
+        "Hannah",
+        "But I booked this two months ago."
+       ],
+       [
+        "Raj",
+        "I know, and I apologize. What I can do is give you a mid-size car at the same price. It's a bit bigger and has more room for luggage."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the woman want to do?",
+        "opts": [
+         "Change her reservation date",
+         "Pick up a rental car",
+         "Buy a car",
+         "Return a rental car"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the problem?",
+        "opts": [
+         "Her reservation cannot be found.",
+         "The type of car she booked is not available.",
+         "Her licence is not accepted.",
+         "Her credit card was declined."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the man offer?",
+        "opts": [
+         "A car from another company",
+         "A discount on her next rental",
+         "A refund",
+         "A bigger car for the same price"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Hannah",
+        "Well, a bigger car is fine, I guess. Does it use more gas, though? I'll be driving around Cape Breton, so it's a lot of kilometres."
+       ],
+       [
+        "Raj",
+        "It does use a little more, but it's a hybrid, so the difference is small. Actually, you'll probably spend less on gas than with the compact."
+       ],
+       [
+        "Hannah",
+        "Oh, that's great. Now, the online booking said insurance was optional. Do I need it?"
+       ],
+       [
+        "Raj",
+        "Your credit card may already cover rental cars. Many cards do. You might want to call the card company to check before you decide. If it does cover you, you'd save about twenty-five dollars a day."
+       ],
+       [
+        "Hannah",
+        "I'll call them right now, then. Can I step outside for a minute?"
+       ],
+       [
+        "Raj",
+        "Of course. Take your time."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman concerned about the bigger car?",
+        "opts": [
+         "It might use more gas.",
+         "It might be hard to park.",
+         "It might be too expensive.",
+         "It might not have air conditioning."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the man say she might spend less on gas?",
+        "opts": [
+         "She will drive fewer kilometres.",
+         "The car is a hybrid.",
+         "The rental includes free gas.",
+         "Gas is cheap in Cape Breton."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will the woman do next?",
+        "opts": [
+         "Sign the contract",
+         "Look at the car",
+         "Buy the insurance",
+         "Call her credit card company"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Hannah",
+        "Okay, my card covers rental cars, so I'll skip the insurance. Is there anything else I should know?"
+       ],
+       [
+        "Raj",
+        "Just two things. Please return the car with a full tank, or we'll charge you for the gas at a much higher price. And if you're returning after hours on Sunday, leave the key in the drop box by the door."
+       ],
+       [
+        "Hannah",
+        "Perfect. Thanks for being so helpful."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the woman decide not to buy insurance?",
+        "opts": [
+         "The man advised against it.",
+         "It is too expensive.",
+         "Her credit card already covers her.",
+         "She has her own car insurance."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will happen if the car is not returned with a full tank?",
+        "opts": [
+         "She will lose her deposit.",
+         "She cannot rent again.",
+         "She will pay more for gas.",
+         "She will be charged for an extra day."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between a woman and her neighbour.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Nora",
+        "Ben, I'm so glad I caught you. Can I ask you a favour?"
+       ],
+       [
+        "Ben",
+        "Sure, what's up?"
+       ],
+       [
+        "Nora",
+        "I'm flying to Vancouver on Thursday for my cousin's wedding, and I'll be gone for a week. Would you mind feeding my fish while I'm away?"
+       ],
+       [
+        "Ben",
+        "Your fish? I didn't know you had fish."
+       ],
+       [
+        "Nora",
+        "Just two goldfish. They're in the kitchen. It's really easy. One pinch of food in the morning, that's it. Don't give them more, even if they look hungry. Too much food makes the water dirty."
+       ],
+       [
+        "Ben",
+        "One pinch in the morning. Got it. How do I get in?"
+       ],
+       [
+        "Nora",
+        "I'll leave a spare key with you. Oh, and could you also bring in my mail? There's a package coming on Monday, and I don't want it sitting outside if it rains."
+       ],
+       [
+        "Ben",
+        "No problem. Actually, I'm away myself on Saturday night, at my brother's place. Is it okay if I skip feeding them on Sunday morning?"
+       ],
+       [
+        "Nora",
+        "Yes, they'll be fine missing one day. Thank you so much, Ben. I'll bring you back some coffee from my favourite place in Vancouver."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman going away?",
+        "opts": [
+         "To take a holiday",
+         "To visit her parents",
+         "To attend a wedding",
+         "For a business trip"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the woman say about feeding the fish?",
+        "opts": [
+         "They should not be given extra food.",
+         "They need food twice a day.",
+         "They eat a special diet.",
+         "They must be fed at night."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the woman want the man to collect her mail?",
+        "opts": [
+         "A package might get wet.",
+         "She is expecting an important letter.",
+         "Her mailbox is broken.",
+         "Someone has been stealing mail."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What problem does the man mention?",
+        "opts": [
+         "He is allergic to fish.",
+         "He works on Mondays.",
+         "He will be away one night.",
+         "He cannot find her key."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How does the woman plan to thank the man?",
+        "opts": [
+         "By paying him",
+         "By bringing him coffee",
+         "By cooking him dinner",
+         "By feeding his pets"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a museum guide speaking to a tour group.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Julie",
+        "Welcome to the Prairie Rail Museum. I'm Julie, and I'll be your guide this morning. Our tour takes about an hour, and we'll finish in the gift shop, which I'm told is a coincidence."
+       ],
+       [
+        "Julie",
+        "We begin here, in the main hall, with the steam engine you see behind me. It was built in 1912 and pulled passenger trains between Winnipeg and Regina for almost forty years. Please don't climb on it. The metal is very old, and the steps aren't safe."
+       ],
+       [
+        "Julie",
+        "Next, we'll walk through the station master's office, which has been rebuilt exactly as it looked in the 1920s. You'll see the original telegraph machine. Before telephones were common, this was how stations sent messages to each other, using Morse code."
+       ],
+       [
+        "Julie",
+        "After that, we'll go outside to the yard, where you can actually ride on a restored passenger car. The ride lasts ten minutes and goes about one kilometre down the track and back. If you have mobility concerns, there's a ramp on the left side of the car."
+       ],
+       [
+        "Julie",
+        "A few reminders: photos are welcome everywhere, but no flash in the station master's office, because bright light damages the old documents. And if you'd like to learn Morse code, we offer a short workshop at noon for an extra five dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long is the tour?",
+        "opts": [
+         "Ten minutes",
+         "About one hour",
+         "Most of the day",
+         "Forty minutes"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why are visitors asked not to climb on the steam engine?",
+        "opts": [
+         "It belongs to another museum.",
+         "It is very hot.",
+         "It is old and unsafe.",
+         "It is being repaired."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What was the telegraph machine used for?",
+        "opts": [
+         "Sending messages between stations",
+         "Controlling train speed",
+         "Selling train tickets",
+         "Recording passenger names"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can visitors do in the yard?",
+        "opts": [
+         "Drive a steam engine",
+         "Buy lunch",
+         "Take a short train ride",
+         "See how tracks are built"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is flash photography not allowed in the office?",
+        "opts": [
+         "The telegraph machine is sensitive to light.",
+         "Bright light damages old documents.",
+         "It disturbs other visitors.",
+         "The room is too small."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is true about the Morse code workshop?",
+        "opts": [
+         "It is included in the tour.",
+         "It lasts one hour.",
+         "It is only for children.",
+         "It costs extra."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A small town in northern British Columbia has a new and unusual employee: a robot snowplow. The town of Pine Ridge began testing the self-driving machine this winter to clear sidewalks around the town hall, the library, and two schools."
+       ],
+       [
+        "Reporter",
+        "The robot, which is about the size of a large lawnmower, uses cameras and sensors to avoid people and obstacles. It works mostly at night, when sidewalks are empty, and sends a message to town staff if it gets stuck."
+       ],
+       [
+        "Reporter",
+        "Mayor Linda Fraser says the town decided to try the robot because it has struggled to hire enough snow-clearing workers. Last winter, some sidewalks weren't cleared for days after heavy storms, and several seniors were injured in falls."
+       ],
+       [
+        "Reporter",
+        "The robot has had a few problems. In its first week, it repeatedly stopped in front of a snowman built by children outside the library, apparently mistaking it for a person."
+       ],
+       [
+        "Reporter",
+        "The town will decide in the spring whether to buy two more robots for residential streets."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the robot do?",
+        "opts": [
+         "Delivers library books",
+         "Teaches children about snow",
+         "Clears snow from sidewalks",
+         "Plows highways"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When does the robot mostly work?",
+        "opts": [
+         "On weekends",
+         "In the morning",
+         "During storms only",
+         "At night"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why did the town decide to try the robot?",
+        "opts": [
+         "A company offered it for free.",
+         "It wanted to save electricity.",
+         "It could not hire enough workers.",
+         "Residents asked for it."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What problem happened in the robot's first week?",
+        "opts": [
+         "It got lost.",
+         "It ran out of power.",
+         "It damaged a school.",
+         "It kept stopping at a snowman."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will the town decide in the spring?",
+        "opts": [
+         "Whether to hire more workers",
+         "Whether to close the library",
+         "Whether to sell the robot",
+         "Whether to buy more robots"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear a discussion among three friends planning a camping trip.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Carlos",
+        "So, are we still doing the camping trip on the long weekend in August?"
+       ],
+       [
+        "Julie",
+        "Definitely. But we need to book the campsite soon. The good spots at Lake Louise campground are probably gone already."
+       ],
+       [
+        "Sam",
+        "I checked last night. Lake Louise is full. But there's a smaller campground about an hour further north. It's called Bow Creek, and it still has six sites available."
+       ],
+       [
+        "Carlos",
+        "An hour further? That's a long drive on a Friday night."
+       ],
+       [
+        "Sam",
+        "True, but Bow Creek is quieter, and the sites are right next to the river. The reviews say it's beautiful. The only downside is that there are no showers, just outhouses."
+       ],
+       [
+        "Julie",
+        "For three nights with no showers? I don't know about that."
+       ],
+       [
+        "Carlos",
+        "We could swim in the river every day. That's basically a shower."
+       ],
+       [
+        "Julie",
+        "The river is fed by glaciers, Carlos. It'll be freezing."
+       ],
+       [
+        "Sam",
+        "There's a hot spring about twenty minutes from the campground. We could go there on Saturday afternoon. Then everyone gets warm and clean."
+       ],
+       [
+        "Julie",
+        "Okay, that actually sounds amazing. I'm in."
+       ],
+       [
+        "Carlos",
+        "Great. What about food? Last time we brought way too much, and half of it went bad in the cooler."
+       ],
+       [
+        "Sam",
+        "Let's plan meals properly this time. Each of us is responsible for one day of meals."
+       ],
+       [
+        "Julie",
+        "I'll take Saturday. And I'm bringing my camping stove. The fire bans in August are pretty common, so we can't count on cooking over a campfire."
+       ],
+       [
+        "Carlos",
+        "Good point. Sam, can you book the site tonight?"
+       ],
+       [
+        "Sam",
+        "Sure. I'll send you both the link so you can pay me back."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why can't the friends go to Lake Louise campground?",
+        "opts": [
+         "It is too expensive.",
+         "It does not allow tents.",
+         "It is closed for repairs.",
+         "It is already full."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Carlos dislike about Bow Creek?",
+        "opts": [
+         "The long drive",
+         "The noise",
+         "The lack of showers",
+         "The price"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is a disadvantage of Bow Creek?",
+        "opts": [
+         "It has only two sites.",
+         "It has bad reviews.",
+         "It is far from the river.",
+         "It has no showers."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does Julie object to Carlos's idea of swimming?",
+        "opts": [
+         "She cannot swim.",
+         "Swimming is not allowed.",
+         "The river water is very cold.",
+         "The river is dangerous."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Sam suggest?",
+        "opts": [
+         "Bringing a portable shower",
+         "Going to Lake Louise for a day",
+         "Visiting a hot spring",
+         "Staying at a hotel one night"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What went wrong on their last trip?",
+        "opts": [
+         "It rained every day.",
+         "Their tent broke.",
+         "They forgot the cooler.",
+         "They brought too much food."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why will Julie bring a camping stove?",
+        "opts": [
+         "She does not like campfires.",
+         "It cooks faster.",
+         "The campground has no firewood.",
+         "Campfires may not be allowed."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Sam do tonight?",
+        "opts": [
+         "Plan the meals",
+         "Buy food",
+         "Check the weather",
+         "Book the campsite"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about working from home.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Today we're talking about remote work. Should companies bring employees back to the office? My guests are Dr. Julie Moreau, a workplace psychologist, and Sam Kowalski, who owns a marketing agency with thirty employees."
+       ],
+       [
+        "Sam",
+        "I brought my team back to the office three days a week last fall. Working from home was fine for individual tasks, but we lost something important. New employees weren't learning as quickly, because they couldn't just turn around and ask a question. And our creative meetings online were flat. The best ideas often come from casual conversations."
+       ],
+       [
+        "Julie",
+        "Those are real concerns, especially for new staff. But the research also shows that many people are more productive at home, because there are fewer interruptions. And they save an hour or more of commuting every day, which improves their well-being."
+       ],
+       [
+        "Sam",
+        "I don't disagree. That's why I didn't ask for five days. Two days at home still gives people flexibility."
+       ],
+       [
+        "Julie",
+        "I think that's a reasonable balance. My concern is with companies that order everyone back full-time without explaining why. When employees feel the decision is about control rather than results, they become less engaged, and the best ones often leave."
+       ],
+       [
+        "Sam",
+        "That's true. I explained my reasons and asked the team which days worked best. Almost everyone agreed."
+       ],
+       [
+        "Host",
+        "So the way the decision is made matters as much as the decision itself."
+       ],
+       [
+        "Julie",
+        "Exactly."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did Sam bring his team back to the office?",
+        "opts": [
+         "New staff were learning more slowly.",
+         "Productivity at home was very low.",
+         "Employees asked to return.",
+         "His office lease required it."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Sam say about online meetings?",
+        "opts": [
+         "They were too long.",
+         "They were difficult to schedule.",
+         "Clients disliked them.",
+         "Creative meetings were less lively."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "According to Julie, what is a benefit of working from home?",
+        "opts": [
+         "People earn more money.",
+         "People learn faster.",
+         "People have more meetings.",
+         "People save commuting time."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Julie's concern?",
+        "opts": [
+         "The cost of office space",
+         "Poor internet connections at home",
+         "Employees working too many hours",
+         "Full-time return orders without explanation"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What can happen when employees feel a decision is about control?",
+        "opts": [
+         "They move to the city.",
+         "They ask for higher salaries.",
+         "The best employees may leave.",
+         "They work harder."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How did Sam make his decision?",
+        "opts": [
+         "He let the managers decide.",
+         "He explained his reasons and consulted his team.",
+         "He hired a consultant.",
+         "He followed what other companies did."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Ms. Laurent,",
+    "Thank you for registering your son, Theo, for the Maple Leaf Swim School's spring session. We are delighted to have him back after his excellent progress in the fall.",
+    "Based on his last assessment, Theo has been placed in Level 4, which meets on Saturdays from 10:30 to 11:15 a.m. at the Westside Aquatic Centre. Please note that this is a change from the Eastside pool, where his previous classes were held. The Eastside pool is closed until June for roof repairs.",
+    "Level 4 focuses on front crawl breathing and treading water for one minute. Swimmers should bring goggles, as instructors will be teaching underwater techniques. A swim cap is recommended for children with long hair but is not required.",
+    "We would also like to remind families that parents are not permitted on the pool deck during lessons. A viewing area with seating is available on the second floor. Children under eight must be supervised by an adult in the building at all times.",
+    "Finally, if Theo is sick or unable to attend, please let us know at least 24 hours in advance. Classes missed with proper notice can be made up on Sunday afternoons, subject to space.",
+    "Kind regards,",
+    "Priya Nair",
+    "Program Coordinator"
+   ],
+   "resp": [
+    "Dear Ms. Nair,",
+    "Thank you for your letter. Theo is very [7] to start Level 4, and he has already found his goggles.",
+    "The change to the Westside pool is not a problem for us. It is actually [8] to our home than Eastside.",
+    "I wanted to let you know that Theo will miss the class on April 12, because we will be [9] at a family wedding in Halifax. I am telling you now, well over 24 hours ahead, so I hope he can make up the class on a Sunday.",
+    "Also, Theo's little sister is six, so I will [10] in the building during his lessons, as required.",
+    "Please let me know if there is anything else I need to [11].",
+    "Best regards,",
+    "Camille Laurent"
+   ],
+   "qs": [
+    {
+     "q": "Why was the letter sent?",
+     "opts": [
+      "To announce that lessons are cancelled",
+      "To report a problem with a child",
+      "To ask for a payment",
+      "To confirm the details of swimming lessons"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why will Theo's class be at a different pool?",
+     "opts": [
+      "The usual pool is being repaired.",
+      "His level only runs at Westside.",
+      "The Eastside pool is too crowded.",
+      "His family moved."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What must Theo bring to class?",
+     "opts": [
+      "Goggles",
+      "A swim cap",
+      "A towel and snack",
+      "A life jacket"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Where can parents watch the lessons?",
+     "opts": [
+      "From the parking lot",
+      "Through a video link",
+      "From the second floor",
+      "From the pool deck"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is true about children under eight?",
+     "opts": [
+      "They must take Sunday classes.",
+      "They need a swim cap.",
+      "An adult must stay in the building.",
+      "They cannot take Level 4."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How can a missed class be made up?",
+     "opts": [
+      "By paying a small fee",
+      "By giving notice a day ahead and attending on Sunday",
+      "By joining a weekday class",
+      "By taking a private lesson"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "excited",
+      "surprised",
+      "worried",
+      "bored"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "colder",
+      "older",
+      "farther",
+      "closer"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "working",
+      "attending",
+      "teaching",
+      "swimming"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "wait outside",
+      "stay",
+      "swim",
+      "drive"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "change",
+      "do",
+      "forget",
+      "pay for"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Lakeview Apartments — Available Units (Move-in from June 1)</h3>\n<table><tr><th>Unit</th><th>Size</th><th>Floor</th><th>Rent / month</th><th>Includes</th><th>Pets</th></tr>\n<tr><td>A — Studio</td><td>40 m²</td><td>2</td><td>$1,350</td><td>Heat, water</td><td>No</td></tr>\n<tr><td>B — 1 bedroom</td><td>55 m²</td><td>5</td><td>$1,650</td><td>Heat, water, parking</td><td>Cats only</td></tr>\n<tr><td>C — 1 bedroom + den</td><td>65 m²</td><td>3</td><td>$1,800</td><td>Heat, water</td><td>Yes</td></tr>\n<tr><td>D — 2 bedroom</td><td>80 m²</td><td>1</td><td>$2,100</td><td>Heat, water, parking</td><td>Yes</td></tr>\n<tr><td>E — 2 bedroom corner</td><td>90 m²</td><td>8</td><td>$2,400</td><td>All utilities, parking</td><td>No</td></tr>\n</table><p>All units: in-suite laundry except Unit A (shared laundry room). Parking for other units: $75/month.<br>Damage deposit: half of one month's rent. Minimum lease: 12 months.</p></div>",
+   "email": [
+    "Hi Omar,",
+    "I went through the list from Lakeview, and I think I've found the right place. Since I work from home, I really want a separate space for my office, so [1] looks ideal. It also allows pets, which matters because of Biscuit.",
+    "The only thing is that it doesn't include parking, so I'll have to pay an extra [2] a month for my car.",
+    "You mentioned you're also looking. Since you have two kids and a dog, I'd suggest [3], because it's the only two-bedroom that allows pets.",
+    "For both of us, the damage deposit would be [4] of the first month's rent, so you'd pay $1,050.",
+    "One more thing: they won't let us sign for less than [5], so make sure you're staying in the city.",
+    "Talk soon,",
+    "Lisa"
+   ],
+   "qs": [
+    {
+     "q": "Which unit does not have its own laundry?",
+     "opts": [
+      "Unit E",
+      "Unit A",
+      "Unit B",
+      "Unit C"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Which unit would suit someone with a cat who wants parking included?",
+     "opts": [
+      "Unit B",
+      "Unit C",
+      "Unit A",
+      "Unit E"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is included in the rent for Unit E?",
+     "opts": [
+      "Heat, water and a pet",
+      "Nothing",
+      "All utilities and parking",
+      "Only heat and water"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Unit C",
+      "Unit D",
+      "Unit B",
+      "Unit E"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$100",
+      "$75",
+      "$150",
+      "$50"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "Unit B",
+      "Unit C",
+      "Unit D",
+      "Unit E"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "half",
+      "double",
+      "all",
+      "a quarter"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "one month",
+      "two years",
+      "a year",
+      "six months"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The humble potato is one of the most important foods in the world, and Canada is one of its leading producers. Prince Edward Island alone grows about a quarter of the country's potatoes, thanks to its rich red soil and cool, moist climate. The crop is so important to the island that it has its own museum, the Canadian Potato Museum in O'Leary.",
+    "B. Potatoes originally came from the Andes mountains of South America, where people have grown them for at least 7,000 years. Spanish explorers brought them to Europe in the 1500s. At first, many Europeans were suspicious of the plant, partly because its leaves are poisonous. It took more than a century for potatoes to become a common food.",
+    "C. Today, scientists are working to make potatoes more resistant to disease and climate change. One of the greatest threats is late blight, the same disease that caused the Irish famine in the 1840s. Researchers are studying wild potato varieties from South America, some of which naturally resist blight, in the hope of breeding stronger crops.",
+    "D. Nutritionists say potatoes have an unfairly bad reputation. On their own, they are low in fat and rich in vitamin C, potassium, and fibre, especially when the skin is eaten. The problem, they argue, is how potatoes are usually prepared: deep-fried or covered in butter and cheese."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Potatoes were not immediately popular in Europe.",
+     "ans": "B"
+    },
+    {
+     "s": "Eating potato skin is especially healthy.",
+     "ans": "D"
+    },
+    {
+     "s": "A province is known for growing a large share of Canada's potatoes.",
+     "ans": "A"
+    },
+    {
+     "s": "Some wild potatoes can fight a serious plant disease.",
+     "ans": "C"
+    },
+    {
+     "s": "Potatoes have been farmed for thousands of years.",
+     "ans": "B"
+    },
+    {
+     "s": "The way potatoes are cooked can make them unhealthy.",
+     "ans": "D"
+    },
+    {
+     "s": "Canada exports most of its potatoes to the United States.",
+     "ans": "E"
+    },
+    {
+     "s": "A disease that affects potatoes once caused a famine.",
+     "ans": "C"
+    },
+    {
+     "s": "The potato museum offers cooking classes.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Cities Ban Gas-Powered Leaf Blowers?",
+    "Every autumn, the roar of leaf blowers fills residential streets across Canada. Now, several municipalities, including Vancouver and Montreal, have moved to ban or restrict gas-powered models, and others are considering doing the same.",
+    "Supporters of the bans point to noise and pollution. A commercial gas leaf blower can be as loud as a motorcycle, and studies have found that running one for an hour can produce more air pollution than driving a car for hundreds of kilometres. Workers who use them daily face risks to their hearing and lungs.",
+    "Landscaping companies, however, say the bans are unfair to small businesses. Battery-powered models are quieter and cleaner, but they are more expensive, and the batteries often last less than an hour. A crew that clears dozens of properties a day would need many spare batteries and a way to charge them in the truck. Some owners say they would have to raise prices for customers.",
+    "Many cities have tried to address these concerns by phasing in bans over several years and offering rebates for businesses that switch to electric equipment. Some environmental groups also suggest an older solution: leaving the leaves where they fall. Fallen leaves, they argue, provide shelter for insects and nutrients for the soil, and a rake works perfectly well for paths and driveways."
+   ],
+   "comment": [
+    "I own a small landscaping company in Ontario, and I was [6] about the ban at first. Battery equipment cost me almost twice as much, and I worried my customers would [7]. But our city offered a rebate that [8] about a third of the cost. Now my crew uses battery blowers, and to my surprise, our customers love how [9] they are. We can start work earlier in the morning without bothering anyone. The batteries are still a [10], but we have learned to carry extras and charge them between jobs."
+   ],
+   "qs": [
+    {
+     "q": "What have Vancouver and Montreal done?",
+     "opts": [
+      "Restricted gas leaf blowers",
+      "Banned all leaf blowers",
+      "Started collecting leaves for free",
+      "Required landscapers to use rakes"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "According to supporters, what is a problem with gas leaf blowers?",
+     "opts": [
+      "They are very expensive.",
+      "They break easily.",
+      "They blow leaves onto roads.",
+      "They create a lot of air pollution."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why do landscaping companies object to the bans?",
+     "opts": [
+      "They do not know how to use electric tools.",
+      "Electric models are too loud.",
+      "Their customers prefer gas models.",
+      "Battery models are costly and run out quickly."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How have many cities responded to business concerns?",
+     "opts": [
+      "By buying equipment for companies",
+      "By introducing bans gradually and offering rebates",
+      "By allowing gas blowers on weekends",
+      "By cancelling the bans"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What do some environmental groups suggest?",
+     "opts": [
+      "Leaving fallen leaves on the ground",
+      "Burning leaves in the autumn",
+      "Cutting down trees near streets",
+      "Using electric blowers only at night"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "confused",
+      "thrilled",
+      "worried",
+      "relaxed"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "move",
+      "celebrate",
+      "help",
+      "complain"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "covered",
+      "raised",
+      "doubled",
+      "hid"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "heavy",
+      "old",
+      "fast",
+      "quiet"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "gift",
+      "challenge",
+      "mystery",
+      "success"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain why the new schedule is a problem for you.",
+    "Suggest a possible solution.",
+    "Describe how your solution would benefit the team."
+   ],
+   "title": "A Change to Your Work Schedule",
+   "info": "Your manager has just told you that, starting next month, your work schedule will change from day shifts to evening shifts. This change will cause problems for you.",
+   "task": "Write an email to your manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Henderson,\nThank you for letting me know about the new evening schedule that starts next month. I understand that the store needs more staff in the evenings, but I wanted to explain why this change would be very difficult for me.\nI am currently taking a college course in accounting on Tuesday and Thursday evenings from six to nine. I have already paid the tuition for the full year, and the program is not offered during the day. If I work evenings, I would have to drop the course and lose the money I have paid.\nWould it be possible for me to work evenings only on Mondays, Wednesdays and Fridays, and keep my day shifts on Tuesdays and Thursdays? I spoke with Carlos, who said he would be happy to switch two of his evening shifts with me, since he prefers working days.\nI believe this arrangement would benefit the team, because the evening shifts would still be fully covered, and I would continue to develop accounting skills that could help with inventory and budgeting in the future.\nThank you for considering my request.\nBest regards,\nAna Ruiz"
+  },
+  "t2": {
+   "title": "Public Transit Improvements",
+   "info": "Your city has received money to improve public transportation. The city council is asking residents which project they would prefer.",
+   "options": [
+    "Add more buses on existing routes so they come more often.",
+    "Build a new bus route to a growing neighbourhood that currently has no service."
+   ],
+   "sample": "I would prefer Option B, building a new bus route to the growing neighbourhood that currently has no service.\nMy main reason is fairness. Residents of the new neighbourhood pay the same taxes as everyone else, but they have no public transportation at all. People who cannot drive, such as teenagers, seniors and people with disabilities, are completely dependent on others to get to work, school or medical appointments. Adding more buses to routes that already exist would make life slightly more convenient for some people, but a new route would make a huge difference for people who currently have nothing.\nSecond, a new route would help the whole city in the long term. When a new neighbourhood has no transit, almost every family needs two cars. This increases traffic and pollution on the roads that everyone uses. If transit is available from the beginning, residents are more likely to form the habit of taking the bus.\nOf course, more frequent buses would be nice, but I believe the city should first make sure that every neighbourhood has basic service. That is why Option B is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "Your friend wants to save money to buy a car but has trouble saving. Give your friend some advice.",
+   "sample": "I understand how hard it is to save money, but there are a few things that really helped me. First, decide exactly how much you need and by when. If the car costs ten thousand dollars and you want it in two years, that's about four hundred dollars a month. Having a clear goal makes it real. Second, pay yourself first. As soon as your paycheque arrives, move the four hundred dollars to a separate savings account automatically, before you can spend it. You won't miss what you don't see. Third, track your spending for one month. Most people are surprised by how much they spend on small things like coffee, takeout and subscriptions. Cancel the subscriptions you don't really use and cook at home a few more nights a week. Finally, think about earning a little extra, like selling things you no longer need online. And remember to reward yourself when you reach a milestone, so you stay motivated."
+  },
+  "t2": {
+   "text": "Talk about a time when something did not go as you had planned. What happened, and what did you do?",
+   "sample": "Last summer I planned a surprise birthday party for my best friend at a park. I invited twenty people, ordered a cake and decorated a picnic area with balloons. Everything was ready by three o'clock, but about thirty minutes before she arrived, a huge thunderstorm started. Within minutes the decorations were soaked, and everyone was running for cover. At first I panicked, but then I remembered that my apartment was only a ten-minute drive away. I quickly sent a group message asking everyone to go there instead, and I called my friend's sister, who was bringing her to the park, and asked her to take a longer route. We moved everything to my place, and some guests helped me set up the cake and music. When my friend walked in, she was completely surprised, and she said it was the best birthday she'd ever had. I learned that having a backup plan is important, and that staying calm helps you solve problems faster."
+  },
+  "t3": {
+   "scene": {
+    "bg": "beach",
+    "items": [
+     {
+      "e": "⛱️",
+      "x": 18.0,
+      "y": 58.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🏖️",
+      "x": 46.0,
+      "y": 64.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 30.0,
+      "y": 72.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🏰",
+      "x": 38.0,
+      "y": 80.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🏐",
+      "x": 64.0,
+      "y": 52.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🤝‍🧑",
+      "x": 72.0,
+      "y": 64.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 86.0,
+      "y": 76.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "⛵",
+      "x": 60.0,
+      "y": 42.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🦅",
+      "x": 80.0,
+      "y": 14.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "☀️",
+      "x": 12.0,
+      "y": 10.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🍦",
+      "x": 54.0,
+      "y": 84.0,
+      "s": 26.0,
+      "label": "Ice cream"
+     }
+    ]
+   },
+   "sample": "This picture shows a sunny day at the beach. On the left side there's a big colourful umbrella, and under it a young child is sitting on the sand building a sandcastle. In the middle of the picture, closer to the water, there's a beach towel and someone has left an ice cream cone on the sand, so maybe they went for a swim. A little further back, two friends are playing beach volleyball on the right side, and one of them is about to hit the ball. In the bottom right corner, a dog is running along the sand, probably chasing the ball or looking for food. Out on the water, I can see a sailboat, and high in the sky there's a bird flying near the top right. The sun is shining brightly in the top left corner. It looks like a relaxing summer afternoon, and everyone seems to be enjoying the warm weather."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🧒",
+      "x": 30.0,
+      "y": 58.0,
+      "s": 56.0,
+      "label": ""
+     },
+     {
+      "e": "🥛",
+      "x": 48.0,
+      "y": 52.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 62.0,
+      "y": 46.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🪑",
+      "x": 30.0,
+      "y": 76.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "📺",
+      "x": 84.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 84.0,
+      "y": 70.0,
+      "s": 56.0,
+      "label": "Mother"
+     }
+    ]
+   },
+   "sample": "In this picture, a little boy is sitting at a table with a full glass of milk near the edge. A cat has jumped onto the table and is walking right next to the glass, and its tail is swinging. The boy is looking at the cat, but he hasn't noticed how close the glass is. Meanwhile, his mother is on the other side of the room watching TV. I think the cat will probably knock the glass over with its tail in the next few seconds. The milk will spill all over the table and drip onto the floor. The boy will probably shout, and the cat will jump off the table and run away. Then the mother will turn around, see the mess, and come over with a towel. She might be a little annoyed, but she'll probably laugh and ask the boy to help her clean it up. Maybe next time they'll keep the cat off the table."
+  },
+  "t5": {
+   "scenario": "Your community association is choosing how to use a small empty lot in your neighbourhood. Choose the option you prefer.",
+   "a": {
+    "name": "Community Garden",
+    "desc": "20 garden plots for residents to rent for $30 a year. Volunteers needed for watering."
+   },
+   "b": {
+    "name": "Small Playground",
+    "desc": "Swings and a slide for children under 10. Built and maintained by the city."
+   },
+   "persuade": "A neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know a playground sounds great, especially for families, but I really believe a community garden is the better choice for this lot. First, a garden brings together people of all ages. Kids can plant tomatoes with their parents, retirees can share their gardening experience, and neighbours who never talk to each other will meet every weekend. A playground mostly serves children under ten and their parents. Second, there's already a playground at the elementary school just two blocks away, but there's no place in our area where people can grow their own food. With food prices so high right now, being able to grow vegetables for thirty dollars a year is a real benefit for many families. And I know you mentioned that the garden needs volunteers, but I've already talked to several neighbours who are excited to help. A garden would also make the neighbourhood greener and more beautiful, which is good for everyone."
+  },
+  "t6": {
+   "situation": "You borrowed an expensive camera from your friend for a weekend trip. Unfortunately, you dropped it, and now the screen is cracked.",
+   "a": "Talk to your friend, explain what happened, and offer to pay for the repair.",
+   "b": "Talk to the repair shop manager and ask them to fix the camera before the weekend, when your friend needs it back.",
+   "sample": "Hi Mia, thanks for picking up. I need to tell you something, and I'm really sorry. On Saturday, when we were hiking near the waterfall, I slipped on a wet rock and the camera fell out of my hand. The camera itself still works, and I checked all the photos, they're fine, but the screen is cracked across one corner. I feel terrible, because I know how much you love that camera and how expensive it was. I already called a camera repair shop downtown, and they said they can replace the screen in about three days. I'll pay for the whole repair, of course. If you'd prefer to use a different shop that you trust, that's totally fine too, just send me the bill. And if you need a camera before it's ready, you can borrow mine. Again, I'm really sorry. I'll be much more careful if you ever lend me anything again."
+  },
+  "t7": {
+   "q": "Some people think that teenagers should have part-time jobs while they are in high school. Others believe they should focus only on their studies. What is your opinion? Explain your reasons.",
+   "sample": "I believe that having a part-time job in high school is a good idea, as long as it's limited to around ten hours a week. My first reason is that a job teaches responsibility in a way school often can't. When you have a shift, you have to arrive on time, follow instructions, and deal with real customers. These are skills employers look for later. Second, earning their own money helps teenagers understand its value. When you work three hours to buy a pair of shoes, you start thinking more carefully about how you spend. Some students also save for college, which reduces debt later. Of course, school should come first. If a student is working twenty or thirty hours a week, their grades and sleep will probably suffer. That's why parents and students should agree on a limit, and maybe pause the job during exam periods. With the right balance, a part-time job can be a valuable part of growing up."
+  },
+  "t8": {
+   "text": "You are at a garage sale and you see the unusual item below. You think your sister, who collects strange things, might like it. Call her and describe the item in detail. She cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🎩",
+      "x": 36.0,
+      "y": 40.0,
+      "s": 86.0,
+      "label": ""
+     },
+     {
+      "e": "🐇",
+      "x": 60.0,
+      "y": 56.0,
+      "s": 56.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hey, it's me. I'm at a garage sale on Elm Street, and I found something perfect for your collection. It's an old magician's top hat, the tall black kind, like magicians wore a hundred years ago. It's made of black felt, and it's a little worn on the edges, but it's in pretty good shape. The weird part is that it comes with a stuffed white rabbit that fits inside a hidden pocket in the hat. There's a secret flap at the bottom, so you can push the rabbit up and make it look like it appears out of nowhere, like a real magic trick. The rabbit is soft and fluffy, about the size of a small loaf of bread, with long ears and pink eyes. The seller says it belonged to her grandfather, who did magic shows at children's parties. She's asking twenty dollars, but I think I can get it for fifteen. Do you want me to buy it?"
+  }
+ }
+}

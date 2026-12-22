@@ -1,0 +1,1297 @@
+{
+ "id": "t08",
+ "title": "Practice Test 8",
+ "speakers": {
+  "Narrator": "N",
+  "Megan": "F",
+  "Clerk": "M",
+  "Victor": "M",
+  "Alice": "F",
+  "Ranger": "M",
+  "Reporter": "M",
+  "Lisa": "F",
+  "Jamal": "M",
+  "Priya": "F",
+  "Host": "F",
+  "Martin": "M",
+  "Sandra": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a man at a hotel reception desk.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Megan",
+        "Hi, I'm checking in. The reservation is under Megan Ross, two nights."
+       ],
+       [
+        "Victor",
+        "Welcome to the Lakeside Inn, Ms. Ross. Let me find that. Yes, a king room with a lake view. Could I see a credit card, please?"
+       ],
+       [
+        "Megan",
+        "Sure. Oh, before I forget, I booked this through a travel website, and it said breakfast was included. Is that right?"
+       ],
+       [
+        "Victor",
+        "Let me check. Hmm, I'm afraid the booking doesn't include breakfast. The rate you chose was \"room only.\" Breakfast is twenty-two dollars per person."
+       ],
+       [
+        "Megan",
+        "That's strange. I'm sure the website said breakfast was included. I took a screenshot when I booked."
+       ],
+       [
+        "Victor",
+        "Could I see it, please?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman at the reception desk?",
+        "opts": [
+         "To book a room for later",
+         "To check in to the hotel",
+         "To complain about her room",
+         "To check out of the hotel"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the problem?",
+        "opts": [
+         "She was charged for three nights.",
+         "Her booking does not include breakfast.",
+         "Her credit card was declined.",
+         "Her room is not ready."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the woman have to support her claim?",
+        "opts": [
+         "A printed receipt",
+         "A screenshot",
+         "An email from the hotel",
+         "A phone recording"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Megan",
+        "Here it is. See? \"King room, lake view, breakfast included.\""
+       ],
+       [
+        "Victor",
+        "You're right. It does say that. It looks like the travel website made an error when sending us the booking. I'm sorry about the confusion. I'll add breakfast to your reservation at no extra charge."
+       ],
+       [
+        "Megan",
+        "Thank you. I appreciate that."
+       ],
+       [
+        "Victor",
+        "You're welcome. Breakfast is served in the restaurant on the main floor from six-thirty to ten. On weekends it goes until eleven."
+       ],
+       [
+        "Megan",
+        "Great. Tomorrow's Saturday, so I can sleep in a bit."
+       ],
+       [
+        "Victor",
+        "Exactly. Also, I should mention that the elevator on the east side is under repair today, so please use the one near the gift shop."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man add breakfast for free?",
+        "opts": [
+         "The restaurant has extra food.",
+         "The travel website made an error.",
+         "The woman's room was not ready.",
+         "The woman is a frequent guest."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Until what time is breakfast served on Saturday?",
+        "opts": [
+         "Ten o'clock",
+         "Eleven o'clock",
+         "Six-thirty",
+         "Nine o'clock"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why should the woman use the elevator near the gift shop?",
+        "opts": [
+         "It is faster.",
+         "The other elevator is being repaired.",
+         "The other one is for staff only.",
+         "It is closer to her room."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Megan",
+        "One more thing. Is there somewhere I can rent a kayak? I'd love to go out on the lake tomorrow."
+       ],
+       [
+        "Victor",
+        "Yes, there's a rental shop at the marina, a five-minute walk from here. Hotel guests get a fifteen percent discount if you show your room key. But I'd go early. The wind usually picks up after lunch."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What can hotel guests do at the marina?",
+        "opts": [
+         "Get a discount on kayak rentals",
+         "Store their kayaks overnight",
+         "Rent kayaks for free",
+         "Take free boat tours"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the man suggest going early?",
+        "opts": [
+         "The shop closes at noon.",
+         "The kayaks may all be rented.",
+         "The wind gets stronger later in the day.",
+         "The lake is busier in the afternoon."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Jamal",
+        "Alice, do you have a few minutes? I need your advice about something."
+       ],
+       [
+        "Alice",
+        "Sure, Jamal. What's going on?"
+       ],
+       [
+        "Jamal",
+        "You know the presentation I'm giving to the board next Tuesday? My manager just told me I only have ten minutes instead of thirty. I've prepared forty slides."
+       ],
+       [
+        "Alice",
+        "Forty slides in ten minutes? That's impossible. What's the main thing you want the board to remember?"
+       ],
+       [
+        "Jamal",
+        "That we need to update our customer database. The current system keeps crashing, and we're losing sales because of it."
+       ],
+       [
+        "Alice",
+        "Then build everything around that one message. Start with the problem, show how much money it's costing, and then give your solution and the price. You probably only need five or six slides."
+       ],
+       [
+        "Jamal",
+        "But I worked so hard on all the research. It feels like a waste."
+       ],
+       [
+        "Alice",
+        "It's not a waste. Put the details in a handout or an appendix. If the board members have questions, you'll have the answers ready."
+       ],
+       [
+        "Jamal",
+        "That's smart. Would you be willing to watch me practise on Friday?"
+       ],
+       [
+        "Alice",
+        "Sure. Let's book the small meeting room at three."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the man's problem?",
+        "opts": [
+         "He is too nervous to present.",
+         "His presentation time has been shortened.",
+         "His slides were deleted.",
+         "His manager cancelled the presentation."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the man want the board to approve?",
+        "opts": [
+         "A larger budget for advertising",
+         "A new sales team",
+         "A new office",
+         "An update to the customer database"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the woman suggest?",
+        "opts": [
+         "Speaking faster",
+         "Focusing on one main message",
+         "Removing the price information",
+         "Asking for more time"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should the man do with his detailed research?",
+        "opts": [
+         "Include it in a handout",
+         "Send it to his manager only",
+         "Delete it",
+         "Present it at another meeting"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will happen on Friday?",
+        "opts": [
+         "The man will practise his presentation.",
+         "The woman will give her presentation.",
+         "They will update the database.",
+         "The man will meet the board."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a park ranger speaking to a group of visitors at a whale-watching centre.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Martin",
+        "Good morning, everyone, and welcome to the Pacific Rim Whale Centre. Before you board the boat for today's tour, I'd like to give you some information about what you might see and how to stay safe."
+       ],
+       [
+        "Martin",
+        "The most common whales in this area are grey whales. Every spring, about twenty thousand of them travel from Mexico to Alaska, one of the longest migrations of any mammal. Some stay here all summer to feed. We also sometimes see humpback whales and orcas, but sightings aren't guaranteed. These are wild animals, after all."
+       ],
+       [
+        "Martin",
+        "By law, boats must stay at least one hundred metres away from whales, and four hundred metres from orcas in some areas. So please don't ask the captain to get closer. If a whale approaches the boat on its own, though, the captain will turn off the engine and let it pass."
+       ],
+       [
+        "Martin",
+        "The water can be rough, so if you get seasick, take medication at least thirty minutes before we leave. Stay seated while the boat is moving, and keep your life jacket on at all times."
+       ],
+       [
+        "Martin",
+        "Finally, if we don't see any whales today, you'll receive a free ticket for another tour, valid for one year. The boat leaves in fifteen minutes from dock two."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why do grey whales pass through this area?",
+        "opts": [
+         "They are escaping orcas.",
+         "The water is warm.",
+         "They are giving birth.",
+         "They are migrating between Mexico and Alaska."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the ranger say about seeing orcas?",
+        "opts": [
+         "They never come to this area.",
+         "They are only seen in winter.",
+         "They are seen every day.",
+         "They are seen sometimes."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why won't the captain move closer to the whales?",
+        "opts": [
+         "Whales are dangerous.",
+         "The boat is too small.",
+         "The water is too rough.",
+         "The law requires boats to keep a distance."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will the captain do if a whale approaches the boat?",
+        "opts": [
+         "Follow the whale",
+         "Turn off the engine",
+         "Make a loud noise",
+         "Move away quickly"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should people who get seasick do?",
+        "opts": [
+         "Take medicine before the trip",
+         "Stand at the back of the boat",
+         "Stay at the centre",
+         "Eat a large meal"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens if no whales are seen?",
+        "opts": [
+         "The tour is extended.",
+         "Visitors get a discount at the gift shop.",
+         "Visitors get a free ticket for another tour.",
+         "Visitors get a full refund."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A small café in downtown Halifax is offering free coffee to customers who bring in a book to donate. The café, called Page and Pour, has collected more than five thousand books since the program started in January."
+       ],
+       [
+        "Reporter",
+        "Owner Sandra MacLeod says the idea came from her love of reading. She noticed that many of her customers sat alone with their phones, and she wanted to create a space that encouraged people to read and talk about books."
+       ],
+       [
+        "Reporter",
+        "The donated books are placed on shelves throughout the café, and anyone can take one for free. Books that aren't taken after three months are given to schools and shelters in the area."
+       ],
+       [
+        "Reporter",
+        "The program has been so popular that MacLeod now hosts a monthly book club in the café, which regularly attracts more than thirty people. She says her coffee sales have actually increased, because people stay longer and order more."
+       ],
+       [
+        "Reporter",
+        "She is now encouraging other café owners in the city to try the same idea."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What can customers do at the café?",
+        "opts": [
+         "Buy used books at a discount",
+         "Borrow books for a week",
+         "Write book reviews for free food",
+         "Get free coffee for donating a book"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why did the owner start the program?",
+        "opts": [
+         "She wanted to encourage reading and conversation.",
+         "She wanted to sell more books.",
+         "A customer asked her to.",
+         "She needed furniture for the café."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens to books that are not taken?",
+        "opts": [
+         "They are sold online.",
+         "They are recycled.",
+         "They are returned to the donors.",
+         "They are given to schools and shelters."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What effect has the program had on the café's business?",
+        "opts": [
+         "The café has fewer customers.",
+         "The café lost money.",
+         "The café now sells books.",
+         "Coffee sales have increased."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the owner hope will happen?",
+        "opts": [
+         "The city will fund her program.",
+         "She will open a bookstore.",
+         "Her book club will move to a library.",
+         "Other cafés will start similar programs."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing plans for a shared birthday gift.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Lisa",
+        "So, Jamal's birthday is in two weeks. Have you two thought about a gift?"
+       ],
+       [
+        "Priya",
+        "I was thinking we could all chip in and get him something bigger instead of three small gifts."
+       ],
+       [
+        "Lisa",
+        "Good idea. He's been talking about learning to cook. What about a cooking class?"
+       ],
+       [
+        "Priya",
+        "I thought about that, but he works such odd hours at the hospital. It would be hard for him to commit to a class on a fixed day."
+       ],
+       [
+        "Lisa",
+        "True. What about a good set of kitchen knives, then? He always complains that his knives are dull."
+       ],
+       [
+        "Priya",
+        "That's practical, but it's not very exciting for a birthday."
+       ],
+       [
+        "Lisa",
+        "Okay, what do you think, Victor? You've been quiet."
+       ],
+       [
+        "Victor",
+        "Well, he mentioned last month that he'd love to go to a hockey game, but tickets are expensive. If we each put in sixty dollars, we could get two good seats for him and his girlfriend."
+       ],
+       [
+        "Priya",
+        "Oh, that's perfect. He hasn't been to a game since he moved here."
+       ],
+       [
+        "Lisa",
+        "But we'd need to check his work schedule first. We don't want to buy tickets for a night he's working."
+       ],
+       [
+        "Victor",
+        "I can ask his girlfriend. She'll know his schedule, and she can keep it a secret."
+       ],
+       [
+        "Priya",
+        "And we could add a small card with a gift certificate for the restaurant near the arena, so they can have dinner before the game."
+       ],
+       [
+        "Lisa",
+        "Love it. Victor, can you talk to his girlfriend this week? And I'll buy the tickets once we know the date."
+       ],
+       [
+        "Priya",
+        "I'll take care of the card and the restaurant certificate."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Priya suggest at the beginning?",
+        "opts": [
+         "Throwing a surprise party",
+         "Combining money for one bigger gift",
+         "Buying three small gifts",
+         "Making a homemade gift"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Priya think a cooking class is not a good idea?",
+        "opts": [
+         "Jamal's work schedule is irregular.",
+         "Jamal already knows how to cook.",
+         "There are no classes nearby.",
+         "Cooking classes are expensive."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Priya think about the knives?",
+        "opts": [
+         "They are useful but not exciting.",
+         "They are too expensive.",
+         "They are dangerous.",
+         "Jamal already has new ones."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What did Jamal say last month?",
+        "opts": [
+         "He would like to see a hockey game.",
+         "He needs new kitchen knives.",
+         "He is planning a trip.",
+         "He wants to learn to skate."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much will each friend contribute for the tickets?",
+        "opts": [
+         "Sixty dollars",
+         "Thirty dollars",
+         "One hundred dollars",
+         "Twenty dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why do they need to check Jamal's schedule?",
+        "opts": [
+         "So they can book a restaurant",
+         "So they can plan a party",
+         "So they can visit him at work",
+         "So they don't choose a night when he works"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Victor do?",
+        "opts": [
+         "Talk to Jamal's girlfriend",
+         "Buy the tickets",
+         "Book a restaurant",
+         "Buy a card"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Priya provide?",
+        "opts": [
+         "Hockey jerseys",
+         "A card and a restaurant gift certificate",
+         "A cake",
+         "Kitchen knives"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about electric cars.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Electric vehicle sales are growing across Canada. But are they the right choice for everyone? My guests are Martin Leclerc, an automotive journalist, and Sandra Kowal, who lives in a rural area of northern Manitoba."
+       ],
+       [
+        "Martin",
+        "Electric cars have improved enormously in the past five years. Many new models can travel more than four hundred kilometres on a single charge, which is more than most people drive in a week. They're also much cheaper to fuel and maintain. No oil changes, fewer moving parts."
+       ],
+       [
+        "Sandra",
+        "I don't doubt they're great in the city. But where I live, the nearest town with a fast charger is two hundred kilometres away. And in winter, when it's minus thirty-five, batteries lose a lot of their range. I can't risk being stranded on an empty highway."
+       ],
+       [
+        "Martin",
+        "That's a real limitation, and the charging network in rural areas needs to grow. Though I'd point out that most charging happens at home, overnight. If you can plug in at home, you start every day with a full battery."
+       ],
+       [
+        "Sandra",
+        "Sure, but if I need to drive to Winnipeg for a medical appointment, that's seven hundred kilometres. I'd need to stop and charge at least once, maybe twice in winter, and there aren't many places to do it."
+       ],
+       [
+        "Martin",
+        "For long-distance rural driving, a plug-in hybrid might be a better choice for now. It runs on electricity for short trips and switches to gas for longer ones."
+       ],
+       [
+        "Sandra",
+        "That's actually something I'd consider."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Martin say about modern electric cars?",
+        "opts": [
+         "They need oil changes.",
+         "Many can travel over 400 km on a charge.",
+         "They cannot be used in winter.",
+         "They are more expensive to maintain."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is Sandra's main concern?",
+        "opts": [
+         "Electric cars are too expensive.",
+         "Electric cars are too small.",
+         "She does not drive often.",
+         "There are few chargers near her home."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What happens to batteries in very cold weather?",
+        "opts": [
+         "They need to be replaced.",
+         "They charge faster.",
+         "They stop working completely.",
+         "They lose range."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "According to Martin, where does most charging happen?",
+        "opts": [
+         "At home overnight",
+         "At gas stations",
+         "At shopping centres",
+         "At work"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Sandra sometimes drive to Winnipeg?",
+        "opts": [
+         "To visit family",
+         "For medical appointments",
+         "To go shopping",
+         "For work"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Martin suggest for Sandra?",
+        "opts": [
+         "A smaller electric car",
+         "Waiting for better technology",
+         "A plug-in hybrid",
+         "Taking the bus"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Hi Kevin,",
+    "I hope your first month as a volunteer at Riverbend Animal Shelter has been going well! The dogs certainly seem to love you. I'm writing with a few updates and a small request.",
+    "First, our annual adoption fair will be held on Saturday, September 20, from 10 a.m. to 4 p.m. at Central Park. We'll have about thirty dogs and cats looking for new homes. We need volunteers to help set up tents in the morning, walk the dogs around the park, and answer questions from visitors. I know you're good with nervous dogs, so I would love for you to help with the shy ones, who often get overlooked.",
+    "Second, starting next week, all volunteers who walk dogs will need to complete a short online safety course. It takes about forty-five minutes and covers things like reading a dog's body language and handling two dogs at once. Please finish it before your next shift.",
+    "Finally, a small request. Our laundry machine broke last week, and we have a mountain of towels and blankets. If you have a few hours free, could you take a bag home and wash it? I know it's a lot to ask, but the animals would really appreciate it.",
+    "Thank you for all your help,",
+    "Natasha",
+    "Volunteer Coordinator"
+   ],
+   "resp": [
+    "Hi Natasha,",
+    "Thanks for your email! I've really enjoyed my first month, and I'm already a little [7] to Max, the old beagle.",
+    "I'd be happy to help at the adoption fair. I'll be there for the whole day, and I can come early to help set up the [8].",
+    "I completed the online safety course last night. I found the part about body language very [9], especially the signs that a dog is stressed.",
+    "As for the laundry, I don't mind at all. I'll [10] a bag of towels after my shift on Thursday and bring them back clean on Saturday.",
+    "Let me know if there's anything else I can do to [11].",
+    "Kevin"
+   ],
+   "qs": [
+    {
+     "q": "Why did Natasha write to Kevin?",
+     "opts": [
+      "To share updates and ask for help",
+      "To invite him to a training session",
+      "To ask him to work more hours",
+      "To thank him for adopting a pet"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Natasha want Kevin to do at the adoption fair?",
+     "opts": [
+      "Give a speech",
+      "Take photos",
+      "Sell tickets",
+      "Help with shy dogs"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why does she think Kevin is suited to this task?",
+     "opts": [
+      "He has worked at the shelter for years.",
+      "He is good with nervous dogs.",
+      "He owns a tent.",
+      "He has adopted a dog before."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What must volunteers who walk dogs do?",
+     "opts": [
+      "Bring their own leashes",
+      "Work at least two shifts a week",
+      "Complete an online safety course",
+      "Pass a test at the shelter"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is covered in the course?",
+     "opts": [
+      "How to give medicine",
+      "How to train puppies",
+      "How to understand a dog's behaviour",
+      "How to clean kennels"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What problem does the shelter have?",
+     "opts": [
+      "It has no tents for the fair.",
+      "Its laundry machine is broken.",
+      "It needs more food for animals.",
+      "It has too many volunteers."
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "allergic",
+      "married",
+      "attached",
+      "similar"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "tickets",
+      "dogs",
+      "food",
+      "tents"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "useful",
+      "boring",
+      "confusing",
+      "short"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "buy",
+      "throw away",
+      "take home",
+      "count"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "adopt",
+      "complain",
+      "leave",
+      "help"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Maplewood Medical Clinic — Walk-in Hours &amp; Services</h3>\n<table><tr><th>Day</th><th>Walk-in hours</th><th>Doctors on duty</th><th>Lab (blood tests)</th></tr>\n<tr><td>Monday</td><td>8:00–12:00</td><td>Dr. Ahmed, Dr. Chen</td><td>7:30–11:00</td></tr>\n<tr><td>Tuesday</td><td>13:00–19:00</td><td>Dr. Lopez</td><td>Closed</td></tr>\n<tr><td>Wednesday</td><td>8:00–12:00</td><td>Dr. Chen</td><td>7:30–11:00</td></tr>\n<tr><td>Thursday</td><td>13:00–19:00</td><td>Dr. Ahmed, Dr. Lopez</td><td>Closed</td></tr>\n<tr><td>Friday</td><td>8:00–14:00</td><td>Dr. Lopez</td><td>7:30–11:00</td></tr>\n<tr><td>Saturday</td><td>9:00–12:00</td><td>Rotating</td><td>Closed</td></tr>\n</table><p>Bring your provincial health card. Last walk-in patient accepted 30 minutes before closing.<br>Blood tests: no food or drink (except water) for 12 hours before the test. Travel vaccines by appointment only.</p></div>",
+   "email": [
+    "Hi Mom,",
+    "I looked at the clinic schedule. Since you prefer Dr. Chen, the best day for you is Monday or [1] morning.",
+    "The doctor also wants you to do a blood test. The lab is only open in the mornings, and you can't eat for 12 hours before, so I'd go on Monday at [2] when it opens, and see Dr. Chen right after.",
+    "For me, I can only go after work, so I'll try [3], when Dr. Ahmed is there in the afternoon.",
+    "I need to arrive before [4] at the latest, since they stop accepting walk-ins 30 minutes before closing.",
+    "Don't forget your [5]!",
+    "Love,",
+    "Hana"
+   ],
+   "qs": [
+    {
+     "q": "On which day could a patient see a doctor at 13:30?",
+     "opts": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do patients need to do to get a travel vaccine?",
+     "opts": [
+      "Book an appointment",
+      "Go to the lab",
+      "Bring their passport",
+      "Come on Saturday"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Which doctor works on the most walk-in days?",
+     "opts": [
+      "Dr. Chen",
+      "Dr. Ahmed",
+      "The rotating doctor",
+      "Dr. Lopez"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Tuesday",
+      "Saturday",
+      "Friday",
+      "Wednesday"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "8:00",
+      "7:30",
+      "11:00",
+      "9:00"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "Saturday",
+      "Thursday",
+      "Tuesday",
+      "Friday"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "18:30",
+      "19:00",
+      "13:00",
+      "12:30"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "passport",
+      "appointment letter",
+      "blood test results",
+      "health card"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. In the 1950s, Canadian families typically gathered around the kitchen table every evening for dinner. Today, that picture has changed. Surveys suggest that only about half of Canadian families eat dinner together on most nights, as busy work schedules, long commutes, and children's activities make shared meals harder to arrange.",
+    "B. Researchers have found that regular family meals offer real benefits, especially for children and teenagers. Young people who eat with their families at least five times a week tend to have healthier diets, eating more fruits and vegetables and fewer processed foods. They also report feeling closer to their parents.",
+    "C. Interestingly, the food itself matters less than the conversation. Studies suggest that the benefits come mainly from talking and spending time together. Meals where everyone is looking at phones or watching television provide few of the same advantages. Some families now have a \"no screens at the table\" rule.",
+    "D. For families who struggle to find time for dinner, experts suggest being flexible. A family breakfast on weekends, a snack together after school, or even a weekly takeout night can provide many of the same benefits. The key, they say, is regularity: making shared meals a routine that everyone can count on."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Children who eat with family often eat more vegetables.",
+     "ans": "B"
+    },
+    {
+     "s": "Fewer families eat dinner together than in the past.",
+     "ans": "A"
+    },
+    {
+     "s": "Using phones during meals reduces the benefits.",
+     "ans": "C"
+    },
+    {
+     "s": "Meals do not have to be dinner to be beneficial.",
+     "ans": "D"
+    },
+    {
+     "s": "Teenagers who eat with their families feel more connected to their parents.",
+     "ans": "B"
+    },
+    {
+     "s": "Long commutes make family dinners more difficult.",
+     "ans": "A"
+    },
+    {
+     "s": "Families who eat together spend less on food.",
+     "ans": "E"
+    },
+    {
+     "s": "Doing something regularly is more important than what you do.",
+     "ans": "D"
+    },
+    {
+     "s": "Home-cooked meals are healthier than restaurant meals.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Cities Allow Backyard Chickens?",
+    "In recent years, a growing number of Canadian cities, including Kingston, Victoria and Edmonton, have allowed residents to keep a small number of chickens in their backyards. Other cities, such as Toronto, have run pilot projects but have not yet made the rules permanent.",
+    "Supporters say backyard chickens connect families with the source of their food. Children learn where eggs come from, and households can enjoy fresh eggs without relying on large industrial farms. Chickens also eat kitchen scraps and garden pests, and their waste makes excellent fertilizer.",
+    "Opponents raise several concerns. Chickens can be noisy, especially roosters, which is why most city rules allow only hens. They may attract predators such as raccoons, coyotes and rats. Some residents also worry about smells and disease, including bird flu, which can spread from wild birds to backyard flocks.",
+    "Animal welfare groups add another concern. Many people buy chickens without understanding the care they require. Hens stop laying eggs after a few years but can live for up to ten, and some owners abandon them or bring them to shelters that are not equipped to care for them. To address this, some cities require new chicken owners to complete a short course before receiving a permit."
+   ],
+   "comment": [
+    "We have kept four hens in our backyard for three years, and it has been a [6] experience for our family. My kids collect the eggs every morning and have learned a lot of [7]. That said, I agree that chickens are not for everyone. They need care every day, even in winter, and our coop needed extra [8] to keep them warm when it was minus thirty. We also had a raccoon [9] the coop once, so we had to build a stronger fence. I support the course requirement. People should understand the [10] before they bring chickens home."
+   ],
+   "qs": [
+    {
+     "q": "What have some Canadian cities done?",
+     "opts": [
+      "Banned all chickens",
+      "Built public chicken farms",
+      "Allowed residents to keep backyard chickens",
+      "Opened egg markets"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "According to supporters, what is a benefit of backyard chickens?",
+     "opts": [
+      "Chickens make good pets for apartments.",
+      "Chickens protect homes from predators.",
+      "Eggs are cheaper than in stores.",
+      "Children learn where food comes from."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why do most city rules allow only hens?",
+     "opts": [
+      "Hens are cheaper.",
+      "Roosters are noisy.",
+      "Roosters carry more diseases.",
+      "Hens are easier to train."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What concern do animal welfare groups have?",
+     "opts": [
+      "Some owners abandon their chickens.",
+      "Chickens are sold illegally.",
+      "Chickens are kept in small cages.",
+      "Chickens are fed poorly."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How have some cities responded to welfare concerns?",
+     "opts": [
+      "By inspecting yards weekly",
+      "By requiring owners to take a course",
+      "By charging high fees",
+      "By limiting the number of permits"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "costly",
+      "rewarding",
+      "short",
+      "frightening"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "French",
+      "cooking",
+      "music",
+      "responsibility"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "light",
+      "water",
+      "insulation",
+      "space"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "clean",
+      "build",
+      "paint",
+      "attack"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "neighbours",
+      "price",
+      "commitment",
+      "weather"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Thank your friend for the invitation.",
+    "Explain why you cannot attend.",
+    "Suggest another way to celebrate or spend time together."
+   ],
+   "title": "Missing a Friend's Event",
+   "info": "A close friend has invited you to an important event, but you cannot attend because of another commitment.",
+   "task": "Write an email to your friend in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Sophie,\nThank you so much for inviting me to your graduation dinner on June 14. I know how hard you have worked for your nursing degree over the past four years, and I am so proud of you. I was really touched that you wanted me to be there.\nUnfortunately, I won't be able to come. My company is sending me to a training conference in Calgary that week, and I found out only yesterday. I tried to change the dates, but the training is required for my new position, and it is only offered once a year. I feel terrible about missing such an important night.\nI would love to celebrate with you as soon as I get back. How about I take you out for dinner at that Italian restaurant you love on Saturday, June 21? It will be my treat. We could also go for a walk by the river afterwards, like we used to do in university.\nPlease send me lots of photos from your dinner, and enjoy every moment. You deserve it!\nWith love,\nEmma"
+  },
+  "t2": {
+   "title": "City Recreation Budget",
+   "info": "Your city is deciding how to spend money on recreation for teenagers. Residents can vote for one of two projects.",
+   "options": [
+    "Build a new skate park.",
+    "Create free after-school programs in music, art and coding at community centres."
+   ],
+   "sample": "I would vote for Option B, creating free after-school programs in music, art and coding.\nFirst, these programs would reach a much wider group of teenagers. A skate park mainly attracts young people who already skateboard or ride scooters, which is a relatively small group. Music, art and coding programs would appeal to many different interests, and teenagers could try several activities to discover what they enjoy.\nSecond, these programs build skills that are valuable for the future. Coding can lead to well-paid careers, and music and art help young people express themselves and build confidence. Many families cannot afford private lessons, so free programs would give all teenagers equal opportunities.\nThird, programs at community centres would provide supervised, safe places for teenagers after school, when many parents are still at work. This could reduce problems such as vandalism or spending too many hours alone on screens.\nWhile a skate park would be fun, I believe after-school programs would have a stronger and longer-lasting impact on the lives of young people in our city."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "Your neighbour wants to start a small vegetable garden but has never gardened before. Give your neighbour some advice.",
+   "sample": "That's a great idea, and fresh vegetables taste so much better than store-bought ones. My first advice is to start small. A space of about two metres by two metres is plenty for the first year. If you start too big, it becomes overwhelming. Second, choose a sunny spot. Most vegetables need at least six hours of direct sunlight a day, so watch your yard for a day and see where the sun stays longest. Third, pick easy vegetables to begin with, like lettuce, beans, zucchini and cherry tomatoes. They grow quickly and don't need much special care. Also, buy good soil or add compost. Healthy soil makes a huge difference. When it comes to watering, it's better to water deeply two or three times a week than a little bit every day, and water in the morning, not at night. Finally, don't worry about mistakes. Every gardener loses a few plants, and you'll learn something every season."
+  },
+  "t2": {
+   "text": "Talk about a time when you tried something new that you were afraid to do. What was it, and how did it go?",
+   "sample": "Two summers ago, my friends convinced me to try rock climbing, even though I'm quite afraid of heights. We went to an outdoor climbing area near Squamish with a guide. When I first looked up at the rock wall, my legs were shaking, and I almost told everyone I would just watch. But the guide explained the equipment and showed us how the rope would catch us if we slipped. That made me feel a little safer. On my first try, I only climbed about three metres before I got scared and asked to come down. My friends cheered for me anyway. After lunch, I tried again, and this time I focused only on the next handhold instead of looking down. I made it all the way to the top, about fifteen metres. When I looked out at the view, I felt incredibly proud. Now I go to an indoor climbing gym every week. It taught me that fear gets smaller when you take small steps."
+  },
+  "t3": {
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🛋️",
+      "x": 30.0,
+      "y": 64.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "👴",
+      "x": 26.0,
+      "y": 54.0,
+      "s": 44.0,
+      "label": "Grandfather"
+     },
+     {
+      "e": "📖",
+      "x": 36.0,
+      "y": 58.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 54.0,
+      "y": 72.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧩",
+      "x": 64.0,
+      "y": 80.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 80.0,
+      "y": 76.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🖼️",
+      "x": 50.0,
+      "y": 18.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🪟",
+      "x": 82.0,
+      "y": 26.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🕯️",
+      "x": 12.0,
+      "y": 30.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🎄",
+      "x": 94.0,
+      "y": 60.0,
+      "s": 54.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a cozy living room, probably during the winter holidays, because there's a decorated tree in the bottom right corner. On the left side, an elderly man, maybe a grandfather, is sitting on a couch and reading a book. In front of him, on the floor, a child is sitting and putting together a jigsaw puzzle. Next to the child, there's a dog lying down, looking relaxed, maybe sleeping. On the wall in the middle, there's a framed picture, and on the right side there's a window, so I think it might be snowing outside. In the top left corner there's a candle on a shelf, giving the room a warm feeling. Overall, it looks like a peaceful family afternoon at home, where everyone is relaxing and enjoying each other's company."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚗",
+      "x": 36.0,
+      "y": 64.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🧍‍♀️",
+      "x": 60.0,
+      "y": 62.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🔑",
+      "x": 48.0,
+      "y": 54.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "🌧️",
+      "x": 50.0,
+      "y": 12.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "☂️",
+      "x": 74.0,
+      "y": 52.0,
+      "s": 32.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is standing next to her car on a rainy day. It looks like she has just closed the car door, but I can see her keys are still inside the car, on the seat. She's holding an umbrella that's closed, so she might not have noticed the rain is getting stronger. I think in the next moment, she'll try to open the car door and realize it's locked with her keys inside. She'll probably feel frustrated and look through the window at the keys. Because it's raining, she'll quickly open her umbrella. Then she'll probably take out her phone and call someone, maybe her partner, to bring a spare key, or she might call roadside assistance. While she waits, she might go into a nearby café to stay dry. Hopefully, someone will arrive soon, and next time she'll double-check she has her keys before closing the door."
+  },
+  "t5": {
+   "scenario": "Your family is choosing where to celebrate your grandmother's 80th birthday. Choose the option you prefer.",
+   "a": {
+    "name": "Restaurant Dinner",
+    "desc": "Private room at a nice restaurant, set menu, $65 per person, 2 hours."
+   },
+   "b": {
+    "name": "Backyard Barbecue",
+    "desc": "At your aunt's house, family cooks, about $20 per person, all afternoon."
+   },
+   "persuade": "Your cousin prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know the restaurant sounds elegant, but I really think a backyard barbecue at Aunt Sue's is the better way to celebrate Grandma's birthday. First, it's much more relaxed. At a restaurant, we only have the room for two hours, and everyone has to sit in one place. At the barbecue, we can spend the whole afternoon together, and the kids can run around and play instead of sitting still. Second, it's much more affordable. Sixty-five dollars per person adds up quickly with thirty family members, and some of our relatives can't really afford that. At twenty dollars each, everyone can come without worrying. Third, it's more personal. We could cook Grandma's favourite dishes, including her own recipes, and put up photos from her life. She always says her happiest memories are big family meals in the backyard. And finally, it's easier for Grandma herself, because she can go inside to rest whenever she's tired."
+  },
+  "t6": {
+   "situation": "Your co-worker has asked you to cover her shift this weekend because she wants to attend a concert. You had planned to spend the weekend with your family, who are visiting from out of town.",
+   "a": "Talk to your co-worker and explain why you can't cover her shift.",
+   "b": "Talk to your family and explain that you will need to work during part of their visit.",
+   "sample": "Hey, Rachel, I got your message about the shift on Saturday. I'm really glad you got tickets to that concert, I know how much you love that band. Unfortunately, I won't be able to cover for you this weekend. My parents are flying in from Winnipeg on Friday night, and they're only staying until Monday morning. I haven't seen them in almost a year, and we've already made plans, like taking them to the island on Saturday. I'm really sorry, because I'd normally be happy to help. Maybe you could ask Tom or Jessica? Tom mentioned last week that he wants more hours. And if it doesn't work out this time, I'd be glad to cover a shift for you another weekend. Just give me a bit of notice. I hope you find someone, and that you have an amazing time at the concert."
+  },
+  "t7": {
+   "q": "Some people believe that it is important to learn a second language, while others think it is no longer necessary because of translation apps. What is your opinion? Explain your reasons.",
+   "sample": "I strongly believe that learning a second language is still important, even with translation apps. First, a language is more than words. When you learn a language, you also learn about the culture, humour and way of thinking of the people who speak it. A translation app can tell you what words mean, but it can't help you understand a joke, show respect in the right way, or build a real friendship. Second, apps are not always reliable. They make mistakes, especially with slang or specialized topics, and they need a phone, a battery and often internet. Imagine needing to explain a medical problem in another country and having your phone die. Third, learning a language is excellent for your brain. Research shows that bilingual people often have better memory and problem-solving skills. Apps are useful tools, and I use them myself when travelling, but they can't replace the connection you create when you actually speak someone's language."
+  },
+  "t8": {
+   "text": "You are at a garden centre and you see the unusual item below. Your father loves birds and you think he might like it. Call your mother and describe it in detail. She cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🏠",
+      "x": 36.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🐦",
+      "x": 60.0,
+      "y": 26.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌻",
+      "x": 66.0,
+      "y": 68.0,
+      "s": 44.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi Mom, I'm at the garden centre and I found something I think Dad would love. It's a bird feeder, but it's shaped like a little house, almost like a doll's house. It's made of wood painted light blue, with a red roof and a tiny white porch at the front. There's a small chimney on the roof, and the birdseed goes inside the chimney. The seed comes out slowly through little openings at the bottom of the house, and the birds stand on the porch to eat. On the side, there's a clear plastic window, so you can see how much seed is left. It comes with a strong chain to hang it from a tree branch, or you can put it on a pole. There's also a little sunflower decoration next to the door. It costs about forty dollars. I think Dad could hang it outside the kitchen window and watch the birds while he has his coffee. What do you think?"
+  }
+ }
+}

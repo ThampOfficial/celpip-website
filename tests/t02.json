@@ -1,0 +1,1324 @@
+{
+ "id": "t02",
+ "title": "Practice Test 2",
+ "speakers": {
+  "Narrator": "N",
+  "Sofia": "F",
+  "Agent": "M",
+  "Kevin": "M",
+  "Rina": "F",
+  "Host": "F",
+  "Reporter": "M",
+  "Paul": "M",
+  "Aisha": "F",
+  "Mei": "F",
+  "Leo": "M",
+  "Speaker": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a customer service agent at an airline counter.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Sofia",
+        "Hi. My flight from Calgary landed an hour ago, but my suitcase never came out on the belt."
+       ],
+       [
+        "Agent",
+        "I'm sorry to hear that. Can I see your boarding pass and baggage tag?"
+       ],
+       [
+        "Sofia",
+        "Sure. Here they are. It's a large blue suitcase with a yellow ribbon on the handle."
+       ],
+       [
+        "Agent",
+        "Thank you. Okay, I can see in the system that your bag was scanned in Calgary, but it didn't make the connection in Winnipeg. It looks like it's still sitting there."
+       ],
+       [
+        "Sofia",
+        "Oh no. I had only forty minutes between flights. I guess the bag didn't make it, even though I did."
+       ],
+       [
+        "Agent",
+        "That happens with short connections, unfortunately. The good news is that we know exactly where it is."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the woman's problem?",
+        "opts": [
+         "Her suitcase was damaged.",
+         "Her suitcase did not arrive.",
+         "She missed her connecting flight.",
+         "She lost her boarding pass."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where is the suitcase now?",
+        "opts": [
+         "In Calgary",
+         "On the baggage belt",
+         "In Winnipeg",
+         "On another airline"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why did the problem probably happen?",
+        "opts": [
+         "The bag was too heavy.",
+         "The time between flights was short.",
+         "The flight was cancelled.",
+         "The bag had no tag."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Agent",
+        "There's a flight from Winnipeg that lands here at nine tonight. Your bag will be on it. We can deliver it to your home or hotel, free of charge."
+       ],
+       [
+        "Sofia",
+        "I'm staying with my sister, but she lives about an hour north of the city. Is that too far?"
+       ],
+       [
+        "Agent",
+        "Not at all. We deliver anywhere within two hours of the airport. It would probably arrive tomorrow morning, though, not tonight."
+       ],
+       [
+        "Sofia",
+        "That's fine. But I have a job interview tomorrow at ten, and my suit is in that bag."
+       ],
+       [
+        "Agent",
+        "I see. In that case, you're allowed to buy essential items, and we'll pay you back up to two hundred dollars. Just keep your receipts and submit them online."
+       ],
+       [
+        "Sofia",
+        "Two hundred dollars won't buy a whole suit, but it'll help."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When will the bag most likely reach the sister's home?",
+        "opts": [
+         "In one hour",
+         "In two days",
+         "Tomorrow morning",
+         "Tonight at nine"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is the woman worried?",
+        "opts": [
+         "She has no money for a hotel.",
+         "She needs her suit for an interview.",
+         "She has to return to Calgary.",
+         "Her sister is leaving town."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the agent offer?",
+        "opts": [
+         "To pay her back for necessary purchases",
+         "To give her a free flight",
+         "To buy a suit for her",
+         "To book her a hotel room"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Sofia",
+        "Is there any way to get the bag sooner? Could I just pick it up at the airport tonight?"
+       ],
+       [
+        "Agent",
+        "Yes, you can. If you come back after nine-thirty, go to this counter and show your file number. It's on this card. But you'd be driving two hours tonight, round trip."
+       ],
+       [
+        "Sofia",
+        "Honestly, I'd rather do that than shop for a suit in the morning. I'll come back."
+       ],
+       [
+        "Agent",
+        "Okay. I'll add a note to your file so the night staff knows you're coming."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the woman decide to do?",
+        "opts": [
+         "Have the bag delivered tomorrow",
+         "Cancel her interview",
+         "Return to the airport tonight",
+         "Buy a new suit"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the agent do?",
+        "opts": [
+         "Add a note to her file",
+         "Call her sister",
+         "Drive the bag to her",
+         "Phone the night staff later"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Kevin",
+        "Rina, do you have a minute? I wanted to ask you about the training course you took last month."
+       ],
+       [
+        "Rina",
+        "The project management one? Sure. Are you thinking of signing up?"
+       ],
+       [
+        "Kevin",
+        "Yeah. My manager says the company will pay for it, but I'd have to do the classes on Tuesday and Thursday evenings for eight weeks. I'm not sure I can manage that with the kids."
+       ],
+       [
+        "Rina",
+        "I hear you. Actually, there's an online version now. They added it in January. You watch the lessons whenever you want, and there's just one live session a week, on Saturday mornings."
+       ],
+       [
+        "Kevin",
+        "Saturday mornings are hockey practice. But I could probably watch the recording, right?"
+       ],
+       [
+        "Rina",
+        "You can, but you'd lose points. Participation in the live sessions counts for twenty percent of the final mark."
+       ],
+       [
+        "Kevin",
+        "Hmm. Maybe my wife can take the kids to hockey for eight weeks. I'll owe her a lot, though."
+       ],
+       [
+        "Rina",
+        "Ha! Honestly, it's worth it. I used what I learned the very next week, when we planned the office move."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the man trying to decide?",
+        "opts": [
+         "Whether to coach hockey",
+         "Whether to move offices",
+         "Whether to take a training course",
+         "Whether to change jobs"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is the man unsure about the evening classes?",
+        "opts": [
+         "His manager does not approve.",
+         "They are too far away.",
+         "They are too expensive.",
+         "They conflict with his family responsibilities."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is a feature of the online version?",
+        "opts": [
+         "Lessons can be watched at any time.",
+         "It is shorter than the in-person course.",
+         "It is free for everyone.",
+         "There are no live sessions."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens if students do not attend the live sessions?",
+        "opts": [
+         "They cannot finish the course.",
+         "They must pay extra.",
+         "They must take a test.",
+         "They lose some marks."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the woman say about the course?",
+        "opts": [
+         "It was mostly about office moves.",
+         "It was useful right away.",
+         "It was too difficult.",
+         "It took too much time."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a park ranger talking to a group of visitors.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rina",
+        "Good morning, everyone, and welcome to Pine Hollow Provincial Park. Before you head out on the trails, I'd like to give you a few important pieces of information."
+       ],
+       [
+        "Rina",
+        "First, the Lakeside Trail is closed today. Heavy rain last night washed out part of the path near the waterfall. If you planned to hike it, the Ridge Trail is a good alternative. It's a bit steeper, but the views are spectacular."
+       ],
+       [
+        "Rina",
+        "Second, this is bear country. Black bears are active in the park at this time of year, especially near the berry bushes along the Meadow Loop. Make noise as you walk, keep dogs on a leash, and never leave food at your campsite. If you see a bear, don't run. Back away slowly."
+       ],
+       [
+        "Rina",
+        "Third, campfires are allowed only in the metal fire rings at the campsites, and only until eleven at night. Firewood must be bought here at the park store. Please don't bring wood from home, because it can carry insects that damage our trees."
+       ],
+       [
+        "Rina",
+        "Finally, our nature centre is offering a free guided walk at two o'clock this afternoon. It's about bird watching, and binoculars are provided. Spaces are limited to fifteen people, so sign up at the front desk."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the Lakeside Trail closed?",
+        "opts": [
+         "It is being made longer.",
+         "Rain damaged part of the trail.",
+         "Trees are being cut down.",
+         "A bear was seen there."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the ranger say about the Ridge Trail?",
+        "opts": [
+         "It is closed to dogs.",
+         "It passes the waterfall.",
+         "It has excellent views.",
+         "It is the easiest trail."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Where are bears especially likely to be found?",
+        "opts": [
+         "At the lake",
+         "Near the park store",
+         "Near the berry bushes",
+         "At the nature centre"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should visitors do if they see a bear?",
+        "opts": [
+         "Move away slowly",
+         "Run to their car",
+         "Make loud noises and run",
+         "Stay completely still"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why can't visitors bring their own firewood?",
+        "opts": [
+         "It burns too quickly.",
+         "It may contain harmful insects.",
+         "It is too expensive.",
+         "It is usually wet."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is true about the guided walk?",
+        "opts": [
+         "Visitors must bring binoculars.",
+         "Visitors must register for it.",
+         "It is about plants.",
+         "It costs fifteen dollars."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A high school in Moose Jaw has found a creative way to reduce food waste in its cafeteria. Since September, students at Riverbend Secondary have been weighing their leftover food every day and posting the results on a large screen in the hallway."
+       ],
+       [
+        "Reporter",
+        "The project was started by a group of grade eleven students for a science class. They discovered that the cafeteria was throwing away about thirty kilograms of food every school day."
+       ],
+       [
+        "Reporter",
+        "After the screen was installed, food waste dropped by nearly half within two months. The cafeteria also changed its menu based on what students were leaving behind. For example, the cooks now serve smaller portions of rice and offer a second helping for students who want more."
+       ],
+       [
+        "Reporter",
+        "The remaining food scraps are now collected by a local farmer, who uses them to feed his pigs. In return, the farm donates fresh eggs to the school's breakfast program."
+       ],
+       [
+        "Reporter",
+        "The students say their next goal is to share their system with other schools in the province."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who started the project?",
+        "opts": [
+         "The school principal",
+         "The cafeteria cooks",
+         "A local farmer",
+         "A group of students"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What did the students discover?",
+        "opts": [
+         "Students were not eating breakfast.",
+         "A large amount of food was being thrown away.",
+         "The menu was too small.",
+         "The cafeteria was losing money."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What change did the cafeteria make?",
+        "opts": [
+         "It added a salad bar.",
+         "It closed on Fridays.",
+         "It stopped serving rice.",
+         "It serves smaller portions of rice."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the farmer give the school?",
+        "opts": [
+         "Pigs",
+         "Vegetables",
+         "Eggs",
+         "Money"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do the students want to do next?",
+        "opts": [
+         "Help other schools use their system",
+         "Open a second cafeteria",
+         "Build a bigger screen",
+         "Start their own farm"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear a discussion among three members of a condo board.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Paul",
+        "Okay, the main item tonight is the bike storage room. We've had three complaints this month that it's full, and people are locking bikes to the railings outside."
+       ],
+       [
+        "Aisha",
+        "And two bikes were stolen from the railings last week. So it's not just about space anymore. It's about security."
+       ],
+       [
+        "Mei",
+        "I counted the bikes in the storage room on Sunday. There are forty-two bikes, but at least ten of them have flat tires and look like nobody has touched them in years."
+       ],
+       [
+        "Paul",
+        "So maybe the first step is to clear out the abandoned ones."
+       ],
+       [
+        "Aisha",
+        "We can't just throw away people's property, though. We need to give notice."
+       ],
+       [
+        "Mei",
+        "Right. We could put a tag on every bike and ask owners to remove the tag within thirty days. Any bike that still has a tag after that is considered abandoned."
+       ],
+       [
+        "Paul",
+        "I like that. And we post a notice in the elevators too, so nobody can say they didn't know."
+       ],
+       [
+        "Aisha",
+        "Even if we remove ten bikes, the room will fill up again. More people are buying e-bikes, and they're much bigger."
+       ],
+       [
+        "Mei",
+        "There's empty space in the parking garage next to the recycling area. We could install a second bike cage there."
+       ],
+       [
+        "Paul",
+        "How much would that cost?"
+       ],
+       [
+        "Mei",
+        "I got a quote last year. About six thousand dollars for the cage and the wall racks."
+       ],
+       [
+        "Aisha",
+        "That's a lot, but we have money in the reserve fund for building improvements. And it's cheaper than replacing stolen bikes, if you think about insurance claims."
+       ],
+       [
+        "Paul",
+        "Okay, let's do this. Mei, can you start the tagging this weekend? And I'll get an updated quote for the cage and bring it to the owners' meeting next month."
+       ],
+       [
+        "Mei",
+        "Sounds good."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What problem are the speakers discussing?",
+        "opts": [
+         "Parking fees are too high.",
+         "The elevators are broken.",
+         "The bike storage room is full.",
+         "Recycling is not being sorted."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "According to Aisha, why is the problem more serious now?",
+        "opts": [
+         "The railings are damaged.",
+         "Owners are threatening to sue.",
+         "Insurance costs have doubled.",
+         "Bikes have been stolen."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What did Mei notice in the storage room?",
+        "opts": [
+         "The lock was broken.",
+         "Many bikes seemed unused.",
+         "The lights did not work.",
+         "There were no wall racks."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Aisha object to removing bikes right away?",
+        "opts": [
+         "It would take too long.",
+         "The board has no truck.",
+         "It is against the city's law.",
+         "Owners must be warned first."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How will owners be told about the tags?",
+        "opts": [
+         "A meeting in the lobby",
+         "Letters to each unit",
+         "An email newsletter",
+         "Notices in the elevators"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does Aisha think the room will fill up again?",
+        "opts": [
+         "New owners are moving in.",
+         "The city is building bike lanes.",
+         "Bikes are cheaper than cars.",
+         "More people are buying large e-bikes."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How do the speakers plan to pay for a new bike cage?",
+        "opts": [
+         "Applying for a city grant",
+         "Charging bike owners",
+         "Using the reserve fund",
+         "Raising monthly fees"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Paul do?",
+        "opts": [
+         "Clean the storage room",
+         "Tag the bikes",
+         "Get a new price for the cage",
+         "Call the insurance company"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about the use of cash.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Joining me today are Leo Martin, a small business owner, and Mei Wong, from a seniors' advocacy group. The question is: should stores be allowed to refuse cash? Leo, you run a coffee shop. Do you accept cash?"
+       ],
+       [
+        "Leo",
+        "We stopped accepting it last year. Handling cash takes a lot of time. We have to count the register, go to the bank, and there's always the risk of robbery. Since we went card-only, our line moves faster, and my staff feel safer closing at night."
+       ],
+       [
+        "Mei",
+        "I understand the business side, Leo, but many older people still rely on cash. Some don't have smartphones, and some are nervous about using cards because of fraud. When businesses refuse cash, these people are shut out of everyday life."
+       ],
+       [
+        "Leo",
+        "That's a fair point. Though I've noticed that most of my older customers actually use tap now. It's often easier for them than counting coins."
+       ],
+       [
+        "Mei",
+        "Many do, yes. But it's not only seniors. People with low incomes sometimes don't have a bank account at all. And during a power outage or a network failure, card payments simply stop working. Cash is a backup that everyone can use."
+       ],
+       [
+        "Leo",
+        "Network outages are rare, but I'll admit we lost a whole morning of sales once when our payment terminal went down."
+       ],
+       [
+        "Host",
+        "So what's the solution?"
+       ],
+       [
+        "Mei",
+        "I think essential businesses, like grocery stores and pharmacies, should be required to accept cash. Coffee shops can decide for themselves."
+       ],
+       [
+        "Leo",
+        "I could live with that."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did Leo's coffee shop stop accepting cash?",
+        "opts": [
+         "Customers asked for it.",
+         "Handling cash takes time and carries risk.",
+         "The bank closed nearby.",
+         "The government required it."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What change has Leo noticed since going card-only?",
+        "opts": [
+         "He has hired more staff.",
+         "Customers are served faster.",
+         "The shop closes earlier.",
+         "Sales have dropped."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern does Mei raise about older people?",
+        "opts": [
+         "Some do not have smartphones or trust cards.",
+         "They prefer online shopping.",
+         "They cannot read receipts.",
+         "They spend too much with cards."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Leo say about his older customers?",
+        "opts": [
+         "They complain about prices.",
+         "Many of them pay by tapping a card.",
+         "Most of them still pay with cash.",
+         "They have stopped coming to his shop."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happened once at Leo's shop?",
+        "opts": [
+         "A customer paid with fake money.",
+         "Someone robbed the cash register.",
+         "The payment terminal stopped working.",
+         "The power went out for a day."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What solution does Mei suggest?",
+        "opts": [
+         "Seniors should receive free smartphones.",
+         "All businesses should accept cash.",
+         "Essential businesses should accept cash.",
+         "Cash should be phased out."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Hi Daniel,",
+    "I hope you're enjoying your first week at Harbourview Dental! I'm sorry I wasn't there to welcome you on Monday. As you know, I was at a conference in Montreal, but I'm back in the office tomorrow.",
+    "I wanted to let you know about a few things before our team meeting on Friday. First, Dr. Patel has asked that all new staff complete the online privacy training by the end of the month. It takes about two hours, and you can do it during quiet periods at the front desk. You'll need the login information that Karen in the office should have given you. If she hasn't, please ask her.",
+    "Second, I've noticed that our appointment reminder calls are taking up a lot of staff time. I'd like you to look into whether we could send text message reminders instead. Several clinics in the area already do this. Could you find two or three companies that offer this service and compare their prices? There's no rush, but I'd love to discuss it at the meeting.",
+    "Finally, parking. I know the street parking near the clinic is difficult. The building has a few staff spaces in the underground lot, but they are given out based on how long people have worked here. For now, I'd recommend the city lot on Grant Street. It's a five-minute walk and costs eight dollars a day.",
+    "See you tomorrow,",
+    "Linda Marsh",
+    "Office Manager"
+   ],
+   "resp": [
+    "Hi Linda,",
+    "Thank you for your email, and welcome back from Montreal. Everyone has been very helpful this week, so I already feel quite [7].",
+    "I have already finished half of the privacy training. Karen gave me my login on my first day, so there was no [8].",
+    "I'm happy to look into text message reminders. In fact, my last workplace used one of these services, so I have some [9] with how they work. I'll compare a few companies and bring the [10] to Friday's meeting.",
+    "As for parking, I've been taking the bus, which stops right in front of the building, so I don't need a parking [11] after all.",
+    "See you tomorrow,",
+    "Daniel"
+   ],
+   "qs": [
+    {
+     "q": "Why was Linda not at work earlier in the week?",
+     "opts": [
+      "She was training new staff.",
+      "She was on vacation.",
+      "She was sick.",
+      "She was at a conference."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What must Daniel do by the end of the month?",
+     "opts": [
+      "Complete a privacy course",
+      "Choose a parking space",
+      "Meet with Dr. Patel",
+      "Call all patients"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who should have Daniel's login information?",
+     "opts": [
+      "Dr. Patel",
+      "A software company",
+      "Linda",
+      "Karen"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Linda want Daniel to research?",
+     "opts": [
+      "Other dental clinics in the area",
+      "Companies that send text reminders",
+      "Cheaper office supplies",
+      "Ways to make phone calls faster"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How are the underground parking spaces given out?",
+     "opts": [
+      "On a first-come, first-served basis",
+      "Based on how long staff have worked there",
+      "By the building manager",
+      "To staff who live far away"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Linda suggest about the Grant Street lot?",
+     "opts": [
+      "It is free for clinic staff.",
+      "It is too far away to walk.",
+      "It is a reasonable place to park for now.",
+      "It is only for patients."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "confused",
+      "at home",
+      "lost",
+      "tired"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "problem",
+      "meeting",
+      "training",
+      "delay at the desk"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "experience",
+      "arguments",
+      "trouble",
+      "contracts"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "patients",
+      "information",
+      "computers",
+      "companies"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "partner",
+      "ticket",
+      "lesson",
+      "space"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Greenway Community Centre — Fall Fitness Classes</h3>\n<table><tr><th>Class</th><th>Day &amp; Time</th><th>Level</th><th>Fee (10 weeks)</th><th>Notes</th></tr>\n<tr><td>Aqua Fit</td><td>Mon &amp; Wed 10:00–11:00</td><td>All levels</td><td>$95</td><td>Pool; gentle on joints</td></tr>\n<tr><td>Spin Express</td><td>Tue &amp; Thu 6:30–7:15 a.m.</td><td>Intermediate</td><td>$110</td><td>Bring water bottle</td></tr>\n<tr><td>Yoga Flow</td><td>Wed 7:00–8:15 p.m.</td><td>Beginner</td><td>$80</td><td>Mats provided</td></tr>\n<tr><td>Boot Camp</td><td>Sat 9:00–10:00</td><td>Advanced</td><td>$85</td><td>Outdoors, rain or shine</td></tr>\n<tr><td>Strong Seniors</td><td>Tue &amp; Fri 1:00–2:00</td><td>Ages 60+</td><td>$60</td><td>Chairs and light weights</td></tr>\n</table><p>Members save 20% on all classes. Drop-in: $12 per class (if space is available).<br>Classes begin the week of September 9. Full refund if cancelled before the second class.</p></div>",
+   "email": [
+    "Hi Grandpa,",
+    "I looked at the fall schedule at Greenway, and I think [1] would be perfect for you. It's only for people over sixty, and it's on Tuesday and Friday afternoons, so it won't interfere with your Monday golf.",
+    "I know you said your knees hurt sometimes. If that's a problem, [2] is another option, because it's in the pool. But it's in the morning, and I know you don't like to rush.",
+    "I'll sign up for [3] myself, since it's on Wednesday evenings after work and they provide the mats.",
+    "If you're worried about the cost, remember you have a membership, so you'll get [4] off. And if you don't like it, you can get your money back as long as you cancel before the [5] class.",
+    "Love,",
+    "Jenna"
+   ],
+   "qs": [
+    {
+     "q": "Which class is best for someone who exercises before work?",
+     "opts": [
+      "Yoga Flow",
+      "Strong Seniors",
+      "Boot Camp",
+      "Spin Express"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is true about Boot Camp?",
+     "opts": [
+      "It is held twice a week.",
+      "It costs the least.",
+      "It takes place outside.",
+      "It is for beginners."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How can someone join a class without registering for ten weeks?",
+     "opts": [
+      "Ask the instructor",
+      "Call the centre in September",
+      "Become a member",
+      "Pay $12 to drop in if there is room"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Aqua Fit",
+      "Spin Express",
+      "Strong Seniors",
+      "Boot Camp"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "Yoga Flow",
+      "Strong Seniors",
+      "Spin Express",
+      "Aqua Fit"
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "Aqua Fit",
+      "Spin Express",
+      "Yoga Flow",
+      "Boot Camp"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "20%",
+      "$60",
+      "10%",
+      "$12"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "last",
+      "first",
+      "second",
+      "third"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. For many Canadians, a cabin by a lake is the ideal summer getaway. But in recent years, a different kind of holiday has been gaining popularity: the \"staycation,\" a vacation spent at or near home. Travel surveys suggest that about one in three Canadians now plans at least one staycation each year, a number that rose sharply after 2020.",
+    "B. Cost is the most obvious reason. Flights, hotels, and car rentals have all become more expensive, and a family of four can easily spend several thousand dollars on a one-week trip. By staying home, families avoid these costs and can spend their money on local experiences instead, such as restaurant meals, museum passes, or a day at a water park.",
+    "C. Supporters also point to the environmental benefits. Air travel produces a large share of an individual's carbon emissions, and skipping even one flight can make a real difference. Some cities have responded by promoting local tourism, offering discounted transit passes and free entry to attractions for residents during the summer months.",
+    "D. However, staycations have their critics. Psychologists note that many people find it hard to truly relax at home, where laundry, emails, and household repairs are always visible. Their advice is to treat a staycation like a real trip: set an \"out of office\" message, plan activities in advance, and avoid doing chores, even small ones."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some people struggle to rest when they stay home.",
+     "ans": "D"
+    },
+    {
+     "s": "The number of people taking staycations increased after 2020.",
+     "ans": "A"
+    },
+    {
+     "s": "Some cities give residents free access to attractions.",
+     "ans": "C"
+    },
+    {
+     "s": "Staycations allow families to spend money on local activities.",
+     "ans": "B"
+    },
+    {
+     "s": "Psychologists recommend planning activities before the staycation begins.",
+     "ans": "D"
+    },
+    {
+     "s": "Avoiding air travel reduces a person's environmental impact.",
+     "ans": "C"
+    },
+    {
+     "s": "Most staycations last less than one week.",
+     "ans": "E"
+    },
+    {
+     "s": "Travel costs have risen in recent years.",
+     "ans": "B"
+    },
+    {
+     "s": "Staycations are more popular in large cities than in small towns.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Libraries Charge Late Fees?",
+    "For generations, returning a library book late meant paying a small fine. But across North America, a growing number of public libraries have eliminated late fees entirely. Calgary, Toronto, and Ottawa are among the Canadian cities that have made the change.",
+    "Library officials say fines were never an effective way to get books back. Instead, they discouraged people from using the library at all. Families with low incomes were most affected: a child with a few dollars in unpaid fines could have their card blocked, cutting them off from books and computers. When fees were removed, many libraries reported that former users returned, and some even saw long-overdue books come back in large numbers.",
+    "Not everyone is convinced. Some patrons argue that without fines, people have no reason to return popular books on time, and waiting lists grow longer. A few librarians also worry about lost revenue, since fines once provided money for programs and new materials.",
+    "However, research from libraries that have dropped fines suggests the effect on return times is small. Most people, it turns out, return books because they feel responsible, not because they fear a penalty. Libraries also still charge for items that are lost or damaged, and borrowing can be paused if an item is very late. As for revenue, fines usually made up less than one percent of library budgets, and collecting them often cost almost as much as the fines themselves."
+   ],
+   "comment": [
+    "I'm a teacher in a small town, and I think removing late fees was a [6] decision. Several of my students used to avoid the library because they owed money and were [7] to go back. Since the fines were removed, I've seen them [8] books again, and their reading has improved. I understand that some people worry about waiting lists, but in my experience most people are [9] and bring books back when they're done. If a few books come back late, that's a small [10] to pay for getting kids reading."
+   ],
+   "qs": [
+    {
+     "q": "What have many libraries done recently?",
+     "opts": [
+      "Closed some branches",
+      "Raised their late fees",
+      "Limited the number of books borrowed",
+      "Stopped charging late fees"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "According to officials, who was most affected by fines?",
+     "opts": [
+      "Families with low incomes",
+      "Students",
+      "Library staff",
+      "Senior citizens"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What concern do some patrons have?",
+     "opts": [
+      "Libraries will close.",
+      "Library cards will cost more.",
+      "Books will be damaged more often.",
+      "Popular books will not be returned on time."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does research suggest about return times?",
+     "opts": [
+      "They have become much worse.",
+      "They have changed very little.",
+      "They have not been studied.",
+      "They have improved greatly."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is true about the money from late fees?",
+     "opts": [
+      "It paid for most new books.",
+      "It was used to pay staff.",
+      "It was a very small part of library budgets.",
+      "It increased after fees were removed."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "careless",
+      "temporary",
+      "wise",
+      "costly"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "excited",
+      "invited",
+      "embarrassed",
+      "allowed"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "ignoring",
+      "burning",
+      "borrowing",
+      "selling"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "forgetful",
+      "dishonest",
+      "busy",
+      "responsible"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "gift",
+      "price",
+      "reward",
+      "fine"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain what you ordered and when.",
+    "Describe what is wrong with the item.",
+    "Say what you would like the store to do."
+   ],
+   "title": "A Problem with an Online Order",
+   "info": "Two weeks ago, you ordered a piece of furniture from an online store. When it arrived, you found that something was wrong with it.",
+   "task": "Write an email to the store's customer service department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service Team,\nI am writing about order number 48213, which I placed on your website on March 3. I ordered a white six-drawer dresser for my daughter's bedroom, and it was delivered last Friday.\nUnfortunately, when I opened the box, I discovered several problems. One of the side panels has a large crack along the bottom edge, and two of the drawer handles are missing from the hardware bag. I have attached photos of the damage and of the box, which also had a hole in one corner. I suspect the dresser was damaged during shipping.\nBecause the cracked panel is part of the main frame, I cannot safely assemble the dresser. My daughter has been keeping her clothes in boxes since we moved, so I would really like to solve this quickly.\nI would appreciate it if you could send a replacement side panel and the missing handles within the next week. If that is not possible, I would prefer a full replacement or a refund, including the delivery fee. I can keep the dresser in its box until your company arranges a pickup.\nThank you for your help.\nSincerely,\nMartin Dubois"
+  },
+  "t2": {
+   "title": "Company Holiday Party",
+   "info": "Your company is planning its end-of-year celebration. Employees have been asked to choose between two options.",
+   "options": [
+    "A dinner party at a restaurant on a Friday evening.",
+    "A family day at an indoor activity park on a Saturday afternoon."
+   ],
+   "sample": "I would choose Option B, a family day at an indoor activity park, for several reasons.\nFirst, many of my co-workers have young children. A Friday evening dinner means they would need to find and pay for a babysitter, and some might decide not to come at all. A family day solves this problem because children are welcome. It also gives us a chance to meet each other's families, which helps us see our colleagues as people, not just as names in an email.\nSecond, an activity park is more interactive than a restaurant. At a dinner, people usually sit with the same small group they already know. At a park with bowling, climbing walls or mini-golf, employees from different departments naturally mix and talk. This could improve teamwork when we return to the office.\nFinally, a Saturday afternoon is more relaxing. On Friday evenings, most people are tired after a long week, and the party often ends early.\nFor these reasons, I believe a family day would be more enjoyable and inclusive for everyone."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is moving to a new city where they don't know anyone. Advise your friend on how to make new friends.",
+   "sample": "Moving to a new city can feel lonely at first, but there are many ways to meet people. My first suggestion is to join a club or a class based on something you already enjoy. You love hiking, right? Look for a hiking group on social media or a community app. When you share a hobby with someone, conversation is much easier. Second, say yes to invitations from co-workers, even if you're tired. Going for lunch or a drink after work is one of the quickest ways to build connections. Third, consider volunteering. Food banks, animal shelters and community festivals always need help, and you'll meet kind people who care about their neighbourhood. Also, become a regular somewhere, like a local café or a gym. When you see the same faces every week, small talk slowly turns into friendship. Finally, be patient. It usually takes a few months to build close friendships, so don't get discouraged if it doesn't happen right away."
+  },
+  "t2": {
+   "text": "Talk about a time when you had to learn something new quickly. What was it, and how did you manage?",
+   "sample": "About three years ago, my manager suddenly asked me to take over our company's social media accounts because the person in charge had left. I had used social media personally, but I had no idea how to plan posts for a business or read the analytics. I only had one week before our biggest sale of the year. First, I watched several online tutorials every evening and took notes. Then I asked a friend who works in marketing to look at my plan, and she gave me some great tips, like posting at certain times of day. I also made a simple calendar so I wouldn't forget anything. The first few days were stressful, and I made some mistakes, like posting a picture with the wrong price. But by the end of the sale, our posts had more engagement than the year before. My manager was really pleased. That experience taught me that I can learn almost anything if I break it into small steps and ask for help."
+  },
+  "t3": {
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🧑‍🍳",
+      "x": 28.0,
+      "y": 48.0,
+      "s": 64.0,
+      "label": "Chef"
+     },
+     {
+      "e": "🍳",
+      "x": 44.0,
+      "y": 62.0,
+      "s": 38.0,
+      "label": ""
+     },
+     {
+      "e": "🥕",
+      "x": 58.0,
+      "y": 70.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🧅",
+      "x": 64.0,
+      "y": 72.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🔪",
+      "x": 52.0,
+      "y": 74.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🍲",
+      "x": 18.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👧",
+      "x": 76.0,
+      "y": 54.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧁",
+      "x": 86.0,
+      "y": 72.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "⏲️",
+      "x": 40.0,
+      "y": 26.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🪟",
+      "x": 74.0,
+      "y": 18.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🐱",
+      "x": 92.0,
+      "y": 40.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a busy home kitchen, probably in the afternoon because sunlight is coming through the window at the top right. On the left side, a man wearing a chef's hat is cooking at the stove. He's holding a frying pan, and next to him there's a big pot of soup. On the counter in front of him, there are some fresh vegetables, carrots and onions, and a knife, so it looks like he's about to chop them. Above the stove there's a kitchen timer hanging on the wall. On the right side of the picture, a young girl is standing near the counter, and in front of her there's a cupcake. Maybe she's helping her father with dessert, or maybe she's just waiting to eat it. In the corner on the far right, a cat is sitting on a shelf, watching everything closely. Overall, it looks like a warm family scene where people are preparing a meal together."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚶‍♂️",
+      "x": 24.0,
+      "y": 62.0,
+      "s": 56.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "🕳️",
+      "x": 44.0,
+      "y": 80.0,
+      "s": 40.0,
+      "label": "Open hole"
+     },
+     {
+      "e": "🚧",
+      "x": 60.0,
+      "y": 74.0,
+      "s": 38.0,
+      "label": ""
+     },
+     {
+      "e": "👷",
+      "x": 74.0,
+      "y": 58.0,
+      "s": 52.0,
+      "label": ""
+     },
+     {
+      "e": "🏢",
+      "x": 14.0,
+      "y": 18.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🏢",
+      "x": 88.0,
+      "y": 16.0,
+      "s": 70.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is walking down the sidewalk while looking at his phone. He isn't paying attention to where he's going. Just a few steps in front of him, there's an open hole in the sidewalk, and the construction sign is a bit too far away for him to notice. A construction worker on the right side is looking toward the man. I think the worker will probably shout something like \"Watch out!\" or wave his arms to warn him. The man will most likely look up at the last second and stop right at the edge of the hole. He might drop his phone in surprise. Then he'll probably apologize, put his phone in his pocket, and walk around the construction area more carefully. The worker might also move the sign closer to the hole so that nobody else almost falls in."
+  },
+  "t5": {
+   "scenario": "Your family wants to get a pet. You found two possible choices. Choose the one you prefer.",
+   "a": {
+    "name": "Adult Dog",
+    "desc": "Five years old, already trained, from a shelter. Needs two walks a day. Adoption fee $250."
+   },
+   "b": {
+    "name": "Young Cat",
+    "desc": "Six months old, playful, from a neighbour. Indoor only. Free, but needs vaccines ($150)."
+   },
+   "persuade": "Your family member prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know the cat is cute and almost free, but I really think adopting the adult dog makes more sense for our family. First of all, he's already trained. A six-month-old cat is still a baby, which means scratching the furniture, climbing the curtains, and running around at night. The dog is five years old, so he's calm and he knows how to behave in a house. Second, the dog will be good for our health. Yes, he needs two walks a day, but that's actually a benefit. We always say we want to exercise more, and walking a dog makes it part of our routine. A cat that stays indoors won't get us outside at all. And about the cost, the difference is only a hundred dollars once you include the cat's vaccines. Plus, the shelter dog's fee includes a health check. Finally, by adopting from a shelter, we're giving an older dog a second chance. Most people want puppies, so he might wait a long time for a home."
+  },
+  "t6": {
+   "situation": "You and your roommate share an apartment. Recently, your roommate has been inviting friends over late at night several times a week, and the noise is keeping you awake. You have important exams next week.",
+   "a": "Talk to your roommate and ask them to stop having guests late at night.",
+   "b": "Talk to your friend and ask if you can stay at their place until your exams are over.",
+   "sample": "Hey, Jordan, do you have a minute? I wanted to talk to you about something. You know I have my final exams next week, right? Lately, when your friends come over at night, I can hear everything from my room, and I haven't been able to fall asleep until one or two in the morning. I'm really exhausted, and I'm worried it's going to affect my results. I'm not saying you can't have people over. I know it's your home too, and I like your friends. But could we agree that on weeknights, people leave by ten, at least until my exams are finished? On Friday and Saturday it's totally fine. And after my last exam, I'd be happy to have everyone over and cook dinner to celebrate. Would that work for you? I just want to make sure we're both comfortable here."
+  },
+  "t7": {
+   "q": "Some people believe that university education should be free for everyone. Others think students should pay tuition. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, university education should not be completely free, but it should be much more affordable than it is now. On one hand, I understand why people want free tuition. Many students graduate with huge debts, and talented young people from poor families sometimes don't go to university at all because of the cost. That's a loss for the whole country. On the other hand, completely free university would cost the government an enormous amount of money, which would mean higher taxes or cuts to other services like health care. Also, when something is free, some people don't value it. Paying something, even a small amount, encourages students to take their studies seriously. So I think the best solution is low tuition combined with generous grants for students from low-income families, and loans that only need to be repaid once graduates earn a certain salary. That way, everyone who has the ability can study, and the cost is shared fairly."
+  },
+  "t8": {
+   "text": "You are shopping for a gift for a friend who loves gardening, and you found the unusual item below. Call your friend's partner and describe the item in detail so they understand what it is. They cannot see the item.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "👢",
+      "x": 34.0,
+      "y": 54.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🌱",
+      "x": 34.0,
+      "y": 22.0,
+      "s": 54.0,
+      "label": ""
+     },
+     {
+      "e": "🌼",
+      "x": 60.0,
+      "y": 30.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the garden centre, and I found something I think Alex would love, but I wanted to check with you first. It's a flower pot that's shaped exactly like a rain boot. It's about the height of a real boot, maybe forty centimetres, and it's made of bright yellow rubber, just like a child's rain boot, with a little loop at the back. The top is open, and you put soil inside and plant flowers in it. There are small holes in the sole so the water can drain out. The one I'm looking at has some little daisies already growing in it, but you can buy it empty too. You could hang it on a fence using the loop, or just put it on the front steps. It costs thirty-five dollars. I think it's funny and practical at the same time, and Alex always says the front door needs more colour. What do you think?"
+  }
+ }
+}

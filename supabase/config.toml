@@ -1,0 +1,13 @@
+# Supabase CLI settings used when deploying the functions.
+[functions.ai-score]
+verify_jwt = true
+
+[functions.create-checkout]
+verify_jwt = true
+
+[functions.customer-portal]
+verify_jwt = true
+
+# Stripe calls this one directly, so it has no Supabase login token; it checks Stripe's signature instead.
+[functions.stripe-webhook]
+verify_jwt = false

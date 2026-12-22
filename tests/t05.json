@@ -1,0 +1,1299 @@
+{
+ "id": "t05",
+ "title": "Practice Test 5",
+ "speakers": {
+  "Narrator": "N",
+  "Grace": "F",
+  "Clerk": "M",
+  "Andre": "M",
+  "Zoe": "F",
+  "Coach": "M",
+  "Reporter": "F",
+  "Nina": "F",
+  "Marcus": "M",
+  "Yuki": "F",
+  "Host": "F",
+  "Dev": "M",
+  "Helen": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a woman at a bank.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Andre",
+        "Hi, I'd like to talk to someone about a charge on my credit card that I don't recognize."
+       ],
+       [
+        "Grace",
+        "Of course. I can help with that. May I see some identification?"
+       ],
+       [
+        "Andre",
+        "Sure. Here's my driver's licence. So, I was checking my statement online last night, and there's a charge for four hundred and twelve dollars from an electronics store in Edmonton. I've never been to Edmonton."
+       ],
+       [
+        "Grace",
+        "I see it here. It was made on Tuesday afternoon. Do you still have your card with you?"
+       ],
+       [
+        "Andre",
+        "Yes, it's right here in my wallet. That's what's so strange."
+       ],
+       [
+        "Grace",
+        "That usually means someone has copied your card number, maybe from an online purchase. It's quite common, unfortunately."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did the man come to the bank?",
+        "opts": [
+         "He wants to increase his credit limit.",
+         "He wants a new credit card.",
+         "He lost his credit card.",
+         "He saw a charge he did not make."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where was the charge made?",
+        "opts": [
+         "At an online store",
+         "At a bank machine",
+         "At a gas station",
+         "At an electronics store in Edmonton"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the woman think probably happened?",
+        "opts": [
+         "Someone copied his card number.",
+         "He forgot about the purchase.",
+         "The bank made an error.",
+         "A family member used his card."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Grace",
+        "The first thing I'll do is cancel this card so it can't be used again. I'll order you a new one with a different number. It should arrive by mail in five to seven business days."
+       ],
+       [
+        "Andre",
+        "Five to seven days? I'm going on a business trip on Monday. I need a credit card for the hotel."
+       ],
+       [
+        "Grace",
+        "In that case, I can print a temporary card for you right here. It works for in-person purchases, but not online, until your permanent card arrives."
+       ],
+       [
+        "Andre",
+        "That's perfect. And what about the four hundred dollars?"
+       ],
+       [
+        "Grace",
+        "I'll open a dispute. The amount will be credited back to your account within forty-eight hours while we investigate. You won't have to pay for it."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will the woman do first?",
+        "opts": [
+         "Contact the store",
+         "Call the police",
+         "Check his other accounts",
+         "Cancel the man's card"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does the man need a card quickly?",
+        "opts": [
+         "He needs to pay rent.",
+         "He is buying a car.",
+         "He has a business trip.",
+         "His wife needs it."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is a limitation of the temporary card?",
+        "opts": [
+         "It has a low limit.",
+         "It only works for one week.",
+         "It cannot be used at hotels.",
+         "It cannot be used online."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Andre",
+        "Is there anything I should do to stop this from happening again?"
+       ],
+       [
+        "Grace",
+        "Turn on purchase alerts in our app. You'll get a text every time your card is used, so you'll notice anything strange right away. And avoid saving your card number on websites you don't use often."
+       ],
+       [
+        "Andre",
+        "I'll do that tonight. Thanks for making this so easy."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the woman recommend?",
+        "opts": [
+         "Calling the bank every week",
+         "Turning on purchase alerts",
+         "Changing banks",
+         "Using only cash"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When will the man probably follow her advice?",
+        "opts": [
+         "This evening",
+         "During his trip",
+         "On Monday",
+         "When his new card arrives"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between a mother and her son's soccer coach.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Zoe",
+        "Coach Ryan, can I talk to you for a second?"
+       ],
+       [
+        "Coach",
+        "Of course, Mrs. Hall. What's on your mind?"
+       ],
+       [
+        "Zoe",
+        "It's about Ethan. He told me he might not play in the tournament next weekend. He's really upset."
+       ],
+       [
+        "Coach",
+        "I'm glad you came to me. It's not about his skills. Ethan's a good player. The issue is that he's missed four of the last six practices, and our team rule is that players have to attend at least half of the practices to play in tournaments."
+       ],
+       [
+        "Zoe",
+        "Oh, I didn't realize it was that many. He's been going to math tutoring on Wednesdays, which is the same time as practice. His marks were slipping, so we thought it was important."
+       ],
+       [
+        "Coach",
+        "That makes sense, and school should come first. Is there any chance he could come to the Saturday morning practice instead? If he comes this Saturday and next, he'll meet the requirement."
+       ],
+       [
+        "Zoe",
+        "Saturday mornings should work. I'll drive him myself."
+       ],
+       [
+        "Coach",
+        "Great. Then he'll be on the tournament roster. And please tell him not to worry. He's an important part of the team."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did the mother come to talk to the coach?",
+        "opts": [
+         "Her son might not play in a tournament.",
+         "She wants to complain about another player.",
+         "Her son was injured.",
+         "She wants to volunteer."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is the team rule?",
+        "opts": [
+         "Players must attend half of the practices.",
+         "Players must pay a tournament fee.",
+         "Players must be a certain age.",
+         "Players must have good marks."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why has Ethan missed practices?",
+        "opts": [
+         "He has a part-time job.",
+         "He does not like soccer anymore.",
+         "He has been sick.",
+         "He has tutoring at the same time."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the coach suggest?",
+        "opts": [
+         "Quitting tutoring",
+         "Waiting until next season",
+         "Coming to Saturday practices",
+         "Playing for another team"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How does the coach feel about Ethan?",
+        "opts": [
+         "He thinks he is not trying.",
+         "He is disappointed in him.",
+         "He thinks he should change positions.",
+         "He values him as a player."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an orientation for new employees at a grocery store.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Helen",
+        "Good morning, everyone, and welcome to FreshWay Market. I'm Helen, the store manager. Today is your first day, so I want to go over a few things before you start your shifts."
+       ],
+       [
+        "Helen",
+        "First, your schedules. They're posted every Thursday for the following week, both on the board in the staff room and in the scheduling app. If you need a day off, request it at least two weeks in advance. If you're sick, call the store, don't just send a text, at least two hours before your shift."
+       ],
+       [
+        "Helen",
+        "Second, food safety. Anyone working in the deli or bakery must wear a hairnet and gloves at all times. You'll also complete a two-hour food safety course online this week, and the store will pay you for that time."
+       ],
+       [
+        "Helen",
+        "Third, breaks. For a shift of six hours or more, you get one thirty-minute unpaid lunch break and two fifteen-minute paid breaks. Please check with your supervisor before you go, so we don't have too many people away from the floor at once."
+       ],
+       [
+        "Helen",
+        "Finally, a staff discount. After you complete your first thirty days, you'll receive a ten percent discount on all purchases, and fifteen percent on store-brand products. Okay, let's get your name tags and uniforms."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When are schedules posted?",
+        "opts": [
+         "Two weeks in advance",
+         "Every Monday",
+         "At the start of each month",
+         "Every Thursday"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should employees do if they are sick?",
+        "opts": [
+         "Phone the store at least two hours before their shift",
+         "Ask a co-worker to tell the manager",
+         "Email the supervisor the day before",
+         "Send a text to the manager"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What must deli and bakery workers wear?",
+        "opts": [
+         "Aprons with their names",
+         "Name tags only",
+         "Special shoes",
+         "Hairnets and gloves"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is true about the food safety course?",
+        "opts": [
+         "It takes two days.",
+         "It must be taken in person.",
+         "Employees are paid to take it.",
+         "It is only for managers."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should employees check with a supervisor before a break?",
+        "opts": [
+         "So that breaks are recorded for pay",
+         "Because the staff room is small",
+         "Because breaks are not allowed on weekends",
+         "So that too many people are not away at once"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When can new employees start using the staff discount?",
+        "opts": [
+         "After 30 days of work",
+         "After the food safety course",
+         "After their first paycheque",
+         "On their first day"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A program that pairs university students with seniors who have spare rooms is expanding to three more cities this fall. The program, called HomeShare, began in Halifax four years ago as a way to address two problems at once: a shortage of affordable student housing and loneliness among older adults."
+       ],
+       [
+        "Reporter",
+        "Students pay a low monthly rent, usually around four hundred dollars, and in return they agree to spend about seven hours a week helping their host with tasks like grocery shopping, snow shovelling, or setting up a new phone. They are not expected to provide personal care."
+       ],
+       [
+        "Reporter",
+        "Organizers carefully match participants based on their interests and lifestyles. Both sides complete interviews and background checks, and the program checks in with each pair every month."
+       ],
+       [
+        "Reporter",
+        "According to a university survey, more than eighty percent of hosts said they felt less lonely after joining, and many pairs remain friends after the student graduates."
+       ],
+       [
+        "Reporter",
+        "HomeShare will launch in Saskatoon, Victoria and Sherbrooke in September."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What two problems does HomeShare try to solve?",
+        "opts": [
+         "Expensive student housing and loneliness among seniors",
+         "Unemployment and crime",
+         "Traffic and pollution",
+         "Poor health and lack of exercise"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do students do in exchange for low rent?",
+        "opts": [
+         "Pay for groceries",
+         "Provide personal care",
+         "Help with everyday tasks",
+         "Teach classes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How are students and hosts matched?",
+        "opts": [
+         "Randomly",
+         "By the distance to the university",
+         "By interests and lifestyles",
+         "By the amount of rent"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What did the survey find?",
+        "opts": [
+         "Students' grades improved.",
+         "Most hosts felt less lonely.",
+         "Many students left the program early.",
+         "Hosts wanted more rent."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will happen in September?",
+        "opts": [
+         "A new survey will be published.",
+         "The program will start in three new cities.",
+         "The program will end in Halifax.",
+         "Rent will increase."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing a problem at their office.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Nina",
+        "Okay, so the reason I called this meeting is the kitchen. I've received several complaints this month."
+       ],
+       [
+        "Marcus",
+        "Let me guess. The fridge?"
+       ],
+       [
+        "Nina",
+        "The fridge. Someone found a container of soup that had been there since before the holidays. And the smell is getting worse."
+       ],
+       [
+        "Yuki",
+        "It's not just the fridge. The dishwasher is full of dirty cups every morning, but nobody wants to empty it."
+       ],
+       [
+        "Marcus",
+        "We used to have a cleaner who came in every evening, but that was cut from the budget last year."
+       ],
+       [
+        "Nina",
+        "Right, and I don't think we'll get that money back. So we need a system that works."
+       ],
+       [
+        "Yuki",
+        "What about a rotating schedule? Each week, two people are responsible for emptying the dishwasher and cleaning out the fridge on Friday afternoon."
+       ],
+       [
+        "Marcus",
+        "That could work, but some people will just ignore it. We tried a sign-up sheet once, and it lasted about two weeks."
+       ],
+       [
+        "Nina",
+        "Maybe the difference is that this time, I'll add it to the official team calendar, and their manager will see it. People take it more seriously when it's visible."
+       ],
+       [
+        "Yuki",
+        "And we should have a rule for the fridge. Anything left after Friday at four gets thrown out, no exceptions."
+       ],
+       [
+        "Marcus",
+        "People will complain if their lunch disappears."
+       ],
+       [
+        "Yuki",
+        "Not if they label it with their name and date. If it's labelled and fresh, it stays. If not, it goes."
+       ],
+       [
+        "Nina",
+        "I like that. Marcus, could you make some labels and markers available by the fridge?"
+       ],
+       [
+        "Marcus",
+        "Sure, I'll order them today."
+       ],
+       [
+        "Nina",
+        "Great. I'll send an email to the whole office explaining the new system and start the schedule next Monday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the main problem the speakers discuss?",
+        "opts": [
+         "The office needs a new fridge.",
+         "The office kitchen is not being kept clean.",
+         "Employees are taking long lunches.",
+         "The dishwasher is broken."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What did someone find in the fridge?",
+        "opts": [
+         "A broken container",
+         "Very old soup",
+         "Someone else's lunch",
+         "Spoiled milk"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why doesn't the office have a cleaner anymore?",
+        "opts": [
+         "The cleaner retired.",
+         "Employees asked to clean themselves.",
+         "The cleaner was unreliable.",
+         "The position was cut from the budget."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Yuki suggest?",
+        "opts": [
+         "A weekly cleaning schedule for pairs of employees",
+         "Hiring a new cleaner",
+         "Removing the fridge",
+         "Using paper cups"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is Marcus doubtful about the schedule?",
+        "opts": [
+         "It is unfair to new employees.",
+         "A similar system failed before.",
+         "Managers will not support it.",
+         "Employees are too busy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How does Nina plan to make the schedule more effective?",
+        "opts": [
+         "By offering a reward",
+         "By posting it in the kitchen",
+         "By cleaning the kitchen herself",
+         "By adding it to the official calendar"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the new rule for the fridge?",
+        "opts": [
+         "Only drinks are allowed.",
+         "No food may be stored overnight.",
+         "Each person gets one shelf.",
+         "Unlabelled items will be thrown away on Friday."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Marcus do?",
+        "opts": [
+         "Clean the fridge",
+         "Order labels and markers",
+         "Send an email to the office",
+         "Create the schedule"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about tipping.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Today we're talking about tipping. Many Canadians say they feel pressured to tip more often and more generously than before. My guests are Dev Sharma, who owns two restaurants in Calgary, and Helen Baker, a consumer advocate."
+       ],
+       [
+        "Helen",
+        "The biggest change is the payment machine. Now, when you buy a coffee or a muffin at a counter, the screen asks you to choose eighteen, twenty, or twenty-five percent. People feel awkward choosing \"no tip\" while the cashier is watching. Tipping used to be for table service. Now it's everywhere."
+       ],
+       [
+        "Dev",
+        "I understand the frustration. But for many servers and kitchen staff, tips are a big part of their income. Food costs have gone up, and restaurants can't easily raise menu prices without losing customers."
+       ],
+       [
+        "Helen",
+        "Then I think restaurants should include fair wages in their prices. In many countries, the price on the menu is the price you pay. It's more honest."
+       ],
+       [
+        "Dev",
+        "Some restaurants have tried that, including one of mine. We raised prices by eighteen percent and removed tipping. Many customers thought we were simply more expensive than other places, and our sales dropped. We went back to tipping after six months."
+       ],
+       [
+        "Helen",
+        "That's because only a few restaurants are doing it. If it were the standard, customers wouldn't compare that way."
+       ],
+       [
+        "Dev",
+        "That's probably true. It would need to change across the whole industry."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Helen's main complaint?",
+        "opts": [
+         "Servers are rude.",
+         "Restaurant prices are too high.",
+         "Payment machines are too slow.",
+         "People feel pressured to tip in more situations."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "According to Dev, why are tips important?",
+        "opts": [
+         "They help restaurants pay rent.",
+         "They form a big part of workers' income.",
+         "They are required by law.",
+         "They reduce food waste."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Helen suggest restaurants do?",
+        "opts": [
+         "Remove payment machines",
+         "Include fair wages in menu prices",
+         "Pay servers less",
+         "Charge for water"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happened when Dev's restaurant removed tipping?",
+        "opts": [
+         "Sales went down.",
+         "Staff quit.",
+         "Prices fell.",
+         "Customers left larger tips."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Helen think Dev's experiment failed?",
+        "opts": [
+         "The prices were raised too much.",
+         "The food quality decreased.",
+         "Few other restaurants were doing the same.",
+         "Customers were not told about it."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do the speakers agree on?",
+        "opts": [
+         "Change would need to happen across the industry.",
+         "Tipping should be banned.",
+         "Servers should earn less.",
+         "Customers should tip twenty-five percent."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Residents of Birchwood Towers,",
+    "This is to inform you that the building's main water pipes will be replaced over the next three weeks, starting Monday, October 6. The work is necessary because the current pipes are more than forty years old and have caused several leaks this year.",
+    "During this period, water will be shut off in each section of the building for one day while the work is completed. The schedule is as follows: Floors 1 to 4 on October 7; Floors 5 to 8 on October 14; and Floors 9 to 12 on October 21. On these days, water will be off from 8 a.m. to 6 p.m.",
+    "We understand this is an inconvenience. The fitness room showers on the ground floor will remain available throughout the project, and bottled water will be provided in the lobby on each shut-off day. Residents who are elderly or have medical needs are encouraged to contact the office so that we can make special arrangements.",
+    "Please note that workers will need to enter some units to access pipes behind bathroom walls. If your unit is one of these, you will receive a separate notice at least 48 hours before the visit. You do not need to be home, but please remove any items stored under your bathroom sink.",
+    "Thank you for your patience.",
+    "Building Management"
+   ],
+   "resp": [
+    "Dear Building Management,",
+    "Thank you for the notice about the water pipe replacement. I live on the 6th floor, so my water will be off on October [7].",
+    "I am writing because my mother, who is 84, lives with me. She uses a [8] and cannot easily go down to the fitness room on the ground floor. As you suggested, I am contacting you to ask about special [9].",
+    "Would it be possible for her to use the shower in a unit on another floor that still has water? Alternatively, I could [10] her to my sister's house for the day if necessary.",
+    "I also wanted to [11] that our unit has a small leak under the kitchen sink. Could the workers look at it while they are in the building?",
+    "Sincerely,",
+    "Daniel Ortiz, Unit 604"
+   ],
+   "qs": [
+    {
+     "q": "Why is the work being done?",
+     "opts": [
+      "The old pipes have caused leaks.",
+      "Residents asked for better water pressure.",
+      "The water has a bad taste.",
+      "The city requires new pipes."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How long will the water be off for each section?",
+     "opts": [
+      "For two hours",
+      "For 48 hours",
+      "For three weeks",
+      "For one day"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When will water be off for a resident on the 10th floor?",
+     "opts": [
+      "October 6",
+      "October 7",
+      "October 21",
+      "October 14"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What will be available for residents during the shut-off?",
+     "opts": [
+      "Portable toilets",
+      "Free laundry",
+      "Showers in the fitness room",
+      "Hotel rooms"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who should contact the office?",
+     "opts": [
+      "Residents who will be away",
+      "Residents with medical needs",
+      "Residents who want to help",
+      "Residents on the ground floor"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What should residents do before workers enter their unit?",
+     "opts": [
+      "Move their furniture",
+      "Turn off their water heater",
+      "Be at home to open the door",
+      "Clear the area under the bathroom sink"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "7",
+      "21",
+      "6",
+      "14"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "wheelchair",
+      "computer",
+      "phone",
+      "car"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "discounts",
+      "permits",
+      "notices",
+      "arrangements"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "drive",
+      "invite",
+      "lend",
+      "send"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "celebrate",
+      "complain",
+      "deny",
+      "mention"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Coastline Ferries — Summer Schedule (Port Hardy ↔ Bear Island)</h3>\n<table><tr><th>Departs Port Hardy</th><th>Arrives Bear Island</th><th>Days</th><th>Vehicle reservations</th></tr>\n<tr><td>7:00</td><td>8:30</td><td>Daily</td><td>Yes</td></tr>\n<tr><td>11:15</td><td>12:45</td><td>Daily</td><td>Yes</td></tr>\n<tr><td>15:30</td><td>17:00</td><td>Mon–Fri</td><td>No (first come, first served)</td></tr>\n<tr><td>19:45</td><td>21:15</td><td>Fri &amp; Sun only</td><td>Yes</td></tr>\n</table>\n<p><b>Fares (one way):</b> Adult $18 · Child (5–11) $9 · Under 5 free · Senior (65+) $14 · Car $55 · Bicycle $4<br>\nVehicle reservation fee: $15. Arrive 30 minutes before departure (60 minutes without a reservation).<br>Return trips depart Bear Island 90 minutes after each arrival.</p></div>",
+   "email": [
+    "Hi Leah,",
+    "Good news! We're all set for the trip to Bear Island on Saturday. Since the 3:30 sailing doesn't run on weekends, we'll take the [1] ferry, which arrives at 12:45, just in time for lunch.",
+    "I reserved a spot for the car, so we need to get to the terminal by [2].",
+    "For the fares, we're two adults, my dad, who is 68, and the twins, who are four, so they travel [3].",
+    "The car will cost $55 plus the [4] reservation fee.",
+    "On Sunday we'll come back on the evening ferry, which leaves Bear Island at [5].",
+    "See you soon!",
+    "Rachel"
+   ],
+   "qs": [
+    {
+     "q": "Which sailing does not take vehicle reservations?",
+     "opts": [
+      "The 19:45 sailing",
+      "The 11:15 sailing",
+      "The 15:30 sailing",
+      "The 7:00 sailing"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How early should drivers without a reservation arrive?",
+     "opts": [
+      "90 minutes before departure",
+      "15 minutes before departure",
+      "30 minutes before departure",
+      "60 minutes before departure"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much would one adult with a bicycle pay one way?",
+     "opts": [
+      "$22",
+      "$14",
+      "$18",
+      "$59"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "15:30",
+      "11:15",
+      "19:45",
+      "7:00"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "11:15",
+      "12:15",
+      "10:45",
+      "10:15"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "at half price",
+      "free",
+      "for $9 each",
+      "for $4 each"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "$18",
+      "$9",
+      "$14",
+      "$15"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "19:45",
+      "17:00",
+      "22:45",
+      "21:15"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every spring, millions of Canadians lace up their shoes for charity walks and runs. From short neighbourhood fun runs to full marathons, these events raise hundreds of millions of dollars each year for causes such as cancer research, mental health, and children's hospitals. The largest events attract tens of thousands of participants and are broadcast on local television.",
+    "B. Organizers say that the social side of these events is just as important as the money. Many participants walk in teams with co-workers, friends, or family members, often wearing matching T-shirts with the name or photo of a loved one. For people who have lost someone to illness, the walk can be a meaningful way to remember them and connect with others who share the same experience.",
+    "C. However, some experts question how much of the money actually reaches the cause. Large events can be expensive to run, with costs for permits, security, medical staff, timing equipment, and advertising. In some cases, a third or more of the money raised is spent on the event itself. Charity analysts recommend that donors check a charity's financial reports before giving.",
+    "D. In response, some organizations have introduced \"virtual\" events, where participants walk or run on their own, in their own neighbourhood, and record their distance using an app. These events cost much less to organize and allow people from anywhere in the country to take part. Some participants, though, say they miss the energy of walking alongside thousands of others."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some events spend a large share of donations on running the event.",
+     "ans": "C"
+    },
+    {
+     "s": "Participants often walk to honour someone they lost.",
+     "ans": "B"
+    },
+    {
+     "s": "Some events are shown on television.",
+     "ans": "A"
+    },
+    {
+     "s": "People can join virtual events from different parts of the country.",
+     "ans": "D"
+    },
+    {
+     "s": "Donors are advised to review a charity's finances.",
+     "ans": "C"
+    },
+    {
+     "s": "Virtual participants record their progress with technology.",
+     "ans": "D"
+    },
+    {
+     "s": "Most participants raise more than $500 each.",
+     "ans": "E"
+    },
+    {
+     "s": "Teams often dress in the same shirts.",
+     "ans": "B"
+    },
+    {
+     "s": "The first charity walk in Canada took place in Toronto.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Are Smartwatches Making Us Healthier?",
+    "Walk into any gym or office in Canada, and you'll see people glancing at their wrists. Smartwatches and fitness trackers now count our steps, measure our heart rate, and even tell us when we've been sitting too long. About one in three Canadian adults owns one. But do they actually make us healthier?",
+    "Some studies suggest they do. A large review of research published in 2022 found that people who used fitness trackers walked, on average, about 1,800 more steps per day than those who didn't. The reminders and daily goals seem to encourage small changes, like taking the stairs or going for an evening walk.",
+    "Other experts are more cautious. They point out that many people stop wearing their trackers within six months, once the novelty wears off. Others become anxious about their numbers, checking their sleep scores or heart rate so often that it causes stress. Doctors also warn that consumer devices are not medical equipment, and their readings can be inaccurate.",
+    "Most researchers agree that a smartwatch is a tool, not a solution. It works best for people who already want to change their habits and who use the data to set realistic goals. As one sports doctor put it, \"The watch can remind you to move, but it can't move your legs for you.\""
+   ],
+   "comment": [
+    "I bought a fitness tracker last year, mainly because my doctor said I needed to be more [6]. At first, I was obsessed with my step count, and I would walk around my living room at night just to [7] my goal. After a few months, though, I realized I was more [8] about the numbers than about how I felt. Now I only check it once a day. I agree with the article that the watch is just a [9]. What really helped me was joining a walking group with my neighbours. The watch didn't [10] me, but the people did."
+   ],
+   "qs": [
+    {
+     "q": "About how many Canadian adults own a smartwatch or fitness tracker?",
+     "opts": [
+      "One in three",
+      "One in two",
+      "Most adults",
+      "One in ten"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What did the 2022 review find?",
+     "opts": [
+      "Tracker users slept better.",
+      "Tracker users lost weight quickly.",
+      "Trackers had no effect.",
+      "Tracker users walked more each day."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What concern do some experts have?",
+     "opts": [
+      "Many people stop using trackers after a few months.",
+      "Trackers are uncomfortable.",
+      "Trackers encourage too much exercise.",
+      "Trackers are too expensive."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What do doctors warn about?",
+     "opts": [
+      "The devices can damage the skin.",
+      "The devices' readings may not be accurate.",
+      "The devices replace doctors.",
+      "The devices use too much data."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "According to most researchers, who benefits most from smartwatches?",
+     "opts": [
+      "Older adults",
+      "People who already want to change their habits",
+      "Professional athletes",
+      "People with heart disease"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "active",
+      "careful",
+      "patient",
+      "relaxed"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "change",
+      "reach",
+      "lower",
+      "forget"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "honest",
+      "worried",
+      "curious",
+      "happy"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "doctor",
+      "tool",
+      "mistake",
+      "toy"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "count",
+      "stop",
+      "hurt",
+      "motivate"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain how long you have been a member and why you joined.",
+    "Describe the problems.",
+    "Suggest how the gym could fix them."
+   ],
+   "title": "A Problem at Your Gym",
+   "info": "You have been a member of a local gym for two years. Recently, the gym has had several problems that are affecting your workouts.",
+   "task": "Write an email to the gym manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Chang,\nI have been a member of FitLife on Broad Street for two years. I originally joined because the gym was clean, close to my home, and open early enough for me to work out before my shift at 7 a.m.\nUnfortunately, over the past two months, my experience has become much worse. Three of the six treadmills have had \"Out of Order\" signs for more than three weeks, so there is often a long wait in the mornings. In addition, the women's change room showers have had no hot water on several occasions, and the floors are often wet and dirty when I arrive.\nI understand that equipment sometimes breaks, but these problems have continued for too long. I would suggest that the gym contact a repair company as soon as possible and post an expected repair date on the machines. It would also help to schedule a cleaner for an early morning shift, since many members use the gym before work.\nI enjoy my workouts here and would like to remain a member, but I hope these issues can be solved soon.\nSincerely,\nLaura Petrov"
+  },
+  "t2": {
+   "title": "Workplace Lunch Room",
+   "info": "Your company has a small budget to improve the employee lunch room. Employees are asked to vote for one option.",
+   "options": [
+    "Buy a high-quality coffee machine and offer free coffee to all staff.",
+    "Buy comfortable furniture and add plants to make the room more relaxing."
+   ],
+   "sample": "I would vote for Option B, buying comfortable furniture and adding plants to the lunch room.\nMy first reason is that this option benefits everyone. Not all employees drink coffee. Many prefer tea, water or juice, and some avoid caffeine for health reasons. Comfortable chairs and a pleasant environment, on the other hand, would be enjoyed by every person who eats lunch there.\nSecond, a relaxing lunch room would improve our well-being and productivity. Right now, the room has hard plastic chairs and bright lights, so most people eat at their desks and never really take a break. Studies show that stepping away from your work for a short time helps you return with more energy. Plants also improve air quality and make a space feel calmer.\nFinally, a nicer room would encourage employees from different departments to eat together and get to know each other. This could improve teamwork across the company.\nWhile free coffee would be a nice perk, I believe creating a comfortable space to rest would have a greater and longer-lasting benefit for the whole staff."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is nervous about an upcoming job interview. Give your friend some advice about how to prepare.",
+   "sample": "First of all, being a little nervous is normal, and it shows you care about the job. To prepare, start by researching the company. Look at their website and recent news, so you can explain why you want to work there specifically. Second, practise answering common questions out loud, like \"Tell me about yourself\" or \"Describe a challenge you solved.\" Use real examples from your past jobs, and try to explain the situation, what you did, and the result. You can practise with me if you want. Third, prepare two or three questions to ask them at the end, for example about the team or training. It shows you're interested. On the day of the interview, plan your route and arrive about ten minutes early, and dress a bit more formally than the regular staff. Finally, remember that an interview is a conversation, not a test. Take a deep breath, smile, and be yourself. You've got this."
+  },
+  "t2": {
+   "text": "Talk about a time when you made a mistake at work or at school. What happened, and what did you learn?",
+   "sample": "When I was working at a hotel front desk a few years ago, I made a mistake that taught me an important lesson. A family had booked two connecting rooms for a weekend wedding, but I accidentally gave one of the rooms to another guest because I didn't read the notes carefully. When the family arrived late at night with two small children, there were no connecting rooms left. The parents were very upset. I apologized right away and explained that it was my fault. Then I called my manager, and together we offered them a suite on the top floor at no extra cost, plus free breakfast for the weekend. In the end, they were actually happy with the suite. But I felt terrible. From that day, I always read every booking note twice before assigning rooms, and I suggested adding a warning in our system for special requests. I learned that being honest about mistakes and quickly finding a solution is better than trying to hide them."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "💻",
+      "x": 22.0,
+      "y": 50.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍💼",
+      "x": 22.0,
+      "y": 64.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "📊",
+      "x": 50.0,
+      "y": 22.0,
+      "s": 50.0,
+      "label": "Chart"
+     },
+     {
+      "e": "🧑‍🏫",
+      "x": 58.0,
+      "y": 46.0,
+      "s": 56.0,
+      "label": ""
+     },
+     {
+      "e": "👩‍💼",
+      "x": 78.0,
+      "y": 62.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "☕",
+      "x": 88.0,
+      "y": 74.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🖨️",
+      "x": 8.0,
+      "y": 72.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🪴",
+      "x": 94.0,
+      "y": 40.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🕒",
+      "x": 84.0,
+      "y": 12.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows an office, and it looks like a meeting is happening. In the middle at the top, there's a chart on the wall, probably showing some sales numbers. A man is standing in front of the chart and seems to be giving a presentation, maybe explaining the results. On the left side, another man is sitting at a desk with a laptop in front of him. He might be taking notes or checking information during the presentation. On the right side, a woman is sitting and listening, and there's a cup of coffee next to her. In the bottom left corner there's a printer, and in the top right corner there's a clock on the wall, so maybe the meeting is running late. There's also a plant near the right edge, which makes the office feel a bit more comfortable. Overall, it looks like a normal working day in a small company."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "👩‍🦯",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 54.0,
+      "label": ""
+     },
+     {
+      "e": "🐕‍🦺",
+      "x": 40.0,
+      "y": 70.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🚲",
+      "x": 72.0,
+      "y": 60.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🐿️",
+      "x": 54.0,
+      "y": 74.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 88.0,
+      "y": 26.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 10.0,
+      "y": 22.0,
+      "s": 70.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is walking along a park path with her guide dog, and it looks like she's visually impaired. In front of them, a squirrel has just run onto the path. At the same time, a cyclist is riding quickly toward them from the right side. I think the squirrel will probably run across the path right in front of the bicycle. The cyclist will have to brake suddenly and might swerve to avoid it. Because the guide dog is well trained, I think it will stop and keep the woman safely in place instead of chasing the squirrel. The cyclist will probably stop, apologize, and check that the woman is okay. The woman will most likely tell him she's fine and thank her dog. After that, the cyclist will probably continue more slowly, and maybe he'll remember to ring his bell next time he approaches people on the path."
+  },
+  "t5": {
+   "scenario": "You and your partner want to take a cooking class together. Choose the class you prefer.",
+   "a": {
+    "name": "Italian Pasta Night",
+    "desc": "One evening, 3 hours, $90 per person, you eat what you make with wine."
+   },
+   "b": {
+    "name": "Healthy Meal Prep Series",
+    "desc": "Four Saturday mornings, 2 hours each, $160 per person, take home a week of meals."
+   },
+   "persuade": "Your partner prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know the pasta night sounds fun and romantic, but I really think the meal prep series is a better choice for us. First, think about the value. The pasta class is ninety dollars for one evening, but the meal prep series is a hundred and sixty for four classes, and each week we take home a full week of meals. That's actually saving us money on groceries and takeout. Second, the skills are more useful in our daily life. We both say we're too busy to cook during the week, and we end up ordering food. If we learn how to prepare healthy meals for the whole week, that problem is solved. A pasta dinner is great, but we probably won't make fresh pasta on a Tuesday night. And finally, four Saturday mornings means four dates instead of one. We'll spend more time together, and we'll learn something that helps us for years. We can always go out for Italian food afterwards to celebrate."
+  },
+  "t6": {
+   "situation": "You are organizing a surprise retirement party for your manager. A co-worker who was supposed to order the food has just told you she forgot, and the party is in two days.",
+   "a": "Talk to your co-worker and ask her to fix the problem today.",
+   "b": "Call a catering company and ask them to provide food for 30 people on short notice.",
+   "sample": "Hi, is this Golden Spoon Catering? My name is Daniel, and I'm hoping you can help me with a last-minute order. We're having a surprise retirement party for our manager this Friday at two o'clock, and unfortunately the food order fell through. There will be about thirty people. I know this is very short notice, so I'm flexible about the menu. Something simple would be perfect, like sandwich platters, a vegetable tray, some fruit and maybe a cake. We also have two vegetarians and one person with a nut allergy, so it would be great if you could label the dishes. Our budget is around six hundred dollars, but I could go a little higher if needed. If you can't do a full menu, even just the sandwiches and fruit would help a lot. The party is at our office on Main Street, which I think is close to you. Please let me know what's possible. Thank you so much."
+  },
+  "t7": {
+   "q": "Do you think people should be required to retire at a certain age, such as 65? Why or why not?",
+   "sample": "I don't think people should be required to retire at a certain age. In my opinion, the decision should depend on each person's health, abilities and wishes. My first reason is that people today live much longer and healthier lives than in the past. Many sixty-five-year-olds are still full of energy and have decades of experience. Forcing them to stop working wastes valuable knowledge, especially in jobs like teaching, medicine or engineering, where experience matters a lot. Second, for some people, work gives life meaning and structure. They enjoy their colleagues and feel useful. Suddenly losing that can lead to loneliness and even health problems. Third, financial situations are different. Some people haven't saved enough and need to keep earning. Of course, for physically demanding or safety-critical jobs, like pilots, regular health checks make sense. But that should be based on ability, not on a fixed birthday. So I believe retirement should be a personal choice."
+  },
+  "t8": {
+   "text": "You are visiting a friend's new apartment and see the unusual item below in the living room. Later, you call another friend to describe it. Describe the item in as much detail as possible. Your friend cannot see it.",
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🛋️",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🐱",
+      "x": 40.0,
+      "y": 38.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🪜",
+      "x": 74.0,
+      "y": 46.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🧶",
+      "x": 74.0,
+      "y": 72.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "You won't believe what Jenna has in her new living room. Next to the couch, there's this tall wooden structure for her cats. It looks like a ladder, but it's built into the wall, going all the way up to the ceiling, maybe two and a half metres high. Each step is a small wooden shelf covered with soft grey carpet, and the shelves zigzag up the wall like a staircase. At the very top there's a little round bed, like a nest, where her cat was sleeping when I visited. Halfway up, there's a rope tied around a post so the cats can scratch it instead of the furniture. And at the bottom, there's a basket full of balls of yarn as toys. She said it was a custom design, and it cost about six hundred dollars. It actually looks quite stylish, like modern art, but it's definitely the strangest thing I've seen in a living room."
+  }
+ }
+}

@@ -1,0 +1,1296 @@
+{
+ "id": "t07",
+ "title": "Practice Test 7",
+ "speakers": {
+  "Narrator": "N",
+  "Diane": "F",
+  "Tech": "M",
+  "Omar": "M",
+  "Lily": "F",
+  "Guide": "F",
+  "Reporter": "M",
+  "Rosa": "F",
+  "Henry": "M",
+  "Jade": "F",
+  "Host": "M",
+  "Kara": "F",
+  "Neil": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a computer repair technician.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Diane",
+        "Hi. I called yesterday about my laptop. It's been running really slowly, and now it shuts down by itself."
+       ],
+       [
+        "Tech",
+        "Right, I remember. Can I see it? How old is it?"
+       ],
+       [
+        "Diane",
+        "About four years. I use it for work, so I really need it. I'm a freelance graphic designer."
+       ],
+       [
+        "Tech",
+        "Okay. When it shuts down, does it feel hot?"
+       ],
+       [
+        "Diane",
+        "Yes, very hot, especially on the bottom. Sometimes I can hear the fan running really loudly, and then it just turns off."
+       ],
+       [
+        "Tech",
+        "That sounds like overheating. Usually it's dust inside blocking the fan. When the laptop gets too hot, it shuts down to protect itself."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is wrong with the woman's laptop?",
+        "opts": [
+         "The screen is broken.",
+         "It turns off by itself.",
+         "The keyboard does not work.",
+         "It will not turn on."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is the laptop important to the woman?",
+        "opts": [
+         "She uses it for her work.",
+         "It was a gift.",
+         "It is very new.",
+         "It has family photos."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the technician think is causing the problem?",
+        "opts": [
+         "A damaged screen",
+         "A virus",
+         "Dust blocking the fan",
+         "An old battery"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Tech",
+        "I can open it up and clean the fan and replace the thermal paste. That's the material that helps move heat away from the processor. It's about ninety dollars, and I could have it ready tomorrow afternoon."
+       ],
+       [
+        "Diane",
+        "Tomorrow? I have a deadline tomorrow at noon. Is there any way you could do it today?"
+       ],
+       [
+        "Tech",
+        "We're quite busy today. But if you leave it now, I could try to finish by six this evening. I can't promise, though."
+       ],
+       [
+        "Diane",
+        "I'll take that chance. Oh, and should I back up my files first? I'm a bit nervous about losing my work."
+       ],
+       [
+        "Tech",
+        "Cleaning the fan won't affect your files, but it's always a good idea to have a backup. Do you have an external drive?"
+       ],
+       [
+        "Diane",
+        "Not with me. But most of my work is in the cloud. I'll just double-check that everything synced."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much will the repair cost?",
+        "opts": [
+         "About ninety dollars",
+         "It is free",
+         "About nine hundred dollars",
+         "About nine dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the woman want the repair done today?",
+        "opts": [
+         "She has a deadline tomorrow morning.",
+         "She has a meeting tonight.",
+         "She is leaving town.",
+         "She needs the laptop for a class."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will the woman check before leaving the laptop?",
+        "opts": [
+         "That she has her charger",
+         "That her files are saved online",
+         "That the warranty is valid",
+         "That the battery is charged"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Tech",
+        "Okay, I've written up the work order. I'll call you as soon as it's done. Also, for the future, try not to use it on your bed or a soft blanket. That blocks the air vents underneath."
+       ],
+       [
+        "Diane",
+        "Oh no, I do that all the time. I work in bed most evenings. I guess I'll start using a tray."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the technician advise?",
+        "opts": [
+         "Not using the laptop on soft surfaces",
+         "Buying a new laptop",
+         "Cleaning the fan every month",
+         "Turning the laptop off every night"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How will the woman probably change her habits?",
+        "opts": [
+         "Stop working in the evenings",
+         "Buy an external fan",
+         "Work only at the office",
+         "Use a tray under the laptop"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Omar",
+        "Lily! I haven't seen you at the gym in a while. Is everything okay?"
+       ],
+       [
+        "Lily",
+        "Hey, Omar. Yeah, everything's fine. I actually cancelled my membership last month."
+       ],
+       [
+        "Omar",
+        "Really? You were there almost every day."
+       ],
+       [
+        "Lily",
+        "I know. But the membership went up to seventy dollars a month, and I realized I was only using the treadmill. So now I run outside instead. There's a trail along the river near my place."
+       ],
+       [
+        "Omar",
+        "That sounds nice now, but what will you do in January when it's minus twenty?"
+       ],
+       [
+        "Lily",
+        "That's the question, isn't it? I bought some winter running gear, like special shoes with grips. A running club meets on Saturday mornings all winter, so I might join them."
+       ],
+       [
+        "Omar",
+        "You're braver than me. I'd never run in the snow."
+       ],
+       [
+        "Lily",
+        "Honestly, I enjoy it more than the gym. Being outside clears my head. And I'm saving over eight hundred dollars a year."
+       ],
+       [
+        "Omar",
+        "Well, if you ever want to come back, I have guest passes. You can use one any time."
+       ],
+       [
+        "Lily",
+        "Thanks. I might take you up on that during a snowstorm."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did the woman stop going to the gym?",
+        "opts": [
+         "She moved to another city.",
+         "The price increased and she only used one machine.",
+         "The gym closed.",
+         "She was injured."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the woman do instead?",
+        "opts": [
+         "Runs outdoors",
+         "Exercises at home with videos",
+         "Swims at a pool",
+         "Takes yoga classes"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is the man worried about?",
+        "opts": [
+         "The cost of running shoes",
+         "The safety of the trail",
+         "The woman's health",
+         "Running in very cold weather"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What might the woman do in winter?",
+        "opts": [
+         "Run on a treadmill at home",
+         "Join a running club",
+         "Stop running",
+         "Return to the gym"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the man offer?",
+        "opts": [
+         "To drive her to the trail",
+         "Guest passes for his gym",
+         "To run with her",
+         "To lend her winter gear"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an announcement at a community college open house.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Kara",
+        "Hello, and welcome to the Riverside College open house. My name is Kara, and I'm an advisor in the admissions office. I'd like to tell you about our new Early Childhood Education program, which starts this September."
+       ],
+       [
+        "Kara",
+        "The program is two years long and prepares students to work in daycares, preschools and before-and-after-school programs. There is a high demand for early childhood educators across the province, and most of our graduates find work within three months of finishing."
+       ],
+       [
+        "Kara",
+        "One of the program's strengths is hands-on experience. In each semester, students spend two days a week working in a real childcare centre with a qualified mentor. By graduation, you'll have more than eight hundred hours of practical experience."
+       ],
+       [
+        "Kara",
+        "We understand that many of our students work or have families. That's why the program is also offered part-time, with classes in the evenings and on Saturdays. The part-time option takes three years instead of two."
+       ],
+       [
+        "Kara",
+        "Applications are due March first. You'll need a high school diploma, a clear police information check, and proof of first-aid certification. If you don't have first aid yet, the college offers a weekend course every month. Please visit table six if you have questions."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the main purpose of the announcement?",
+        "opts": [
+         "To explain college fees",
+         "To recruit volunteers",
+         "To announce a new daycare",
+         "To describe a new college program"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the advisor say about job opportunities?",
+        "opts": [
+         "Most graduates continue studying.",
+         "Most graduates find jobs quickly.",
+         "Graduates must move to another province.",
+         "Jobs are hard to find."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How do students gain practical experience?",
+        "opts": [
+         "By teaching at the college",
+         "By watching videos",
+         "By babysitting at home",
+         "By working in childcare centres"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is true about the part-time option?",
+        "opts": [
+         "It does not include practical experience.",
+         "It takes three years.",
+         "It costs more.",
+         "It is only offered online."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What must applicants provide?",
+        "opts": [
+         "A letter of reference",
+         "A university degree",
+         "Proof of first-aid certification",
+         "Two years of work experience"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the college offer for students without first aid?",
+        "opts": [
+         "A discount at another school",
+         "A free online video",
+         "A summer program",
+         "A monthly weekend course"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A Vancouver Island dairy farm is attracting international attention after its cows learned to use a \"cow toilet.\" Researchers at Seabreeze Farms trained twelve cows to urinate in a special stall, using a system of rewards."
+       ],
+       [
+        "Reporter",
+        "Cow urine mixes with manure on barn floors and produces ammonia, a gas that can harm air quality, soil and nearby rivers. Collecting the urine in one place allows farmers to treat it and turn it into fertilizer."
+       ],
+       [
+        "Reporter",
+        "The cows were rewarded with a small amount of molasses each time they used the stall. Within a few weeks, eleven of the twelve cows had learned the behaviour, which researchers say is similar to how quickly young children learn toilet training."
+       ],
+       [
+        "Reporter",
+        "Farm owner Gerald Smits says he was skeptical at first. \"When they told me the idea, I laughed,\" he said. \"Now visitors come from all over the world to see it.\""
+       ],
+       [
+        "Reporter",
+        "The researchers hope to test the system on a larger herd next year."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did the cows learn to do?",
+        "opts": [
+         "Find their own food",
+         "Use a special stall to urinate",
+         "Open barn doors",
+         "Walk to the milking machine"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is cow urine a problem on farms?",
+        "opts": [
+         "It attracts insects.",
+         "It damages barn floors.",
+         "It produces a harmful gas.",
+         "It makes cows sick."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How were the cows rewarded?",
+        "opts": [
+         "With extra hay",
+         "With time outside",
+         "With molasses",
+         "With music"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What was the farm owner's first reaction to the idea?",
+        "opts": [
+         "He thought it was funny.",
+         "He was angry.",
+         "He was excited.",
+         "He refused to participate."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do the researchers plan to do next?",
+        "opts": [
+         "Test the system with more cows",
+         "Train other animals",
+         "Build a new barn",
+         "Sell the system to other countries"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear a discussion among three members of a book club.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rosa",
+        "Okay, everyone, before we talk about this month's book, we need to decide what to read next. Henry, you had a suggestion?"
+       ],
+       [
+        "Henry",
+        "Yes. I'd like to read a mystery novel. We've done three serious books in a row, and I think we need something lighter."
+       ],
+       [
+        "Jade",
+        "I agree we need a change, but mysteries aren't really my thing. I always guess the ending in the first chapter."
+       ],
+       [
+        "Rosa",
+        "What about a non-fiction book? There's a memoir by a doctor who worked in the Arctic. Everyone at the library is talking about it."
+       ],
+       [
+        "Henry",
+        "That sounds interesting, but it's almost five hundred pages. Some of our members barely finished this month's book, and that was only three hundred."
+       ],
+       [
+        "Jade",
+        "That's true. Margaret told me she only read half of it."
+       ],
+       [
+        "Rosa",
+        "Okay, length matters. What if we chose something under three hundred pages?"
+       ],
+       [
+        "Jade",
+        "There's a novel set in Newfoundland that won a prize last year. It's funny but also a bit sad. It's about a family running a small hotel."
+       ],
+       [
+        "Henry",
+        "Is there a mystery in it?"
+       ],
+       [
+        "Jade",
+        "Actually, there kind of is. A guest disappears in the second chapter."
+       ],
+       [
+        "Henry",
+        "Then I'm in."
+       ],
+       [
+        "Rosa",
+        "Perfect. How long is it?"
+       ],
+       [
+        "Jade",
+        "About two hundred and fifty pages. And the library has six copies, so not everyone has to buy it."
+       ],
+       [
+        "Rosa",
+        "Great. Jade, could you reserve the library copies for those who want them? And I'll send an email to the members who missed tonight."
+       ],
+       [
+        "Henry",
+        "Maybe we should also meet one week later next month, since many people are away for the long weekend."
+       ],
+       [
+        "Rosa",
+        "Good idea. Let's meet on the twenty-first instead of the fourteenth."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What kind of book does Henry want to read?",
+        "opts": [
+         "A memoir",
+         "A poetry collection",
+         "A mystery",
+         "A science book"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why doesn't Jade like mysteries?",
+        "opts": [
+         "They are hard to find.",
+         "They are too long.",
+         "She can usually guess the ending.",
+         "They are too scary."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Henry object to the memoir?",
+        "opts": [
+         "It is too long for some members.",
+         "It is not available at the library.",
+         "He has already read it.",
+         "It is too expensive."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happened with this month's book?",
+        "opts": [
+         "The library had no copies.",
+         "It was too easy.",
+         "Everyone loved it.",
+         "Some members did not finish it."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the Newfoundland novel about?",
+        "opts": [
+         "A fishing accident",
+         "A doctor in the Arctic",
+         "A family that runs a hotel",
+         "A detective"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Henry agree to read the novel?",
+        "opts": [
+         "It won a prize.",
+         "It is set in his hometown.",
+         "It is short.",
+         "It includes a mystery."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Jade do?",
+        "opts": [
+         "Send an email to members",
+         "Buy copies for everyone",
+         "Write a review",
+         "Reserve library copies"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why will the next meeting be moved?",
+        "opts": [
+         "The library is closed.",
+         "Rosa is busy on the fourteenth.",
+         "Many people will be away on the long weekend.",
+         "Members need more time to read."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about four-day school weeks.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "A small school district in Alberta has proposed moving to a four-day school week, with slightly longer school days. My guests are Neil Fraser, the district's superintendent, and Kara Singh, a parent of two children in the district."
+       ],
+       [
+        "Neil",
+        "The main reasons are teacher recruitment and costs. Rural districts like ours struggle to attract teachers, and a four-day week is a big incentive. Other districts that have tried it have filled positions much more easily. We'd also save on bus fuel and building costs."
+       ],
+       [
+        "Kara",
+        "I understand the teacher shortage is real. But many parents in our community work five days a week. What are we supposed to do with our children on Fridays? Childcare in our town is already very limited."
+       ],
+       [
+        "Neil",
+        "That's a fair concern. We're planning to offer optional Friday programs, such as sports and arts, at a low cost, run partly by community organizations."
+       ],
+       [
+        "Kara",
+        "Low cost isn't no cost. And longer school days are hard for younger children. My daughter is six. She's exhausted by three o'clock already."
+       ],
+       [
+        "Neil",
+        "Research from districts in the United States suggests that academic results don't drop with a four-day week, as long as the total instruction time is the same."
+       ],
+       [
+        "Kara",
+        "Maybe for older students. But I'd like to see research on young children specifically. And I'd like the district to survey parents before making a decision."
+       ],
+       [
+        "Neil",
+        "We will. A survey is going out next month."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is one main reason for the proposal?",
+        "opts": [
+         "To attract more teachers",
+         "To improve test scores",
+         "To give students more homework",
+         "To reduce class sizes"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is Kara's main concern?",
+        "opts": [
+         "The quality of the arts programs",
+         "Finding childcare on Fridays",
+         "The cost of school buses",
+         "Teachers' salaries"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Neil plan to offer on Fridays?",
+        "opts": [
+         "Online classes",
+         "Extra tutoring",
+         "Free childcare",
+         "Optional low-cost programs"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does Kara worry about longer school days?",
+        "opts": [
+         "Buses will run late.",
+         "Teachers will be overworked.",
+         "Students will have less homework time.",
+         "Young children get very tired."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does research from the United States suggest?",
+        "opts": [
+         "Results fall for older students.",
+         "No research has been done.",
+         "Results do not fall if total teaching time stays the same.",
+         "Results improve greatly."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will happen next month?",
+        "opts": [
+         "The four-day week will begin.",
+         "The district will hire more bus drivers.",
+         "A survey will be sent to parents.",
+         "Neil will meet with teachers."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Mr. Okonkwo,",
+    "Thank you for choosing Sunridge Movers for your upcoming move from Regina to Saskatoon. This letter confirms the details of your booking.",
+    "Our team of three movers will arrive at your current home, 118 Prairie Lane, at 8:00 a.m. on Thursday, June 12. Loading usually takes four to five hours for a three-bedroom home. The truck will then travel to Saskatoon, and unloading will take place the following morning, Friday, June 13, starting at 9:00 a.m.",
+    "Your quote of $2,850 includes loading, transport, unloading, and the use of blankets and straps to protect your furniture. It does not include packing. If you would like our team to pack your belongings, we can provide this service for an additional $450, but we need to know at least five days before the move.",
+    "Please note that our movers cannot transport plants, paint, propane tanks, or other flammable items. We also recommend that you move valuable items such as jewellery, important documents, and computers yourself.",
+    "A deposit of $300 is required to hold your booking. The remaining balance is due on the day of unloading. If you cancel more than seven days before the move, your deposit will be fully refunded.",
+    "Sincerely,",
+    "Teresa Wong",
+    "Booking Coordinator"
+   ],
+   "resp": [
+    "Dear Ms. Wong,",
+    "Thank you for confirming the details of my move. Everything looks correct, and I have [7] the $300 deposit this morning.",
+    "I would like to add the packing service. My wife and I both work full-time, so we simply don't have [8] to pack everything ourselves. I understand this will add $450 to the [9].",
+    "I also have a question. We have about fifteen large house plants that my wife loves. Since your team cannot move them, could you [10] a company that can?",
+    "Finally, our new home is on a narrow street. Will your truck be able to [11] there?",
+    "Best regards,",
+    "Samuel Okonkwo"
+   ],
+   "qs": [
+    {
+     "q": "What is the purpose of the letter?",
+     "opts": [
+      "To advertise a moving company",
+      "To apologize for a delay",
+      "To confirm a moving booking",
+      "To request payment for damage"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When will the movers unload the furniture?",
+     "opts": [
+      "On Thursday morning",
+      "On Saturday",
+      "On Thursday evening",
+      "On Friday morning"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is included in the quote?",
+     "opts": [
+      "Cleaning the old home",
+      "Packing belongings into boxes",
+      "Storing items for a week",
+      "Protecting furniture with blankets"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does the company recommend customers move themselves?",
+     "opts": [
+      "Plants",
+      "Kitchen items",
+      "Valuable items",
+      "Large furniture"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When is the remaining balance due?",
+     "opts": [
+      "On the day of loading",
+      "Five days before the move",
+      "Seven days before the move",
+      "On the day of unloading"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happens if the customer cancels eight days before the move?",
+     "opts": [
+      "The deposit will be returned.",
+      "They lose the deposit.",
+      "They must rebook.",
+      "They pay a cancellation fee."
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "lost",
+      "paid",
+      "refunded",
+      "requested"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "time",
+      "boxes",
+      "money",
+      "space"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "furniture",
+      "deposit",
+      "schedule",
+      "total"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "recommend",
+      "replace",
+      "hire",
+      "sell"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "park",
+      "turn left",
+      "wait",
+      "load"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Harbour City Marathon Weekend — Event Guide</h3>\n<table><tr><th>Event</th><th>Date &amp; Start</th><th>Minimum age</th><th>Entry fee</th><th>Time limit</th></tr>\n<tr><td>Kids' Dash (1 km)</td><td>Sat 9:00</td><td>4–12</td><td>$15</td><td>None</td></tr>\n<tr><td>5K Fun Run</td><td>Sat 10:30</td><td>8</td><td>$40</td><td>1 hour</td></tr>\n<tr><td>Half Marathon</td><td>Sun 7:00</td><td>16</td><td>$95</td><td>3.5 hours</td></tr>\n<tr><td>Full Marathon</td><td>Sun 7:00</td><td>18</td><td>$130</td><td>6 hours</td></tr>\n<tr><td>Marathon Relay (teams of 4)</td><td>Sun 7:30</td><td>14</td><td>$280 per team</td><td>6 hours</td></tr>\n</table><p>All runners receive a T-shirt; finishers of the Half and Full Marathon also receive a medal.<br>Fees increase by $20 after May 1. Package pick-up: Friday 12–8 p.m., Convention Centre (no race-day pick-up).</p></div>",
+   "email": [
+    "Hi Coach,",
+    "I've been looking at the race weekend options for our running club. Since some of our members are only fifteen, they can't do the Half Marathon, which has a minimum age of [1].",
+    "Instead, I think we should form teams for the [2], since it's open to runners aged 14 and up. Each team pays $280, so with four runners that's only [3] per person.",
+    "For the younger kids in the club, the [4] on Saturday morning would be fun.",
+    "We should register before May 1, because after that every fee goes up by [5].",
+    "Also, remind everyone that packages must be picked up on Friday.",
+    "Best,",
+    "Natalie"
+   ],
+   "qs": [
+    {
+     "q": "Which event starts earliest on Sunday?",
+     "opts": [
+      "Half Marathon and Full Marathon",
+      "Marathon Relay",
+      "Kids' Dash",
+      "5K Fun Run"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who will receive a medal?",
+     "opts": [
+      "Kids' Dash runners",
+      "Relay teams only",
+      "All runners",
+      "Half and Full Marathon finishers"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happens if a runner forgets to pick up their package on Friday?",
+     "opts": [
+      "They cannot pick it up on race day.",
+      "It will be mailed to them.",
+      "They must pay a fee.",
+      "They can pick it up at the start line."
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "18",
+      "14",
+      "8",
+      "16"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "5K Fun Run",
+      "Half Marathon",
+      "Full Marathon",
+      "Marathon Relay"
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "$40",
+      "$280",
+      "$70",
+      "$95"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "Kids' Dash",
+      "5K Fun Run",
+      "Marathon Relay",
+      "Half Marathon"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "$20",
+      "$40",
+      "$15",
+      "10%"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. For decades, open-plan offices were seen as the future of work. By removing walls and private offices, companies hoped to encourage teamwork and creativity while saving money on space. Today, more than two-thirds of Canadian office workers work in some form of open-plan layout.",
+    "B. Research, however, has produced surprising results. A well-known Harvard study found that when two companies moved to open-plan offices, face-to-face conversations actually dropped by about 70 percent, while email and messaging increased. Employees, it seems, put on headphones and avoided talking to protect their concentration.",
+    "C. Noise is the most common complaint. Studies show that overheard conversations are especially distracting, because the brain automatically tries to follow speech. Workers in open offices also report more sick days, possibly because illnesses spread more easily when people share space closely.",
+    "D. As a result, many companies are now redesigning their offices once again. Rather than returning to rows of private offices, they are creating a mix of spaces: quiet zones for focused work, small rooms for phone calls, and open areas for team meetings. This approach, sometimes called \"activity-based working,\" lets employees choose the space that suits their task."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Employees in open offices take more days off due to illness.",
+     "ans": "C"
+    },
+    {
+     "s": "Open offices led to fewer in-person conversations in one study.",
+     "ans": "B"
+    },
+    {
+     "s": "Companies hoped open offices would reduce costs.",
+     "ans": "A"
+    },
+    {
+     "s": "New office designs offer different areas for different tasks.",
+     "ans": "D"
+    },
+    {
+     "s": "The brain has difficulty ignoring nearby conversations.",
+     "ans": "C"
+    },
+    {
+     "s": "Most Canadian office workers are in open-plan spaces.",
+     "ans": "A"
+    },
+    {
+     "s": "Employees used headphones to concentrate.",
+     "ans": "B"
+    },
+    {
+     "s": "Activity-based offices are more expensive to build.",
+     "ans": "E"
+    },
+    {
+     "s": "Younger employees prefer open offices.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is Fast Fashion Worth the Price?",
+    "Thanks to \"fast fashion\" brands, shoppers can now buy a new T-shirt for less than the cost of a sandwich. These companies copy runway trends quickly and release new styles every week, encouraging customers to buy more and more often. The average Canadian now buys about 70 new pieces of clothing each year.",
+    "Critics say the true cost is hidden. Producing clothing uses enormous amounts of water and energy, and many cheap garments are made from synthetic fabrics that release tiny plastic fibres when washed. Much of this clothing is worn only a few times before being thrown away. Canadians send an estimated 500 million kilograms of textiles to landfills every year.",
+    "There are also concerns about workers. Many fast fashion items are made in factories where wages are low and conditions can be unsafe. Several tragic factory accidents in the past decade have drawn attention to these problems.",
+    "Defenders of fast fashion argue that it has made stylish clothing affordable for people with lower incomes, and that factory jobs, while difficult, provide important income in developing countries. Some brands have also introduced recycling programs and lines made from sustainable materials. Critics respond that these efforts are small compared to the amount of clothing produced, and that the most sustainable choice is simply to buy less."
+   ],
+   "comment": [
+    "After reading this article, I looked in my closet and counted how many items I had [6] worn in the past year. It was almost a third of my clothes. That was a real [7] for me. I don't think I can stop buying new clothes completely, but I've decided to be more [8]. Now I wait two weeks before buying anything, and I often [9] I don't really need it. I've also started visiting second-hand stores, where I've found some great pieces for very little money. Small changes like these can [10] a difference if many people make them."
+   ],
+   "qs": [
+    {
+     "q": "What is a feature of fast fashion brands?",
+     "opts": [
+      "They make clothes to last for years.",
+      "They release new styles very often.",
+      "They do not follow trends.",
+      "They only sell expensive clothing."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What happens to much fast fashion clothing?",
+     "opts": [
+      "It is donated to charity.",
+      "It is thrown away after being worn a few times.",
+      "It is recycled into new clothes.",
+      "It is sold again online."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What environmental problem is mentioned?",
+     "opts": [
+      "Cotton farming destroys forests.",
+      "Shipping clothes causes traffic.",
+      "Synthetic fabrics release plastic fibres.",
+      "Stores use too much electricity."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What argument do defenders of fast fashion make?",
+     "opts": [
+      "It pays workers well.",
+      "It is better for the environment.",
+      "It makes fashionable clothes affordable.",
+      "It reduces waste."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do critics say is the most sustainable choice?",
+     "opts": [
+      "Buying only Canadian clothing",
+      "Buying more expensive brands",
+      "Buying only recycled clothing",
+      "Buying less clothing"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "recently",
+      "never",
+      "always",
+      "proudly"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "relief",
+      "celebration",
+      "wake-up call",
+      "mistake"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "relaxed",
+      "generous",
+      "fashionable",
+      "careful"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "insist",
+      "realize",
+      "hope",
+      "forget"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "miss",
+      "take",
+      "make",
+      "lose"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Introduce your former colleague and explain how you know them.",
+    "Describe their skills and qualities.",
+    "Explain why they would be a good fit for the position."
+   ],
+   "title": "Recommending a Colleague",
+   "info": "A friend who works at another company has told you that her team is looking to hire someone. You know a former colleague who would be a good fit.",
+   "task": "Write an email to your friend in about 150-200 words. Your email should do the following things:",
+   "sample": "Hi Rachel,\nI hope things are going well at Northwind! You mentioned last week that your team is looking for a new project coordinator, and I immediately thought of my former colleague, Marcus Lee.\nMarcus and I worked together at Bayview Logistics for three years. He joined as an assistant, and within a year he was coordinating our largest client projects. When I left the company last spring, he took over my role.\nWhat impressed me most about Marcus is his organization. He always had a clear plan, and our projects rarely missed deadlines while he was managing the schedule. He is also excellent with people. Clients trusted him, and he had a calm way of solving problems when things went wrong. On top of that, he is very comfortable with project management software, which I know your team uses every day.\nSince your team works with many different suppliers and tight timelines, I think Marcus would fit in very quickly. He is also looking for a role with more growth, which your company offers.\nIf you're interested, I'd be happy to introduce you. I'll send you his contact information.\nBest,\nJenny"
+  },
+  "t2": {
+   "title": "Neighbourhood Safety",
+   "info": "Some residents in your neighbourhood are concerned about safety at night. The neighbourhood association has enough money for one project.",
+   "options": [
+    "Install brighter street lights on all residential streets.",
+    "Start a volunteer neighbourhood watch program with patrols in the evening."
+   ],
+   "sample": "I would prefer Option A, installing brighter street lights on all residential streets.\nMy first reason is that better lighting works all the time, every night of the year, without depending on anyone's schedule. A volunteer program depends on people having free time and energy. In my experience, volunteer groups are very active for the first few months, but then fewer people show up, especially during cold winter evenings. Street lights, on the other hand, are a permanent improvement.\nSecond, brighter lights help everyone feel safer, not only by discouraging crime but also by preventing accidents. Pedestrians can see uneven sidewalks, drivers can see children and cyclists, and people walking home from the bus at night feel more comfortable. It also makes it easier to use security cameras that many residents already have.\nFinally, a neighbourhood watch may create tension. Some residents might feel uncomfortable being watched by their neighbours, and volunteers are not trained to deal with dangerous situations.\nFor these reasons, I believe brighter street lights are the most reliable and effective way to improve safety in our neighbourhood."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "Your friend has just started university and is finding it hard to manage their time. Give your friend some advice.",
+   "sample": "University is a big change, so don't be too hard on yourself. Here's what helped me. First, get a planner or use a calendar app, and put in everything: classes, assignment deadlines, exam dates, and even your work shifts. When you see everything in one place, you won't be surprised by a deadline. Second, break big assignments into small tasks. If you have an essay due in three weeks, plan to choose the topic this week, do research next week, and write the following week. It's much less stressful than doing it all the night before. Third, find a regular study spot, like a quiet corner of the library, and treat study time like a class you can't miss. Also, be careful with your phone. Put it in another room when you study, because notifications waste a lot of time. Finally, don't forget to sleep and have some fun. You'll actually work better if you're well-rested."
+  },
+  "t2": {
+   "text": "Talk about a time when you helped a friend or family member with a problem. What was the problem, and how did you help?",
+   "sample": "Last year, my younger brother was really struggling after he failed his first-year chemistry exam at university. He was thinking about dropping out because he felt he wasn't smart enough. When he told me, I could tell he was very discouraged. First, I just listened. I didn't try to fix anything right away. Then, I reminded him that lots of students struggle in first year, and I told him about the course I failed when I was in college. That seemed to help him feel less alone. Next, we looked at his schedule together and realized he was working almost thirty hours a week at a restaurant, so he barely had time to study. I helped him talk to his manager to reduce his hours, and I found out that the university had free tutoring. He started going twice a week. The next semester, he passed chemistry with a B. I felt really proud of him, and our relationship became even closer."
+  },
+  "t3": {
+   "scene": {
+    "bg": "store",
+    "items": [
+     {
+      "e": "🧑‍🌾",
+      "x": 20.0,
+      "y": 52.0,
+      "s": 54.0,
+      "label": "Farmer"
+     },
+     {
+      "e": "🍎",
+      "x": 14.0,
+      "y": 72.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🥬",
+      "x": 24.0,
+      "y": 74.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🌻",
+      "x": 46.0,
+      "y": 46.0,
+      "s": 54.0,
+      "label": ""
+     },
+     {
+      "e": "👩‍👧",
+      "x": 52.0,
+      "y": 64.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧀",
+      "x": 74.0,
+      "y": 70.0,
+      "s": 28.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🍳",
+      "x": 80.0,
+      "y": 52.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🎸",
+      "x": 92.0,
+      "y": 74.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "⛺",
+      "x": 50.0,
+      "y": 16.0,
+      "s": 60.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows an outdoor farmers' market on a sunny weekend. In the background, at the top, there's a white tent where some of the vendors are selling their products. On the left side, a farmer is standing behind a table with fresh apples and lettuce. In the middle, there's a big bunch of sunflowers, and a mother and her daughter are standing next to them, maybe deciding whether to buy some flowers. On the right side, there's a man who looks like a chef, standing near a table with cheese, so he might be selling homemade cheese or giving samples. In the bottom right corner, someone has left a guitar, so maybe there's a musician performing for the crowd. Overall, it looks like a lively and friendly place where families come to buy local food and enjoy the atmosphere."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🧒",
+      "x": 30.0,
+      "y": 64.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🪁",
+      "x": 54.0,
+      "y": 26.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 72.0,
+      "y": 34.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 16.0,
+      "y": 60.0,
+      "s": 54.0,
+      "label": ""
+     },
+     {
+      "e": "🦆",
+      "x": 82.0,
+      "y": 80.0,
+      "s": 28.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a boy is flying a kite in the park on a windy day, and his father is standing nearby. The kite is flying very high, but it's heading right toward a big tree on the right side. I think in the next few seconds, the kite will probably get caught in the branches of the tree. The boy will look very upset, and he might start pulling on the string, which could make it worse. His father will most likely come over to help. He might try to shake the branch or use a long stick to get the kite down. If that doesn't work, he may need to climb a little way up the tree. Hopefully the kite won't be torn. In the end, I think they'll get it down and move to a more open area of the park, farther from the trees, to fly it again."
+  },
+  "t5": {
+   "scenario": "Your company is offering employees a benefit, and you can choose one. Choose the one you prefer.",
+   "a": {
+    "name": "Transit Pass",
+    "desc": "A free monthly bus and train pass, worth $110 a month."
+   },
+   "b": {
+    "name": "Wellness Allowance",
+    "desc": "$1,200 a year to spend on gym memberships, sports or massages."
+   },
+   "persuade": "Your co-worker prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know the wellness allowance sounds attractive, but I think the transit pass is clearly the better benefit. First, look at the numbers. The transit pass is worth a hundred and ten dollars a month, so that's thirteen hundred and twenty dollars a year, which is more than the twelve hundred for wellness. Second, we use it every single day. You commute to work five days a week anyway, so you'd get the full value without changing anything. With the wellness allowance, many people plan to go to the gym but end up using only half of it. Third, it's good for the environment and for your stress level. No traffic, no parking fees, and you can read or relax on the train instead of driving. And actually, walking to and from the station is exercise too. If you want, you could still pay for a gym membership with the money you save on gas and parking. So the transit pass gives you more value in more ways."
+  },
+  "t6": {
+   "situation": "You and your sister are planning a trip together to visit your parents next month. You have just found out that you need to work during that week, but your sister has already bought her plane ticket.",
+   "a": "Talk to your sister and explain that you need to change the trip dates.",
+   "b": "Talk to your manager and ask if someone else can cover your shifts.",
+   "sample": "Hi, Ms. Reynolds, do you have a minute? I wanted to ask about the schedule for the week of the fifteenth. I've been put on shifts every day that week, but I had planned to visit my parents in Halifax with my sister. We booked it about two months ago, and my sister already bought her plane ticket. My parents are getting older, and we haven't all been together for over a year, so this trip is really important to us. I know I should have submitted the vacation request earlier, and I'm sorry about that. I was wondering if someone else could cover my shifts that week. I already asked Daniel, and he said he'd be happy to take three of them because he needs extra hours. In return, I could work his weekend shifts the following month. I'll make sure everything is organized before I leave. Would that be possible?"
+  },
+  "t7": {
+   "q": "Some people think that it is better to rent a home, while others believe it is better to buy one. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, for most people it's better to buy a home if they're planning to stay in one place for a long time, but renting is better for younger people or people who might move. Let me explain. When you buy a home, your monthly payments slowly build ownership. After twenty-five years, the house belongs to you, while rent money is gone forever. Homeowners also have stability. Nobody can tell you to move out or suddenly increase your rent. However, buying is expensive at the beginning. You need a big down payment, and there are many extra costs, like property taxes and repairs. If the roof leaks, you pay for it. Renting gives you flexibility. If you get a job in another city, you can move easily. So, I think young people who are still building their careers should rent and save money, and once they're settled, they should buy. That way, they get the advantages of both."
+  },
+  "t8": {
+   "text": "You are at a craft fair and you see the unusual item below. Your friend is looking for a gift for her daughter, who loves animals. Call your friend and describe the item. She cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🎒",
+      "x": 38.0,
+      "y": 52.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "🦔",
+      "x": 66.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the craft fair at the community centre, and I found something that would be perfect for Lily. It's a backpack shaped like a hedgehog. It's about the size of a normal school backpack, but the whole back of it is covered in soft brown and cream fabric spikes, like a real hedgehog. They're not sharp at all, just fluffy. On the front, there's a little face with a black button nose, two small round eyes, and tiny ears. The zipper goes around the hedgehog's body, and inside there's enough room for books and a lunch box. The straps are padded and adjustable, so it would fit her for a few years. The woman who made it says it's machine-washable, which is great for kids. It costs forty-five dollars. I think Lily would absolutely love it, especially since she's always talking about hedgehogs. Should I get it for you?"
+  }
+ }
+}

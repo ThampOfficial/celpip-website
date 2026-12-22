@@ -1,0 +1,295 @@
+@title Practice Test 5
+@speakers Narrator:N Grace:F Clerk:M Andre:M Zoe:F Coach:M Reporter:F Nina:F Marcus:M Yuki:F Host:F Dev:M Helen:F
+
+== L1
+#ctx You will hear a conversation between a man and a woman at a bank.
+#sec
+Andre: Hi, I'd like to talk to someone about a charge on my credit card that I don't recognize.
+Grace: Of course. I can help with that. May I see some identification?
+Andre: Sure. Here's my driver's licence. So, I was checking my statement online last night, and there's a charge for four hundred and twelve dollars from an electronics store in Edmonton. I've never been to Edmonton.
+Grace: I see it here. It was made on Tuesday afternoon. Do you still have your card with you?
+Andre: Yes, it's right here in my wallet. That's what's so strange.
+Grace: That usually means someone has copied your card number, maybe from an online purchase. It's quite common, unfortunately.
+#q Why did the man come to the bank? | He saw a charge he did not make. | He lost his credit card. | He wants a new credit card. | He wants to increase his credit limit.
+#q Where was the charge made? | At an electronics store in Edmonton | At an online store | At a gas station | At a bank machine
+#q What does the woman think probably happened? | Someone copied his card number. | He forgot about the purchase. | A family member used his card. | The bank made an error.
+#sec
+Grace: The first thing I'll do is cancel this card so it can't be used again. I'll order you a new one with a different number. It should arrive by mail in five to seven business days.
+Andre: Five to seven days? I'm going on a business trip on Monday. I need a credit card for the hotel.
+Grace: In that case, I can print a temporary card for you right here. It works for in-person purchases, but not online, until your permanent card arrives.
+Andre: That's perfect. And what about the four hundred dollars?
+Grace: I'll open a dispute. The amount will be credited back to your account within forty-eight hours while we investigate. You won't have to pay for it.
+#q What will the woman do first? | Cancel the man's card | Call the police | Contact the store | Check his other accounts
+#q Why does the man need a card quickly? | He has a business trip. | He needs to pay rent. | He is buying a car. | His wife needs it.
+#q What is a limitation of the temporary card? | It cannot be used online. | It only works for one week. | It has a low limit. | It cannot be used at hotels.
+#sec
+Andre: Is there anything I should do to stop this from happening again?
+Grace: Turn on purchase alerts in our app. You'll get a text every time your card is used, so you'll notice anything strange right away. And avoid saving your card number on websites you don't use often.
+Andre: I'll do that tonight. Thanks for making this so easy.
+#q What does the woman recommend? | Turning on purchase alerts | Using only cash | Changing banks | Calling the bank every week
+#q When will the man probably follow her advice? | This evening | On Monday | When his new card arrives | During his trip
+
+== L2
+#ctx You will hear a conversation between a mother and her son's soccer coach.
+Zoe: Coach Ryan, can I talk to you for a second?
+Coach: Of course, Mrs. Hall. What's on your mind?
+Zoe: It's about Ethan. He told me he might not play in the tournament next weekend. He's really upset.
+Coach: I'm glad you came to me. It's not about his skills. Ethan's a good player. The issue is that he's missed four of the last six practices, and our team rule is that players have to attend at least half of the practices to play in tournaments.
+Zoe: Oh, I didn't realize it was that many. He's been going to math tutoring on Wednesdays, which is the same time as practice. His marks were slipping, so we thought it was important.
+Coach: That makes sense, and school should come first. Is there any chance he could come to the Saturday morning practice instead? If he comes this Saturday and next, he'll meet the requirement.
+Zoe: Saturday mornings should work. I'll drive him myself.
+Coach: Great. Then he'll be on the tournament roster. And please tell him not to worry. He's an important part of the team.
+#q Why did the mother come to talk to the coach? | Her son might not play in a tournament. | Her son was injured. | She wants to volunteer. | She wants to complain about another player.
+#q What is the team rule? | Players must attend half of the practices. | Players must pay a tournament fee. | Players must be a certain age. | Players must have good marks.
+#q Why has Ethan missed practices? | He has tutoring at the same time. | He has been sick. | He has a part-time job. | He does not like soccer anymore.
+#q What does the coach suggest? | Coming to Saturday practices | Quitting tutoring | Playing for another team | Waiting until next season
+#q How does the coach feel about Ethan? | He values him as a player. | He thinks he is not trying. | He is disappointed in him. | He thinks he should change positions.
+
+== L3
+#ctx You will hear an orientation for new employees at a grocery store.
+Helen: Good morning, everyone, and welcome to FreshWay Market. I'm Helen, the store manager. Today is your first day, so I want to go over a few things before you start your shifts.
+Helen: First, your schedules. They're posted every Thursday for the following week, both on the board in the staff room and in the scheduling app. If you need a day off, request it at least two weeks in advance. If you're sick, call the store, don't just send a text, at least two hours before your shift.
+Helen: Second, food safety. Anyone working in the deli or bakery must wear a hairnet and gloves at all times. You'll also complete a two-hour food safety course online this week, and the store will pay you for that time.
+Helen: Third, breaks. For a shift of six hours or more, you get one thirty-minute unpaid lunch break and two fifteen-minute paid breaks. Please check with your supervisor before you go, so we don't have too many people away from the floor at once.
+Helen: Finally, a staff discount. After you complete your first thirty days, you'll receive a ten percent discount on all purchases, and fifteen percent on store-brand products. Okay, let's get your name tags and uniforms.
+#q When are schedules posted? | Every Thursday | Every Monday | Two weeks in advance | At the start of each month
+#q What should employees do if they are sick? | Phone the store at least two hours before their shift | Send a text to the manager | Email the supervisor the day before | Ask a co-worker to tell the manager
+#q What must deli and bakery workers wear? | Hairnets and gloves | Name tags only | Special shoes | Aprons with their names
+#q What is true about the food safety course? | Employees are paid to take it. | It takes two days. | It is only for managers. | It must be taken in person.
+#q Why should employees check with a supervisor before a break? | So that too many people are not away at once | So that breaks are recorded for pay | Because breaks are not allowed on weekends | Because the staff room is small
+#q When can new employees start using the staff discount? | After 30 days of work | On their first day | After their first paycheque | After the food safety course
+
+== L4
+#ctx You will hear a news report.
+Reporter: A program that pairs university students with seniors who have spare rooms is expanding to three more cities this fall. The program, called HomeShare, began in Halifax four years ago as a way to address two problems at once: a shortage of affordable student housing and loneliness among older adults.
+Reporter: Students pay a low monthly rent, usually around four hundred dollars, and in return they agree to spend about seven hours a week helping their host with tasks like grocery shopping, snow shovelling, or setting up a new phone. They are not expected to provide personal care.
+Reporter: Organizers carefully match participants based on their interests and lifestyles. Both sides complete interviews and background checks, and the program checks in with each pair every month.
+Reporter: According to a university survey, more than eighty percent of hosts said they felt less lonely after joining, and many pairs remain friends after the student graduates.
+Reporter: HomeShare will launch in Saskatoon, Victoria and Sherbrooke in September.
+#q What two problems does HomeShare try to solve? | Expensive student housing and loneliness among seniors | Unemployment and crime | Traffic and pollution | Poor health and lack of exercise
+#q What do students do in exchange for low rent? | Help with everyday tasks | Provide personal care | Pay for groceries | Teach classes
+#q How are students and hosts matched? | By interests and lifestyles | By the distance to the university | Randomly | By the amount of rent
+#q What did the survey find? | Most hosts felt less lonely. | Many students left the program early. | Hosts wanted more rent. | Students' grades improved.
+#q What will happen in September? | The program will start in three new cities. | The program will end in Halifax. | Rent will increase. | A new survey will be published.
+
+== L5
+#ctx You will hear three co-workers discussing a problem at their office.
+Nina: Okay, so the reason I called this meeting is the kitchen. I've received several complaints this month.
+Marcus: Let me guess. The fridge?
+Nina: The fridge. Someone found a container of soup that had been there since before the holidays. And the smell is getting worse.
+Yuki: It's not just the fridge. The dishwasher is full of dirty cups every morning, but nobody wants to empty it.
+Marcus: We used to have a cleaner who came in every evening, but that was cut from the budget last year.
+Nina: Right, and I don't think we'll get that money back. So we need a system that works.
+Yuki: What about a rotating schedule? Each week, two people are responsible for emptying the dishwasher and cleaning out the fridge on Friday afternoon.
+Marcus: That could work, but some people will just ignore it. We tried a sign-up sheet once, and it lasted about two weeks.
+Nina: Maybe the difference is that this time, I'll add it to the official team calendar, and their manager will see it. People take it more seriously when it's visible.
+Yuki: And we should have a rule for the fridge. Anything left after Friday at four gets thrown out, no exceptions.
+Marcus: People will complain if their lunch disappears.
+Yuki: Not if they label it with their name and date. If it's labelled and fresh, it stays. If not, it goes.
+Nina: I like that. Marcus, could you make some labels and markers available by the fridge?
+Marcus: Sure, I'll order them today.
+Nina: Great. I'll send an email to the whole office explaining the new system and start the schedule next Monday.
+#q What is the main problem the speakers discuss? | The office kitchen is not being kept clean. | The office needs a new fridge. | Employees are taking long lunches. | The dishwasher is broken.
+#q What did someone find in the fridge? | Very old soup | A broken container | Someone else's lunch | Spoiled milk
+#q Why doesn't the office have a cleaner anymore? | The position was cut from the budget. | The cleaner retired. | The cleaner was unreliable. | Employees asked to clean themselves.
+#q What does Yuki suggest? | A weekly cleaning schedule for pairs of employees | Hiring a new cleaner | Removing the fridge | Using paper cups
+#q Why is Marcus doubtful about the schedule? | A similar system failed before. | Employees are too busy. | Managers will not support it. | It is unfair to new employees.
+#q How does Nina plan to make the schedule more effective? | By adding it to the official calendar | By offering a reward | By cleaning the kitchen herself | By posting it in the kitchen
+#q What is the new rule for the fridge? | Unlabelled items will be thrown away on Friday. | No food may be stored overnight. | Only drinks are allowed. | Each person gets one shelf.
+#q What will Marcus do? | Order labels and markers | Send an email to the office | Clean the fridge | Create the schedule
+
+== L6
+#ctx You will hear a discussion on a radio program about tipping.
+Host: Today we're talking about tipping. Many Canadians say they feel pressured to tip more often and more generously than before. My guests are Dev Sharma, who owns two restaurants in Calgary, and Helen Baker, a consumer advocate.
+Helen: The biggest change is the payment machine. Now, when you buy a coffee or a muffin at a counter, the screen asks you to choose eighteen, twenty, or twenty-five percent. People feel awkward choosing "no tip" while the cashier is watching. Tipping used to be for table service. Now it's everywhere.
+Dev: I understand the frustration. But for many servers and kitchen staff, tips are a big part of their income. Food costs have gone up, and restaurants can't easily raise menu prices without losing customers.
+Helen: Then I think restaurants should include fair wages in their prices. In many countries, the price on the menu is the price you pay. It's more honest.
+Dev: Some restaurants have tried that, including one of mine. We raised prices by eighteen percent and removed tipping. Many customers thought we were simply more expensive than other places, and our sales dropped. We went back to tipping after six months.
+Helen: That's because only a few restaurants are doing it. If it were the standard, customers wouldn't compare that way.
+Dev: That's probably true. It would need to change across the whole industry.
+#q What is Helen's main complaint? | People feel pressured to tip in more situations. | Restaurant prices are too high. | Servers are rude. | Payment machines are too slow.
+#q According to Dev, why are tips important? | They form a big part of workers' income. | They help restaurants pay rent. | They are required by law. | They reduce food waste.
+#q What does Helen suggest restaurants do? | Include fair wages in menu prices | Remove payment machines | Charge for water | Pay servers less
+#q What happened when Dev's restaurant removed tipping? | Sales went down. | Staff quit. | Customers left larger tips. | Prices fell.
+#q Why does Helen think Dev's experiment failed? | Few other restaurants were doing the same. | The prices were raised too much. | Customers were not told about it. | The food quality decreased.
+#q What do the speakers agree on? | Change would need to happen across the industry. | Tipping should be banned. | Servers should earn less. | Customers should tip twenty-five percent.
+
+== R1
+#passage
+Dear Residents of Birchwood Towers,
+This is to inform you that the building's main water pipes will be replaced over the next three weeks, starting Monday, October 6. The work is necessary because the current pipes are more than forty years old and have caused several leaks this year.
+During this period, water will be shut off in each section of the building for one day while the work is completed. The schedule is as follows: Floors 1 to 4 on October 7; Floors 5 to 8 on October 14; and Floors 9 to 12 on October 21. On these days, water will be off from 8 a.m. to 6 p.m.
+We understand this is an inconvenience. The fitness room showers on the ground floor will remain available throughout the project, and bottled water will be provided in the lobby on each shut-off day. Residents who are elderly or have medical needs are encouraged to contact the office so that we can make special arrangements.
+Please note that workers will need to enter some units to access pipes behind bathroom walls. If your unit is one of these, you will receive a separate notice at least 48 hours before the visit. You do not need to be home, but please remove any items stored under your bathroom sink.
+Thank you for your patience.
+Building Management
+#q Why is the work being done? | The old pipes have caused leaks. | The city requires new pipes. | Residents asked for better water pressure. | The water has a bad taste.
+#q How long will the water be off for each section? | For one day | For three weeks | For two hours | For 48 hours
+#q When will water be off for a resident on the 10th floor? | October 21 | October 7 | October 14 | October 6
+#q What will be available for residents during the shut-off? | Showers in the fitness room | Hotel rooms | Free laundry | Portable toilets
+#q Who should contact the office? | Residents with medical needs | Residents on the ground floor | Residents who will be away | Residents who want to help
+#q What should residents do before workers enter their unit? | Clear the area under the bathroom sink | Be at home to open the door | Turn off their water heater | Move their furniture
+#resp
+Dear Building Management,
+Thank you for the notice about the water pipe replacement. I live on the 6th floor, so my water will be off on October [7].
+I am writing because my mother, who is 84, lives with me. She uses a [8] and cannot easily go down to the fitness room on the ground floor. As you suggested, I am contacting you to ask about special [9].
+Would it be possible for her to use the shower in a unit on another floor that still has water? Alternatively, I could [10] her to my sister's house for the day if necessary.
+I also wanted to [11] that our unit has a small leak under the kitchen sink. Could the workers look at it while they are in the building?
+Sincerely,
+Daniel Ortiz, Unit 604
+#b 7 | 14 | 7 | 21 | 6
+#b 8 | wheelchair | car | computer | phone
+#b 9 | arrangements | discounts | permits | notices
+#b 10 | drive | invite | send | lend
+#b 11 | mention | complain | celebrate | deny
+
+== R2
+#diagram
+<div class="dg"><h3>Coastline Ferries — Summer Schedule (Port Hardy ↔ Bear Island)</h3>
+<table><tr><th>Departs Port Hardy</th><th>Arrives Bear Island</th><th>Days</th><th>Vehicle reservations</th></tr>
+<tr><td>7:00</td><td>8:30</td><td>Daily</td><td>Yes</td></tr>
+<tr><td>11:15</td><td>12:45</td><td>Daily</td><td>Yes</td></tr>
+<tr><td>15:30</td><td>17:00</td><td>Mon–Fri</td><td>No (first come, first served)</td></tr>
+<tr><td>19:45</td><td>21:15</td><td>Fri &amp; Sun only</td><td>Yes</td></tr>
+</table>
+<p><b>Fares (one way):</b> Adult $18 · Child (5–11) $9 · Under 5 free · Senior (65+) $14 · Car $55 · Bicycle $4<br>
+Vehicle reservation fee: $15. Arrive 30 minutes before departure (60 minutes without a reservation).<br>Return trips depart Bear Island 90 minutes after each arrival.</p></div>
+#email
+Hi Leah,
+Good news! We're all set for the trip to Bear Island on Saturday. Since the 3:30 sailing doesn't run on weekends, we'll take the [1] ferry, which arrives at 12:45, just in time for lunch.
+I reserved a spot for the car, so we need to get to the terminal by [2].
+For the fares, we're two adults, my dad, who is 68, and the twins, who are four, so they travel [3].
+The car will cost $55 plus the [4] reservation fee.
+On Sunday we'll come back on the evening ferry, which leaves Bear Island at [5].
+See you soon!
+Rachel
+#b 1 | 11:15 | 7:00 | 15:30 | 19:45
+#b 2 | 10:45 | 11:15 | 10:15 | 12:15
+#b 3 | free | at half price | for $9 each | for $4 each
+#b 4 | $15 | $18 | $9 | $14
+#b 5 | 22:45 | 21:15 | 19:45 | 17:00
+#q Which sailing does not take vehicle reservations? | The 15:30 sailing | The 7:00 sailing | The 11:15 sailing | The 19:45 sailing
+#q How early should drivers without a reservation arrive? | 60 minutes before departure | 30 minutes before departure | 90 minutes before departure | 15 minutes before departure
+#q How much would one adult with a bicycle pay one way? | $22 | $18 | $59 | $14
+
+== R3
+#passage
+A. Every spring, millions of Canadians lace up their shoes for charity walks and runs. From short neighbourhood fun runs to full marathons, these events raise hundreds of millions of dollars each year for causes such as cancer research, mental health, and children's hospitals. The largest events attract tens of thousands of participants and are broadcast on local television.
+B. Organizers say that the social side of these events is just as important as the money. Many participants walk in teams with co-workers, friends, or family members, often wearing matching T-shirts with the name or photo of a loved one. For people who have lost someone to illness, the walk can be a meaningful way to remember them and connect with others who share the same experience.
+C. However, some experts question how much of the money actually reaches the cause. Large events can be expensive to run, with costs for permits, security, medical staff, timing equipment, and advertising. In some cases, a third or more of the money raised is spent on the event itself. Charity analysts recommend that donors check a charity's financial reports before giving.
+D. In response, some organizations have introduced "virtual" events, where participants walk or run on their own, in their own neighbourhood, and record their distance using an app. These events cost much less to organize and allow people from anywhere in the country to take part. Some participants, though, say they miss the energy of walking alongside thousands of others.
+#s Some events spend a large share of donations on running the event. | C
+#s Participants often walk to honour someone they lost. | B
+#s Some events are shown on television. | A
+#s People can join virtual events from different parts of the country. | D
+#s Donors are advised to review a charity's finances. | C
+#s Virtual participants record their progress with technology. | D
+#s Most participants raise more than $500 each. | E
+#s Teams often dress in the same shirts. | B
+#s The first charity walk in Canada took place in Toronto. | E
+
+== R4
+#passage
+Are Smartwatches Making Us Healthier?
+Walk into any gym or office in Canada, and you'll see people glancing at their wrists. Smartwatches and fitness trackers now count our steps, measure our heart rate, and even tell us when we've been sitting too long. About one in three Canadian adults owns one. But do they actually make us healthier?
+Some studies suggest they do. A large review of research published in 2022 found that people who used fitness trackers walked, on average, about 1,800 more steps per day than those who didn't. The reminders and daily goals seem to encourage small changes, like taking the stairs or going for an evening walk.
+Other experts are more cautious. They point out that many people stop wearing their trackers within six months, once the novelty wears off. Others become anxious about their numbers, checking their sleep scores or heart rate so often that it causes stress. Doctors also warn that consumer devices are not medical equipment, and their readings can be inaccurate.
+Most researchers agree that a smartwatch is a tool, not a solution. It works best for people who already want to change their habits and who use the data to set realistic goals. As one sports doctor put it, "The watch can remind you to move, but it can't move your legs for you."
+#q About how many Canadian adults own a smartwatch or fitness tracker? | One in three | One in two | One in ten | Most adults
+#q What did the 2022 review find? | Tracker users walked more each day. | Tracker users slept better. | Tracker users lost weight quickly. | Trackers had no effect.
+#q What concern do some experts have? | Many people stop using trackers after a few months. | Trackers are too expensive. | Trackers are uncomfortable. | Trackers encourage too much exercise.
+#q What do doctors warn about? | The devices' readings may not be accurate. | The devices can damage the skin. | The devices replace doctors. | The devices use too much data.
+#q According to most researchers, who benefits most from smartwatches? | People who already want to change their habits | Professional athletes | Older adults | People with heart disease
+#comment
+I bought a fitness tracker last year, mainly because my doctor said I needed to be more [6]. At first, I was obsessed with my step count, and I would walk around my living room at night just to [7] my goal. After a few months, though, I realized I was more [8] about the numbers than about how I felt. Now I only check it once a day. I agree with the article that the watch is just a [9]. What really helped me was joining a walking group with my neighbours. The watch didn't [10] me, but the people did.
+#b 6 | active | patient | careful | relaxed
+#b 7 | reach | forget | change | lower
+#b 8 | worried | honest | happy | curious
+#b 9 | tool | toy | doctor | mistake
+#b 10 | motivate | count | hurt | stop
+
+== W1
+#title A Problem at Your Gym
+#info You have been a member of a local gym for two years. Recently, the gym has had several problems that are affecting your workouts.
+#task Write an email to the gym manager in about 150-200 words. Your email should do the following things:
+#point Explain how long you have been a member and why you joined.
+#point Describe the problems.
+#point Suggest how the gym could fix them.
+#sample
+Dear Mr. Chang,
+I have been a member of FitLife on Broad Street for two years. I originally joined because the gym was clean, close to my home, and open early enough for me to work out before my shift at 7 a.m.
+Unfortunately, over the past two months, my experience has become much worse. Three of the six treadmills have had "Out of Order" signs for more than three weeks, so there is often a long wait in the mornings. In addition, the women's change room showers have had no hot water on several occasions, and the floors are often wet and dirty when I arrive.
+I understand that equipment sometimes breaks, but these problems have continued for too long. I would suggest that the gym contact a repair company as soon as possible and post an expected repair date on the machines. It would also help to schedule a cleaner for an early morning shift, since many members use the gym before work.
+I enjoy my workouts here and would like to remain a member, but I hope these issues can be solved soon.
+Sincerely,
+Laura Petrov
+== W2
+#title Workplace Lunch Room
+#info Your company has a small budget to improve the employee lunch room. Employees are asked to vote for one option.
+#optA Buy a high-quality coffee machine and offer free coffee to all staff.
+#optB Buy comfortable furniture and add plants to make the room more relaxing.
+#sample
+I would vote for Option B, buying comfortable furniture and adding plants to the lunch room.
+My first reason is that this option benefits everyone. Not all employees drink coffee. Many prefer tea, water or juice, and some avoid caffeine for health reasons. Comfortable chairs and a pleasant environment, on the other hand, would be enjoyed by every person who eats lunch there.
+Second, a relaxing lunch room would improve our well-being and productivity. Right now, the room has hard plastic chairs and bright lights, so most people eat at their desks and never really take a break. Studies show that stepping away from your work for a short time helps you return with more energy. Plants also improve air quality and make a space feel calmer.
+Finally, a nicer room would encourage employees from different departments to eat together and get to know each other. This could improve teamwork across the company.
+While free coffee would be a nice perk, I believe creating a comfortable space to rest would have a greater and longer-lasting benefit for the whole staff.
+
+== S1
+#text A friend of yours is nervous about an upcoming job interview. Give your friend some advice about how to prepare.
+#sample
+First of all, being a little nervous is normal, and it shows you care about the job. To prepare, start by researching the company. Look at their website and recent news, so you can explain why you want to work there specifically. Second, practise answering common questions out loud, like "Tell me about yourself" or "Describe a challenge you solved." Use real examples from your past jobs, and try to explain the situation, what you did, and the result. You can practise with me if you want. Third, prepare two or three questions to ask them at the end, for example about the team or training. It shows you're interested. On the day of the interview, plan your route and arrive about ten minutes early, and dress a bit more formally than the regular staff. Finally, remember that an interview is a conversation, not a test. Take a deep breath, smile, and be yourself. You've got this.
+== S2
+#text Talk about a time when you made a mistake at work or at school. What happened, and what did you learn?
+#sample
+When I was working at a hotel front desk a few years ago, I made a mistake that taught me an important lesson. A family had booked two connecting rooms for a weekend wedding, but I accidentally gave one of the rooms to another guest because I didn't read the notes carefully. When the family arrived late at night with two small children, there were no connecting rooms left. The parents were very upset. I apologized right away and explained that it was my fault. Then I called my manager, and together we offered them a suite on the top floor at no extra cost, plus free breakfast for the weekend. In the end, they were actually happy with the suite. But I felt terrible. From that day, I always read every booking note twice before assigning rooms, and I suggested adding a warning in our system for special requests. I learned that being honest about mistakes and quickly finding a solution is better than trying to hide them.
+== S3
+#scene bg=office
+💻 22 50 46
+🧑‍💼 22 64 50
+📊 50 22 50 Chart
+🧑‍🏫 58 46 56
+👩‍💼 78 62 50
+☕ 88 74 26
+🖨️ 8 72 40
+🪴 94 40 40
+🕒 84 12 30
+#sample
+This picture shows an office, and it looks like a meeting is happening. In the middle at the top, there's a chart on the wall, probably showing some sales numbers. A man is standing in front of the chart and seems to be giving a presentation, maybe explaining the results. On the left side, another man is sitting at a desk with a laptop in front of him. He might be taking notes or checking information during the presentation. On the right side, a woman is sitting and listening, and there's a cup of coffee next to her. In the bottom left corner there's a printer, and in the top right corner there's a clock on the wall, so maybe the meeting is running late. There's also a plant near the right edge, which makes the office feel a bit more comfortable. Overall, it looks like a normal working day in a small company.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+👩‍🦯 30 60 54
+🐕‍🦺 40 70 36
+🚲 72 60 50
+🐿️ 54 74 26
+🌳 88 26 70
+🌳 10 22 70
+#sample
+In this picture, a woman is walking along a park path with her guide dog, and it looks like she's visually impaired. In front of them, a squirrel has just run onto the path. At the same time, a cyclist is riding quickly toward them from the right side. I think the squirrel will probably run across the path right in front of the bicycle. The cyclist will have to brake suddenly and might swerve to avoid it. Because the guide dog is well trained, I think it will stop and keep the woman safely in place instead of chasing the squirrel. The cyclist will probably stop, apologize, and check that the woman is okay. The woman will most likely tell him she's fine and thank her dog. After that, the cyclist will probably continue more slowly, and maybe he'll remember to ring his bell next time he approaches people on the path.
+== S5
+#scenario You and your partner want to take a cooking class together. Choose the class you prefer.
+#a Italian Pasta Night | One evening, 3 hours, $90 per person, you eat what you make with wine.
+#b Healthy Meal Prep Series | Four Saturday mornings, 2 hours each, $160 per person, take home a week of meals.
+#persuade Your partner prefers the other option. Persuade them that your choice is better.
+#sample
+I know the pasta night sounds fun and romantic, but I really think the meal prep series is a better choice for us. First, think about the value. The pasta class is ninety dollars for one evening, but the meal prep series is a hundred and sixty for four classes, and each week we take home a full week of meals. That's actually saving us money on groceries and takeout. Second, the skills are more useful in our daily life. We both say we're too busy to cook during the week, and we end up ordering food. If we learn how to prepare healthy meals for the whole week, that problem is solved. A pasta dinner is great, but we probably won't make fresh pasta on a Tuesday night. And finally, four Saturday mornings means four dates instead of one. We'll spend more time together, and we'll learn something that helps us for years. We can always go out for Italian food afterwards to celebrate.
+== S6
+#situation You are organizing a surprise retirement party for your manager. A co-worker who was supposed to order the food has just told you she forgot, and the party is in two days.
+#a Talk to your co-worker and ask her to fix the problem today.
+#b Call a catering company and ask them to provide food for 30 people on short notice.
+#sample
+Hi, is this Golden Spoon Catering? My name is Daniel, and I'm hoping you can help me with a last-minute order. We're having a surprise retirement party for our manager this Friday at two o'clock, and unfortunately the food order fell through. There will be about thirty people. I know this is very short notice, so I'm flexible about the menu. Something simple would be perfect, like sandwich platters, a vegetable tray, some fruit and maybe a cake. We also have two vegetarians and one person with a nut allergy, so it would be great if you could label the dishes. Our budget is around six hundred dollars, but I could go a little higher if needed. If you can't do a full menu, even just the sandwiches and fruit would help a lot. The party is at our office on Main Street, which I think is close to you. Please let me know what's possible. Thank you so much.
+== S7
+#q Do you think people should be required to retire at a certain age, such as 65? Why or why not?
+#sample
+I don't think people should be required to retire at a certain age. In my opinion, the decision should depend on each person's health, abilities and wishes. My first reason is that people today live much longer and healthier lives than in the past. Many sixty-five-year-olds are still full of energy and have decades of experience. Forcing them to stop working wastes valuable knowledge, especially in jobs like teaching, medicine or engineering, where experience matters a lot. Second, for some people, work gives life meaning and structure. They enjoy their colleagues and feel useful. Suddenly losing that can lead to loneliness and even health problems. Third, financial situations are different. Some people haven't saved enough and need to keep earning. Of course, for physically demanding or safety-critical jobs, like pilots, regular health checks make sense. But that should be based on ability, not on a fixed birthday. So I believe retirement should be a personal choice.
+== S8
+#text You are visiting a friend's new apartment and see the unusual item below in the living room. Later, you call another friend to describe it. Describe the item in as much detail as possible. Your friend cannot see it.
+#scene bg=indoor
+🛋️ 40 60 80
+🐱 40 38 44
+🪜 74 46 70
+🧶 74 72 26
+#sample
+You won't believe what Jenna has in her new living room. Next to the couch, there's this tall wooden structure for her cats. It looks like a ladder, but it's built into the wall, going all the way up to the ceiling, maybe two and a half metres high. Each step is a small wooden shelf covered with soft grey carpet, and the shelves zigzag up the wall like a staircase. At the very top there's a little round bed, like a nest, where her cat was sleeping when I visited. Halfway up, there's a rope tied around a post so the cats can scratch it instead of the furniture. And at the bottom, there's a basket full of balls of yarn as toys. She said it was a custom design, and it cost about six hundred dollars. It actually looks quite stylish, like modern art, but it's definitely the strangest thing I've seen in a living room.

@@ -1,0 +1,299 @@
+@title Practice Test 4
+@speakers Narrator:N Emma:F Vet:M Lucas:M Olivia:F Speaker:M Reporter:F Fatima:F Derek:M Wendy:F Host:M Grant:M Chloe:F
+
+== L1
+#ctx You will hear a conversation between a woman and a veterinarian.
+#sec
+Emma: Hi, Dr. Mendes. Thanks for seeing us so quickly. It's Pepper, my dog. She hasn't been eating since yesterday morning.
+Vet: Let's take a look. How old is Pepper now?
+Emma: She's nine. She's usually very hungry, so this is really strange for her.
+Vet: Has she been drinking water? And has anything changed at home recently, like new food or a move?
+Emma: She's drinking normally. Oh, but we had my nephew's birthday party on Saturday. There were a lot of kids, and I think someone might have given her some food from the table.
+Vet: That's very common. Do you know what kind of food?
+Emma: Probably cake and sausages. Maybe chicken wings too. I found a chewed-up napkin under the couch.
+#q Why did the woman bring her dog to the vet? | The dog stopped eating. | The dog hurt its leg. | The dog needs a vaccination. | The dog is drinking too much.
+#q What happened at the weekend? | There was a party at the woman's home. | The family moved to a new house. | The dog's food was changed. | The dog ran away.
+#q Why is the woman worried about chicken wings? | The dog may have eaten some. | The dog is allergic to chicken. | The dog stole them from a child. | They were left under the couch.
+#sec
+Vet: Chicken wings are what worry me most. The bones can break into sharp pieces. I'd like to take an X-ray to make sure there's nothing stuck in her stomach.
+Emma: Okay. How much would that cost?
+Vet: The X-ray is about two hundred and fifty dollars. If it's clear, we'll give her some medicine for her stomach and a special diet for a few days.
+Emma: And if it's not clear?
+Vet: Then we might need to do surgery, but let's not get ahead of ourselves. Most of the time, dogs pass these things on their own.
+Emma: Alright. Let's do the X-ray. Can I stay with her?
+Vet: You can wait in the waiting room. It will take about thirty minutes. We'll call you in when it's ready.
+#q Why does the vet want to take an X-ray? | To check for bones in the stomach | To check for a broken leg | To check the dog's teeth | To find out the dog's age
+#q What will happen if the X-ray shows nothing serious? | The dog will receive medicine and special food. | The dog will need surgery. | The dog will stay at the clinic overnight. | The woman will get a refund.
+#q Where will the woman wait? | In the waiting room | In the X-ray room | In her car | At home
+#sec
+Vet: Good news, Emma. The X-ray is clear. There's no bone in her stomach, just a lot of cake, I think. She has an upset stomach.
+Emma: Oh, thank goodness. What should I do now?
+Vet: Give her these pills twice a day with a little boiled rice and chicken, no skin, for three days. If she isn't eating normally by Friday, call me.
+Emma: I will. And I'll keep the kids away from her at the next party.
+#q What was causing the dog's problem? | An upset stomach from party food | A bone in her stomach | An infection | A new type of dog food
+#q What should the woman do if the dog is not eating normally by Friday? | Call the vet | Bring the dog for surgery | Change the dog's diet | Give her more pills
+
+== L2
+#ctx You will hear a conversation between two friends.
+Lucas: Hey, Olivia. Are you still looking for a used car?
+Olivia: I am! Why, do you know someone who's selling one?
+Lucas: My uncle is. He's moving to Europe for work, so he's selling his Honda. It's eight years old, but he's had it serviced every six months, and it's never been in an accident.
+Olivia: That sounds great. How many kilometres does it have?
+Lucas: About a hundred and twenty thousand. He wants eight thousand dollars, but I think he'd take a bit less because he's leaving in three weeks.
+Olivia: That's a bit more than my budget. I was hoping to spend around six thousand.
+Lucas: Well, he also has winter tires that he'd include for free. Those alone are worth about eight hundred dollars.
+Olivia: Okay, that does make a difference. Could I see it this weekend? I'd also like to have a mechanic check it before I decide.
+Lucas: I'm sure he'd be fine with that. I'll give you his number.
+#q Why is Lucas's uncle selling his car? | He is moving overseas. | He bought a new car. | He no longer drives. | The car needs repairs.
+#q What is true about the car? | It has been serviced regularly. | It was in a minor accident. | It is three years old. | It has very few kilometres.
+#q What is the woman's concern? | The price is above her budget. | The car is too old. | The car has no winter tires. | She cannot see it this weekend.
+#q What extra item will the uncle include? | Winter tires | A roof rack | A new battery | Free servicing
+#q What does the woman want to do before deciding? | Have a mechanic inspect the car | Take the car on a long trip | Ask her parents for money | Compare it with a new car
+
+== L3
+#ctx You will hear a presentation at a community workshop about emergency preparedness.
+Wendy: Thank you all for coming tonight. My name is Wendy, and I'm with the city's emergency management office. Tonight I'll explain how to prepare your household for an emergency, like a winter storm, a flood, or a long power outage.
+Wendy: The most important step is to build an emergency kit. You should have enough supplies for at least seventy-two hours. That means four litres of water per person per day, food that doesn't need cooking, a flashlight, a battery-powered or crank radio, and a first-aid kit. Don't forget any medications you take every day.
+Wendy: Many people forget about their pets. If you have a dog or cat, include food and water for them too, and a copy of their vaccination records in case you need to go to a shelter.
+Wendy: Second, make a family plan. Decide where you would meet if you can't go home, and choose one contact person who lives outside the city. During an emergency, local phone lines are often busy, but long-distance calls and text messages usually get through more easily.
+Wendy: Finally, sign up for the city's alert system on our website. You'll receive a text message whenever there's a warning in your area. Before you leave tonight, please take one of the free checklists on the table by the door.
+#q What is the main topic of the presentation? | Preparing for emergencies | Saving money on electricity | Caring for pets in winter | Building a new shelter
+#q How long should an emergency kit last? | At least three days | At least one week | At least one day | At least one month
+#q Why should pet owners bring vaccination records? | They may be needed at a shelter. | Vets may be closed. | Pets may get sick. | Insurance companies require them.
+#q Why should families choose a contact person outside the city? | Long-distance calls are easier to make in an emergency. | Local people may be busy helping others. | It is required by law. | They can send money quickly.
+#q What does the city's alert system do? | Send text warnings | Call every household | Deliver emergency kits | Show maps of shelters
+#q What are people asked to do before they leave? | Take a free checklist | Sign up on a paper form | Buy an emergency kit | Ask questions privately
+
+== L4
+#ctx You will hear a news report.
+Reporter: A retired teacher in Thunder Bay has turned an old city bus into a free mobile library for children in remote communities. Seventy-two-year-old Marion Clarke spent two years converting the bus, removing the seats and installing bookshelves, reading benches, and solar panels for lighting.
+Reporter: The bus now carries about three thousand books and visits six First Nations communities in northwestern Ontario every month. Many of these communities have no public library, and some schools have only a small collection of books.
+Reporter: Clarke says the idea came from a former student who told her he had never owned a book as a child. The project has been funded mostly by donations, and local bookstores regularly give her new titles.
+Reporter: Children are allowed to keep one book from each visit. Clarke says this is the most important part of the program, because owning books encourages kids to read at home.
+Reporter: She is now looking for volunteer drivers, so the bus can visit more communities next year.
+#q What did Marion Clarke create? | A mobile library | A bookstore | A school | A bus company
+#q Why are the visits important to the communities? | Many have no public library. | Their schools have closed. | They have no internet access. | Children cannot travel to the city.
+#q Where did the idea for the project come from? | A conversation with a former student | A program in another province | A request from the city | A book she read
+#q What can children do at each visit? | Keep one book | Borrow up to ten books | Meet authors | Take reading tests
+#q What does Clarke need now? | Volunteer drivers | More books | A second bus | Solar panels
+
+== L5
+#ctx You will hear a discussion between three members of a family about a holiday gathering.
+Fatima: So, are we hosting the holiday dinner again this year? It's our turn, right?
+Derek: Technically, yes. But I was thinking maybe we could do something different. Last year, you were cooking for two days straight, and you barely sat down during the dinner.
+Chloe: That's true, Mom. You looked exhausted by dessert.
+Fatima: I don't mind cooking. But I'll admit, twenty-two people is a lot for one kitchen.
+Derek: What if we made it a potluck? Everyone brings one dish. We do the turkey, and the rest is shared.
+Fatima: Your sister will say a potluck isn't a real holiday dinner. She's very traditional about these things.
+Chloe: Aunt Layla always brings her famous stuffing anyway. If everyone else just adds one thing, it'll still feel traditional.
+Derek: And we could ask people to sign up for dishes online, so we don't end up with five desserts and no vegetables.
+Fatima: Ha, that happened at the office party. Okay, I like that idea. But where will everyone sit? Our dining table only fits twelve.
+Chloe: We could borrow folding tables from the community centre. They lend them out for free if you're a member.
+Derek: We are members. I'll call them tomorrow.
+Fatima: Alright. Chloe, can you make the online sign-up list? You're better at that than either of us.
+Chloe: Sure. I'll send it to the family group chat tonight.
+#q Why does Derek want to change the dinner plans? | His wife worked too hard last year. | They cannot afford the dinner. | Their house is being renovated. | Fewer people are coming this year.
+#q How many people came to dinner last year? | Twenty-two | Twelve | Twenty | Two
+#q What does Derek suggest? | Each guest brings a dish. | They go to a restaurant. | They hire a caterer. | They have a smaller dinner.
+#q Why does Fatima think Derek's sister may object? | She prefers traditional holiday dinners. | She does not like to cook. | She wants to host this year. | She is very busy.
+#q What is the purpose of the online sign-up? | To avoid too many of the same dish | To collect money for food | To count the number of guests | To choose a date
+#q What problem does Fatima raise about seating? | The dining table is too small. | There are not enough chairs. | The house is too cold. | Some guests cannot use stairs.
+#q Where will the family get extra tables? | From the community centre | From a rental company | From a neighbour | From Aunt Layla
+#q What will Chloe do? | Create the sign-up list | Call the community centre | Cook the turkey | Talk to Aunt Layla
+
+== L6
+#ctx You will hear part of a radio interview about pets in rental housing.
+Host: Today we're discussing a question many renters care about: should landlords be allowed to ban pets? With me are Grant Ellis, who owns several rental buildings, and Chloe Martin, from a tenants' rights organization.
+Grant: Most landlords aren't against pets. But pets can cause real damage. I've had to replace carpets, doors, even entire floors after a tenant left. A damage deposit rarely covers it. And some tenants are allergic, so a pet in one unit can affect neighbours.
+Chloe: Those concerns are real, but a blanket ban is unfair. In some cities, about half of renters have a pet. When they can't find pet-friendly housing, some people end up giving their animals to shelters, and that's heartbreaking. Pets are part of the family.
+Grant: I understand that. What I'd support is allowing landlords to charge a separate pet deposit. Right now, in some provinces, that's not allowed.
+Chloe: A reasonable pet deposit could work, as long as it isn't so high that it becomes a ban in disguise. Ontario already has rules that prevent most no-pet clauses, and the sky hasn't fallen.
+Grant: Well, landlords there will tell you that damage has increased.
+Chloe: Maybe, but I haven't seen any data that proves it. I'd like to see a proper study before we decide.
+#q What is Grant's main concern about pets? | They can damage rental units. | They are noisy at night. | They attract insects. | They increase rent prices.
+#q What does Grant say about damage deposits? | They are often not enough. | They are too high. | They are illegal. | They are always returned.
+#q According to Chloe, what sometimes happens when renters can't find pet-friendly housing? | They give their pets to shelters. | They buy homes instead. | They move to other provinces. | They hide their pets from landlords.
+#q What solution does Grant support? | A separate pet deposit | A ban on large dogs | Higher rent for all tenants | Pet insurance for tenants
+#q What does Chloe say about Ontario? | Most no-pet clauses are not allowed there. | Landlords there charge pet deposits. | Pets are banned there. | Rents are lower there.
+#q What does Chloe want before decisions are made? | Proper research on pet damage | A public vote | More pet-friendly buildings | Input from veterinarians
+
+== R1
+#passage
+Hello Mr. Kwan,
+My name is Rebecca Foster, and I am the coordinator of the Westside Seniors' Club. We meet every Wednesday afternoon at St. Andrew's Church hall, and we have about forty members.
+I am writing to ask whether your bakery, Golden Crust, might be willing to help us with our annual spring tea, which will be held on Saturday, May 10. The tea is our main fundraiser of the year, and the money we raise pays for bus trips and craft supplies throughout the year.
+In the past, our members baked everything themselves. However, many of our most active bakers have moved into care homes or are no longer able to stand in the kitchen for long periods. We were wondering whether you might donate a few dozen pastries, or sell them to us at a reduced price.
+In return, we would be happy to display a sign thanking Golden Crust at the event, and to mention your bakery in our newsletter, which goes to about three hundred families in the neighbourhood. Several of our members have told me they already buy their bread from you every week.
+If you are able to help, we would need the pastries delivered to the church hall by 1 p.m. on the day of the tea. I can be reached at 604-555-0109 most mornings.
+With thanks,
+Rebecca Foster
+#q What is the purpose of Rebecca's letter? | To ask a bakery for help with an event | To order bread for a church | To complain about a bakery | To invite Mr. Kwan to join a club
+#q What does the money from the spring tea pay for? | Trips and craft supplies | Church repairs | Members' medical bills | A new kitchen
+#q Why can't the club bake everything this year? | Many of its bakers are no longer able to. | The church kitchen is closed. | The club has more members. | Baking costs too much.
+#q What does Rebecca offer the bakery? | Publicity at the event and in a newsletter | Free tickets to the tea | A payment in advance | A permanent order for bread
+#q What does Rebecca say about some club members? | They already shop at Golden Crust. | They used to work at the bakery. | They will help deliver the pastries. | They live near the bakery.
+#q What does the club need if the bakery agrees? | Delivery to the hall by early afternoon | A list of ingredients | Someone to serve the pastries | A written contract
+#resp
+Dear Ms. Foster,
+Thank you for your kind letter. My wife and I were [7] to hear that so many of your members enjoy our bread.
+We would be happy to [8] four dozen pastries for your spring tea. Our grandmother was a member of a seniors' club for many years, so this cause is [9] to us.
+Unfortunately, Saturday is our busiest day, and we cannot leave the bakery to make deliveries. Would it be possible for one of your members to [10] the pastries from our shop at noon?
+There is no need to put our name on a sign, but a short [11] in your newsletter would be lovely.
+Warm regards,
+Henry Kwan
+#b 7 | pleased | worried | shocked | annoyed
+#b 8 | donate | sell | bake for sale | deliver
+#b 9 | important | unknown | strange | expensive
+#b 10 | pick up | drop off | bake | return
+#b 11 | mention | complaint | payment | recipe
+
+== R2
+#diagram
+<div class="dg"><h3>Northgate Library — Room Bookings</h3>
+<table><tr><th>Room</th><th>Capacity</th><th>Equipment</th><th>Hourly rate</th><th>Available</th></tr>
+<tr><td>Study Room 1</td><td>4</td><td>Whiteboard</td><td>Free (library card holders)</td><td>Mon–Sat, 9–9</td></tr>
+<tr><td>Study Room 2</td><td>6</td><td>Whiteboard, TV screen</td><td>Free (library card holders)</td><td>Mon–Sat, 9–9</td></tr>
+<tr><td>Maple Room</td><td>20</td><td>Projector, microphone</td><td>$25 (non-profits $10)</td><td>Daily, 9–9</td></tr>
+<tr><td>Cedar Hall</td><td>80</td><td>Stage, sound system, kitchen</td><td>$60 (non-profits $30)</td><td>Fri–Sun, 10–10</td></tr>
+<tr><td>Kids' Corner</td><td>15</td><td>Craft tables, sink</td><td>$15</td><td>Weekends only</td></tr>
+</table><p>Study rooms: maximum 2 hours per day per card. Paid rooms: book at least 7 days ahead.<br>Food allowed in Cedar Hall and Kids' Corner only.</p></div>
+#email
+Hi Tasha,
+I checked the room options at Northgate for our book club's anniversary event. We expect about 50 guests, so the only room big enough is [1]. It also has a kitchen, which is great because we want to serve snacks.
+Since we're a registered non-profit, it will cost us [2] an hour. For four hours, that's $120.
+For our regular monthly meetings with just five of us, I suggest [3], because it's free and has a screen for showing book trailers.
+Just remember we can only use it for [4] at a time.
+Also, for the anniversary, we need to book at least [5] in advance, so let's decide on the date this week.
+Cheers,
+Maya
+#b 1 | Cedar Hall | Maple Room | Kids' Corner | Study Room 2
+#b 2 | $30 | $60 | $10 | $25
+#b 3 | Study Room 2 | Study Room 1 | Maple Room | Kids' Corner
+#b 4 | two hours | four hours | one hour | a full day
+#b 5 | a week | a month | two days | one day
+#q Which room could a children's birthday party with food use on a Sunday? | Kids' Corner | Study Room 1 | Maple Room | Study Room 2
+#q What do you need to use a study room for free? | A library card | A booking one week ahead | Non-profit status | Your own whiteboard
+#q Which paid room can be booked for a Tuesday evening? | Maple Room | Cedar Hall | Kids' Corner | None of them
+
+== R3
+#passage
+A. When people imagine a Canadian winter sport, they usually think of hockey or skiing. But curling, a game in which players slide heavy granite stones across ice toward a target, has a surprisingly devoted following. Canada has about 1,000 curling clubs, more than any other country, and many small towns treat their local rink as a community centre during the long winter months.
+B. Curling began in Scotland in the 1500s, where it was played on frozen ponds and lochs. Scottish immigrants brought the game to Canada in the early 1800s, and the first curling club in North America was founded in Montreal in 1807. Early stones were often irregular river rocks; today's stones, which weigh about 20 kilograms, are made from granite found on a single island off the Scottish coast.
+C. One of the sport's most unusual features is the sweeping. Two players use brooms to brush the ice in front of a moving stone. Sweeping slightly warms the ice, creating a thin layer of water that helps the stone travel farther and straighter. Good sweepers can change where a stone stops by several metres.
+D. Curling also has a strong tradition of good manners. Players shake hands before and after each game, and it is common for the winning team to buy the losing team a drink. Unlike in most sports, players are expected to call their own fouls, and referees are usually present only at major competitions.
+#s Players are trusted to report their own mistakes. | D
+#s The stones used today come from one specific place. | B
+#s Sweeping helps a stone move farther. | C
+#s Curling clubs often serve as social centres in small communities. | A
+#s The game was first played outdoors on frozen water. | B
+#s Canada has more curling clubs than any other nation. | A
+#s Curling is now an Olympic sport. | E
+#s Skilled sweepers can control where a stone ends up. | C
+#s Most curling players learn the game as children. | E
+
+== R4
+#passage
+Is It Time to Rethink Homework Clubs?
+Across Canada, many elementary schools run after-school homework clubs, where students can complete assignments with help from teachers or volunteers. Originally created to support children whose parents work late, these programs are now facing questions about their value.
+Supporters say homework clubs provide a safe, structured place for children between the end of school and the end of their parents' workday. For students who don't have a quiet space or help at home, the clubs can make a real difference. Teachers at one Winnipeg school reported that homework completion rates rose from 60 to 90 percent after a club was introduced.
+Critics argue that the clubs simply extend the school day for children who are already tired. After six hours of lessons, they say, young children need to play, move, and socialize, not sit at a desk for another hour. Some parents also worry that children who attend the club have less time for sports, music, or family activities.
+A few schools have tried a different model. Instead of quiet homework time, their after-school programs mix 30 minutes of homework help with games, outdoor play, and reading for fun. Early feedback from parents has been positive, and students say they look forward to attending. Researchers caution, however, that more study is needed before any model is declared the best.
+#q Why were homework clubs originally created? | To help children of parents who work late | To prepare students for exams | To reduce class sizes | To give teachers extra income
+#q What happened at the Winnipeg school? | More students finished their homework. | The club was cancelled. | Parents complained about the club. | Students' test scores fell.
+#q What do critics say about homework clubs? | Children need time to play after school. | They are too expensive. | Teachers are not qualified. | Clubs are too noisy.
+#q What is true about the new model some schools are trying? | It combines homework help with play. | It removes homework completely. | It is only for older students. | It takes place on weekends.
+#q What do researchers say? | More research is needed. | The new model is clearly the best. | Homework clubs should be closed. | Homework has no benefits.
+#comment
+As a parent of two young children who both work until six, I [6] on our school's homework club. Without it, I honestly don't know what we would do. That said, I [7] with the critics on one point: my seven-year-old is exhausted by the end of the day. When our school [8] the new model with games and outdoor time, her attitude changed completely. She used to [9] going, but now she asks if she can stay longer. I hope other schools will [10] this approach.
+#b 6 | depend | comment | insist | spend
+#b 7 | agree | argue | disagree | compete
+#b 8 | introduced | cancelled | criticized | ignored
+#b 9 | dread | love | remember | enjoy
+#b 10 | consider | reject | report | forget
+
+== W1
+#title Thanking a Neighbour
+#info While you were away on vacation for two weeks, your neighbour helped you in several ways. You want to thank them.
+#task Write an email to your neighbour in about 150-200 words. Your email should do the following things:
+#point Thank your neighbour for their help.
+#point Describe how their help made a difference.
+#point Suggest a way to repay them.
+#sample
+Dear Mrs. Lindqvist,
+I just wanted to send you a proper thank-you for everything you did while we were in Portugal. We got home late on Sunday night, and it was such a relief to find everything in perfect order.
+I know that collecting our mail and watering the tomato plants every day took a lot of your time, especially during that heat wave. When we left, I was sure the garden would be dead by the time we returned, but the tomatoes are bigger than ever. More importantly, I heard from Mr. Ahmed that you noticed water dripping from our basement window and called the plumber right away. If you hadn't acted so quickly, the leak could have caused serious damage to our floors and furniture.
+We would love to thank you properly. Would you and your husband like to come over for dinner next Saturday? I'll make the Portuguese seafood stew I learned to cook on our trip. And of course, whenever you go away, we will be very happy to look after your house and your cat.
+With warm thanks,
+Ingrid Sousa
+== W2
+#title School Uniforms
+#info A local school board is considering whether students in public high schools should be required to wear uniforms. Parents and residents are invited to share their opinion.
+#optA Require students to wear uniforms.
+#optB Continue to let students choose their own clothes.
+#sample
+I believe Option B is better. Students should continue to choose their own clothes.
+First, choosing their own clothes allows teenagers to express their personality. High school is an important time for young people to develop their identity, and the way they dress is part of that. A uniform would take away one of the few areas where students can make their own decisions.
+Second, uniforms create extra costs for families. Supporters say uniforms save money, but in reality, students still need regular clothes for weekends and activities. Parents would have to buy several sets of uniforms every year as their children grow, often from one expensive supplier.
+Finally, the main arguments for uniforms, such as reducing bullying, are not strongly supported by evidence. Students who want to tease others will always find something else, like shoes, phones or hairstyles. It would be more effective to invest in anti-bullying programs and a clear dress code that bans offensive clothing.
+For these reasons, I think the school board should not require uniforms and should instead focus on reasonable dress guidelines.
+
+== S1
+#text A friend of yours has trouble sleeping at night. Give your friend some advice.
+#sample
+I'm sorry you've been having trouble sleeping, that can really affect your whole day. I have a few suggestions that helped me. First, try to go to bed and wake up at the same time every day, even on weekends. Your body likes routine, and after a couple of weeks it will start feeling sleepy at the right time. Second, put your phone away at least an hour before bed. The bright screen keeps your brain awake, and scrolling through social media makes it hard to relax. Read a paper book or listen to calm music instead. Third, think about caffeine. Coffee or energy drinks in the afternoon can stay in your system for many hours, so try to stop after lunch. Also, keep your bedroom cool, dark and quiet. And if you can't fall asleep after twenty minutes, get up and do something boring until you feel tired. If nothing helps after a few weeks, it's a good idea to talk to your doctor.
+== S2
+#text Talk about a time when you received a gift that was very special to you. What was it, and why was it special?
+#sample
+The most special gift I've ever received was a handmade quilt from my grandmother when I moved to Canada. Before I left, she spent almost six months sewing it, and she didn't tell anyone. On my last night at home, she gave it to me in a big box. Every square of the quilt was made from old clothes that belonged to people in our family. There was a piece of my grandfather's shirt, a piece of my mother's wedding dress, and even a square from my favourite pyjamas when I was a child. She also stitched my name and the date in the corner. I cried when I opened it. During my first winter in Toronto, I felt very lonely, and I used that quilt every night. It felt like my whole family was with me. It's special because it shows how much love and time she put into it, and it still reminds me where I come from.
+== S3
+#scene bg=snow
+⛸️ 30 70 36
+🧑‍🤝‍🧑 34 56 54
+⛄ 70 58 60
+🧒 82 66 40
+🛷 58 80 40
+🌲 8 26 70
+🌲 92 22 64
+☕ 18 76 30 Hot chocolate
+🏠 50 20 60
+❄️ 26 10 24
+❄️ 70 8 24
+#sample
+This picture shows a fun winter day outdoors. It looks like it's snowing a little, because there are snowflakes in the sky. In the background, at the top centre, there's a small house surrounded by tall pine trees on both sides. On the left side of the picture, two people are ice skating together on what is probably a frozen pond, holding hands. Near the bottom left corner, someone has left a cup of hot chocolate on the snow, maybe to warm up later. On the right side, a child is standing next to a big snowman with a carrot nose, probably admiring the work they just finished. In front of the snowman there's an empty sled, so maybe the kids were sledding down a hill earlier. Overall, it looks cold but very cheerful, and everyone seems to be enjoying the winter weather together.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=store
+🧑 30 58 60
+🛒 44 70 44
+🥫 66 40 40 Tall stack of cans
+🥫 66 26 40
+🥫 66 12 40
+👦 80 66 44
+⚽ 72 80 24
+#sample
+In this picture, a man is pushing a shopping cart in a grocery store, and he's looking at his shopping list. Right in front of him there's a very tall pyramid of cans, stacked almost to the ceiling. On the right side, a young boy is kicking a soccer ball, even though he's inside the store. The ball is rolling toward the bottom of the stack. I think the ball will probably hit the cans at the bottom, and the whole tower will start to fall down with a loud crash. Cans will roll everywhere, maybe even into the man's cart. The man will jump back in surprise, and a store employee will probably come running to see what happened. The boy's parent will most likely appear, apologize, and make him help pick up the cans. Hopefully nobody gets hurt, but the boy will probably learn not to play soccer in a store again.
+== S5
+#scenario You are choosing a summer job. You have two offers. Choose the one you prefer.
+#a Lifeguard at a city pool | $19/hour, 25 hours a week, outdoors, 10-minute bike ride from home.
+#b Office assistant at a law firm | $17/hour, 35 hours a week, indoors, 45 minutes by bus.
+#persuade Your friend thinks you should take the other job. Persuade your friend that your choice is better.
+#sample
+I know you think the law firm job looks more professional, but I'm sure the lifeguard job is the better choice for me this summer. First, it pays more per hour, nineteen dollars instead of seventeen. Even though the office job has more hours, I would spend an hour and a half on the bus every day. If you count that time, the lifeguard job actually pays better for the time I give up. Second, I'd be outside all summer and get exercise, instead of sitting at a desk under fluorescent lights. After a whole year of studying indoors, I really need that. And the pool is only ten minutes by bike, so I save money on bus fares too. As for experience, being a lifeguard shows responsibility. I'll be in charge of people's safety, and employers respect that. With fewer hours, I can also take an online course this summer. So overall, I think the lifeguard job gives me more money, more health and more free time.
+== S6
+#situation You ordered a cake for your mother's 60th birthday party, which is tomorrow. When you pick it up, the bakery has written the wrong name on it, and the decorations are not what you ordered.
+#a Talk to the bakery manager and ask them to fix the cake today.
+#b Talk to your sibling and explain that you need help finding another cake before the party.
+#sample
+Hi, excuse me, are you the manager? I just picked up the cake I ordered last week for my mother's sixtieth birthday, and unfortunately there are a couple of problems. The cake says "Happy Birthday Margaret," but my mother's name is Marguerite. I wrote it clearly on the order form, and I have a copy right here. Also, I ordered purple flowers with gold leaves, but these flowers are pink and there's no gold at all. The party is tomorrow at noon, and we've invited thirty people, so I really need this to be right. Is there any way your decorator could fix the name and the flowers this afternoon? I'm happy to wait or come back later today, whatever works best for you. I understand mistakes happen, and I've always loved your cakes, which is why I chose you for such an important day. Thank you so much for your help.
+== S7
+#q Some people prefer to live in a big city, while others prefer a small town. Which do you prefer, and why?
+#sample
+Personally, I prefer living in a small town, and I have two main reasons. First, the cost of living is much lower. In a big city like Vancouver or Toronto, most of your salary goes to rent, and many people my age can't even dream of buying a home. In a small town, I can afford a house with a yard and still save money every month. Second, the quality of life feels better to me. There's less traffic, less noise and less stress. I can drive to work in ten minutes instead of sitting in traffic for an hour. People also know each other. When I go to the grocery store, I usually meet a neighbour and have a short chat, and that sense of community is important to me. Of course, big cities offer more jobs, restaurants and cultural events, and I enjoy visiting them. But for everyday life, I would choose a small town, because it lets me live a calmer and more affordable life.
+== S8
+#text You are looking for a birthday gift for your father, who loves fishing. You saw the unusual item below at a store. Call your mother and describe it in detail. She cannot see it.
+#scene bg=plain
+🧢 36 44 84
+🐟 64 36 52
+🔋 64 70 30
+#sample
+Hi Mom, I'm at the sports store, and I found something funny for Dad's birthday. It's a baseball cap with a little fish on the front, a big plastic bass, sticking out from the cap. The cap itself is dark green, like the colour of a fishing boat, and it's adjustable at the back. But the special thing is that the fish actually moves. There's a small button on the side of the cap, and when you press it, the fish's mouth opens and closes and its tail flaps, and it sings a silly song about going fishing. It runs on a small battery that's hidden inside the cap. It's a joke gift, obviously, but I think Dad would laugh so much. He could wear it at the cottage, or at least put it on the shelf with his fishing trophies. It costs twenty-four dollars. Do you think he would like it, or is it too silly?

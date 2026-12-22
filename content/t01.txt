@@ -1,0 +1,303 @@
+@title Practice Test 1
+@speakers Narrator:N Maya:F Daniel:M Clerk:F Priya:F Tom:M Host:M Reporter:F Grace:F Omar:M Lena:F Speaker:M
+
+== L1
+#ctx You will hear a conversation between a woman and a man at a community centre front desk.
+#sec
+Maya: Hi, excuse me. I think I left my phone in the gym yesterday evening. I was at the seven o'clock yoga class.
+Daniel: Oh, okay. Let me check the lost and found box. What does it look like?
+Maya: It's a black phone in a bright green case. There's a little sticker of a cat on the back.
+Daniel: Hmm, I don't see a green case here. We do have a few phones, but they're all in clear or grey cases. Did anyone from the class send you a message about it?
+Maya: No, nobody has. I called it a few times this morning, but it goes straight to voicemail. The battery was almost dead, so that makes sense.
+Daniel: Right. Well, the evening cleaning staff sometimes put things in the office instead of the box. The office manager comes in at noon.
+#q What is the woman's problem? | She cannot find her phone. | She missed her yoga class. | Her phone case is broken. | She lost her membership card.
+#q Why does the woman's phone go straight to voicemail? | The battery was low. | Someone turned it off. | It is in a gym locker. | She blocked the number.
+#q Where might the phone be? | In the office | In the gym | In the yoga room | In the parking lot
+#sec
+Maya: So should I just come back at noon?
+Daniel: You could, but I can save you the trip. Leave me your email address and I'll ask the manager as soon as she arrives. If it's there, I'll put it in a sealed envelope with your name on it.
+Maya: That would be great. Actually, could you call my husband instead? I don't check my email without my phone, obviously.
+Daniel: Ha, of course. What's his number?
+Maya: It's 604-555-0182. His name is Marco.
+Daniel: Got it. And if it isn't in the office, I'll check the security video from last night. We only keep it for forty-eight hours, though, so we'd have to do it today.
+#q What does the man offer to do? | Ask the manager and contact her | Drive the phone to her home | Lend her a phone for the day | Call her phone company
+#q Why does the woman ask him to call her husband? | She cannot read email without her phone. | Her husband owns the phone. | Her husband works nearby. | She does not have an email address.
+#q Why must the security video be checked today? | It is only kept for two days. | The manager is away tomorrow. | The centre closes early tomorrow. | The camera will be repaired.
+#sec
+Daniel: Oh, wait a second. My co-worker just texted me. She found a phone in the women's change room this morning. Black, green case.
+Maya: The change room! I completely forgot I went in there to get my water bottle. Thank goodness.
+Daniel: She's on her break, but she'll be back in ten minutes. You'll need to show some ID before we can give it to you. That's our policy.
+Maya: No problem. I have my driver's licence. I'll grab a coffee from the café and come back.
+#q Why must the woman wait? | The co-worker who has the phone is on a break. | The office is locked. | She needs to bring her ID from home. | The phone is being charged.
+#q What will the woman probably do next? | Buy a coffee | Go home to get her licence | Return to the change room | Call her husband
+
+== L2
+#ctx You will hear a conversation between two neighbours about a community garden.
+Priya: Tom! I heard you got a plot in the community garden this year. Congratulations.
+Tom: Thanks! I've been on the waiting list for almost three years. I'd honestly forgotten about it until they called me last week.
+Priya: Three years? Wow. What are you going to grow?
+Tom: Mostly tomatoes and beans. My daughter wants strawberries, but the plot is only two metres by three, and strawberries spread everywhere.
+Priya: You could put them in a hanging basket on your balcony. That's what I did, and the birds can't reach them as easily.
+Tom: That's a smart idea. The only thing that worries me is the water. The taps at the garden are only turned on in the mornings, and I work early shifts until July.
+Priya: My plot is right next to yours, isn't it? Number fourteen? I'm there every morning with my dog anyway. I could water yours on weekdays.
+Tom: Are you sure? That's a lot to ask.
+Priya: Not at all. You can pay me in tomatoes.
+Tom: Deal. And on weekends I'll do both of ours so you can sleep in.
+#q! How long was the man on the waiting list? | Almost three years | One week | About one year | Since July
+#q Why doesn't the man want to grow strawberries in the plot? | They take up too much space. | His daughter does not like them. | Birds eat them. | They need too much water.
+#q What problem does the man have? | He cannot get to the garden when the water is on. | His plot is too far from his home. | He does not own a hose. | The taps in the garden are broken.
+#q What does the woman offer? | To water his plot on weekdays | To lend him her dog | To share her plot with him | To buy his tomatoes
+#q What do the speakers agree on? | They will help each other with watering. | They will grow strawberries together. | They will switch plots. | They will walk their dogs together.
+
+== L3
+#ctx You will hear a presentation at an information session for new library volunteers.
+Lena: Good evening, everyone, and welcome to the Westbrook Public Library volunteer program. My name is Lena, and I coordinate our volunteers. Tonight I want to go over the three main roles you can choose from.
+Lena: The first role is the Homework Club. Twice a week, after school, volunteers help children in grades three to seven with reading and math. You don't need to be a teacher, but you do need patience, and you'll need a police information check, which the library pays for.
+Lena: The second role is Tech Help. Many of our older visitors want to learn how to use tablets, send photos to their grandchildren, or book appointments online. These sessions are one-on-one and last about forty-five minutes. If you enjoy explaining things slowly and clearly, this is a great fit.
+Lena: The third role is the Book Delivery Service. Volunteers bring library books to people who can't leave their homes because of illness or disability. You'll need your own car and a clean driving record, and we'll cover your gas with a small monthly payment.
+Lena: All volunteers are asked to commit to at least three hours a week for six months. We know that's a real commitment, but our visitors build relationships with you, and it's hard on them when volunteers change too often.
+Lena: Before you leave tonight, please fill in the yellow form at the back of the room. Mark your first and second choice. Training for all roles begins on the first Saturday of next month.
+#q What is the main purpose of the session? | To explain volunteer roles | To recruit new teachers | To introduce a new library | To raise money for programs
+#q What is required for the Homework Club? | A police information check | A teaching certificate | A university degree | Experience with computers
+#q Who mainly uses the Tech Help service? | Older visitors | Children in grades three to seven | Library staff | New immigrants
+#q What will Book Delivery volunteers receive? | Money to help pay for gas | A library car | Free books | A parking permit
+#q Why does the library ask for a six-month commitment? | Visitors become attached to volunteers. | Training is very expensive. | The program has a long waiting list. | Volunteers must pass an exam.
+#q What should people do before leaving? | Complete a form with their choices | Sign up for a Saturday training session online | Meet the volunteer coordinator individually | Pay a registration fee
+
+== L4
+#ctx You will hear a news report.
+Reporter: Residents of Cedar Falls woke up to an unusual sight on Tuesday morning: hundreds of rubber ducks floating down the Maple River. The ducks were part of the town's annual charity duck race, which was supposed to take place on Saturday.
+Reporter: According to organizers, a storage shed near the riverbank was damaged by strong winds overnight. The door blew open, and about eight hundred numbered ducks were carried into the water.
+Reporter: Town volunteers spent the morning collecting the ducks with fishing nets, and a local kayak club offered to help. By noon, all but about forty ducks had been recovered.
+Reporter: Event coordinator Janet Holt says the race will still go ahead as planned. Each duck has a number that matches a ticket sold to the public, and missing ducks will be replaced with new ones carrying the same numbers. Money raised this year will go to the Cedar Falls food bank.
+Reporter: Holt added, with a laugh, that some residents have suggested the town make the early release a tradition, calling it a practice race.
+#q! What happened to the ducks? | Wind opened a shed and they floated away. | Children released them as a joke. | They were stolen from a truck. | A flood carried them from a park.
+#q Who helped collect the ducks? | A kayak club | The police | Firefighters | The food bank
+#q! By noon, about how many ducks were still missing? | About forty | About eight | About eighty | About eight hundred
+#q What will happen to the missing ducks? | They will be replaced with new ducks with the same numbers. | Their ticket holders will get refunds. | They will be left out of the race. | Residents will be asked to search for them.
+#q How did some residents react to the event? | They found it funny. | They were angry. | They asked for the race to be cancelled. | They complained about the shed.
+
+== L5
+#ctx You will hear a discussion between three co-workers about planning an office event.
+Grace: Okay, so we need to decide what to do for the team's end-of-year event. Last year we did the restaurant dinner, and honestly, half the people left after an hour.
+Omar: That's because it was on a Thursday night. People have kids, and they had to get home. I think the timing matters more than the activity.
+Lena: I agree with Omar. What if we do something during work hours? Like a long lunch on a Friday afternoon, and then everyone just goes home after?
+Grace: The managers might not love losing a whole afternoon of work.
+Omar: Actually, I already asked Mr. Patel about that. He said one afternoon is fine as long as the customer service phones are covered.
+Lena: We could ask for two volunteers to cover the phones and give them an extra day off later. People would probably jump at that.
+Grace: Good idea. Now, what about the activity? I was thinking an escape room. There's a new one downtown that takes groups of up to twenty.
+Lena: Escape rooms can be stressful. Not everybody likes being locked in a room solving puzzles under time pressure.
+Omar: What about a cooking class? Everyone makes their own lunch together. It's active, but nobody feels tested.
+Grace: Hmm. We have three people with food allergies, though. We'd need to check the menu carefully.
+Lena: Most cooking schools can adjust the menu if you tell them a week in advance. I did one for my sister's birthday, and they were really flexible.
+Grace: Alright. Then let's go with the cooking class. Omar, can you get prices from two or three places? Lena, can you collect the allergy information privately, so nobody has to share it in front of the group?
+Lena: Sure.
+Omar: I'll have prices by Wednesday.
+#q Why did people leave last year's event early? | It was on a weeknight. | The food was poor. | The restaurant was too far away. | It started too late.
+#q What does Lena suggest about timing? | Holding the event during a Friday afternoon | Moving the event to a Saturday | Starting the event earlier in the evening | Holding two separate events
+#q What did Mr. Patel say? | An afternoon off is fine if the phones are covered. | The budget has been reduced. | Managers must attend the event. | The event must be held off-site.
+#q How does Lena suggest getting the phones covered? | Offer volunteers an extra day off later | Hire a temporary worker | Let the managers answer the phones | Forward the calls to another office
+#q Why does Lena object to an escape room? | Some people find it stressful. | It is too expensive. | It is too far from the office. | It only takes small groups.
+#q What concern does Grace raise about a cooking class? | Some employees have food allergies. | It takes too long. | It is not active enough. | There are no cooking schools nearby.
+#q What will Omar do? | Compare prices from a few cooking schools | Book the escape room | Speak to Mr. Patel again | Collect allergy information
+#q Why should Lena collect the allergy information privately? | So people do not have to share it publicly | Because the managers asked her to | Because she is the team's first-aid officer | So she can choose the menu herself
+
+== L6
+#ctx You will hear part of a radio talk show about homework in elementary schools.
+Host: Welcome back. Today we're asking a simple question: should elementary schools stop giving homework? With me is Dr. Grace Liu, an education researcher, and Omar Haddad, a grade four teacher and father of two.
+Grace: Thanks for having me. The research on homework for young children is actually quite clear. For students in elementary school, homework has very little effect on test scores. The benefits really only appear in high school. Meanwhile, homework can cause stress at home, and it takes time away from play, sleep, and family activities that matter for development.
+Omar: I understand the research, and I agree that hours of worksheets don't help anyone. But I don't think the answer is zero. A small amount of reading at home builds a habit. When I give fifteen minutes of reading a night, I see students who start to love books.
+Grace: Reading for pleasure is wonderful, and I would never call that harmful. My concern is when it becomes an assignment with a log that parents have to sign. Then it becomes another chore.
+Omar: That's fair. I've stopped using reading logs myself. But I also hear from parents who want to know what their children are learning. Homework is one of the few windows they have into the classroom.
+Grace: Schools could provide that window in other ways, like short weekly updates or student portfolios. We shouldn't use homework as a communication tool.
+Host: So it sounds like you both agree that large amounts of homework aren't helpful.
+Omar: Absolutely. Where we differ is whether a little bit has value.
+#q! What does Grace say about homework in elementary school? | It has little effect on test scores. | It improves test scores slightly. | It should be replaced by tests. | It helps students sleep better.
+#q What does Omar think about reading at home? | It can help students develop a habit. | It should be done with a parent. | It should be replaced by worksheets. | It is less useful than math practice.
+#q What is Grace's concern about reading logs? | They turn reading into a chore. | Students lie about their reading. | They take teachers too long to check. | Parents forget to sign them.
+#q Why do some parents want homework, according to Omar? | To see what their children are learning | To keep their children busy | To prepare for high school exams | To reduce screen time
+#q What alternative does Grace suggest? | Weekly updates or portfolios | Monthly parent meetings | Online tests | Longer school days
+#q What do the speakers agree on? | Large amounts of homework are not helpful. | Homework should be banned completely. | Reading logs are useful. | Test scores are the best measure of learning.
+
+== R1
+#passage
+Dear Ms. Okafor,
+I hope you are settling into the neighbourhood. My name is Gerald Brandt, and I live in the yellow house to the left of yours, at number 41. I am writing about the wooden fence between our two back yards.
+As you may have noticed, several boards near the garden shed have come loose, and part of the fence is leaning toward my side. My dog, Biscuit, has already squeezed through the gap twice. I apologize if he ran through your vegetable beds. He is friendly but very curious.
+The previous owners of your house and I shared the cost of repairs whenever the fence needed work. I have received a quote of $1,200 from a local company, Ridgeline Fencing, to replace the damaged section. They have done good work for me before. If you agree, we could each pay half. If you would prefer to get your own quote, I completely understand.
+Ridgeline can start next Monday, but they need an answer by Thursday. In the meantime, I have tied a piece of plywood across the gap, so Biscuit should stay on my side.
+Please feel free to knock on my door any evening after six, or call me at 250-555-0147.
+Warm regards,
+Gerald Brandt
+#q Why did Gerald write the letter? | To discuss repairing a shared fence | To complain about a noisy dog | To welcome a new neighbour to a party | To ask for help with his garden
+#q What problem has the damaged fence caused? | Gerald's dog has gone into Ms. Okafor's yard. | Ms. Okafor's vegetables have died. | The garden shed has fallen over. | Gerald's children have been hurt.
+#q How did Gerald and the previous owners handle repairs? | They divided the costs. | Gerald paid for everything. | The city paid for repairs. | They did the work themselves.
+#q What does Gerald say about getting another quote? | Ms. Okafor is welcome to get one. | It would cost too much. | Ridgeline will not allow it. | He has already received three quotes.
+#q What has Gerald done for now? | Blocked the gap with plywood | Kept his dog inside the house | Removed the loose boards | Built a new section of fence
+#q Why does Ridgeline need an answer by Thursday? | So they can start work on Monday | Because prices will rise after Thursday | Because Gerald is leaving town | Because the city requires it
+#resp
+Dear Mr. Brandt,
+Thank you for your kind letter, and please don't worry about Biscuit. He has only [7] a few of my lettuce plants, and my children loved meeting him.
+I agree that the fence needs repairs, and I am happy to [8] the cost with you. Since Ridgeline has done good work for you before, I don't see any need to get another [9].
+I will be away on business until Wednesday night, so I won't be able to visit you in the evenings this week. Instead, I will [10] you on Wednesday at around nine to confirm.
+By the way, I noticed the gap is still a little open at the bottom. You might want to add a brick or two so that Biscuit doesn't [11] under the plywood.
+Best wishes,
+Adaeze Okafor
+#b 7 | stepped on | painted | eaten | planted
+#b 8 | share | refuse | double | avoid
+#b 9 | quote | dog | fence | neighbour
+#b 10 | call | visit | email his company | meet
+#b 11 | dig | jump | bark | sleep
+
+== R2
+#diagram
+<div class="dg"><h3>Riverside Recreation Centre — Summer Day Camps (Ages 6–12)</h3>
+<table><tr><th>Camp</th><th>Dates</th><th>Hours</th><th>Ages</th><th>Price / week</th><th>Notes</th></tr>
+<tr><td>Splash &amp; Swim</td><td>July 3–7</td><td>9:00–3:00</td><td>6–9</td><td>$210</td><td>Must pass swim test on day 1</td></tr>
+<tr><td>Junior Chefs</td><td>July 10–14</td><td>9:00–12:00</td><td>8–12</td><td>$165</td><td>Ingredients included</td></tr>
+<tr><td>Nature Explorers</td><td>July 10–14</td><td>9:00–3:00</td><td>6–12</td><td>$190</td><td>Includes one bus trip to Bear Lake</td></tr>
+<tr><td>Robotics Lab</td><td>July 17–21</td><td>9:00–3:00</td><td>10–12</td><td>$240</td><td>Limited to 12 campers</td></tr>
+<tr><td>Art Studio</td><td>July 17–21</td><td>1:00–4:00</td><td>6–12</td><td>$150</td><td>Wear old clothes</td></tr>
+</table><p>Before-care (7:30–9:00): $25/week. After-care (3:00–5:30): $35/week.<br>Siblings: 10% off the second child's camp fee.<br>Register by June 15 — fees rise by $20 after this date.</p></div>
+#email
+Hi Laura,
+Thanks for sending the camp schedule! I think we've figured out the summer. Jonah is only seven, so he can't join [1] yet, which is a shame because he loves building things. But he's a strong swimmer, so I've signed him up for Splash & Swim the first week.
+For the second week, I was going to put Jonah in Junior Chefs, but he's too young. So he'll do [2] instead, and he's excited about the bus trip.
+Ellie is eleven, so she'll join him in that camp, and we'll get [3] off her fee.
+Since both of us work until five, we'll need to pay for [4] every week as well.
+I'm trying to finish everything soon, because if we register after June 15, each camp will cost [5] more.
+Talk soon,
+Megan
+#b 1 | Robotics Lab | Art Studio | Junior Chefs | Nature Explorers
+#b 2 | Nature Explorers | Art Studio | Splash & Swim | Robotics Lab
+#b 3 | 10% | $25 | $20 | 20%
+#b 4 | after-care | before-care | lunch | the bus
+#b 5 | $20 | $25 | $35 | 10%
+#q Which camp would suit a child whose parent can only drop off after lunch? | Art Studio | Junior Chefs | Splash & Swim | Nature Explorers
+#q What must campers do on the first day of Splash & Swim? | Pass a swim test | Bring their own ingredients | Wear old clothes | Take a bus to Bear Lake
+#q Why might a 12-year-old fail to get into Robotics Lab? | It has a limited number of spaces. | It is only for children aged 6 to 9. | It runs only in the mornings. | It requires a swim test.
+
+== R3
+#passage
+A. Across Canada, a growing number of city residents are keeping honeybees on rooftops, balconies, and in back yards. In Toronto alone, the number of registered urban hives has more than tripled over the past decade. Supporters say urban beekeeping helps people reconnect with nature and produces honey that reflects the flowers of a specific neighbourhood.
+B. However, scientists have begun to raise concerns. Honeybees are not native to North America, and in cities with many hives, they may compete with wild bees for the same flowers. Canada has more than 800 species of native bees, many of which are solitary and nest in the ground or in hollow plant stems. Some researchers argue that if people want to help pollinators, planting native flowers is more effective than adding more honeybee colonies.
+C. Keeping bees in a city also comes with rules. Most municipalities require hives to be registered, placed a minimum distance from property lines, and kept with a water source nearby so that bees do not visit neighbours' pools or bird baths. Beekeepers must also inspect hives regularly for diseases and parasites, such as the varroa mite, which can spread quickly between colonies.
+D. Beginners are encouraged to take a course before buying equipment. Starter kits, including a hive box, protective suit, and tools, typically cost between $500 and $900, and a colony of bees is purchased separately. Many local beekeeping associations offer mentorship programs, pairing new beekeepers with experienced ones for their first season.
+#s Some types of native bees live alone. | B
+#s Bees should have access to water to avoid bothering neighbours. | C
+#s The number of hives in one Canadian city has increased greatly. | A
+#s The cost of equipment does not include the bees. | D
+#s Honey from city hives can taste different depending on the area. | A
+#s Growing certain plants may be a better way to support pollinators. | B
+#s Urban beekeepers have to pay an annual registration fee. | E
+#s Experienced beekeepers can guide newcomers. | D
+#s Some diseases can move from one hive to another. | C
+
+== R4
+#passage
+Is the Four-Day Work Week Here to Stay?
+When a mid-sized software company in Halifax announced last year that its employees would work four days a week for the same pay, many business owners were skeptical. Twelve months later, the company reports that productivity has stayed the same, sick days have fallen by nearly a third, and it has received three times as many job applications as before.
+The idea is not new, but it has gained attention since several large trials in Europe reported similar results. Supporters argue that a shorter week forces teams to cut unnecessary meetings and focus on important work. Employees, they say, return on Monday rested and more motivated.
+Critics point out that the model does not suit every industry. Hospitals, restaurants, and retail stores need staff present every day, and reducing hours would mean hiring more people. Small businesses, in particular, may not be able to afford that. Others worry that squeezing five days of work into four simply creates longer, more stressful days.
+Labour economist Dr. Rachel Moreau suggests a middle path. "Instead of debating four days versus five, companies should experiment with flexibility," she says. "For some teams that may be a shorter week. For others, it might mean choosing their own hours or working from home on certain days." She warns, however, that any change should be tested carefully and measured, not introduced because it is fashionable.
+#q What happened at the Halifax company after one year? | Employees took fewer sick days. | Productivity increased sharply. | Salaries were reduced. | Several employees quit.
+#q According to supporters, why can a four-day week work? | It encourages teams to remove unneeded meetings. | It allows companies to hire fewer workers. | It lets employees work longer hours. | It reduces the cost of office space.
+#q Why might hospitals find a four-day week difficult? | They need staff available every day. | Their employees prefer longer shifts. | They already have too many workers. | They are not allowed to change hours.
+#q What concern do some critics have? | Workdays may become longer and more stressful. | Employees will become lazy. | Productivity will fall in Europe. | Fewer people will apply for jobs.
+#q What does Dr. Moreau recommend? | Testing different flexible arrangements | Adopting the four-day week everywhere | Keeping the traditional five-day week | Letting the government decide
+#comment
+I run a small bakery with six employees, and I read this article with interest. A four-day week would be [6] for us, because we are open seven days and I can't afford to hire more staff. Still, I agree with Dr. Moreau that we should [7] different ideas. Last spring, I let my bakers choose between early and late shifts, and they were much [8]. Two of them even told me they had stopped looking for other jobs. I think the real lesson is that workers want some [9] over their schedules. It doesn't have to be a [10] change to make a difference.
+#b 6 | difficult | perfect | cheaper | required
+#b 7 | try | ignore | ban | copy
+#b 8 | happier | slower | angrier | busier
+#b 9 | control | money | training | free time
+#b 10 | huge | small | sudden | temporary
+
+== W1
+#title Problem with Your Apartment Heating
+#info It is the middle of winter. For the past week, the heating in your apartment has not been working properly. You have already told the building manager once, but nothing has been done.
+#task Write an email to your building manager in about 150-200 words. Your email should do the following things:
+#point Describe the problem with the heating.
+#point Explain how this problem is affecting you.
+#point Say what you would like the manager to do, and by when.
+#sample
+Dear Mr. Rossi,
+I am writing to follow up on the heating problem in Apartment 304, which I first reported to you last Monday. Since then, nothing has changed. The radiators in the living room and bedroom only become slightly warm for an hour in the morning, and the rest of the time they are completely cold. The temperature inside has dropped to about 15 degrees.
+This situation is making daily life very difficult. I work from home three days a week, and I have had to wear my winter coat at my desk. My young son has also caught a cold, and our doctor told us that the cold apartment is not helping him recover. We have been running a small electric heater, which has increased our electricity bill.
+I would appreciate it if you could send a qualified technician to inspect the heating system by this Friday at the latest. If the repair will take longer, could you please provide a temporary heater for the bedroom in the meantime?
+Thank you for your attention. I look forward to hearing from you soon.
+Sincerely,
+Hana Kim
+== W2
+#title Community Centre Funding
+#info Your city has a small amount of money to improve the local community centre. Residents are being asked to vote on how the money should be spent.
+#optA Build a new indoor playground for young children.
+#optB Renovate the old fitness room with new equipment.
+#sample
+I would prefer that the city use the money to renovate the old fitness room, for two main reasons.
+First, the fitness room would benefit people of all ages. Teenagers, working adults, and seniors could all use new treadmills, bikes, and weights. An indoor playground, on the other hand, would only serve families with children under about eight years old. Since the money comes from all taxpayers, I think it should be spent on something that most residents can enjoy.
+Second, affordable exercise options are important for public health. Private gyms in our area charge more than fifty dollars a month, which many people cannot afford. A modern fitness room at the community centre would give low-income residents a safe and cheap place to stay active during our long winters. This could reduce health problems in the future.
+I understand that parents of young children need places to go in winter as well. However, our city already has two indoor play areas at the library and the shopping mall. Therefore, I believe renovating the fitness room is the better choice for the community as a whole.
+
+== S1
+#text A friend of yours wants to start running but has never exercised regularly before. Give your friend some advice about how to get started.
+#sample
+That's great that you want to start running! My first piece of advice is to start slowly. Many beginners try to run too far on the first day and then they get sore and give up. Try a walk-run plan: walk for two minutes, then run for one minute, and repeat that for about twenty minutes. Every week you can run a little longer. Second, get proper running shoes. Go to a sports store where they can watch you walk and recommend the right shoes, because the wrong shoes can hurt your knees. Third, make a schedule. Pick three days a week, like Monday, Wednesday and Saturday, and put them in your calendar like appointments. It also helps to find a running partner, because it's harder to skip a run when someone is waiting for you. And finally, don't worry about speed at all. Just focus on going regularly. In a couple of months you'll be surprised at how much easier it feels.
+== S2
+#text Talk about a time when you helped a stranger. Describe what happened and how you felt.
+#sample
+A couple of years ago I was waiting for the bus downtown when I noticed an elderly man who looked very confused. He was holding a piece of paper and looking at all the street signs. I asked him if he needed help, and he told me he had an appointment at a hospital clinic but he had gotten off the bus at the wrong stop. His English wasn't very strong and his phone battery was dead. I looked up the address on my phone and saw that the clinic was about fifteen minutes away on foot. Since my bus wasn't coming for twenty minutes anyway, I decided to walk with him. On the way, he told me about his grandchildren and how he had moved to Canada to be near them. When we arrived, he thanked me so many times and even tried to give me money, which I refused. I was late for my own plans that day, but I felt really good. It reminded me how much a small act of kindness can matter to someone.
+== S3
+#scene bg=park
+🌳 6 18 70
+🌳 88 14 64
+⛲ 48 30 54
+🧺 22 74 36
+👨‍👩‍👧 30 62 46
+🐕 62 72 34
+⚽ 74 80 22
+🧒 82 66 40
+🚲 92 52 40
+👵 12 46 36 Bench
+🌭 58 46 34 Food cart
+☀️ 74 6 34
+#sample
+This picture shows a busy park on a sunny day. In the centre of the picture there's a large fountain, and around it people are enjoying the nice weather. On the left side, near the bottom, a family of three is sitting on the grass next to a picnic basket, probably having lunch together. Just behind them, an elderly woman is sitting on a bench, relaxing in the sun. On the right side, a boy is playing with a soccer ball, and a dog is running toward the ball as if it wants to join the game. Further back on the right, someone has parked a bicycle near the path. In the middle of the park there's a food cart selling hot dogs, so people can grab a snack. There are also tall trees on both sides of the picture, giving some shade. Overall, it looks like a peaceful and happy weekend afternoon where people of all ages are spending time outdoors.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🌳 8 20 70
+🧺 40 72 40
+🥪 50 74 26
+🍰 32 76 26
+👨‍👩‍👧 44 58 46
+🐿️ 70 70 30
+🌧️ 62 10 46
+☁️ 40 8 50
+☁️ 82 12 44
+#sample
+In this picture, a family is having a picnic in the park, but I think their afternoon is about to change. Dark rain clouds are moving in from the right side of the sky, so I think it will start raining in the next few minutes. The parents will probably notice the first drops and quickly start packing the sandwiches and the cake back into the basket. Meanwhile, I see a squirrel very close to their food. While the family is busy packing up, the squirrel will most likely run over and steal a piece of sandwich. The little girl will probably laugh or chase it. Then the family will run to their car or to a shelter nearby to stay dry. Even though their picnic will end early, I think they'll remember it as a funny day because of the rain and the squirrel.
+== S5
+#scenario Your family is planning a weekend trip. Two places have been suggested. Choose the one you prefer.
+#a Mountain Cabin | Two hours' drive. Hiking trails, a wood fireplace, no internet. $180/night.
+#b City Hotel | One hour by train. Museums, restaurants, a pool. $210/night.
+#persuade Your family member prefers the other option. Persuade them that your choice is better.
+#sample
+I know you like the city hotel, and it does sound comfortable, but I really think the mountain cabin is a better choice for this weekend. First of all, it's cheaper. The cabin is a hundred and eighty dollars a night, while the hotel is two hundred and ten, and in the city we'd also spend a lot on restaurants and museum tickets. At the cabin we can cook our own meals together. Second, the whole point of a weekend trip is to rest. In the city we'll be rushing from one museum to another, standing in lines and dealing with crowds. At the cabin we can go hiking, sit by the fireplace, and actually talk to each other. And honestly, I think having no internet is a good thing. We're all on our phones too much. The drive is a bit longer, but it's a beautiful drive through the mountains. Let's save the city for a rainy weekend.
+== S6
+#situation You recently agreed to help your close friend move to a new apartment this Saturday. However, your manager has just asked you to work an extra shift that day, and it would mean extra money that you really need.
+#a Talk to your friend and explain that you can no longer help with the move.
+#b Talk to your manager and explain why you can't work the extra shift.
+#sample
+Hi, Mr. Chen. Do you have a minute? Thank you so much for thinking of me for the shift this Saturday. I really appreciate it, and honestly, I could use the extra hours. Unfortunately, I won't be able to work that day. A few weeks ago, I promised a close friend that I would help her move to her new apartment. She's already rented a truck for the morning, and I'm one of only two people helping her, so if I cancel, she'll be in a really difficult situation. I hope you understand. I'd still like to help the team, though. Would it be possible for me to take an extra shift on Sunday instead, or anytime next week? I'm also happy to ask around and see if someone else on the team is available on Saturday. Please let me know if there's anything else I can do. Thanks for understanding.
+== S7
+#q Some people think that children should be allowed to use smartphones from a young age, while others think they should wait until they are teenagers. What is your opinion? Explain your reasons.
+#sample
+In my opinion, children should wait until they are around thirteen before they have their own smartphone. My first reason is mental health. Smartphones give children access to social media, and many studies show that social media can increase anxiety and harm self-esteem, especially for young kids who are still developing their identity. My second reason is that phones are designed to be addictive. Even adults struggle to put them down, so it's unfair to expect an eight-year-old to control their screen time. Without a phone, kids are more likely to play outside, read, and develop social skills face to face. That said, I understand that parents want to stay in touch with their children for safety reasons. A good compromise is a simple phone that can only make calls and send texts. That way, parents can reach their kids, but children don't have access to the internet all day. When they're teenagers and more mature, they can get a smartphone with clear family rules.
+== S8
+#text You and a friend are looking for an unusual gift for a mutual friend who loves cooking. You found the item below. Call your friend and describe it in detail so they understand exactly what it is. Your friend cannot see the item.
+#scene bg=plain
+🥚 30 50 90
+✂️ 66 50 70
+#sample
+Hey, I think I found the perfect gift for Sam. It's a little kitchen tool for cutting the top off eggs. It's about the size of a pair of small scissors, and it's made of shiny stainless steel. At one end there are two handles, just like scissors, and at the other end there's a round metal ring with tiny teeth on the inside. You put the ring over the top of a boiled egg, and when you squeeze the handles, the teeth cut a perfect circle through the shell. So instead of cracking the egg with a spoon and getting pieces of shell everywhere, you get a clean opening, like in a fancy restaurant. It comes in a small wooden box, so it looks nice as a gift. It's only about twenty-five dollars. Since Sam has a breakfast party every Sunday, I think he would actually use it and find it funny at the same time. What do you think?

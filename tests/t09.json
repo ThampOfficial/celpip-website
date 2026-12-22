@@ -1,0 +1,1298 @@
+{
+ "id": "t09",
+ "title": "Practice Test 9",
+ "speakers": {
+  "Narrator": "N",
+  "Paula": "F",
+  "Agent": "M",
+  "Greg": "M",
+  "Tara": "F",
+  "Coordinator": "F",
+  "Reporter": "M",
+  "Sunita": "F",
+  "Mike": "M",
+  "Elena": "F",
+  "Host": "M",
+  "Rob": "M",
+  "Fiona": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a man at a phone company store.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Paula",
+        "Hi. I'd like to cancel my mobile plan. I'm moving to Australia next month for a year."
+       ],
+       [
+        "Greg",
+        "Oh, exciting! Let me pull up your account. Could I have your phone number?"
+       ],
+       [
+        "Paula",
+        "Sure, it's 416-555-0193."
+       ],
+       [
+        "Greg",
+        "Thank you. Okay, I see you're on a two-year contract, and you still have seven months left. If you cancel now, there's an early cancellation fee of about two hundred and eighty dollars."
+       ],
+       [
+        "Paula",
+        "Two hundred and eighty? That's a lot. I didn't realize I was still in a contract."
+       ],
+       [
+        "Greg",
+        "The contract was part of the deal when you got your phone at a discount. The fee covers the rest of the phone's cost."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the woman want to cancel her plan?",
+        "opts": [
+         "She is unhappy with the service.",
+         "She is moving abroad.",
+         "She lost her phone.",
+         "She found a cheaper plan."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the problem with cancelling now?",
+        "opts": [
+         "She cannot keep her number.",
+         "She must wait seven months.",
+         "She would have to pay a fee.",
+         "She needs her contract papers."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is there a cancellation fee?",
+        "opts": [
+         "She missed several payments.",
+         "Her phone was discounted with the contract.",
+         "It is a new company rule.",
+         "She used too much data."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Greg",
+        "There is another option, though. Instead of cancelling, you could suspend your account while you're away. It costs ten dollars a month, and you keep your phone number. When you come back, we just turn it back on."
+       ],
+       [
+        "Paula",
+        "Hmm, ten dollars a month for a year is a hundred and twenty dollars. That's cheaper than the fee. But would the contract still end on time?"
+       ],
+       [
+        "Greg",
+        "The contract would be extended by the number of months it's suspended. So it would end about a year later."
+       ],
+       [
+        "Paula",
+        "I see. And can I use my phone in Australia with a local SIM card?"
+       ],
+       [
+        "Greg",
+        "Yes, your phone is unlocked, so any SIM card will work."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the man suggest instead of cancelling?",
+        "opts": [
+         "Paying the fee in instalments",
+         "Suspending the account",
+         "Switching to an international plan",
+         "Transferring the contract"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What would happen to the contract if it is suspended?",
+        "opts": [
+         "It would be transferred to another person.",
+         "It would become cheaper.",
+         "It would be extended.",
+         "It would end immediately."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the man say about the woman's phone?",
+        "opts": [
+         "It is too old for new SIM cards.",
+         "It will work with any SIM card.",
+         "It will not work in Australia.",
+         "It needs to be unlocked."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Paula",
+        "Actually, my sister has been asking for a phone plan. Could I transfer my contract to her? Then she'd pay for the remaining months."
+       ],
+       [
+        "Greg",
+        "Yes, that's possible. She would need to come in with photo ID and pass a credit check. There's a twenty-five-dollar transfer fee."
+       ],
+       [
+        "Paula",
+        "That sounds like the best option for both of us. I'll bring her in on Saturday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the woman decide to do?",
+        "opts": [
+         "Transfer the contract to her sister",
+         "Suspend her account",
+         "Keep her plan",
+         "Pay the cancellation fee"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What must the woman's sister do?",
+        "opts": [
+         "Sign a two-year contract",
+         "Buy a new phone",
+         "Bring photo ID and pass a credit check",
+         "Pay the remaining months in advance"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between a man and his neighbour.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Mike",
+        "Hi, Tara. Sorry to bother you. Did you hear anything strange last night around two in the morning?"
+       ],
+       [
+        "Tara",
+        "Actually, yes. I heard a loud crash, but I thought it was just the wind. Why?"
+       ],
+       [
+        "Mike",
+        "Someone broke into my car. They smashed the back window and took my laptop bag. I'd left it on the back seat."
+       ],
+       [
+        "Tara",
+        "Oh no, I'm so sorry. Did you call the police?"
+       ],
+       [
+        "Mike",
+        "Yes, I filed a report online this morning. They said they'd send an officer if there's any security camera footage. Do you have a camera? I think your doorbell has one."
+       ],
+       [
+        "Tara",
+        "It does. It records any movement in front of the house. Let me check the app. Hmm, here's something at two-oh-five. There's a person in a dark hoodie walking past your car."
+       ],
+       [
+        "Mike",
+        "Can you see their face?"
+       ],
+       [
+        "Tara",
+        "Not really, but you can see a bicycle. They're riding away down the street toward the park."
+       ],
+       [
+        "Mike",
+        "That might still help. Could you send me the video? I'll add it to the police report."
+       ],
+       [
+        "Tara",
+        "Of course. And from now on, I'm not leaving anything in my car."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened to the man's car?",
+        "opts": [
+         "It was stolen.",
+         "Someone scratched it.",
+         "Someone broke a window and stole a bag.",
+         "It was hit by another car."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What did the woman hear last night?",
+        "opts": [
+         "A loud crash",
+         "A car alarm",
+         "People shouting",
+         "A dog barking"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How did the man report the crime?",
+        "opts": [
+         "By calling the woman",
+         "Online",
+         "By email to his insurance company",
+         "In person at the station"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the woman's video show?",
+        "opts": [
+         "The person's face clearly",
+         "Two people running",
+         "A person riding away on a bike",
+         "A car driving away"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the man do with the video?",
+        "opts": [
+         "Show it to other neighbours",
+         "Give it to his insurance company",
+         "Post it online",
+         "Add it to the police report"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a coordinator explaining a community program to new volunteers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Fiona",
+        "Hi, everyone. Thank you for signing up to volunteer with Meals on Wheels. I'm Fiona, the volunteer coordinator. Today I'll explain how our delivery program works."
+       ],
+       [
+        "Fiona",
+        "Every weekday, our kitchen prepares hot lunches for about one hundred and fifty clients. Most are seniors, and some are people recovering from surgery or living with a disability. For many clients, our volunteer is the only person they see all day, so a friendly chat at the door is just as important as the meal."
+       ],
+       [
+        "Fiona",
+        "Each driver has a route of about twelve homes and takes around two hours. You'll pick up the meals here at ten-thirty. The food is packed in insulated bags to keep it hot, and you should deliver everything by one o'clock."
+       ],
+       [
+        "Fiona",
+        "If a client doesn't answer the door, please don't leave the meal outside. Call the office right away. We'll contact their emergency contact, because sometimes a person has fallen or become ill. This happens a few times a year, and volunteers have saved lives."
+       ],
+       [
+        "Fiona",
+        "We reimburse volunteers for gas at forty-five cents per kilometre. Please record your kilometres on the form in the car pack. And finally, if you need to miss a shift, let us know at least forty-eight hours in advance, so we can find a replacement."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who are most of the program's clients?",
+        "opts": [
+         "Seniors",
+         "Students",
+         "Families with children",
+         "Hospital staff"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is talking with clients important?",
+        "opts": [
+         "Some clients see no one else during the day.",
+         "Clients need to place their next order.",
+         "Clients often complain about the food.",
+         "Volunteers must check the clients' health."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When should all meals be delivered?",
+        "opts": [
+         "By two o'clock",
+         "By one o'clock",
+         "By ten-thirty",
+         "By noon"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should volunteers do if a client doesn't answer?",
+        "opts": [
+         "Come back later",
+         "Call the office",
+         "Call the police",
+         "Leave the meal at the door"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How are volunteers paid back for gas?",
+        "opts": [
+         "They are not paid back",
+         "Based on the distance they drive",
+         "With a monthly gas card",
+         "With a fixed amount per shift"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should volunteers do if they cannot work a shift?",
+        "opts": [
+         "Send an email the same day",
+         "Call the client directly",
+         "Give two days' notice",
+         "Find their own replacement"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A group of high school students in Moncton has designed a device that helps people who are blind find their way inside public buildings. The device, which fits on a person's wrist, vibrates in different patterns to guide the user to doors, elevators and washrooms."
+       ],
+       [
+        "Reporter",
+        "The students came up with the idea after a classmate who is visually impaired described how difficult it was to navigate the shopping mall. Unlike streets, large buildings often have no clear signs that can be felt or heard."
+       ],
+       [
+        "Reporter",
+        "The device works with small, low-cost signals installed around a building. The students tested it at their own school, and their classmate was able to find every room on the first try."
+       ],
+       [
+        "Reporter",
+        "The project won first prize at a national science fair last month, along with a ten-thousand-dollar award. The students say they will use the money to improve the design and test it at a local hospital."
+       ],
+       [
+        "Reporter",
+        "Several companies have already contacted the team about developing the device further."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the students' device do?",
+        "opts": [
+         "Detects cars on the street",
+         "Reads books aloud",
+         "Measures heart rate",
+         "Helps blind people move around inside buildings"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where did the idea come from?",
+        "opts": [
+         "A visit to a hospital",
+         "A news story",
+         "A classmate's experience",
+         "A teacher's suggestion"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How does the device guide users?",
+        "opts": [
+         "Through a phone screen",
+         "Through bright lights",
+         "Through vibrations",
+         "Through spoken directions"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the students do with their prize money?",
+        "opts": [
+         "Improve the device and test it at a hospital",
+         "Donate it to a charity",
+         "Start a company",
+         "Pay for university"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who has contacted the students?",
+        "opts": [
+         "A university",
+         "The government",
+         "Their local mall",
+         "Several companies"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear a discussion among three members of a parent council at an elementary school.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Sunita",
+        "Okay, the next topic is the school's fall fundraiser. Last year we did the cookie dough sale, and we raised about four thousand dollars."
+       ],
+       [
+        "Rob",
+        "That was good money, but honestly, I had a lot of parents complain about it. They felt pressured to buy, and the products were expensive."
+       ],
+       [
+        "Elena",
+        "I heard the same. And some families just can't afford to buy things they don't need."
+       ],
+       [
+        "Sunita",
+        "So what are the alternatives? We need money for the new playground equipment. The school board is only covering half."
+       ],
+       [
+        "Elena",
+        "What about a fun run? Kids collect pledges from family and friends, and everyone gets some exercise. Other schools do it."
+       ],
+       [
+        "Rob",
+        "I like that. It's healthy, and there's nothing to buy. But collecting pledges is still a kind of pressure, especially for families who don't have relatives nearby."
+       ],
+       [
+        "Sunita",
+        "We could make pledges completely optional. Every child runs, whether they raised money or not. And we could have a simple donation page online so people can give any amount."
+       ],
+       [
+        "Elena",
+        "And maybe a few local businesses would sponsor it. My cousin owns the sports shop on Main Street. He might donate prizes."
+       ],
+       [
+        "Rob",
+        "That would help. But do we have enough volunteers? A fun run needs people to set up the course, give out water, and keep track of laps."
+       ],
+       [
+        "Sunita",
+        "We'd probably need about twenty volunteers. I can send a request through the school newsletter."
+       ],
+       [
+        "Elena",
+        "And the gym teacher, Mr. Ford, said he'd love to help plan the course on the school field."
+       ],
+       [
+        "Sunita",
+        "Great. So, Elena, could you talk to your cousin about sponsorship? Rob, can you set up the online donation page? And I'll handle the newsletter."
+       ],
+       [
+        "Rob",
+        "Sounds like a plan."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much did last year's fundraiser raise?",
+        "opts": [
+         "About four hundred dollars",
+         "About forty thousand dollars",
+         "About fourteen thousand dollars",
+         "About four thousand dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What complaint did parents have about the cookie dough sale?",
+        "opts": [
+         "They felt pressured to buy expensive products.",
+         "The cookies did not taste good.",
+         "The orders arrived late.",
+         "The money was not used well."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will the money be used for?",
+        "opts": [
+         "Library books",
+         "Computers",
+         "A school trip",
+         "New playground equipment"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Rob's concern about pledges?",
+        "opts": [
+         "They are difficult to track.",
+         "Some families may feel pressured.",
+         "They take too long to collect.",
+         "They raise less money than sales."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How does Sunita suggest reducing pressure?",
+        "opts": [
+         "Setting a maximum pledge amount",
+         "Letting every child run, even without pledges",
+         "Asking only parents to donate",
+         "Holding the run on a weekend"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How might a local business help?",
+        "opts": [
+         "By donating prizes",
+         "By providing volunteers",
+         "By paying for the playground",
+         "By hosting the event"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Rob say a fun run needs?",
+        "opts": [
+         "Special permission",
+         "A large budget",
+         "A professional organizer",
+         "Many volunteers"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Rob do?",
+        "opts": [
+         "Write the newsletter",
+         "Contact the sports shop",
+         "Set up an online donation page",
+         "Plan the running course"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about tiny homes.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "With housing prices so high, some Canadians are turning to tiny homes, houses of less than forty square metres. My guests are Fiona Grant, who has lived in a tiny home for three years, and Rob Lewis, a city planner in Calgary."
+       ],
+       [
+        "Fiona",
+        "For me, it was a financial decision. I built my tiny home for about sixty thousand dollars, and I have no mortgage. I used to spend half my salary on rent. Now I can save money and work fewer hours. And honestly, living with less has made me happier. I don't spend weekends cleaning a big house."
+       ],
+       [
+        "Rob",
+        "That's wonderful for Fiona. The challenge for cities is where to put tiny homes. Many are built on trailers, and in most cities, zoning rules don't allow people to live permanently in a trailer on residential land."
+       ],
+       [
+        "Fiona",
+        "That's my biggest frustration. I've had to move twice because neighbours complained."
+       ],
+       [
+        "Rob",
+        "Some cities are changing their rules. In Calgary, we now allow small homes in backyards, which we call backyard suites, as long as they're on a proper foundation and connected to water and sewer."
+       ],
+       [
+        "Fiona",
+        "That's a step forward, though connecting to services can cost twenty thousand dollars or more."
+       ],
+       [
+        "Rob",
+        "True. But it means the home is safe and legal. And for families, a backyard suite can house an aging parent or a young adult starting out."
+       ],
+       [
+        "Fiona",
+        "I'd agree with that. Tiny homes aren't for everyone, but they should be a legal option."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did Fiona choose to live in a tiny home?",
+        "opts": [
+         "To live closer to work",
+         "To save money",
+         "To help the environment",
+         "To travel more"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How has living in a tiny home changed Fiona's life?",
+        "opts": [
+         "She spends more time cleaning.",
+         "She moved to the country.",
+         "She lives with her family.",
+         "She works fewer hours."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the main challenge for cities, according to Rob?",
+        "opts": [
+         "Rules about where tiny homes can be placed",
+         "The cost of building tiny homes",
+         "The safety of tiny homes",
+         "The lack of tiny home builders"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why has Fiona had to move?",
+        "opts": [
+         "She changed jobs.",
+         "Neighbours complained.",
+         "Her home was damaged.",
+         "Her land was sold."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What has Calgary started to allow?",
+        "opts": [
+         "Tiny homes without water connections",
+         "Tiny homes in parks",
+         "Small homes in backyards",
+         "Tiny homes on trailers anywhere"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Rob say about backyard suites?",
+        "opts": [
+         "They are cheap to build.",
+         "They are only for renters.",
+         "They can house family members.",
+         "They are not safe."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Ms. Delacroix,",
+    "I am writing to you as the parent of Noah Bennett, a student in your Grade 5 class. First, I want to thank you for everything you have done this year. Noah has always found math difficult, but since he joined your class, his confidence has grown enormously. Last week, he told me that math is now his favourite subject, which I never thought I would hear.",
+    "I also wanted to let you know about a change in our family situation. My husband has accepted a job in Vancouver, and we will be moving at the end of March. This means Noah will leave the school three months before the end of the year. He is quite upset about leaving his friends, and especially about leaving your class.",
+    "I was wondering if you could help us with the transition. Would it be possible to share some notes about Noah's progress and the topics he has covered, so that his new teacher knows where he is? I would also appreciate any advice on how we can keep supporting his math learning at home.",
+    "Finally, Noah would love to say goodbye to his classmates properly. If it's not too much trouble, could he bring cupcakes on his last day, March 28?",
+    "Thank you again for everything.",
+    "Warm regards,",
+    "Caroline Bennett"
+   ],
+   "resp": [
+    "Dear Mrs. Bennett,",
+    "Thank you so much for your kind letter. It has been a real [7] to teach Noah this year. He works hard and always helps his classmates.",
+    "I am sad to hear that he will be leaving, but I'm happy for your family. I will gladly [8] a summary of the topics we've covered and his strengths in math, so his new teacher can continue from where we stopped.",
+    "To support his learning at home, I recommend [9] math into daily life, like measuring ingredients when you cook or calculating prices when you shop. He responds best when math feels practical.",
+    "Of course Noah can bring cupcakes on his last day. Please just make sure they are [10], as we have two students with nut allergies.",
+    "We will all [11] him very much.",
+    "Best wishes,",
+    "Hélène Delacroix"
+   ],
+   "qs": [
+    {
+     "q": "Why did Caroline write the letter?",
+     "opts": [
+      "To complain about Noah's grades",
+      "To ask for extra homework",
+      "To thank the teacher and discuss a move",
+      "To request a meeting about bullying"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How has Noah changed this year?",
+     "opts": [
+      "He has become more confident in math.",
+      "He has improved his handwriting.",
+      "He has made more friends.",
+      "He has started reading more."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why is the family moving?",
+     "opts": [
+      "They want to be closer to family.",
+      "Noah needs a different school.",
+      "Noah's father got a new job.",
+      "They bought a new house."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How does Noah feel about the move?",
+     "opts": [
+      "Unhappy",
+      "Uninterested",
+      "Excited",
+      "Nervous about Vancouver"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Caroline ask the teacher to share?",
+     "opts": [
+      "A list of Vancouver schools",
+      "Information about Noah's progress",
+      "Noah's test papers",
+      "Contact details of classmates"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Noah want to do on his last day?",
+     "opts": [
+      "Bring cupcakes",
+      "Give a speech",
+      "Have a party at home",
+      "Take photos"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "surprise",
+      "problem",
+      "pleasure",
+      "challenge"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "prepare",
+      "ignore",
+      "correct",
+      "request"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "testing",
+      "removing",
+      "bringing",
+      "hiding"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "chocolate",
+      "nut-free",
+      "homemade",
+      "small"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "miss",
+      "call",
+      "teach",
+      "remember"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Clearwater Recycling &amp; Waste Collection — What Goes Where</h3>\n<table><tr><th>Bin</th><th>Accepted</th><th>Not accepted</th><th>Pickup</th></tr>\n<tr><td>Blue (recycling)</td><td>Paper, cardboard, plastic bottles, metal cans, glass jars</td><td>Plastic bags, foam containers</td><td>Every Monday</td></tr>\n<tr><td>Green (compost)</td><td>Food scraps, coffee grounds, yard waste, paper towels</td><td>Plastic \"compostable\" cups, pet waste</td><td>Every Monday</td></tr>\n<tr><td>Black (garbage)</td><td>Pet waste, foam containers, broken dishes</td><td>Batteries, paint, electronics</td><td>Every second Thursday</td></tr>\n</table><p>Plastic bags: return to grocery stores. Batteries, paint and electronics: Eco-Depot, 45 Industrial Rd., Saturdays 9–3.<br>Bins must be at the curb by 7 a.m. Extra garbage bags: $3 tag each, available at City Hall.</p></div>",
+   "email": [
+    "Hi Josh,",
+    "Welcome to the neighbourhood! Here's a quick guide to garbage day, since it's a bit confusing at first.",
+    "Food scraps and yard waste go in the green bin, which is picked up every [1], along with recycling.",
+    "Don't put plastic bags in the blue bin. Take them back to the [2] instead.",
+    "Garbage is only picked up every [3], so if you have extra, you'll need to buy a tag at City Hall for [4] per bag.",
+    "Your old batteries and that broken printer from the move can go to the Eco-Depot, but it's only open on [5].",
+    "See you around,",
+    "Diana"
+   ],
+   "qs": [
+    {
+     "q": "Where should foam takeout containers go?",
+     "opts": [
+      "The blue bin",
+      "The black bin",
+      "The green bin",
+      "The Eco-Depot"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Where should used paper towels go?",
+     "opts": [
+      "The black bin",
+      "The green bin",
+      "The grocery store",
+      "The blue bin"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What time must bins be put out?",
+     "opts": [
+      "By 7 a.m.",
+      "By noon",
+      "The night before",
+      "By 9 a.m."
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "day",
+      "Saturday",
+      "Thursday",
+      "Monday"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "City Hall",
+      "green bin",
+      "grocery store",
+      "Eco-Depot"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "Saturday",
+      "second Thursday",
+      "week",
+      "Monday"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "$3",
+      "$5",
+      "$7",
+      "$1"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "weekdays",
+      "Saturdays",
+      "Thursdays",
+      "Mondays"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Many Canadians remember long summers spent at camp: canoeing, singing around a fire, and sleeping in cabins. Summer camps have been part of Canadian culture for more than a century. Today, there are over 1,000 overnight camps in the country, and about a million children attend some kind of camp each summer.",
+    "B. Research suggests that camp offers benefits that are hard to get elsewhere. Away from their parents, children learn to make decisions, solve problems, and get along with people from different backgrounds. In surveys, parents often report that their children come home more independent and confident, and more willing to try new things.",
+    "C. One growing feature of camp life is the \"no phones\" rule. Many camps now ask campers to leave their devices at home or hand them in on arrival. Some children find this difficult in the first few days, but camp directors say most quickly adjust, and many campers later describe the break from screens as one of the best parts of their experience.",
+    "D. However, the cost of camp has become a concern. An overnight camp can cost more than $1,000 per week, putting it out of reach for many families. To address this, a number of charities and camps offer financial assistance. Some organizations focus specifically on sending children from low-income families or children with medical conditions, who might otherwise never have the chance to attend."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Many children enjoy taking a break from their phones at camp.",
+     "ans": "C"
+    },
+    {
+     "s": "Some programs help children who could not otherwise afford camp.",
+     "ans": "D"
+    },
+    {
+     "s": "Children often return from camp more independent.",
+     "ans": "B"
+    },
+    {
+     "s": "Summer camps have existed in Canada for over 100 years.",
+     "ans": "A"
+    },
+    {
+     "s": "Camps help children get along with different people.",
+     "ans": "B"
+    },
+    {
+     "s": "Many camps now ask campers not to bring devices.",
+     "ans": "C"
+    },
+    {
+     "s": "Most camp counsellors are university students.",
+     "ans": "E"
+    },
+    {
+     "s": "Overnight camp can be very expensive.",
+     "ans": "D"
+    },
+    {
+     "s": "Children who attend camp do better in school.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is It Time to End Daylight Saving Time?",
+    "Twice a year, Canadians change their clocks: forward one hour in March and back one hour in November. Many people complain about losing sleep in the spring, and a growing number of provinces want to end the practice altogether. Yukon stopped changing its clocks in 2020, and several other provinces have passed laws to do the same, often on the condition that neighbouring U.S. states make the same change.",
+    "Daylight saving time was first widely used during the First World War to save energy by making better use of evening daylight. Today, however, studies suggest that the energy savings are very small, because people use air conditioning and electronic devices regardless of the time of day.",
+    "Health researchers have raised concerns about the spring change in particular. In the days after clocks move forward, studies have found small increases in heart attacks, car accidents and workplace injuries, likely because people lose an hour of sleep. Many sleep experts recommend permanent standard time, arguing that morning light is more important for the body's natural clock.",
+    "Others prefer permanent daylight saving time, which would give longer evenings all year. Retailers and outdoor recreation businesses support this option, saying people shop and exercise more when it's light after work. Critics point out, however, that in the winter, permanent daylight time would mean the sun would not rise until after 9 a.m. in some Canadian cities."
+   ],
+   "comment": [
+    "As a nurse who works early shifts, I find the spring clock change [6] every year. For about a week, I feel tired and less [7] at work. I'm glad to see that so many provinces want to [8] the practice. However, I'm not sure which option is best. I love long summer evenings, but the idea of [9] to work in total darkness until nine in the morning all winter sounds awful. Whatever the decision is, I hope the provinces and the U.S. can [10] to choose the same system."
+   ],
+   "qs": [
+    {
+     "q": "What has Yukon done?",
+     "opts": [
+      "Moved to a new time zone",
+      "Stopped changing its clocks",
+      "Asked the U.S. to change its time",
+      "Made daylight saving time longer"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why was daylight saving time first widely used?",
+     "opts": [
+      "To save energy during a war",
+      "To help farmers",
+      "To improve health",
+      "To make school days longer"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What has research found after the spring clock change?",
+     "opts": [
+      "More accidents and heart attacks",
+      "Better sleep",
+      "Fewer workplace injuries",
+      "Higher energy use"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why do many sleep experts prefer permanent standard time?",
+     "opts": [
+      "It saves more energy.",
+      "Morning light is important for the body.",
+      "Evenings would be longer.",
+      "It matches U.S. time."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is a criticism of permanent daylight saving time?",
+     "opts": [
+      "It would cost more energy.",
+      "Summer evenings would be too short.",
+      "Winter sunrises would be very late.",
+      "It would harm retailers."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "exhausting",
+      "exciting",
+      "useful",
+      "easy"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "tired",
+      "busy",
+      "focused",
+      "late"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "extend",
+      "celebrate",
+      "begin",
+      "end"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "running",
+      "sleeping",
+      "returning",
+      "driving"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "compete",
+      "forget",
+      "agree",
+      "refuse"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the job and the original schedule.",
+    "Explain how the delay is affecting your family.",
+    "Say what you expect the company to do."
+   ],
+   "title": "A Delayed Home Renovation",
+   "info": "You hired a company to renovate your kitchen. The work was supposed to be finished three weeks ago, but it is still not done, and the workers have not come for several days.",
+   "task": "Write an email to the manager of the renovation company in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Benson,\nI am writing about the kitchen renovation at 22 Oak Street. According to our contract, signed on April 2, the work was supposed to include new cabinets, countertops and flooring, and it was scheduled to be completed by May 15. It is now June 5, and the job is still unfinished. The countertops have not been installed, and the workers have not come to our house since last Tuesday.\nThis delay is causing serious difficulties for my family. We have two young children, and we have been without a working kitchen sink or stove for almost two months. We are spending a lot of money on takeout food, and we are washing dishes in the bathroom. My mother is also coming to stay with us at the end of the month, and we don't have space for her to cook her special diet.\nI expect your team to return to work this week and to provide me with a written schedule for completing the remaining tasks by June 20. Given the inconvenience, I would also like to discuss a partial refund of the final payment.\nI look forward to your prompt reply.\nSincerely,\nOlga Petrenko"
+  },
+  "t2": {
+   "title": "Use of a School Building",
+   "info": "An old elementary school in your neighbourhood has closed. The city is deciding how to use the building.",
+   "options": [
+    "Turn it into affordable housing for seniors.",
+    "Turn it into a community centre with a gym, meeting rooms and a daycare."
+   ],
+   "sample": "I would prefer Option B, turning the old school into a community centre with a gym, meeting rooms and a daycare.\nFirst, a community centre would serve people of every age. Young children would benefit from the daycare, teenagers could play sports in the gym after school, and adults and seniors could join classes, clubs and events in the meeting rooms. Affordable housing for seniors is important, but it would only benefit the small number of people who live there.\nSecond, our neighbourhood has a serious shortage of daycare spaces. Many parents, especially mothers, have had to reduce their work hours or leave their jobs because they cannot find childcare. A daycare in a building that is already designed for children, with a playground and classrooms, makes perfect sense.\nThird, the school has always been a gathering place. Families met there for concerts, festivals and sports. Turning it into a community centre would keep that tradition alive and bring neighbours together.\nFor these reasons, I believe a community centre would be the best use of the building for the whole neighbourhood."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "Your cousin is going to start his first full-time job next month. Give him some advice about how to make a good impression.",
+   "sample": "Congratulations on the new job! Here's some advice to help you start well. First, be on time, or even a few minutes early, especially in the first few weeks. It shows you're reliable and that you take the job seriously. Second, don't be afraid to ask questions. Nobody expects you to know everything at the beginning. It's better to ask than to make a big mistake. But try to write down the answers, so you don't have to ask the same thing twice. Third, get to know your co-workers. Learn their names, eat lunch with them sometimes, and offer to help when they're busy. Good relationships make work much more enjoyable. Also, be careful with your phone. Keep it in your pocket during work hours unless you need it for the job. And finally, after a month or so, ask your manager for feedback. That shows you want to improve, and managers really appreciate that."
+  },
+  "t2": {
+   "text": "Talk about a time when you received good news. What was it, and how did you react?",
+   "sample": "One of the happiest moments of my life was when I found out I had been accepted into a nursing program. I had applied to three colleges, and the program I wanted most was very competitive. They only accepted about one in ten applicants. I waited for weeks, checking my email every hour. One evening, while I was cooking dinner, my phone buzzed, and I saw the subject line: \"Admission Decision.\" My hands were shaking as I opened it. When I read the word \"Congratulations,\" I screamed so loudly that my neighbour knocked on the door to check if I was okay. I immediately called my mother, and we both cried on the phone. That night, my family came over and we celebrated with cake. I was so happy because I had worked really hard for two years, taking extra courses and volunteering at a hospital. That news showed me that all my effort had been worth it."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "🏫",
+      "x": 50.0,
+      "y": 14.0,
+      "s": 60.0,
+      "label": "School classroom"
+     },
+     {
+      "e": "🧑‍🏫",
+      "x": 24.0,
+      "y": 50.0,
+      "s": 56.0,
+      "label": ""
+     },
+     {
+      "e": "📚",
+      "x": 36.0,
+      "y": 72.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "👧",
+      "x": 56.0,
+      "y": 62.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "👦",
+      "x": 72.0,
+      "y": 62.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🖍️",
+      "x": 64.0,
+      "y": 78.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🌍",
+      "x": 88.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🍎",
+      "x": 30.0,
+      "y": 66.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "⏰",
+      "x": 84.0,
+      "y": 16.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a classroom at a school, and it looks like a lesson is happening. At the top, there's a sign that says \"School classroom.\" On the left side, a teacher is standing at the front, maybe explaining something to the students. On the table near her there's a stack of books and an apple, which is a classic symbol for teachers. In the middle and on the right, two students, a girl and a boy, are sitting at their desks. There are some crayons on the desk in front of them, so maybe they're doing an art project or drawing a map. On the right side, there's a globe, so they might be studying geography. In the top right corner there's a clock, and I think it might be close to the end of the day. Overall, the classroom looks friendly, and the students seem to be paying attention."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🍝",
+      "x": 40.0,
+      "y": 48.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🔥",
+      "x": 40.0,
+      "y": 64.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 74.0,
+      "y": 56.0,
+      "s": 56.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 82.0,
+      "y": 48.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "💨",
+      "x": 36.0,
+      "y": 26.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🚨",
+      "x": 60.0,
+      "y": 12.0,
+      "s": 30.0,
+      "label": "Smoke alarm"
+     }
+    ]
+   },
+   "sample": "In this picture, a man is in the kitchen, but he's not paying attention to the stove because he's looking at his phone. On the stove there's a pot of pasta, and the heat is very high. I can see smoke coming out of the pot, and right above, on the ceiling, there's a smoke alarm. I think the pasta water has boiled away and the pasta is starting to burn. In a few seconds, the smoke alarm will probably go off with a loud beeping sound. The man will jump in surprise, drop his phone on the counter, and run to turn off the stove. He'll probably open the window and wave a towel under the smoke alarm to stop the noise. His dinner will be ruined, so he might end up ordering pizza. Hopefully, next time he'll put his phone away while he's cooking."
+  },
+  "t5": {
+   "scenario": "You want to learn to play a musical instrument. You are choosing between two options. Choose the one you prefer.",
+   "a": {
+    "name": "Group Guitar Class",
+    "desc": "Weekly 1-hour class with 8 students at a community centre, $150 for 10 weeks."
+   },
+   "b": {
+    "name": "Private Piano Lessons",
+    "desc": "Weekly 30-minute lessons with a teacher at her home, $40 per lesson."
+   },
+   "persuade": "Your friend thinks you should choose the other option. Persuade your friend that your choice is better.",
+   "sample": "I know private piano lessons give more personal attention, but I really believe the group guitar class is the better choice for me. First, think about the cost. The guitar class is a hundred and fifty dollars for ten weeks, which is only fifteen dollars per hour. The piano lessons are forty dollars for just thirty minutes, so that's eighty dollars per hour, more than five times more expensive. Second, learning in a group is more fun and more motivating. I'll meet other beginners, we can practise together, and maybe we'll even form a little band. When you learn alone, it's easy to lose motivation. Third, a guitar is portable. I can take it camping, to parties or to the park. A piano is huge and expensive, and I don't even have room for one in my apartment, so where would I practise? If I really enjoy music after ten weeks, I can always take private lessons later."
+  },
+  "t6": {
+   "situation": "Your friend has asked to borrow a large amount of money to pay for a car repair. You want to help, but you are also saving for an important expense of your own.",
+   "a": "Talk to your friend and explain why you cannot lend the full amount.",
+   "b": "Talk to your partner and explain why you would like to lend your friend the money.",
+   "sample": "Hey, Chris, I've been thinking about what you asked me yesterday. First, I want you to know that I really want to help. You've been there for me so many times, and I know how important your car is for getting to work. The problem is that I'm saving for the down payment on an apartment, and I've promised myself not to touch that money. I'm supposed to sign the papers in two months. So I can't lend you the full fifteen hundred dollars. But I could lend you five hundred, and you can pay it back whenever you're able. Also, my brother-in-law is a mechanic, and he usually charges much less than the big garages. Maybe he could look at your car and give you a better price. And if you need a ride to work while your car is being fixed, I can drive you in the mornings this week. I hope that helps a little."
+  },
+  "t7": {
+   "q": "Some people think that children should be given chores at home, such as cleaning or cooking. Others think children should focus on school and play. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should definitely be given chores at home, as long as they're suitable for their age. My first reason is that chores teach responsibility. When a child has to feed the dog or set the table every day, they learn that other people depend on them, and that's a lesson they'll carry into school and work. Second, chores teach practical life skills. Many young adults leave home without knowing how to cook a simple meal, do laundry or clean a bathroom. If they learn these skills gradually as children, they'll be much more independent later. Third, doing chores makes children feel like part of the family team. Instead of having everything done for them, they contribute, and that builds confidence. Of course, school and play are also important, so chores shouldn't take hours. Fifteen or twenty minutes a day is enough. But I believe the benefits are clear."
+  },
+  "t8": {
+   "text": "You are at an antique shop and you see the unusual item below. Your friend collects old toys. Call your friend and describe the item in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🤖",
+      "x": 36.0,
+      "y": 50.0,
+      "s": 86.0,
+      "label": ""
+     },
+     {
+      "e": "🔑",
+      "x": 66.0,
+      "y": 64.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "📦",
+      "x": 70.0,
+      "y": 34.0,
+      "s": 46.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hey, I'm at that antique shop on Queen Street, and I found something I think you'd love for your collection. It's an old toy robot, from the 1960s according to the label. It's about thirty centimetres tall, made of painted metal, mostly silver with red details. It has a square head with two round glass eyes and a little antenna on top. Its arms are straight and can move up and down. On its back, there's a small metal key, and when you wind it up, the robot walks forward slowly and its eyes light up. The shop owner showed me, and it still works perfectly. It even comes with the original cardboard box, which has a colourful picture of the robot on a planet. The box is a bit worn at the corners, but it's in pretty good condition. They're asking a hundred and twenty dollars. Should I buy it for you?"
+  }
+ }
+}

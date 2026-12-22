@@ -1,0 +1,298 @@
+@title Practice Test 10
+@speakers Narrator:N Joanne:F Pharmacist:M Kyle:M Natalie:F Instructor:F Reporter:M Olga:F Ben:M Tasha:F Host:M Simon:M Rachel:F
+
+== L1
+#ctx You will hear a conversation between a woman and a pharmacist.
+#sec
+Joanne: Hi, I'm here to pick up a prescription for my daughter, Ava Martin. The doctor said she has an ear infection.
+Kyle: Let me check. Yes, here it is. It's an antibiotic for Ava, she's six, right?
+Joanne: That's right.
+Kyle: Okay. This medicine comes as a liquid. You'll give her five millilitres twice a day, once in the morning and once in the evening, for ten days. It's important to finish the whole bottle, even if she feels better after a few days.
+Joanne: Ten days. Okay. She hates taking medicine, though. Last time she spat it all out.
+Kyle: That's very common. This one has a strawberry flavour, which most kids like. You can also give it with a little apple juice or yogurt, but not with milk, because milk can make the antibiotic work less well.
+#q What is the woman picking up? | Medicine for her daughter | Her own prescription | Vitamins | Ear drops for herself
+#q How long should the medicine be taken? | Ten days | Five days | Two days | Until the child feels better
+#q What should the woman not give the medicine with? | Milk | Apple juice | Yogurt | Water
+#sec
+Joanne: Good to know. Are there any side effects I should watch for?
+Kyle: Some children get a mild stomach ache or diarrhea. That's usually nothing to worry about. But if she develops a rash, swelling, or trouble breathing, stop the medicine and get medical help right away, because that could be an allergic reaction.
+Joanne: Okay. She's never been allergic to anything, but I'll watch for that.
+Kyle: Also, the medicine needs to be kept in the fridge. It's good for fourteen days after mixing, and I just mixed it now.
+Joanne: In the fridge. Got it. Oh, we're going to my parents' cottage this weekend. It has a fridge, so that's fine.
+Kyle: Perfect. Just keep it cool in the car on the way, maybe in a small cooler.
+#q What should the woman do if her daughter gets a rash? | Stop the medicine and get help | Give less medicine | Give the medicine with food | Wait a few days
+#q Where should the medicine be stored? | In the refrigerator | In a warm place | In the bathroom | In the car
+#q What does the pharmacist suggest for the trip? | Keeping the medicine cool | Leaving the medicine at home | Buying another bottle | Giving a double dose before leaving
+#sec
+Joanne: How much do I owe you?
+Kyle: Your insurance covers most of it, so it's just eight dollars and fifty cents. And here's a measuring syringe. It's more accurate than a kitchen spoon.
+Joanne: Thank you so much for explaining everything.
+#q Why is the price low? | Her insurance pays for most of it. | It is on sale. | The pharmacist gave a discount. | It is a small bottle.
+#q What does the pharmacist give her? | A measuring syringe | A free sample | A kitchen spoon | A list of side effects
+
+== L2
+#ctx You will hear a conversation between two friends.
+Natalie: Ben, are you coming to my housewarming party on Saturday?
+Ben: I'd love to, but I'm not sure I can. My sister is supposed to drop off her kids at my place on Saturday afternoon. She has a work event.
+Natalie: Bring them! There will be other kids there. My neighbour's twins are coming, and I've set up the basement with games.
+Ben: Really? They're four and seven. They can be pretty loud.
+Natalie: That's fine. My house is going to be loud anyway. I'm also doing a barbecue in the backyard, so there will be hot dogs for the kids.
+Ben: That's so kind. What should I bring?
+Natalie: Nothing, really. Well, maybe some ice. I never have enough ice, and my freezer is tiny.
+Ben: Ice I can do. What time does it start?
+Natalie: Around four. My parents are coming at two to help me set up, but you don't need to come that early.
+Ben: Great. My sister drops them off at three, so that works perfectly.
+#q Why might the man not be able to attend the party? | He is looking after his sister's children. | He has to work. | He is going out of town. | He is sick.
+#q What does the woman suggest? | Bringing the children to the party | Leaving the children with a babysitter | Coming after the children are asleep | Coming the next day
+#q What has the woman prepared for children? | Games in the basement | A bouncy castle | A movie room | A craft table
+#q What does the woman ask the man to bring? | Ice | Hot dogs | Games | Chairs
+#q What time will the party start? | Around four | At two | At three | Around six
+
+== L3
+#ctx You will hear an instructor giving information at the start of a beginner ski lesson.
+Rachel: Good morning, everyone, and welcome to Whistler Peak Ski School. My name is Rachel, and I'll be your instructor for this two-hour beginner lesson.
+Rachel: First, let's check your equipment. Your boots should feel snug but not painful. If your toes are going numb, tell me, because the boots might be too tight. Everyone must wear a helmet today. If you didn't rent one, you can get one free at the rental desk.
+Rachel: We'll start on the flat area here, called the Learning Zone. You'll practise walking with your skis on, stopping in the "pizza" position, where the tips of your skis point toward each other, and getting up after a fall. Yes, everyone falls. Even me, sometimes.
+Rachel: After about an hour, if everyone is comfortable, we'll take the Magic Carpet, which is a moving walkway, to the top of the beginner slope. Please don't try the chairlift today. It's for people who can already turn and stop confidently.
+Rachel: At the end of the lesson, you'll receive a progress card. If you'd like to continue, our second lesson is twenty percent off if you book today. Now, let's get started. Everyone, step into your skis, toe first, then press down with your heel.
+#q How long is the lesson? | Two hours | One hour | All day | Thirty minutes
+#q What should students do if their toes go numb? | Tell the instructor | Take off their boots | Ski faster | Go back to the lodge
+#q What is true about helmets? | They are required and available for free. | They are optional. | They cost extra to rent. | They are only for children.
+#q What is the "pizza" position used for? | Stopping | Turning | Going faster | Getting on the lift
+#q Why should students not use the chairlift today? | It is for skiers who can already turn and stop. | It is closed. | It costs extra. | It is too cold at the top.
+#q What can students get if they book today? | A discount on the second lesson | A free lift ticket | A free helmet | A progress card
+
+== L4
+#ctx You will hear a news report.
+Reporter: A town in rural Quebec is offering free land to families who are willing to move there and build a home. The town of Saint-Élie, with a population of just under eight hundred, has lost nearly a third of its residents over the past twenty years, as young people moved to larger cities.
+Reporter: Under the program, families can receive a free lot if they agree to build a house within two years and live in it for at least five years. The town has also promised to reduce property taxes for the first three years.
+Reporter: Mayor Lucie Gagnon says the goal is to keep the local school open. "Without new families, our school will close, and once the school closes, a town starts to die," she said.
+Reporter: So far, more than three hundred families from across Canada and even from Europe have applied. Many say they are attracted by lower costs, nature, and the possibility of working remotely.
+Reporter: The town will select fifteen families this spring.
+#q What is the town offering? | Free land for building a home | Free houses | Free rent for a year | Jobs at the town hall
+#q Why has the town's population fallen? | Young people moved to cities. | The local factory closed. | Housing became too expensive. | There were natural disasters.
+#q What must families agree to? | Build within two years and live there five years | Work in the town | Pay higher taxes | Send their children to the school
+#q What is the mayor's main goal? | To keep the school open | To attract tourists | To build a new hospital | To increase tax revenue
+#q How many families will be chosen? | Fifteen | Three hundred | Eight hundred | Fifty
+
+== L5
+#ctx You will hear three co-workers discussing a new policy at their company.
+Olga: Did you see the email about the new hybrid work policy? Starting next month, everyone has to be in the office on Tuesdays and Thursdays.
+Simon: I saw it. I'm actually fine with that. I miss talking to people. Working from home every day was getting lonely.
+Tasha: I'm not thrilled. My commute is an hour and a half each way. That's six hours a week on the train.
+Olga: That's a lot. Did you talk to your manager about it?
+Tasha: Not yet. I wasn't sure if I should complain right away.
+Simon: I don't think it would be complaining. The email said managers can approve exceptions for "special circumstances." A three-hour round trip seems like a special circumstance.
+Olga: Maybe you could ask to come in once a week instead of twice. Or to start later on office days, so you avoid the rush hour trains.
+Tasha: The later start might work. If I take the ten o'clock train, it's much less crowded, and I could actually work on the way.
+Simon: That's a good point. If you can use the train time productively, your manager might be more open to it.
+Olga: Also, the new office has those quiet booths. If people are coming in mostly for meetings, maybe our team could schedule all our meetings on those two days.
+Simon: I like that. Then the days at home are for focused work.
+Tasha: Okay. I'll ask for a meeting with Jordan tomorrow and suggest the later start. Olga, could you mention the meeting idea at our team check-in?
+Olga: Sure, I'll bring it up on Monday.
+#q What is the new policy? | Employees must work in the office two days a week. | Employees can work from home every day. | Employees must work in the office five days a week. | Employees must start work earlier.
+#q How does Simon feel about the policy? | He is happy about it. | He is angry about it. | He is worried about it. | He does not care.
+#q What is Tasha's main problem? | Her commute is very long. | She doesn't like her co-workers. | She has young children. | She does not have a desk.
+#q According to Simon, what does the email say? | Managers can approve exceptions. | No exceptions are allowed. | Employees can choose their own days. | The policy is temporary.
+#q Why does Tasha like the idea of a later start? | The trains would be less crowded. | She could sleep longer. | She could avoid traffic. | She could leave earlier.
+#q What does Olga suggest about meetings? | Scheduling them on office days | Holding them online | Reducing their number | Making them shorter
+#q What will Tasha do tomorrow? | Request a meeting with her manager | Apply for a new job | Buy a train pass | Move closer to the office
+#q What will Olga do? | Raise the meeting idea at a team check-in | Talk to Jordan | Book the quiet booths | Email the whole company
+
+== L6
+#ctx You will hear a discussion on a radio program about banning cell phones in high school classrooms.
+Host: Several provinces have recently banned cell phones in classrooms. Today, we're discussing whether that's the right decision. My guests are Simon Clarke, a high school principal in Ontario, and Rachel Wong, a parent and technology consultant.
+Simon: Since our ban started in September, the difference has been remarkable. Students are more focused in class, and teachers spend much less time asking them to put their phones away. During lunch, we see more students talking to each other instead of scrolling.
+Rachel: I'm glad it's working at your school. But I think a total ban misses an opportunity. Phones are powerful learning tools. Students can look up information, use language apps, or record science experiments. Instead of banning them, we should teach students to use them responsibly.
+Simon: Teachers can still allow phones for specific activities. The ban is about the default. Before, phones were always out, and students were distracted by social media constantly.
+Rachel: That makes sense. My other concern is safety. Parents want to be able to reach their kids in an emergency.
+Simon: I understand. But in an emergency, the school office can contact parents immediately. And phones can actually make some emergencies more dangerous, because students may share inaccurate information.
+Rachel: I hadn't thought of that. I suppose my main point is that we shouldn't forget to teach digital skills, even with a ban.
+Simon: On that, we completely agree.
+#q What change has Simon noticed since the ban? | Students are more focused. | Test scores have dropped. | Students are more stressed. | Teachers are using more technology.
+#q What is Rachel's view of a total ban? | It misses a chance to teach responsible use. | It is the best solution. | It should apply to teachers too. | It is too difficult to enforce.
+#q According to Simon, when can phones still be used in class? | For specific activities chosen by teachers | During tests | Whenever students want | Only in the afternoon
+#q What concern does Rachel raise about safety? | Parents want to reach their children. | Phones may be stolen. | Students may get hurt. | Phones may break.
+#q What does Simon say about phones in emergencies? | They can spread incorrect information. | They are essential for safety. | They should always be turned on. | They help the police.
+#q What do the speakers agree on? | Students should still learn digital skills. | Phones should be banned everywhere. | The ban should be removed. | Parents should decide.
+
+== R1
+#passage
+Dear Mr. Haddad,
+Thank you for your interest in renting the main-floor suite at 34 Linden Avenue. I enjoyed meeting you and your daughter on Saturday, and I'm glad you liked the apartment.
+I would like to offer you the suite, starting on August 1. The rent is $1,750 per month, which includes heat and water. Electricity and internet are not included, so you will need to set up accounts with the providers before moving in.
+As we discussed, the backyard is shared with the tenants in the upstairs suite, a retired couple who have lived there for six years. They are very friendly and enjoy gardening, so they may ask if you would like a small space to plant vegetables.
+Before I can prepare the lease, I need a few items from you: a copy of your photo ID, a letter from your employer confirming your income, and a damage deposit equal to half of one month's rent. The deposit can be paid by e-transfer.
+Regarding your question about the small dog: pets are usually not allowed, but since your dog is quiet and well-trained, I am willing to make an exception. However, I will need you to sign a pet agreement and provide proof of renter's insurance.
+Please let me know by Wednesday if you would like to accept this offer.
+Kind regards,
+Margaret Ellis
+#q What is the main purpose of the letter? | To offer an apartment to Mr. Haddad | To ask Mr. Haddad to leave | To advertise a new apartment | To complain about a tenant
+#q What is included in the rent? | Heat and water | Electricity and internet | All utilities | Only water
+#q What does Margaret say about the upstairs tenants? | They may offer garden space. | They are moving out soon. | They have a dog. | They are noisy.
+#q How much is the damage deposit? | $875 | $1,750 | $3,500 | $500
+#q Why is Margaret making an exception about the pet? | The dog is quiet and well-trained. | The upstairs tenants have a pet. | Mr. Haddad offered to pay more. | The dog is very small.
+#q What must Mr. Haddad provide for the dog? | A signed pet agreement and proof of insurance | A letter from a vet | An extra deposit | A photo of the dog
+#resp
+Dear Ms. Ellis,
+Thank you very much for your offer. My daughter and I are [7] to accept the suite, and we're looking forward to moving in on August 1.
+I have attached a copy of my driver's licence and a letter from my employer. I will send the [8] by e-transfer this evening.
+Thank you also for allowing us to bring our dog, Pepper. I have already [9] renter's insurance, and I will sign the pet agreement whenever it's ready.
+My daughter was very excited to hear about the garden. She would love to [10] some tomatoes with our new neighbours.
+Please let me know when it would be [11] to sign the lease.
+Best regards,
+Karim Haddad
+#b 7 | delighted | hesitant | forced | sorry
+#b 8 | deposit | lease | letter | rent receipt
+#b 9 | arranged | cancelled | refused | forgotten
+#b 10 | plant | buy | sell | throw
+#b 11 | convenient | necessary | difficult | late
+
+== R2
+#diagram
+<div class="dg"><h3>Westshore Community College — Evening Course Schedule (Winter Term)</h3>
+<table><tr><th>Course</th><th>Day</th><th>Time</th><th>Weeks</th><th>Fee</th><th>Format</th></tr>
+<tr><td>Intro to Photography</td><td>Monday</td><td>6:30–9:00</td><td>8</td><td>$240</td><td>In person</td></tr>
+<tr><td>Bookkeeping Basics</td><td>Tuesday</td><td>7:00–9:00</td><td>10</td><td>$310</td><td>Online</td></tr>
+<tr><td>Conversational French</td><td>Tue &amp; Thu</td><td>6:00–7:30</td><td>12</td><td>$420</td><td>In person</td></tr>
+<tr><td>Web Design</td><td>Wednesday</td><td>6:30–9:30</td><td>10</td><td>$380</td><td>Online</td></tr>
+<tr><td>Cooking: Global Flavours</td><td>Thursday</td><td>6:00–9:00</td><td>6</td><td>$290</td><td>In person, ingredients included</td></tr>
+</table><p>Students 60+ save 15%. Register by December 15 for a $25 early-bird discount.<br>Textbooks not included. Photography students must bring their own camera.</p></div>
+#email
+Hi Lucas,
+I've decided to sign up for an evening course this winter. I want to learn something useful for my small business, so I'm choosing [1], which is online on Tuesdays.
+I also thought about Web Design, but it's three hours long, and I can't stay up that late on a [2].
+You mentioned you want to improve your French before your trip. [3] would be perfect, although it's twice a week.
+If you register before December 15, you'll save [4].
+And your mother might enjoy [5]. She loves cooking, and since she's 65, she'd get 15% off.
+Cheers,
+Amira
+#b 1 | Bookkeeping Basics | Web Design | Intro to Photography | Conversational French
+#b 2 | Wednesday | Tuesday | Monday | Thursday
+#b 3 | Conversational French | Intro to Photography | Bookkeeping Basics | Web Design
+#b 4 | $25 | 15% | $15 | 25%
+#b 5 | Cooking: Global Flavours | Web Design | Bookkeeping Basics | Intro to Photography
+#q Which course is the shortest in number of weeks? | Cooking: Global Flavours | Intro to Photography | Bookkeeping Basics | Web Design
+#q What must photography students provide? | Their own camera | Their own computer | Ingredients | A textbook from the college
+#q Which in-person course meets twice a week? | Conversational French | Intro to Photography | Cooking: Global Flavours | Web Design
+
+== R3
+#passage
+A. For many young Canadians, buying a first home has become a distant dream. In major cities such as Toronto and Vancouver, the average home price is now more than ten times the average household income. As a result, a growing number of adults in their late twenties and thirties are still renting or living with their parents.
+B. Some families are finding creative solutions. "Co-ownership," in which two or more households buy a property together, has become more common. Friends or siblings combine their savings for a down payment and share the mortgage. Lawyers recommend signing a detailed agreement that explains what happens if one owner wants to sell or cannot pay their share.
+C. Multigenerational living is another growing trend. Instead of each generation living separately, parents, adult children, and sometimes grandparents share one larger home. Many families say this arrangement helps with childcare and with caring for aging parents, in addition to reducing costs. However, it requires clear rules about privacy and household responsibilities.
+D. Governments have introduced programs to help first-time buyers, including tax-free savings accounts for down payments and incentives for building smaller homes. Critics argue that these programs do little to address the real problem: there are simply not enough homes being built to meet demand.
+#s Living with several generations can help families care for children and seniors. | C
+#s Home prices in some cities are much higher than incomes. | A
+#s Experts advise co-owners to put their arrangement in writing. | B
+#s Some say government programs do not solve the housing shortage. | D
+#s Many young adults continue to live with their parents. | A
+#s People sharing a home need rules about personal space. | C
+#s Most co-owners are married couples. | E
+#s There are special savings accounts for first-time buyers. | D
+#s Home prices have started to fall in smaller cities. | E
+
+== R4
+#passage
+Should Restaurants Display Calorie Counts?
+Since 2017, large restaurant chains in Ontario have been required to show the number of calories in each item on their menus. Supporters hoped the law would help people make healthier choices and reduce obesity. Other provinces are now considering similar rules.
+Early research on the effects is mixed. Some studies found that customers who noticed calorie labels ordered meals with slightly fewer calories, about 50 to 100 fewer per meal. Over time, small changes like these could make a difference. However, many customers said they did not notice the labels, or they ignored them because they were eating out as a treat.
+Interestingly, the law may have had a bigger effect on restaurants than on customers. Some chains reduced portion sizes or created new lower-calorie items, perhaps because they did not want their menus to look unhealthy. This means that even customers who ignore the labels may be eating fewer calories.
+Critics argue that calorie counts tell only part of the story. A meal can be low in calories but high in salt or sugar, or high in calories but full of nutrients. Eating disorder specialists also warn that focusing on numbers can be harmful for some people. They suggest that menus could instead use simple symbols to identify balanced meals.
+#q What did Ontario's law require? | Calorie counts on chain restaurant menus | Smaller portions at all restaurants | Healthy options on every menu | Taxes on unhealthy food
+#q What did some studies find about customers? | Those who noticed labels ate slightly fewer calories. | Most customers changed their orders completely. | Customers stopped eating out. | Customers ate more desserts.
+#q How did some restaurants respond to the law? | They made smaller portions and lighter items. | They raised their prices. | They removed their menus. | They stopped serving salads.
+#q What is a criticism of calorie counts? | They do not show other nutritional information. | They are always inaccurate. | They are too expensive to print. | They confuse restaurant staff.
+#q What do eating disorder specialists suggest? | Using simple symbols for balanced meals | Removing all nutrition information | Showing calories more clearly | Banning fast food
+#comment
+I work in a busy family restaurant, and I have seen how customers react to calorie labels. Most people still order their [6] dishes, but a few have told me they were shocked by the numbers and chose something lighter. What surprised me more was how our head office [7]. They introduced smaller portions of our most popular pasta, and it actually [8] well. I agree that calories don't tell the [9] story, but I think the labels have made people a little more [10] about what they eat.
+#b 6 | favourite | cheapest | lightest | newest
+#b 7 | responded | complained | refused | forgot
+#b 8 | sold | cooked | tasted bad | failed
+#b 9 | whole | same | funny | short
+#b 10 | aware | worried | careless | hungry
+
+== W1
+#title Planning a Community Event
+#info You are organizing a cleanup day in a local park with your neighbours. You want to ask the city for some help.
+#task Write an email to the city's parks department in about 150-200 words. Your email should do the following things:
+#point Describe the event you are planning.
+#point Explain why the event is important to your community.
+#point Ask for specific help from the city.
+#sample
+Dear Parks Department,
+I am writing on behalf of the Elmwood Neighbourhood Association. We are planning a community cleanup day at Elmwood Park on Saturday, April 26, from 9 a.m. to 1 p.m. So far, about forty residents, including many families with children, have signed up to help.
+Elmwood Park is the heart of our neighbourhood. Children play there every day, and many seniors walk along its paths. Unfortunately, after the winter, the park is full of litter, especially near the pond and the picnic area. There is also a lot of broken glass, which is dangerous for children and dogs. We believe a cleanup will make the park safer and will encourage neighbours to take pride in this shared space.
+We would be very grateful if the city could help us in a few ways. First, could you provide gloves, garbage bags and litter pickers for about fifty volunteers? Second, could a city truck collect the filled bags at the end of the event? Finally, we would appreciate it if you could empty the park's garbage bins the day before.
+Thank you for considering our request.
+Sincerely,
+Ruth Okafor
+== W2
+#title Weekend Activities for Seniors
+#info Your local community centre wants to offer a new weekend program for seniors. They are asking residents to choose between two options.
+#optA A weekly walking club that explores different parks in the city.
+#optB A weekly technology workshop that teaches seniors how to use smartphones and computers.
+#sample
+I would choose Option B, a weekly technology workshop for seniors.
+My main reason is that technology skills have become essential for daily life. Today, many important services are mostly online, including booking medical appointments, banking, and applying for government benefits. Seniors who cannot use a smartphone or computer often have to rely on family members or wait in long lines. A workshop would help them become more independent and confident.
+Second, technology can reduce loneliness. Many seniors have children and grandchildren who live in other cities or countries. If they learn to use video calls, they can see their families regularly. They can also join online groups based on their interests, which is especially helpful in winter, when it is difficult to go out.
+A walking club is a wonderful idea for physical health, but seniors who enjoy walking can already do it on their own or with friends. Learning technology, on the other hand, usually requires patient teachers and a supportive environment, which is exactly what a community centre can provide.
+For these reasons, I believe the technology workshop would make a bigger difference in seniors' lives.
+
+== S1
+#text Your friend wants to adopt a dog but has never had a pet before. Give your friend some advice before they adopt.
+#sample
+That's exciting, but it's a big decision, so here's some advice. First, think about your lifestyle. Dogs need daily walks, attention and training. If you work long hours, maybe an older, calmer dog would be a better match than an energetic puppy. Second, consider the costs. Food, vet visits, vaccines, grooming and pet insurance can easily add up to over a hundred dollars a month, and emergencies can cost much more. Third, check your apartment rules to make sure pets are allowed. When you're ready, I'd suggest adopting from a shelter. The staff know each dog's personality and can help you find the right one. Before the dog arrives, prepare your home with a bed, bowls, a leash and some toys. And finally, sign up for a basic training class. It's a great way to bond with your new dog and learn how to teach good habits from the start.
+== S2
+#text Talk about a teacher or mentor who had an important influence on you. Who were they, and how did they influence you?
+#sample
+The person who influenced me the most was my high school English teacher, Ms. Robertson. When I moved to Canada at fourteen, my English was very weak, and I was afraid to speak in class. Most teachers didn't notice me, but Ms. Robertson did. After class one day, she asked me about my country and my favourite books. She suggested I write a short story about my journey to Canada, and she offered to read it. When I gave it to her, she wrote kind comments all over it and encouraged me to enter a school writing contest. I didn't win, but I got an honourable mention, and I was so proud. She also let me stay at lunch to practise speaking. Because of her, I started to believe in myself. Today, I work as a communications specialist, writing every day in English. I still think about her whenever I write something I'm proud of.
+== S3
+#scene bg=snow
+🏒 30 66 40
+⛸️ 38 74 30
+🧑‍🤝‍🧑 30 52 52
+🥅 72 60 54
+🧒 60 66 40
+🏠 12 20 50
+🌲 90 22 60
+🧣 50 80 26
+🌨️ 50 8 40
+#sample
+This picture shows an outdoor ice rink on a snowy winter day. It's snowing lightly, as I can see some snow clouds at the top of the picture. On the left side, there are two people skating together, and one of them is holding a hockey stick, so maybe they're about to play a game. On the right side, there's a hockey net, and a child is skating toward it, probably trying to score a goal. In the bottom middle, someone has dropped a scarf on the ice, so maybe it fell off one of the skaters. In the background, on the left, there's a small house, maybe a warming hut where people can change their skates, and on the right there's a tall pine tree covered with snow. Overall, it looks like a typical Canadian winter scene, with families having fun outdoors despite the cold.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🚚 30 56 70 Moving truck
+🛋️ 52 64 50
+🧑‍🔧 46 52 48
+🧑‍🔧 62 52 48
+🪜 74 70 40
+🐈 86 76 30
+#sample
+In this picture, two movers are carrying a large couch out of a moving truck toward a house. It looks heavy, and they're walking carefully. However, there's a ladder lying on the ground on the right side, right in their path, and a cat is sitting next to it. The movers are looking at the couch, not at the ground. I think the mover in front will probably trip over the ladder in the next few seconds. The couch might fall onto the ground, but hopefully nobody will get hurt. The cat will most likely be frightened by the noise and run away. After that, the movers will probably check the couch for damage, move the ladder out of the way, and continue more carefully. The homeowner might come outside to see what happened, and probably apologize for leaving the ladder there.
+== S5
+#scenario You are choosing how to celebrate your 10th wedding anniversary. Choose the option you prefer.
+#a Weekend at a Spa Resort | Two nights, massages and gourmet meals included, 3-hour drive. $900.
+#b Hot-Air Balloon Ride and Dinner | One afternoon balloon flight over the valley and dinner downtown. $650.
+#persuade Your partner prefers the other option. Persuade them that your choice is better.
+#sample
+I know the hot-air balloon ride sounds exciting, but I really think the spa weekend is the better choice for our anniversary. First, it gives us more time together. The balloon ride and dinner is just one afternoon and evening, but the spa is two full nights away from work, phones and housework. We haven't had a real break together since our honeymoon. Second, it's truly relaxing. You've been so stressed at work lately, and a massage and good meals would help us both recharge. A balloon ride is beautiful, but honestly, with my fear of heights, I'd be nervous the whole time. Third, while the spa costs two hundred and fifty dollars more, it includes all our meals and two nights of accommodation, so it's actually great value. And the three-hour drive could be part of the fun. We could stop at that winery on the way. I think a whole weekend would create memories we'll talk about for years.
+== S6
+#situation You recently joined a carpool with three co-workers. One member of the group is often 10 to 15 minutes late, which makes everyone late for work.
+#a Talk to the co-worker who is often late.
+#b Talk to the other carpool members and suggest a solution.
+#sample
+Hi, Jason, do you have a minute? I wanted to talk about the carpool. First, I really appreciate being part of it. It saves me so much money on gas and parking, and I enjoy our morning chats. But I've noticed that a few times a week, we've been waiting ten or fifteen minutes in front of your place, and we've all been late for work. Yesterday my manager actually mentioned it to me. I'm not trying to blame you, because I know mornings can be hectic, especially with kids. I was wondering if a different pickup time would work better for you. Maybe we could change the route so we pick you up last, which would give you an extra ten minutes. Or, if some days are really difficult, just send a text by seven-fifteen, and we'll go ahead without you. What do you think would work best?
+== S7
+#q Some people think that governments should spend more money on public transportation, while others think they should spend more on roads and highways. What is your opinion? Explain your reasons.
+#sample
+In my opinion, governments should spend more money on public transportation than on roads and highways. My first reason is traffic. When cities build more roads, it usually encourages more people to drive, and after a few years, the new roads are just as congested as before. Good public transit, on the other hand, can move many more people using much less space. One train can replace hundreds of cars. Second, public transit is better for the environment. Cars are one of the biggest sources of greenhouse gas emissions, and reducing the number of cars on the road is important for fighting climate change. Third, public transit is fairer. Not everyone can afford a car or is able to drive, including students, seniors and people with disabilities. Reliable buses and trains give everyone access to jobs, school and services. Of course, roads still need to be maintained, but I believe the priority should be transit.
+== S8
+#text You are shopping for a gift for your nephew, who loves science. You found the unusual item below. Call your sister and describe it in detail. She cannot see it.
+#scene bg=plain
+🌍 36 46 80
+💡 64 30 40
+🔌 66 70 34
+#sample
+Hi, it's me. I'm at the science museum gift shop, and I found something amazing for Noah's birthday. It's a globe, about the size of a basketball, but it floats in the air. It sits above a black wooden base shaped like a square, and there are magnets inside the base that make the globe hover about three centimetres above it, without touching anything. It slowly spins by itself. The globe is very detailed, with all the countries in different colours and the oceans in light blue. When it's dark, it lights up from inside with a soft glow, so it can be used as a night light. It plugs into the wall with a regular power cord. The box says it's for ages eight and up, so it's perfect for him. It costs about sixty dollars. I think he'd love to have it on his desk. What do you think?
