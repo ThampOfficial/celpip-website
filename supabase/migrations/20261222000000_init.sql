@@ -148,6 +148,14 @@ drop policy if exists settings_admin on public.app_settings;
 create policy settings_admin on public.app_settings for all to authenticated
   using (public.is_admin()) with check (public.is_admin());
 
+-- Explicit privileges (works whether or not the project auto-grants API access to new tables)
+grant usage on schema public to anon, authenticated, service_role;
+grant all on all tables in schema public to service_role;
+grant usage, select on all sequences in schema public to service_role, authenticated;
+grant select, insert, update, delete on public.tests, public.app_settings to authenticated;
+grant select, insert, delete on public.attempts to authenticated;
+grant select on public.profiles, public.ai_usage, public.payments, public.credit_grants to authenticated;
+
 -- Table privileges (Supabase grants broad defaults; tighten writes we never want from the browser)
 revoke insert, update, delete on public.profiles, public.ai_usage, public.payments, public.credit_grants from anon, authenticated;
 revoke all on all tables in schema public from anon;
