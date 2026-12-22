@@ -1,0 +1,299 @@
+@title Practice Test 29
+@speakers Narrator:N Agent:M Elif:F Jordan:M Sasha:F Coordinator:F Reporter:M Kim:F Abdi:M Lou:F Host:F Craig:M Nadia:F
+
+== L1
+#ctx You will hear a conversation between a woman and an agent at a government service centre.
+#sec
+Agent: Good morning. How can I help you today?
+Elif: Hi. I need to renew my driver's licence. It expires at the end of this month.
+Agent: Sure. Do you have your current licence with you?
+Elif: Yes, here it is.
+Agent: Thank you. Since you moved from Ontario last year, I see this is your first renewal in British Columbia. Have you changed your address since you got this licence?
+Elif: Yes, I moved to a new apartment in March.
+#q Why is the woman at the service centre? | To renew her driver's licence | To get a passport | To register a car | To pay a parking ticket
+#q When does her licence expire? | At the end of this month | Next year | Last month | In March
+#q What has changed since she got her current licence? | Her address | Her name | Her car | Her job
+#sec
+Agent: Then I'll need proof of your new address, like a utility bill or a bank statement from the last three months.
+Elif: I have my hydro bill on my phone. Is that okay?
+Agent: Yes, a digital copy is fine. Now, we'll take a new photo, and you'll need to do a quick vision test.
+Elif: I wear glasses. Should I keep them on?
+Agent: Yes, wear them for both the test and the photo. If you pass the test with glasses, your licence will show that you must wear them when driving.
+Elif: Okay, that makes sense.
+#q What document can the woman use as proof of address? | Her hydro bill | Her lease | Her work ID | Her passport
+#q What must the woman do today? | Take a vision test | Take a road test | Take a written test | Pay a fine
+#q What will happen if she passes the test with glasses? | Her licence will say she must wear glasses. | She will need a second test. | Her licence will cost more. | She will need a doctor's note.
+#sec
+Agent: The fee for a five-year renewal is seventy-five dollars. You'll receive a temporary paper licence today, and your new card will arrive by mail in two to three weeks.
+Elif: Can I drive with the paper licence?
+Agent: Yes, it's valid for ninety days. Just keep it in your car with your old licence until the new one arrives.
+Elif: Great. Thank you.
+#q! How much does the renewal cost? | Seventy-five dollars | Ninety dollars | Five dollars | Fifty dollars
+#q When will the new licence card arrive? | In two to three weeks | Today | In ninety days | In five years
+
+== L2
+#ctx You will hear a conversation between two friends.
+Sasha: Jordan, I signed up for the charity five-kilometre run in October. Want to do it with me?
+Jordan: Five kilometres? I can barely run to the bus stop.
+Sasha: That's the point! It's eight weeks away. There's a beginner training plan on the race website. You start by running one minute and walking two, and you slowly increase.
+Jordan: Hmm. That sounds possible. What's the run raising money for?
+Sasha: The local children's hospital. Each runner tries to raise at least one hundred dollars.
+Jordan: I could ask my co-workers. They donated a lot when my manager did a bike ride last year.
+Sasha: Great. We could train together on Tuesday and Thursday evenings, and maybe Saturday mornings.
+Jordan: Tuesdays and Saturdays work, but I have basketball on Thursdays.
+Sasha: Then let's do Tuesday, Saturday, and you can do one more run on your own when it suits you.
+Jordan: Deal. I'll need new shoes, though. Mine are ancient.
+Sasha: Go to a running store. They'll watch you run and recommend the right shoes.
+#q What has Sasha signed up for? | A five-kilometre charity run | A marathon | A bike ride | A basketball league
+#q How does the beginner training plan start? | Running one minute and walking two | Running five kilometres | Walking only | Running every day
+#q Who will Jordan ask for donations? | His co-workers | His family | His basketball team | His neighbours
+#q! Why can't Jordan train on Thursdays? | He plays basketball. | He works late. | He takes a class. | He visits his parents.
+#q What does Sasha suggest about shoes? | Go to a running store | Buy them online | Borrow hers | Use old ones
+
+== L3
+#ctx You will hear a coordinator speaking at the start of a language exchange event.
+Coordinator: Welcome, everyone, to our monthly Language Exchange Café! I'm Nadia, and I organize these events at the public library. Tonight, we have speakers of fourteen different languages here, which is a record.
+Coordinator: Here's how it works. When you came in, you received a name tag with two colours. The top colour shows the language you speak well, and the bottom colour shows the language you want to practise. Find someone whose colours match yours in reverse.
+Coordinator: Each conversation lasts twenty minutes: ten minutes in one language, then ten in the other. When you hear the bell, switch languages. After forty minutes, we'll ring a different bell, and you can find a new partner.
+Coordinator: A few tips: speak slowly, be patient, and don't correct every mistake. It's more important to keep the conversation going. If you're not sure what to talk about, there are topic cards on every table.
+Coordinator: Coffee, tea, and cookies are free, thanks to our sponsor, the Main Street Bakery.
+Coordinator: Our next event will be on the second Wednesday of next month. If you'd like to help organize it, please talk to me at the end.
+#q How many languages are represented tonight? | Fourteen | Forty | Twenty | Ten
+#q What does the bottom colour on the name tag show? | The language the person wants to practise | The person's native language | The person's level | The person's table number
+#q What should partners do when they hear the bell? | Switch languages | Find a new partner | Take a break | Move to another table
+#q What advice does the coordinator give? | Don't correct every mistake. | Correct all mistakes. | Speak quickly. | Use only English.
+#q What is on every table? | Topic cards | Dictionaries | Name tags | Sign-up forms
+#q Who provided the snacks? | A local bakery | The library | The coordinator | The participants
+
+== L4
+#ctx You will hear a news report.
+Reporter: For the first time in its forty-year history, the Winter Lights Festival in Saint-Rémi, Quebec, has been cancelled because of warm weather.
+Reporter: The festival is famous for its ice sculptures, outdoor skating trail, and snow slides. But temperatures this month have stayed above zero, and heavy rain has melted most of the snow.
+Reporter: Organizers say they tried to save the event by making artificial snow, but the temperatures were too high for the machines to work.
+Reporter: The cancellation is a blow to local businesses. Hotels and restaurants say the festival weekend is normally their busiest of the winter. Some visitors have already cancelled their reservations.
+Reporter: Organizers are now considering moving next year's festival to late January, when temperatures are usually colder. They're also looking at adding indoor activities, so the event can go ahead even if the weather is mild.
+#q! How long has the festival existed? | Forty years | Four years | Fourteen years | Twenty years
+#q Why was the festival cancelled? | Warm weather melted the snow. | A storm was expected. | There was not enough money. | The organizers retired.
+#q Why didn't the artificial snow work? | It was too warm. | The machines broke. | There was no water. | It was too expensive.
+#q How has the cancellation affected local businesses? | They lost their busiest weekend. | They gained more customers. | They closed permanently. | They were not affected.
+#q What are organizers considering for next year? | Moving the date and adding indoor activities | Cancelling the festival permanently | Moving it to another town | Holding it in summer
+
+== L5
+#ctx You will hear three co-workers deciding how to spend their team budget.
+Kim: So, we have five hundred dollars left in the team budget, and we have to use it before the end of the month.
+Abdi: We could get new chairs for the meeting room. The current ones are falling apart.
+Lou: The chairs are bad, but the company should pay for those from the office budget, not our team budget.
+Kim: Good point. I'll ask Facilities about that. What else could we do?
+Lou: What about a team lunch? We haven't had one all year.
+Abdi: I'd like that. But maybe we could do something that helps our work too. Like that online course on data presentation we talked about.
+Kim: How much is it?
+Abdi: It's about one hundred dollars per person, so for the four of us, four hundred.
+Lou: That leaves a hundred for lunch. That's not enough for a nice place.
+Kim: Hmm. What if we do the course, and then have a simple lunch delivered to the office on the day we finish it? Like sandwiches or pizza.
+Lou: That works for me. It's more about spending time together anyway.
+Abdi: Great. I'll send everyone the course link today.
+Kim: And I'll order the lunch. Lou, could you check if the meeting room is free that day?
+Lou: Sure.
+#q How much money is left in the budget? | Five hundred dollars | Four hundred dollars | One hundred dollars | One thousand dollars
+#q Why does Lou object to buying chairs? | The office budget should pay for them. | They are too expensive. | The team doesn't use the room. | The chairs are fine.
+#q What will Kim ask Facilities about? | The chairs | The course | The lunch | The budget
+#q Why does Abdi suggest an online course? | It would help their work. | It is free. | Their manager requires it. | It replaces lunch.
+#q How much does the course cost for the whole team? | Four hundred dollars | One hundred dollars | Five hundred dollars | Two hundred dollars
+#q What do they decide about lunch? | Order simple food to the office | Go to an expensive restaurant | Skip lunch | Each pay for their own
+#q What will Abdi do today? | Send the course link | Order lunch | Book the room | Call Facilities
+#q What will Lou check? | Whether the meeting room is free | The price of pizza | The course schedule | The budget
+
+== L6
+#ctx You will hear a discussion on a radio program about dynamic pricing for concert tickets.
+Host: When tickets for a popular concert go on sale, the price sometimes rises as demand increases. This is called dynamic pricing. Is it fair? I'm joined by Craig Morrison, a concert promoter, and Nadia Kaya, a consumer rights advocate.
+Craig: Dynamic pricing reflects what people are really willing to pay. Before, tickets were sold at a fixed price, and then resellers would buy them and sell them for three or four times as much. With dynamic pricing, more of that money goes to the artists and the event, instead of resellers.
+Nadia: I understand the argument, but for fans, it can feel very unfair. People wait in an online line for an hour, and when they finally get in, the price has doubled. Many fans feel tricked, especially when the original price was advertised.
+Craig: That's a fair complaint about communication. Promoters need to be clearer that prices may change.
+Nadia: Clarity would help, but there's also a bigger issue. Concerts are becoming something only wealthy people can afford. Young fans and families are being left out.
+Craig: Some artists are responding to that. They reserve a portion of tickets at a fixed, lower price, sold through a lottery to verified fans.
+Nadia: That's a good start. I'd also like to see limits on how high prices can go, so they can't rise without any limit.
+Craig: Price caps could be reasonable for some events. It's a balance between fairness and market reality.
+#q What is dynamic pricing? | Prices change based on demand | Prices are the same for everyone | Prices fall closer to the event | Prices are set by the government
+#q According to Craig, what is one benefit of dynamic pricing? | More money goes to artists instead of resellers. | Tickets are cheaper for fans. | Concerts sell out faster. | Fans wait less.
+#q Why do some fans feel tricked, according to Nadia? | Prices rise while they wait in line. | Tickets are fake. | Concerts are cancelled. | Seats are worse than expected.
+#q What bigger issue does Nadia raise? | Concerts are becoming too expensive for many people. | There are too few concerts. | Artists earn too much. | Online lines are too long.
+#q What are some artists doing, according to Craig? | Reserving lower-priced tickets for verified fans | Refusing to perform | Lowering all prices | Selling tickets only at the door
+#q What does Nadia want to see? | Limits on how high prices can go | No ticket sales online | Free concerts | A ban on dynamic pricing
+
+== R1
+#passage
+Hi team,
+As you know, my parental leave starts next Friday, and I'll be away for twelve months. I want to make sure everything goes smoothly while I'm gone, so here's a summary of who will be handling my work.
+Marta will take over the Henderson account, our largest client. I've already introduced her to their manager, and she joined our last two meetings with them, so she's up to date. Please send any questions about Henderson to her directly.
+The monthly sales report will now be prepared by Ali. I've saved templates and instructions in the shared folder under "Sales Reports." The next report is due on the fifth.
+For any questions about the new website project, please contact our IT manager, Jean-Paul. I've given him all my notes and passwords.
+I won't be checking my email regularly, but I'll check it once a week, on Mondays, in case something urgent comes up. If there is a true emergency, my manager, Grace, has my phone number.
+Thank you all for your support. It's been a busy year, and I'm grateful to work with such a great team. I'll send photos of the baby!
+Best,
+Daniel
+#q Why is Daniel writing to his team? | To explain who will handle his work during his leave | To announce that he is quitting | To ask for help with a client | To invite the team to a party
+#q How long will Daniel be away? | Twelve months | Six months | One month | Two years
+#q Why is Marta prepared for the Henderson account? | She attended recent meetings with them. | She worked there before. | She is the manager. | She wrote the contract.
+#q Where can Ali find instructions for the sales report? | In the shared folder | In Daniel's email | From Jean-Paul | From the client
+#q How often will Daniel check his email? | Once a week | Every day | Never | Once a month
+#q Who has Daniel's phone number for emergencies? | Grace | Marta | Ali | Jean-Paul
+#resp
+Hi Daniel,
+Congratulations again! We'll [7] you, but we're very happy for you.
+Thank you for the detailed summary. I've looked at the sales report templates, and they're very [8]. I just have one question: should the report include online sales [9] store sales, or should they be separate?
+Don't worry about anything here. Enjoy your time with your family, and please don't [10] your email too often!
+We're all looking [11] to the baby photos.
+Ali
+#b 7 | miss | forget | call | replace
+#b 8 | clear | confusing | long | old
+#b 9 | together with | instead of | without | before
+#b 10 | check | send | write | delete
+#b 11 | forward | back | after | around
+
+== R2
+#diagram
+<div class="dg"><h3>Golden Crust Bakery — Special Orders</h3>
+<table><tr><th>Item</th><th>Size</th><th>Price</th><th>Order ahead</th></tr>
+<tr><td>Birthday cake</td><td>8-inch (serves 12)</td><td>$45</td><td>48 hours</td></tr>
+<tr><td>Birthday cake</td><td>Half sheet (serves 40)</td><td>$110</td><td>72 hours</td></tr>
+<tr><td>Cupcakes</td><td>Dozen</td><td>$30</td><td>24 hours</td></tr>
+<tr><td>Bread basket</td><td>Assorted (serves 20)</td><td>$55</td><td>24 hours</td></tr>
+<tr><td>Custom wedding cake</td><td>From 3 tiers</td><td>From $400</td><td>4 weeks</td></tr>
+</table><p>Writing on cakes is free. Photo printed on cake: $15 extra.<br>Gluten-free options available for cakes and cupcakes (+20%). Delivery within city limits: $20.</p></div>
+#email
+Hi Sophie,
+I'm ordering the food for Mom's 70th birthday party. Since we're expecting about forty guests, I'll get the [1] birthday cake.
+I'd like to put a photo of Mom and Dad from their wedding on top, which costs an extra [2].
+Because the party is on Saturday afternoon, I need to order by [3] at the latest.
+Aunt Rita can't eat gluten, so I'll also order a dozen gluten-free cupcakes, which will cost [4] more than regular ones.
+The bakery can deliver to the hall for [5], so we won't have to pick it up.
+Talk soon,
+Anna
+#b 1 | half sheet | 8-inch | custom | three-tier
+#b 2 | $15 | $20 | $45 | nothing
+#b 3 | Wednesday afternoon | Friday afternoon | Thursday morning | Saturday morning
+#b 4 | 20% | $20 | 15% | $15
+#b 5 | $20 | free | $15 | $55
+#q How far in advance must a custom wedding cake be ordered? | 4 weeks | 72 hours | 48 hours | 24 hours
+#q How much is writing on a cake? | Free | $15 | $20 | 20% extra
+#q How many people does the bread basket serve? | 20 | 12 | 40 | 24
+
+== R3
+#passage
+A. In community centres and libraries across Canada, volunteers are helping people fix broken items instead of throwing them away. These events are called repair cafés, and the idea started in Amsterdam in 2009. Today, there are more than two thousand repair cafés around the world.
+B. At a typical repair café, visitors bring items such as toasters, lamps, bicycles, clothing, and even jewellery. Volunteers with repair skills, such as retired electricians, tailors, and bike mechanics, try to fix them for free. Visitors are encouraged to watch and learn so they can make similar repairs themselves in the future.
+C. The goals are both environmental and social. Many items are thrown away even though they could be fixed easily, which creates waste. At the same time, repair cafés bring people together. Volunteers enjoy sharing their skills, and visitors often stay to chat over coffee.
+D. Not every item can be repaired. Some modern electronics are designed in ways that make them very difficult to open, and replacement parts may not be available. Some repair café organizers support "right to repair" laws, which would require companies to make parts and repair information available to consumers.
+#s Some products are hard to open and fix. | D
+#s The first repair café opened in the Netherlands. | A
+#s Volunteers include people with professional skills. | B
+#s Visitors often stay to talk with others. | C
+#s Visitors are encouraged to learn repair skills. | B
+#s Some organizers support laws that would make repairs easier. | D
+#s There are over two thousand repair cafés worldwide. | A
+#s Fixing items helps reduce waste. | C
+#s Visitors pay a small fee for each repair. | E
+
+== R4
+#passage
+Why Reading to Babies Matters
+Many parents wonder whether there is any point in reading to a baby who can't understand words yet. According to child development experts, the answer is clearly yes.
+Research shows that babies who are read to regularly hear many more words than those who are not. One study estimated that children whose parents read to them every day hear about one million more words by the time they start kindergarten. This larger vocabulary helps them learn to read more easily later.
+Reading also has benefits beyond language. When parents hold their babies and read to them, it creates a close, calm moment that can strengthen their relationship. Many families make reading part of the bedtime routine, which can help babies understand that it's time to sleep.
+Experts say it doesn't matter much what parents read. Picture books, nursery rhymes, and even reading the newspaper aloud can help. What matters most is talking to the baby, pointing to pictures, and responding to the baby's sounds. Parents who speak other languages at home are encouraged to read in their first language too.
+Many public libraries offer free baby story times, where parents can learn songs and rhymes and meet other families. "It's never too early to start," says librarian Kelly Tran. "Even a few minutes a day makes a difference."
+#q What does research show about babies who are read to? | They hear many more words. | They sleep longer. | They walk earlier. | They cry less.
+#q How does a larger vocabulary help children? | It helps them learn to read later. | It makes them better at sports. | It helps them make friends. | It improves their memory of faces.
+#q What is one benefit of reading besides language? | It strengthens the parent-child relationship. | It improves eyesight. | It helps babies eat better. | It teaches counting.
+#q What do experts say about what parents read? | It doesn't matter much. | Only children's books are helpful. | Parents should read only in English. | Newspapers are not useful.
+#q What do many libraries offer? | Free baby story times | Free books for every baby | Reading tests | Paid parenting classes
+#comment
+When my son was born, I thought reading to him was a bit [6], because he only wanted to chew the books! But I kept doing it every night. Now he's two, and he [7] his favourite books and points at the pictures. I read to him in both Arabic and English. I was [8] that mixing languages would confuse him, but our librarian told me it's actually good for him. We also [9] the baby story time at our library every Friday. It's been a great way to meet other parents and [10] new songs.
+#b 6 | pointless | important | difficult | expensive
+#b 7 | recognizes | forgets | throws | hides
+#b 8 | worried | sure | glad | proud
+#b 9 | attend | avoid | lead | cancel
+#b 10 | learn | forget | sell | write
+
+== W1
+#title A Shared Driveway Problem
+#info You share a driveway with your neighbour. Recently, your neighbour's visitors have been parking in a way that blocks your car, and you have been late for work several times.
+#task Write an email to your neighbour in about 150-200 words. Your email should do the following things:
+#point Describe the problem.
+#point Explain how it has affected you.
+#point Suggest a solution.
+#sample
+Dear Mr. Patel,
+I hope you and your family are doing well. I am writing about a problem with our shared driveway that has happened several times over the past few weeks.
+On some evenings, especially on weekends, your visitors have parked behind my car or in the middle of the driveway. When this happens, I am not able to get my car out until they leave. Last Sunday, for example, a grey van was parked behind my car until nearly midnight, and on Tuesday morning, a car was still blocking my space at 7:30 a.m.
+This has caused me real problems. I start work at 8:00 a.m., and I have been late twice this month because I had to knock on your door and wait for the drivers to move their cars. My manager has noticed, and I am worried that it could affect my job.
+I would like to suggest that your visitors park on the street, where there is usually plenty of space. Alternatively, we could paint a line in the middle of the driveway so that everyone can clearly see which side belongs to each of us. I am happy to share the cost of the paint.
+Thank you for understanding.
+Best regards,
+Lisa Fontaine
+== W2
+#title School Program Addition
+#info Your local elementary school has funding to add one new program to the curriculum. Parents are being asked to vote on two options.
+#optA Swimming lessons for all students in grades 2 to 5.
+#optB Weekly coding and robotics classes for students in grades 3 to 6.
+#sample
+I would vote for Option A, swimming lessons for all students.
+My first reason is safety. Canada has thousands of lakes and rivers, and many families spend time near water in the summer. Drowning is one of the leading causes of accidental death for children. Learning to swim is not just a sport; it is a life skill that could save a child's life.
+Second, not all families can afford private swimming lessons, which can cost over one hundred dollars per session. Some newcomers to Canada also come from places where swimming lessons were not available. By offering lessons at school, every child would get the same opportunity, no matter their background.
+I understand that coding and robotics are important for the future, and many jobs require technology skills. However, many children already use computers at home and in class, and there are free online coding programs for children. Swimming, on the other hand, can only be learned in a pool with a qualified instructor. For these reasons, I believe swimming lessons are the more valuable choice.
+
+== S1
+#text A friend of yours is buying their first car. Give your friend some advice.
+#sample
+That's exciting! Buying a car is a big decision, so take your time. First, decide on a budget, and remember that the price of the car is only part of the cost. You'll also pay for insurance, gas, maintenance and parking, so check insurance prices for the models you like before you buy. Second, think about your needs. If you drive mostly in the city, a small, fuel-efficient car is probably best. If you go skiing or camping, you might need more space or all-wheel drive. Third, if you're buying a used car, always take it for a test drive and ask a trusted mechanic to inspect it. It costs about a hundred dollars, but it can save you thousands. You should also get a vehicle history report to see if it's been in an accident. And finally, don't let the seller rush you. If the deal feels wrong, walk away. There are always other cars.
+== S2
+#text Talk about a time when someone surprised you. Describe what happened.
+#sample
+Last year, on my thirtieth birthday, my friends organized a surprise that I'll never forget. I had just moved to Calgary for a new job, and I didn't think anyone would remember my birthday, since all my old friends were in Toronto. That evening, my new co-worker, Hana, invited me to dinner, saying she wanted to try a new restaurant. When we walked in, I saw eight of my friends from Toronto sitting at a table, smiling and shouting "Surprise!" I was completely shocked. They had secretly planned it for months, and Hana had been helping them by keeping me busy. They had all flown in for the weekend. I couldn't stop smiling, and I even cried a little. We spent the whole weekend exploring Banff together. It was such a special moment, because it showed me that even when you move far away, true friends stay close.
+== S3
+#scene bg=indoor
+💇 30 50 44
+💈 10 30 40
+🪞 30 26 40
+✂️ 46 46 22
+👩‍🦰 60 52 40
+🧴 80 40 26
+🪑 84 66 40
+📖 86 58 22
+#sample
+This picture shows a hair salon. On the left, there's a barber's pole, which is a common sign for a hair salon or barbershop. In front of a big mirror, a customer is sitting in a chair, getting a haircut. Next to the customer, there are scissors, and there's a hairstylist standing beside them, probably working on the haircut. On the right side, there's a shelf with hair products, like shampoo or conditioner. In the bottom right corner, there's a chair with a magazine, so maybe another customer is waiting for their turn. Overall, it looks like a relaxing and friendly place. The stylist is probably chatting with the customer while cutting their hair, which is very common in salons.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=snow
+🎣 36 48 40
+🧑 30 54 44
+🕳️ 44 66 22
+⚡ 60 66 40
+🚨 86 30 30
+#sample
+In this picture, a man is ice fishing on a frozen lake. He's sitting on the ice next to a small hole, holding a fishing rod. Just beside him, I can see a long crack spreading across the ice, and there's also a warning sign in the distance. I think the man hasn't noticed the crack yet, because he's concentrating on fishing. The crack will probably get bigger, and the ice will start to make cracking sounds. Hopefully the man will hear it, stand up and quickly move away to safer ice, lying flat or crawling to spread out his weight. If he falls in, he'll need to use ice picks to pull himself out, or someone will need to call for help. I hope he makes it safely back to shore. Afterwards, he'll probably check the ice thickness more carefully before going fishing again.
+== S5
+#scenario A popular co-worker is retiring after twenty-five years. Your team wants to give a gift. Two ideas have been suggested. Choose the one you prefer.
+#a Engraved Watch | A high-quality watch engraved with a message from the team. $350.
+#b Experience Gift | A hot air balloon ride for two, something she has always wanted to try. $400.
+#persuade Your co-worker prefers the other option. Persuade your co-worker that your choice is better.
+#sample
+I know a watch is a classic retirement gift, and it would last a long time. But I really think the hot air balloon ride would be more special for Linda. First, she has talked about it for years. Every time we see balloons in the sky in the summer, she says it's on her bucket list. Giving her something she's always dreamed of shows that we really listened to her. Second, she's retiring, so she won't need a watch to be on time for work anymore! Retirement is about enjoying new experiences, and this is a perfect way to start that chapter. Third, it's for two people, so she can share it with her husband, which makes it even more meaningful. It's only fifty dollars more, which is just a few extra dollars per person. We could also include a card signed by everyone, so she still has something to keep from the team.
+== S6
+#situation While playing in your neighbour's garden, your child accidentally broke a ceramic garden statue. Your neighbour was not home at the time.
+#a Talk to your neighbour and explain what happened.
+#b Talk to your child about what happened and what to do next.
+#sample
+Hi, Mrs. Wilson. I'm sorry to bother you, but I need to tell you about something that happened this afternoon. My son, Leo, was playing with a ball in the back yard, and it went over the fence into your garden. He went to get it without asking, and he accidentally knocked over the ceramic frog statue near your flower bed. It broke into a few pieces. He feels very bad about it, and he's here with me to apologize. Leo, do you want to say something? I'm really sorry about this. I'd like to replace the statue for you. If you can tell me where you bought it, I'll get the same one, or if it was special, I'd be happy to pay for it. I've also told Leo that he must always ask before going into anyone's yard. Again, we're very sorry, and thank you for understanding.
+== S7
+#q Some people think parents should strictly limit the time children spend on screens, while others think it's not necessary. What is your opinion? Explain your reasons.
+#sample
+In my opinion, parents should set clear limits on children's screen time, especially for young children. My first reason is health. Children who spend many hours on screens often get less physical activity, and they may sleep worse, especially if they use devices before bed. Health experts recommend that young children have no more than one or two hours a day. Second, too much screen time can affect learning and social skills. Children learn a lot from playing, talking with others and using their imagination, and screens can take time away from these activities. Third, some content online isn't appropriate for children, and parents need to know what their kids are watching. However, I don't think all screen time is bad. Educational shows, video calls with grandparents and creative apps can be valuable. So the key is balance, with sensible limits that change as children grow older.
+== S8
+#text Your friend is planning a camping trip and needs a camping stove. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🔥 46 46 60
+🥘 46 30 40
+⛽ 78 66 30
+#sample
+Hi, I'm at the outdoor store, and I found a camping stove that would be perfect for your trip. It's a two-burner stove, and when it's closed, it looks like a small metal suitcase, about the size of a laptop bag, with a handle on top, so it's easy to carry. When you open it, the lid and two sides fold up to protect the flames from the wind. There are two burners, so you can cook pasta on one and heat sauce on the other at the same time. Each burner has its own knob, so you can control the heat. It uses small propane cylinders, which you can buy at most gas stations, and one cylinder lasts about two hours on high. There's also an automatic igniter, so you don't need matches. It's green and silver and weighs about five kilograms. It costs one hundred and ten dollars. Should I buy it?

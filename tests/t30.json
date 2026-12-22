@@ -1,0 +1,1309 @@
+{
+ "id": "t30",
+ "title": "Practice Test 30",
+ "speakers": {
+  "Narrator": "N",
+  "Leasing": "F",
+  "Hassan": "M",
+  "Bea": "F",
+  "Kai": "M",
+  "Chair": "F",
+  "Reporter": "M",
+  "Gina": "F",
+  "Rory": "M",
+  "Asha": "F",
+  "Host": "M",
+  "Monica": "F",
+  "Dale": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a leasing agent at an apartment building.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Leasing",
+        "Good morning, Parkside Apartments."
+       ],
+       [
+        "Hassan",
+        "Hi, I'm calling about the one-bedroom apartment I saw advertised online, unit 504. Is it still available?"
+       ],
+       [
+        "Leasing",
+        "Yes, it is. It's available from the first of next month. Would you like to see it?"
+       ],
+       [
+        "Hassan",
+        "Yes, please. But first, could you tell me a bit more? The ad said the rent is eighteen hundred dollars. Does that include utilities?"
+       ],
+       [
+        "Leasing",
+        "It includes heat and hot water. Electricity and internet are extra. Most tenants pay about sixty dollars a month for electricity."
+       ],
+       [
+        "Hassan",
+        "Okay. And is there parking?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the man calling?",
+        "opts": [
+         "To report a problem",
+         "To complain about his rent",
+         "To cancel his lease",
+         "To ask about an apartment for rent"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When is the apartment available?",
+        "opts": [
+         "Next week",
+         "From the first of next month",
+         "In two months",
+         "Immediately"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is included in the rent?",
+        "opts": [
+         "Internet",
+         "Heat and hot water",
+         "Electricity",
+         "Parking"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Leasing",
+        "Underground parking is one hundred dollars a month extra. There's also free bike storage."
+       ],
+       [
+        "Hassan",
+        "I don't have a car, so the bike storage is good. Are pets allowed? I have a cat."
+       ],
+       [
+        "Leasing",
+        "Cats are allowed. There's a one-time pet fee of two hundred dollars, and you'd need to show proof of vaccination."
+       ],
+       [
+        "Hassan",
+        "That's fine. When could I see the apartment?"
+       ],
+       [
+        "Leasing",
+        "We have showings on Wednesday at five-thirty and Saturday at eleven. There are already a few people interested, so I'd recommend coming on Wednesday."
+       ],
+       [
+        "Hassan",
+        "Wednesday works. What should I bring?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much does underground parking cost?",
+        "opts": [
+         "One hundred dollars a month",
+         "Two hundred dollars",
+         "It is free.",
+         "Sixty dollars a month"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is required for the man's cat?",
+        "opts": [
+         "A pet fee and proof of vaccination",
+         "Nothing",
+         "A larger deposit",
+         "A pet licence from the city"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the agent recommend Wednesday?",
+        "opts": [
+         "Saturday is fully booked.",
+         "It is cheaper to visit on Wednesday.",
+         "The manager is there on Wednesday.",
+         "Other people are interested."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Leasing",
+        "If you're interested after seeing it, you can apply on the spot. Bring photo ID, a recent pay stub or a letter from your employer, and a reference from your current landlord."
+       ],
+       [
+        "Hassan",
+        "I just started a new job last month. Is a letter from my new employer okay?"
+       ],
+       [
+        "Leasing",
+        "Yes, as long as it shows your salary and start date. We'd also do a quick credit check."
+       ],
+       [
+        "Hassan",
+        "Perfect. See you Wednesday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What should the man bring to apply?",
+        "opts": [
+         "A cheque for the first month",
+         "ID, proof of income, and a landlord reference",
+         "Only his passport",
+         "A letter from his bank"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What must the employer's letter show?",
+        "opts": [
+         "His home address",
+         "His salary and start date",
+         "His previous jobs",
+         "His job title only"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Bea",
+        "Kai, I need some advice. I've been offered two jobs, and I can't decide."
+       ],
+       [
+        "Kai",
+        "That's a good problem to have! What are they?"
+       ],
+       [
+        "Bea",
+        "One is at a big bank downtown. The salary is higher, about sixty-eight thousand, and the benefits are excellent."
+       ],
+       [
+        "Kai",
+        "And the other?"
+       ],
+       [
+        "Bea",
+        "A small environmental non-profit. It pays sixty thousand, but the work is exactly what I studied, and I'd be leading a project from the start."
+       ],
+       [
+        "Kai",
+        "What about the commute?"
+       ],
+       [
+        "Bea",
+        "The bank is a forty-minute train ride. The non-profit is a fifteen-minute walk from my apartment, and I could work from home two days a week."
+       ],
+       [
+        "Kai",
+        "Hmm. If you add up the time and transit costs, the difference in pay isn't as big as it looks."
+       ],
+       [
+        "Bea",
+        "True. I'd save about a hundred and fifty dollars a month on transit."
+       ],
+       [
+        "Kai",
+        "And you'd probably be happier doing work you care about. What does your gut tell you?"
+       ],
+       [
+        "Bea",
+        "Honestly, the non-profit. I just worry about job security."
+       ],
+       [
+        "Kai",
+        "Ask them how their funding works. If it's stable, I think you have your answer."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Bea's problem?",
+        "opts": [
+         "She has to choose between two job offers.",
+         "She wants to go back to school.",
+         "She lost her job.",
+         "She doesn't like her boss."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is one advantage of the bank job?",
+        "opts": [
+         "Shorter commute",
+         "Working from home",
+         "Higher salary",
+         "More interesting work"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is the non-profit job attractive to Bea?",
+        "opts": [
+         "It is downtown.",
+         "It pays more.",
+         "It matches what she studied.",
+         "It has better benefits."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Kai point out?",
+        "opts": [
+         "The pay difference is smaller when commuting costs are included.",
+         "She should ask for more money.",
+         "The bank job is more secure.",
+         "Non-profits always pay less."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Kai suggest Bea ask the non-profit about?",
+        "opts": [
+         "Their office location",
+         "Their dress code",
+         "Their vacation policy",
+         "Their funding"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear the chair of a conference giving opening announcements.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Chair",
+        "Good morning, everyone, and welcome to the twelfth annual Prairie Health Care Conference. I'm Dr. Monica Reyes, the conference chair. We're delighted to have more than six hundred participants this year from across Western Canada."
+       ],
+       [
+        "Chair",
+        "A few announcements before our first speaker. All sessions this morning are in the main hall. After lunch, sessions will be split into three rooms, and the room numbers are printed on the back of your name tag."
+       ],
+       [
+        "Chair",
+        "Lunch will be served in the exhibition area from twelve to one-fifteen. If you requested a vegetarian, gluten-free, or halal meal, please look for the table with a green sign."
+       ],
+       [
+        "Chair",
+        "The Wi-Fi password is on the screen behind me. Please put your phones on silent during presentations."
+       ],
+       [
+        "Chair",
+        "To receive your certificate of attendance, which many of you need for professional development hours, you must scan your name tag at the entrance to each session."
+       ],
+       [
+        "Chair",
+        "Finally, there's a networking reception this evening from six to eight at the Riverside Hotel, just across the street. Light food will be served, and it's a great chance to meet colleagues."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many participants are attending?",
+        "opts": [
+         "Twelve",
+         "More than six hundred",
+         "About sixty",
+         "About three hundred"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where can participants find the afternoon room numbers?",
+        "opts": [
+         "On the back of their name tags",
+         "On the website",
+         "On the screen",
+         "At the information desk"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where should people with special meal requests go?",
+        "opts": [
+         "To the kitchen",
+         "To the hotel",
+         "To the main hall",
+         "To the table with a green sign"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What must participants do to receive a certificate?",
+        "opts": [
+         "Ask the chair",
+         "Attend the reception",
+         "Complete an online survey",
+         "Scan their name tag at each session"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When is the networking reception?",
+        "opts": [
+         "This evening",
+         "At lunch",
+         "After the first speaker",
+         "Tomorrow morning"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where will the reception take place?",
+        "opts": [
+         "At a hotel across the street",
+         "In the exhibition area",
+         "In the main hall",
+         "In room three"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A school district in Quebec has become the first in Canada to switch its entire fleet of school buses to electric vehicles."
+       ],
+       [
+        "Reporter",
+        "The district, which serves about twelve thousand students in the Laurentians region, replaced eighty-five diesel buses over the past four years. Most of the new buses were made by a Quebec company."
+       ],
+       [
+        "Reporter",
+        "Each electric bus costs about twice as much as a diesel bus, but the district says it saves money on fuel and maintenance. The provincial and federal governments also paid for part of the cost."
+       ],
+       [
+        "Reporter",
+        "Bus drivers say the new buses are much quieter, which makes it easier to hear and talk to students. Parents have also noticed that children no longer breathe in diesel fumes while waiting at bus stops."
+       ],
+       [
+        "Reporter",
+        "One challenge has been cold weather. On very cold days, the batteries don't last as long, so the district has added heated garages to charge the buses overnight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has the school district done?",
+        "opts": [
+         "Bought new diesel buses",
+         "Switched all its buses to electric",
+         "Reduced bus routes",
+         "Stopped using buses"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many buses were replaced?",
+        "opts": [
+         "Four",
+         "Twelve thousand",
+         "Twenty",
+         "Eighty-five"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How does the district save money?",
+        "opts": [
+         "On fuel and maintenance",
+         "By reducing routes",
+         "By hiring fewer drivers",
+         "By charging parents"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What have drivers noticed?",
+        "opts": [
+         "The buses are quieter.",
+         "The buses are slower.",
+         "The buses are smaller.",
+         "Students behave worse."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What challenge has cold weather caused?",
+        "opts": [
+         "Buses won't start.",
+         "Drivers can't work.",
+         "Batteries don't last as long.",
+         "Roads are blocked."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a surprise party.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Gina",
+        "Okay, Rory, Asha, Dan's fortieth birthday is in three weeks, and his wife asked us to help plan a surprise party."
+       ],
+       [
+        "Rory",
+        "Fun! Where should we have it?"
+       ],
+       [
+        "Asha",
+        "Their house would be easiest, but it's hard to keep a secret if he's home."
+       ],
+       [
+        "Gina",
+        "True. What about the back room at Luigi's? It's his favourite restaurant, and it holds about thirty people."
+       ],
+       [
+        "Rory",
+        "Perfect. How do we get him there without him guessing?"
+       ],
+       [
+        "Asha",
+        "His wife could tell him they're going out for a quiet dinner, just the two of them."
+       ],
+       [
+        "Gina",
+        "Great idea. Then we'll all be waiting in the back room."
+       ],
+       [
+        "Rory",
+        "What about the guest list? Should we invite people from his work?"
+       ],
+       [
+        "Asha",
+        "Definitely his close team. But we have to be careful. If too many people know, someone might mention it by accident."
+       ],
+       [
+        "Gina",
+        "Let's create a private online invitation and ask people not to post anything on social media."
+       ],
+       [
+        "Rory",
+        "Good thinking. What about a gift?"
+       ],
+       [
+        "Asha",
+        "Everyone could chip in for something big. He's been talking about a new road bike for months."
+       ],
+       [
+        "Gina",
+        "That's a great idea. Rory, could you collect money from the guests?"
+       ],
+       [
+        "Rory",
+        "Sure. I'll set up an e-transfer address."
+       ],
+       [
+        "Asha",
+        "And I'll call Luigi's tomorrow to book the room."
+       ],
+       [
+        "Gina",
+        "And I'll make the invitations tonight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who asked the friends to plan the party?",
+        "opts": [
+         "Luigi",
+         "Dan's parents",
+         "Dan's boss",
+         "Dan's wife"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is the house not a good location?",
+        "opts": [
+         "It's too far away.",
+         "It's too small.",
+         "It's hard to keep the party secret.",
+         "The neighbours might complain."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why do they choose Luigi's?",
+        "opts": [
+         "It's the cheapest.",
+         "It has a dance floor.",
+         "It's near the office.",
+         "It's Dan's favourite restaurant."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How will Dan be brought to the restaurant?",
+        "opts": [
+         "He will be told the truth.",
+         "His co-workers will invite him.",
+         "His friends will drive him.",
+         "His wife will invite him to a quiet dinner."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is Asha careful about inviting too many co-workers?",
+        "opts": [
+         "The room is too small.",
+         "It will be too expensive.",
+         "Dan doesn't like them.",
+         "Someone might reveal the secret."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will guests be asked not to do?",
+        "opts": [
+         "Post on social media",
+         "Arrive early",
+         "Bring gifts",
+         "Bring children"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will the group gift be?",
+        "opts": [
+         "A road bike",
+         "A watch",
+         "A trip",
+         "Concert tickets"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Asha do tomorrow?",
+        "opts": [
+         "Make invitations",
+         "Collect money",
+         "Buy the bike",
+         "Book the room"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about drive-through restaurants.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some Canadian cities have stopped allowing new drive-through restaurants, especially in walkable neighbourhoods. Is that a reasonable decision? I'm joined by Dale Henderson, who owns several coffee franchises, and Monica Lee, an urban planner."
+       ],
+       [
+        "Monica",
+        "Drive-throughs create long lines of idling cars, which means more air pollution and noise. They also make sidewalks less safe, since cars cross the sidewalk to enter and exit. In neighbourhoods where we want people to walk and cycle, they don't really fit."
+       ],
+       [
+        "Dale",
+        "I understand that, but for many customers, drive-throughs are important. Parents with sleeping babies in the car, people with disabilities, and workers in a hurry depend on them. During the pandemic, drive-throughs kept many of my businesses open."
+       ],
+       [
+        "Monica",
+        "That's true, and I'm not saying we should close existing ones. But in new developments, especially near transit stations, I think we should design for people, not cars."
+       ],
+       [
+        "Dale",
+        "I'd argue that customers will just drive to drive-throughs in other areas. You're not reducing driving, just moving it."
+       ],
+       [
+        "Monica",
+        "Some of that may happen. But research shows that when neighbourhoods are designed to be walkable, people do drive less overall."
+       ],
+       [
+        "Dale",
+        "What if we allowed drive-throughs, but with rules? For example, requiring lanes that don't cross the main sidewalk, or limiting idling."
+       ],
+       [
+        "Monica",
+        "I'd be open to that in suburban areas, where most people drive anyway. In dense neighbourhoods, though, I'd still prefer not to add new ones."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is one of Monica's concerns about drive-throughs?",
+        "opts": [
+         "They sell unhealthy food.",
+         "They are too expensive to build.",
+         "They create air pollution and noise.",
+         "They employ few people."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who depends on drive-throughs, according to Dale?",
+        "opts": [
+         "Only tourists",
+         "Only truck drivers",
+         "Mainly students",
+         "Parents, people with disabilities, and busy workers"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Monica say about existing drive-throughs?",
+        "opts": [
+         "They should be moved.",
+         "They should be closed immediately.",
+         "They should not be closed.",
+         "They should charge more."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is Dale's argument about banning drive-throughs?",
+        "opts": [
+         "It will reduce traffic.",
+         "Customers will just drive elsewhere.",
+         "It will help small businesses.",
+         "It will increase walking."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What compromise does Dale suggest?",
+        "opts": [
+         "Allowing drive-throughs with rules",
+         "Charging a fee to drivers",
+         "Closing them at night",
+         "Allowing them only for coffee shops"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where would Monica be open to Dale's idea?",
+        "opts": [
+         "Near transit stations",
+         "In suburban areas",
+         "Downtown",
+         "In dense neighbourhoods"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Ms. Nakamura,",
+    "Our records show that it has been more than eighteen months since your last check-up and cleaning at Riverside Dental. We recommend that adults visit every six to twelve months, so we wanted to remind you to book an appointment.",
+    "Regular check-ups allow us to find small problems, like cavities or gum disease, early, when they are easier and less expensive to treat. They also include a professional cleaning, which removes buildup that brushing alone cannot.",
+    "We also want to let you know about some changes at our clinic. Dr. Lewis, who saw you during your last visit, retired in June. Our new dentist, Dr. Amira Saleh, has joined the team. She has fifteen years of experience and speaks English, French, and Arabic.",
+    "In addition, our clinic now participates in the Canadian Dental Care Plan. If you do not have private dental insurance and your family income is below a certain level, you may qualify for coverage. You can check if you are eligible on the government website.",
+    "To book an appointment, please call us at 905-555-0148 or use the online booking system on our website. Evening appointments are now available on Tuesdays and Thursdays until 8 p.m.",
+    "We look forward to seeing you soon.",
+    "Sincerely,",
+    "The Riverside Dental Team"
+   ],
+   "resp": [
+    "Dear Riverside Dental Team,",
+    "Thank you for the reminder. I'm sorry it has been so long. I [7] jobs last year and didn't have dental insurance for several months, so I put off my appointment.",
+    "I just started a new position, and I now have insurance again through my [8]. I'd like to book a check-up and cleaning with Dr. Saleh.",
+    "I work during the day, so an evening appointment would be [9]. Is there anything available on a Thursday in the next few weeks?",
+    "Also, one of my back teeth has been [10] sensitive to cold drinks lately. Could the dentist take a look at it during my visit?",
+    "Thank you again for the [11],",
+    "Yuki Nakamura"
+   ],
+   "qs": [
+    {
+     "q": "Why did the clinic send this letter?",
+     "opts": [
+      "She missed an appointment.",
+      "Her insurance expired.",
+      "It has been a long time since her last visit.",
+      "She has an unpaid bill."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "According to the letter, why are regular check-ups important?",
+     "opts": [
+      "They make teeth whiter.",
+      "They are free for everyone.",
+      "They are required by law.",
+      "Problems can be found early."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happened to Dr. Lewis?",
+     "opts": [
+      "He opened a new clinic.",
+      "He moved to another city.",
+      "He retired.",
+      "He is on vacation."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is true about Dr. Saleh?",
+     "opts": [
+      "She speaks three languages.",
+      "She is a specialist.",
+      "She works only on weekends.",
+      "She is a new graduate."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who may qualify for the Canadian Dental Care Plan?",
+     "opts": [
+      "People without private insurance and with lower incomes",
+      "All patients at the clinic",
+      "Only children",
+      "Everyone over sixty-five"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What new service does the clinic offer?",
+     "opts": [
+      "Weekend appointments",
+      "Evening appointments",
+      "Home visits",
+      "Free cleanings"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "changed",
+      "lost",
+      "started",
+      "found"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "school",
+      "doctor",
+      "employer",
+      "family"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "early",
+      "ideal",
+      "impossible",
+      "difficult"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "hardly",
+      "never",
+      "barely",
+      "slightly"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "reminder",
+      "invitation",
+      "bill",
+      "refund"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Rocky Trails Bus Tours — Day Trips from Calgary</h3>\n<table><tr><th>Tour</th><th>Duration</th><th>Adult</th><th>Child (5–12)</th><th>Includes</th></tr>\n<tr><td>Banff Highlights</td><td>9 hours</td><td>$129</td><td>$79</td><td>Park pass, gondola ride</td></tr>\n<tr><td>Lake Louise &amp; Moraine</td><td>10 hours</td><td>$149</td><td>$89</td><td>Park pass, lunch</td></tr>\n<tr><td>Drumheller Dinosaurs</td><td>8 hours</td><td>$109</td><td>$65</td><td>Museum entry</td></tr>\n<tr><td>Icefields Parkway</td><td>12 hours</td><td>$219</td><td>$139</td><td>Park pass, glacier walk, lunch</td></tr>\n</table><p>Children under 5: free (no seat guaranteed). Pickup from downtown hotels at 7:00 a.m.<br>Cancellations: full refund up to 48 hours before departure.</p></div>",
+   "email": [
+    "Hi Jacob,",
+    "I've been looking at day tours for when your family visits. Your kids love dinosaurs, so the [1] tour would be perfect. It includes entry to the museum.",
+    "For you and Nina, it would cost [2] each, and for the twins, who are eight, it's [3] each.",
+    "If you also want to see the mountains, the [4] tour includes a gondola ride.",
+    "Pickup is at [5] from downtown hotels, so you'll need to get up early!",
+    "Let me know what you think.",
+    "Rosa"
+   ],
+   "qs": [
+    {
+     "q": "Which tour includes a glacier walk?",
+     "opts": [
+      "Banff Highlights",
+      "Icefields Parkway",
+      "Lake Louise & Moraine",
+      "Drumheller Dinosaurs"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Which tours include lunch?",
+     "opts": [
+      "Lake Louise & Moraine and Icefields Parkway",
+      "Drumheller Dinosaurs only",
+      "Banff Highlights only",
+      "All tours"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What happens if a customer cancels 24 hours before departure?",
+     "opts": [
+      "They pay a $10 fee.",
+      "They can change the date for free.",
+      "They do not get a full refund.",
+      "They get a full refund."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Icefields Parkway",
+      "Lake Louise & Moraine",
+      "Drumheller Dinosaurs",
+      "Banff Highlights"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "$65",
+      "$149",
+      "$109",
+      "$129"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "free",
+      "$109",
+      "$79",
+      "$65"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "Icefields Parkway",
+      "Banff Highlights",
+      "Drumheller Dinosaurs",
+      "Lake Louise & Moraine"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "8:00 a.m.",
+      "6:00 a.m.",
+      "7:00 a.m.",
+      "9:00 a.m."
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every spring, thousands of cherry trees bloom across Vancouver, turning streets and parks pink and white. The city has more than forty thousand ornamental cherry trees, many of which were gifts from Japan in the 1930s and 1950s as symbols of friendship.",
+    "B. The blooming season usually lasts from late March to late April, but each tree blooms for only about two weeks. Because there are many different varieties, some bloom early and others later, which spreads the season over several weeks.",
+    "C. The Vancouver Cherry Blossom Festival celebrates the season with concerts, picnics, guided walks, and photography contests. An online map shows which trees are in bloom, updated by volunteers who walk the neighbourhoods and report what they see.",
+    "D. The blossoms are so popular that some neighbourhoods have problems with crowds. Visitors sometimes block sidewalks, park illegally, or even climb trees and break branches to take photos. The city reminds visitors to stay on public property and never pull branches, as this can damage the trees for many years."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Each tree blooms for about two weeks.",
+     "ans": "B"
+    },
+    {
+     "s": "Some trees were gifts from another country.",
+     "ans": "A"
+    },
+    {
+     "s": "Volunteers help keep a map updated.",
+     "ans": "C"
+    },
+    {
+     "s": "Some visitors damage trees to take pictures.",
+     "ans": "D"
+    },
+    {
+     "s": "Vancouver has over forty thousand cherry trees.",
+     "ans": "A"
+    },
+    {
+     "s": "Different varieties bloom at different times.",
+     "ans": "B"
+    },
+    {
+     "s": "The festival includes picnics and walks.",
+     "ans": "C"
+    },
+    {
+     "s": "Visitors should not pull branches.",
+     "ans": "D"
+    },
+    {
+     "s": "The trees produce fruit that residents can pick.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Why Vinyl Records Are Spinning Again",
+    "In an age when almost any song can be streamed instantly on a phone, sales of vinyl records have been rising for more than fifteen years. In Canada, vinyl sales have reached their highest levels since the early 1990s, and many independent record stores have opened in cities across the country.",
+    "Part of the appeal is the experience. Listening to a record requires time and attention. You choose an album, put the record on the turntable, and usually listen to a whole side without skipping songs. Many fans say this makes them feel more connected to the music.",
+    "Collectors also enjoy the physical object. Records come with large covers, often with artwork, photos, and lyrics. Some albums are released in coloured vinyl or in limited editions, which makes them collectible.",
+    "Interestingly, many people who buy vinyl are young. Surveys show that a large share of buyers are under thirty-five, and some don't even own a record player. They buy records to support their favourite artists or to display them as decoration.",
+    "However, vinyl has its downsides. Records are much more expensive than streaming, often thirty to fifty dollars per album, and they take up space. Production has also faced delays, as there are only a few factories that press records. Still, as one Toronto record store owner says, \"People want something real they can hold in their hands.\""
+   ],
+   "comment": [
+    "I'm twenty-two, and I started collecting records last year, after my grandfather [6] me his old turntable. At first, I just wanted to listen to his collection of jazz albums. Now I [7] about forty records! My friends think it's funny, because I could [8] any song on my phone. But I love the ritual of putting on a record and listening to the whole album without [9]. It's become my way to relax after work. The only problem is the price. New records are really [10]."
+   ],
+   "qs": [
+    {
+     "q": "What has happened to vinyl sales?",
+     "opts": [
+      "They have stopped completely.",
+      "They have stayed the same.",
+      "They are rising only in the United States.",
+      "They have been rising for many years."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why do many fans enjoy listening to records?",
+     "opts": [
+      "It is faster.",
+      "It has better radio stations.",
+      "It requires attention and feels more connected.",
+      "It is cheaper than streaming."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do collectors like about records?",
+     "opts": [
+      "The large covers and special editions",
+      "Their low price",
+      "Their small size",
+      "Their digital copies"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What surprising fact about buyers is mentioned?",
+     "opts": [
+      "Some don't own a record player.",
+      "Most are over sixty.",
+      "They prefer cassettes.",
+      "They only buy old albums."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is one disadvantage of vinyl?",
+     "opts": [
+      "It is expensive and takes up space.",
+      "It sounds worse than streaming.",
+      "It breaks easily.",
+      "It is hard to find in stores."
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "sold",
+      "gave",
+      "showed",
+      "lent"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "own",
+      "sell",
+      "need",
+      "break"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "write",
+      "delete",
+      "sing",
+      "stream"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "interruptions",
+      "friends",
+      "music",
+      "records"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "cheap",
+      "expensive",
+      "rare",
+      "boring"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain which course you are taking and why.",
+    "Describe the technical problems.",
+    "Say what you want the company to do."
+   ],
+   "title": "Problems with an Online Course",
+   "info": "You paid for an online course to improve your professional skills. Since the course started, you have had several technical problems.",
+   "task": "Write an email to the course provider in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear SkillUp Learning Support Team,\nI am writing about the \"Project Management Essentials\" online course, which I registered for on September 2 at a cost of $349. I chose this course because my employer has asked me to lead a new project next year, and I wanted to improve my planning and leadership skills.\nUnfortunately, I have had several technical problems since the course started. First, the video lessons for Modules 3 and 4 stop playing after about two minutes and show an error message. I have tried different browsers and devices, but the problem continues. Second, I submitted my Module 2 assignment on September 15, but the system still shows it as \"not submitted,\" and I am worried this will affect my grade. Finally, I contacted your support line by chat twice, but I did not receive a reply.\nI would like you to fix the video problems as soon as possible and confirm that my assignment has been received. Since I have lost almost two weeks of study time, I would also appreciate an extension of the course deadline by at least two weeks.\nThank you for your help.\nSincerely,\nAhmed Farouk"
+  },
+  "t2": {
+   "title": "Company Holiday Celebration",
+   "info": "Every year, your company holds a large holiday party for employees. This year, management is considering a different idea.",
+   "options": [
+    "Keep the annual holiday party as usual.",
+    "Cancel the party and donate the same amount of money to local charities chosen by employees."
+   ],
+   "sample": "I would choose Option B, donating the money to local charities chosen by employees.\nMy main reason is that the money could make a real difference in our community. Our holiday party usually costs over fifteen thousand dollars for food, drinks and the venue. That money could feed many families at the food bank, buy winter coats for children or support a local shelter during the coldest months of the year. I believe most employees would feel proud to be part of that.\nSecond, letting employees choose the charities would make everyone feel involved. Each department could suggest an organization that is important to them, and we could vote. This would build team spirit in a meaningful way.\nI understand that the holiday party is a fun tradition and a chance to relax with colleagues. However, not all employees attend, and some find large parties uncomfortable. Perhaps we could still have a simple potluck lunch in the office to celebrate together. For these reasons, I believe donating to charity is the better choice this year."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours has just joined a gym but doesn't know how to get started. Give your friend some advice.",
+   "sample": "Good for you! Starting at a gym can feel intimidating, but it gets easier quickly. First, book a free session with a trainer if your gym offers one. They'll show you how to use the machines safely and help you make a simple plan. Second, start slowly. Don't try to lift heavy weights or work out every day in the first week. Three times a week for about forty-five minutes is a good start. Third, mix different types of exercise: some cardio, like the bike or treadmill, some strength training, and some stretching. Fourth, go at quieter times if you feel nervous, like mid-morning or late evening. And try a group class. They're fun, and the instructor tells you exactly what to do. Finally, set a realistic goal, like going regularly for a month, and track your progress. Don't compare yourself to others. Everyone there started as a beginner too."
+  },
+  "t2": {
+   "text": "Talk about a time when you volunteered or helped your community. Describe what you did.",
+   "sample": "Two years ago, I volunteered at a refugee welcome centre in my city for about six months. Every Saturday, I helped newly arrived families with practical things, like filling out forms, finding the grocery store and learning how to use the bus system. I remember one family from Syria in particular, with three young children. The father was a teacher, and he was very worried about finding work. I helped him write his first Canadian résumé and practised interview questions with him. A few months later, he got a job as a teaching assistant, and the whole family invited me for dinner to celebrate. They made the most amazing food. That experience meant a lot to me, because when my own family arrived in Canada, people helped us in the same way. Volunteering made me feel connected to my community, and I made friends I still see today."
+  },
+  "t3": {
+   "scene": {
+    "bg": "store",
+    "items": [
+     {
+      "e": "📚",
+      "x": 20.0,
+      "y": 30.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "📚",
+      "x": 50.0,
+      "y": 30.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "📖",
+      "x": 34.0,
+      "y": 62.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🦳",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👧",
+      "x": 60.0,
+      "y": 64.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "☕",
+      "x": 82.0,
+      "y": 54.0,
+      "s": 30.0,
+      "label": "Café"
+     },
+     {
+      "e": "🪑",
+      "x": 82.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🪧",
+      "x": 50.0,
+      "y": 8.0,
+      "s": 30.0,
+      "label": "New releases"
+     }
+    ]
+   },
+   "sample": "This picture shows a cozy bookstore. In the background, there are tall shelves full of books, and at the top, there's a sign that says \"New releases.\" On the left, an older man is standing and reading a book. He looks like he's deciding whether to buy it. In the middle, near the front, there's a young girl, maybe looking for a children's book. On the right side, there's a small café with a chair, so customers can sit and have coffee while they read. Overall, it looks like a calm and welcoming place where people can spend a long time. I imagine it's a weekend afternoon, and people are enjoying browsing the books without rushing. It's the kind of bookstore where you go in for one book and come out with three."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🏃‍♀️",
+      "x": 30.0,
+      "y": 58.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 46.0,
+      "y": 64.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🐿️",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 80.0,
+      "y": 30.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🦮",
+      "x": 50.0,
+      "y": 70.0,
+      "s": 18.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is jogging in the park with her dog on a leash. They're running along the path, but on the right side, there's a squirrel near a tree. The dog has just noticed the squirrel, and its ears are up. I think the dog will suddenly run toward the squirrel and pull hard on the leash. The woman might be surprised and lose her balance, or even fall down. The squirrel will quickly run up the tree, and the dog will stand at the bottom, barking. The woman will probably get up, brush herself off and try to calm the dog down. She might be a little embarrassed if other people are watching. After that, they'll continue their run, but she'll probably hold the leash more tightly. Maybe she'll also think about taking the dog to training classes."
+  },
+  "t5": {
+   "scenario": "You need to choose childcare for your two-year-old. Two options are available. Choose the one you prefer.",
+   "a": {
+    "name": "Daycare Centre",
+    "desc": "Licensed centre with trained staff and 12 children per room. $1,000 per month. 15 minutes away."
+   },
+   "b": {
+    "name": "Home Daycare",
+    "desc": "A caregiver who looks after 4 children in her home. $850 per month. On your street."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know the daycare centre has trained staff and a lot of activities, and that's important. But I think the home daycare is the better choice for Maya right now. First, she's only two, and she's quite shy. In a home daycare, there are only four children, so she'll get much more attention and form a close bond with her caregiver. With twelve children in a room, she might feel overwhelmed. Second, it's right on our street. We won't have to drive in traffic every morning and evening, and if she gets sick, one of us can pick her up in two minutes. That's going to make our mornings so much less stressful. Third, it's a hundred and fifty dollars cheaper each month, which adds up to eighteen hundred dollars a year. And Mrs. Hughes has looked after children for twenty years and has great references. Maybe when Maya is older, we can move her to a centre to prepare for school."
+  },
+  "t6": {
+   "situation": "You are taking a college course. A classmate, who is also your friend, has asked to copy your assignment because they didn't have time to finish theirs.",
+   "a": "Talk to your friend and explain why you won't share your assignment.",
+   "b": "Talk to your instructor and ask for advice about the situation.",
+   "sample": "Hey, Sam. I got your message about the assignment, and I know you've had a really stressful week with work and your sister's wedding. I really want to help you, but I can't let you copy my assignment. If the instructor notices, and they often do, we could both get a zero or even be reported for academic dishonesty. That could affect our whole program, and I don't want either of us to take that risk. But I'd be happy to help you in other ways. We could meet at the library tonight, and I can explain how I approached the questions, so you can write your own answers. You could also email the instructor and ask for a short extension. She's usually understanding if you explain your situation honestly. I'll even help you write the email if you want. Let me know what works for you."
+  },
+  "t7": {
+   "q": "Some people think it is important to live close to their family, while others prefer to live far away. Which do you prefer? Explain your reasons.",
+   "sample": "Personally, I prefer living close to my family. My first reason is support. Life can be stressful, and it's very comforting to know that my parents and siblings are nearby if I need help. When my son was born, my mother came over every day to help us, and I don't know how we would have managed without her. Second, I can help them too. My parents are getting older, and I want to be there for them, to drive them to appointments or just visit on weekends. Third, I enjoy spending time together. We have dinner every Sunday, and my children are growing up with a strong relationship with their grandparents and cousins. I understand that living far away can give people more independence and new opportunities, and sometimes jobs require it. But for me, being close to my family is one of the most important things in life."
+  },
+  "t8": {
+   "text": "Your friend has adopted a cat and needs a carrier to take it to the vet. You found the carrier below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧳",
+      "x": 46.0,
+      "y": 54.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 50.0,
+      "y": 52.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the pet store, and I found a cat carrier that I think would be great for taking Luna to the vet. It's a soft-sided carrier, about fifty centimetres long, made of strong grey fabric with black trim. It has mesh windows on three sides, so Luna can see out and get fresh air, but it doesn't look too open, which can help nervous cats feel safe. There's a zipper door on the top and another one on the end, so you can put her in from above, which is usually easier with cats. Inside, there's a soft fleece pad that you can take out and wash. It has a padded shoulder strap and handles, and there's a small pocket on the side for treats or vaccination papers. It folds flat when you're not using it, so it's easy to store. It costs forty-nine dollars. What do you think?"
+  }
+ }
+}

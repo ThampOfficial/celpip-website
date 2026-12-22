@@ -1,0 +1,290 @@
+@title Practice Test 26
+@speakers Narrator:N Carmen:F Clerk:M Josh:M Priya:F Coordinator:F Reporter:M Lena:F Marc:M Teo:M Host:F Gary:M Sienna:F
+
+== L1
+#ctx You will hear a conversation between a woman and a hotel reservations clerk.
+#sec
+Clerk: Thank you for calling the Bayview Hotel. How can I help you?
+Carmen: Hi, I have a reservation for two nights, arriving on the fourteenth. I'd like to add one more night if possible.
+Clerk: Let me check. Can I have your last name?
+Carmen: It's Rivera.
+Clerk: Thank you, Ms. Rivera. You're booked in a standard room with one king bed. I can add the night of the sixteenth, but the price will be higher that night because of a conference in the city. It's two hundred and ten dollars instead of one hundred and sixty-five.
+Carmen: Hmm, that's quite a bit more. Is there a cheaper room available?
+#q Why is the woman calling? | To extend her stay | To cancel her stay | To complain about her room | To ask about a conference
+#q! What type of room has she booked? | A standard room with a king bed | A suite | A room with two beds | A room with a view
+#q Why is the price higher on the sixteenth? | A conference is taking place. | It is a holiday. | Her room type changed. | Taxes increased.
+#sec
+Clerk: We have a smaller room with a queen bed for one hundred and eighty-five that night. But you'd have to move rooms on the third day.
+Carmen: I'd rather not move. I'll keep the king room and pay the higher price.
+Clerk: No problem. I've added the night. Will you need parking?
+Carmen: Yes, I'm driving from Kelowna.
+Clerk: Parking is twenty-five dollars per night in our underground garage. If you'd like, you can also use a public lot two blocks away for fifteen dollars, but it's not covered.
+Carmen: I'll use your garage. I have a lot of luggage, and it might rain.
+#q Why does the woman choose to keep the king room? | She doesn't want to change rooms. | It is cheaper. | It is larger. | It has a better view.
+#q How much is parking at the hotel? | Twenty-five dollars per night | Fifteen dollars per night | It is free | Two hundred and ten dollars
+#q Why does the woman prefer the hotel garage? | She has a lot of luggage and it may rain. | It is cheaper. | The public lot is full. | It is closer to downtown.
+#sec
+Clerk: Great. Is there anything else?
+Carmen: Yes, I'll be arriving late, probably around eleven at night. Is that okay?
+Clerk: Our front desk is open twenty-four hours, so that's no problem. But if you arrive after midnight, please call us so we don't give your room away.
+Carmen: Good to know. Thank you.
+Clerk: You're welcome. I'll email you the updated confirmation.
+#q What does the clerk say about late arrivals? | Guests arriving after midnight should call. | The desk closes at eleven. | Late arrivals pay extra. | Guests must check in before ten.
+#q What will the clerk send? | An updated confirmation | A parking pass | A map | A receipt for payment
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Priya: Josh, I heard someone stole your bike from the rack outside yesterday. I'm so sorry.
+Josh: Thanks. I'm really upset. I've had it for six years, and I locked it every time.
+Priya: What kind of lock did you use?
+Josh: A cable lock. I guess they just cut it.
+Priya: Cable locks are easy to cut. My brother had the same thing happen. Now he uses a heavy U-lock and locks the frame, not just the wheel.
+Josh: I'll do that with my next bike. I also reported it to the police and registered the serial number, just in case it turns up.
+Priya: Good. Did you know the building has a secure bike room in the basement? You need a key card, but it's free for employees.
+Josh: Seriously? I've worked here two years and never knew that.
+Priya: Not many people do. Just ask the front desk to add access to your card.
+Josh: I will. I wish I'd known last week.
+#q What happened to Josh? | His bike was stolen. | He had a bike accident. | He lost his key card. | He bought a new bike.
+#q What kind of lock did Josh use? | A cable lock | A U-lock | A chain | No lock
+#q What does Priya's brother do now? | Uses a heavy U-lock on the frame | Keeps his bike inside | Parks only at home | Uses two cable locks
+#q What did Josh do after the theft? | Reported it to the police | Bought a new bike | Asked for compensation | Moved offices
+#q What does Josh learn about the building? | There is a secure bike room. | There are cameras outside. | Bikes are not allowed. | There is a bike repair shop.
+
+== L3
+#ctx You will hear a coordinator speaking to new volunteers at a food bank.
+Coordinator: Good morning, and thank you all for volunteering at the Eastside Food Bank. I'm Sienna, the volunteer coordinator. Each week, we help about eight hundred families, and we couldn't do it without people like you.
+Coordinator: Today, most of you will be sorting donations in the warehouse. Check every item for its best-before date and for damaged packaging. Cans with deep dents or bulges must be thrown out, because they may not be safe.
+Coordinator: Please wear closed-toe shoes and the gloves we provide. Some boxes are heavy, so lift with your legs, not your back, and ask for help with anything over fifteen kilograms.
+Coordinator: Some of you will help at the distribution desk this afternoon. Our clients come from many backgrounds, and it can be hard for people to ask for help. Please be friendly and respectful, and never ask clients why they need food.
+Coordinator: Before you leave, sign out on the tablet by the door. Your hours are recorded automatically, which is useful if you need a reference letter or volunteer hours for school.
+Coordinator: And please help yourself to coffee in the staff room. You've earned it.
+#q! How many families does the food bank help each week? | About eight hundred | About eighty | About eight thousand | About fifteen hundred
+#q What should volunteers do with badly dented cans? | Throw them out | Put them on a separate shelf | Give them to staff | Open them to check
+#q What should volunteers do with heavy boxes? | Ask for help with very heavy items | Leave them on the floor | Open them first | Use a cart only
+#q What should volunteers never do at the distribution desk? | Ask clients why they need food | Smile at clients | Give clients bags | Help clients carry items
+#q Why should volunteers sign out on the tablet? | Their hours are recorded. | To receive a gift. | To get paid. | To book their next shift.
+#q What is offered to volunteers? | Coffee in the staff room | A free lunch | Free groceries | A T-shirt
+
+== L4
+#ctx You will hear a news report.
+Reporter: The small town of Fort Simpson in the Northwest Territories hosted its first Northern Lights Festival this past weekend, attracting more than two thousand visitors from across Canada and as far away as Japan and Germany.
+Reporter: The festival included guided night tours, photography workshops, and traditional Dene drumming and storytelling. Local hotels and bed and breakfasts were fully booked weeks in advance, and some residents rented out spare rooms.
+Reporter: Organizers say the timing was chosen carefully. Late February offers long, dark nights, clear skies, and slightly warmer temperatures than January.
+Reporter: The festival brought in an estimated four hundred thousand dollars to local businesses. However, some residents worried about the pressure on roads and services, as the town has only one gas station.
+Reporter: Organizers plan to hold the festival again next year and are working with the territorial government to add shuttle buses from Yellowknife.
+#q How many visitors did the festival attract? | More than two thousand | About four hundred | About two hundred | More than twenty thousand
+#q What was one activity at the festival? | Photography workshops | Dog sled races | Ice fishing | Skiing
+#q Why was late February chosen? | It has dark nights, clear skies, and milder temperatures. | It is a school holiday. | It is cheaper for flights. | The town has an annual holiday.
+#q What concern did some residents have? | Pressure on roads and services | Noise at night | Too many photographs | Higher taxes
+#q What is being planned for next year? | Shuttle buses from Yellowknife | A new airport | More gas stations | A shorter festival
+
+== L5
+#ctx You will hear three family members planning a garage sale.
+Lena: Okay, so we're finally doing the garage sale. Mom and Dad have forty years of stuff in that basement.
+Marc: When should we do it? Saturdays are best, I think.
+Teo: Definitely Saturday. And early. Serious garage sale shoppers come at seven in the morning.
+Lena: Seven? That's so early.
+Teo: Trust me. The people who buy the most come early. By ten, it's mostly people just looking.
+Marc: Okay, seven to one, then. How do we tell people about it?
+Lena: We can post it on community websites and put signs at the corners of the main streets. Big, simple signs with the address and an arrow.
+Marc: What about prices? Do we put a price on everything?
+Teo: That takes forever. Let's put things into groups. A table where everything is one dollar, a table for five dollars, and bigger items like furniture with their own price tag.
+Lena: Good idea. And people will want to bargain, so price things a bit higher than what we'd accept.
+Marc: What do we do with what doesn't sell?
+Lena: I already called a charity. They'll pick up anything left on Sunday morning.
+Teo: Great. I'll make the signs, Marc can bring tables from his place, and Lena can post online.
+#q Why does Teo suggest starting early? | Serious buyers come early. | It is cooler in the morning. | The family has plans later. | Neighbours prefer it.
+#q! What time will the garage sale end? | One o'clock | Ten o'clock | Seven o'clock | Noon
+#q How will they advertise the sale? | Online and with street signs | In the newspaper | On the radio | By knocking on doors
+#q What does Teo suggest about prices? | Group items by price | Price every item separately | Let buyers decide | Make everything free
+#q Why does Lena suggest pricing items a bit higher? | Buyers will want to bargain. | Items are valuable. | They need money. | Other sales are expensive.
+#q What will happen to unsold items? | A charity will pick them up. | They will go back in the basement. | They will be thrown away. | They will be sold online.
+#q What will Marc bring? | Tables | Signs | Price tags | Boxes
+#q What will Lena do? | Post online | Make signs | Bring tables | Collect money
+
+== L6
+#ctx You will hear a discussion on a radio program about taking a gap year before university.
+Host: Should students take a year off between high school and university? It's common in some countries, but less so in Canada. I'm joined by Gary Chu, a university admissions advisor, and Sienna Brooks, who took a gap year herself.
+Sienna: My gap year was the best decision I ever made. After high school, I had no idea what I wanted to study. I worked in a café for six months to save money, then volunteered on an organic farm in New Zealand. When I came back, I knew I wanted to study environmental science, and I was much more motivated.
+Gary: Stories like Sienna's are common, and research shows that students who take a planned gap year often have higher grades in university. But the key word is "planned." A year spent at home playing video games doesn't have the same benefits.
+Sienna: That's true. Some of my friends planned to take a year off and then just never went back to school.
+Gary: That's one of the risks. Another is cost. Not everyone can afford to travel or volunteer abroad.
+Sienna: But a gap year doesn't have to involve travel. Working full-time and saving for tuition is also valuable. I learned a lot about responsibility at the café.
+Gary: Exactly. My advice is to apply to university first and ask to defer your acceptance. Most Canadian universities allow that. Then you have a guaranteed place when you return.
+Sienna: I wish I'd known that. I had to apply again, which was stressful.
+#q Why does Sienna think her gap year was valuable? | It helped her decide what to study. | It improved her English. | It let her rest. | It gave her a job for life.
+#q What does Gary say about planned gap years? | Students often get better grades. | They are always expensive. | They delay graduation too much. | They are not allowed in Canada.
+#q What risk does Sienna mention? | Some students never return to school. | Students forget what they learned. | Travel is dangerous. | Universities refuse gap-year students.
+#q What does Sienna say a gap year can include? | Working and saving money | Only travelling | Studying online | Doing nothing
+#q What does Gary advise? | Apply first and defer acceptance | Wait until the gap year ends to apply | Avoid gap years | Travel as much as possible
+#q What problem did Sienna have? | She had to apply to university again. | She lost her job. | She couldn't travel. | Her grades were low.
+
+== R1
+#passage
+To all staff,
+I'm pleased to share that our office will move to a new location on Monday, October 6. Our new address will be Suite 900, 1200 West Pender Street, just three blocks from our current building.
+The new office has more space, a large kitchen, two quiet rooms for focused work, and bike storage with showers. It is also directly above the Burrard train station, which should make commuting easier for many of you.
+To prepare for the move, every employee will receive four moving boxes on September 25. Please pack your personal items and label each box with your name and the number of your new desk, which will be emailed to you next week. Do not pack your computer. The IT team will move all computers and phones over the weekend.
+On Friday, October 3, the office will close at noon so everyone can finish packing. Please work from home on Monday morning until 11 a.m., when the IT team will confirm that everything is working.
+Unfortunately, the new building does not have free parking. Employees who currently use the parking lot can apply for a transit pass, which the company will pay for, or for a parking spot in the building at a discounted rate.
+Please contact me with any questions.
+Elaine Ford
+Office Manager
+#q What is the main purpose of the email? | To announce an office move | To introduce a new manager | To announce a company closure | To ask staff to work from home permanently
+#q What is one advantage of the new office? | It is above a train station. | It has free parking. | It is larger than all others in the city. | It has a gym.
+#q What should employees write on their boxes? | Their name and new desk number | The date of the move | Their department name | Their old address
+#q What should employees not pack? | Their computers | Their personal items | Their files | Their plants
+#q What should employees do on Monday morning? | Work from home until 11 a.m. | Arrive early to unpack | Take the day off | Attend a meeting
+#q What is offered to employees who used the parking lot? | A paid transit pass or discounted parking | Free parking | A bike | A car allowance
+#resp
+Hi Elaine,
+Thanks for the update about the move. I'm excited about the new office, especially the [7] storage. I've wanted to cycle to work for a long time, and now I can [8] after riding.
+I have one question. I have a large plant at my desk, and I'm not sure it will [9] in a box. Is it okay if I bring it over myself on Friday afternoon?
+Also, I currently [10] in the parking lot, but I'll apply for the transit pass. Could you send me the form?
+Thanks for [11] everything!
+Kevin
+#b 7 | bike | coat | food | file
+#b 8 | shower | park | eat | sleep
+#b 9 | fit | grow | break | sell
+#b 10 | park | work | walk | sit
+#b 11 | organizing | forgetting | moving | changing
+
+== R2
+#diagram
+<div class="dg"><h3>CityCar Share — Membership Plans</h3>
+<table><tr><th>Plan</th><th>Monthly fee</th><th>Hourly rate</th><th>Daily max</th><th>Included km</th></tr>
+<tr><td>Casual</td><td>$0</td><td>$14</td><td>$95</td><td>150 km/day</td></tr>
+<tr><td>Regular</td><td>$15</td><td>$10</td><td>$75</td><td>200 km/day</td></tr>
+<tr><td>Frequent</td><td>$40</td><td>$7</td><td>$60</td><td>250 km/day</td></tr>
+</table><p>Extra km: $0.35 each. Gas and insurance included.<br>One-time registration fee: $35 (waived for students). Minimum age 21, with at least 2 years of driving experience.</p></div>
+#email
+Hi Kofi,
+I'm thinking of joining CityCar Share now that I've sold my car. I usually need a car only once or twice a month, so the [1] plan makes the most sense, since there's no monthly fee.
+The hourly rate is $14, but if I keep the car all day, I'll only pay [2].
+Since I'm not a student anymore, I'll have to pay the [3] registration fee.
+I'm happy that [4] are included, because that was always my biggest cost with my old car.
+You should think about joining too. You're 23 and you've had your licence for [5] years, so you're eligible.
+Sam
+#b 1 | Casual | Regular | Frequent | Student
+#b 2 | $95 | $75 | $60 | $14
+#b 3 | $35 | $15 | $40 | $0
+#b 4 | gas and insurance | parking and tolls | repairs and tires | cleaning and gas
+#b 5 | five | one | none | twenty
+#q On the Frequent plan, how many kilometres are included per day? | 250 | 200 | 150 | 350
+#q How much would a Regular member pay for 3 hours, without extra km? | $30 | $42 | $21 | $45
+#q Who does not pay the registration fee? | Students | Seniors | Frequent members | Members under 21
+
+== R3
+#passage
+A. Curling is one of Canada's most popular winter sports, played by about one million Canadians. Two teams of four players take turns sliding heavy granite stones down a long sheet of ice toward a target called the house. The team with stones closest to the centre scores points.
+B. Players use brooms to sweep the ice in front of a moving stone. Sweeping warms the ice slightly, which helps the stone travel farther and straighter. Teammates must communicate constantly, as the person throwing the stone cannot always judge its speed.
+C. Unlike many sports, curling has a strong tradition of good manners. Players often call their own fouls, and at the end of a game, it is common for the winning team to buy the losing team a drink. Many clubs say this friendly culture is one reason the sport attracts people of all ages.
+D. Curling is also very accessible. Some clubs offer wheelchair curling, and older players can use a "stick" to deliver the stone without bending down. Many clubs offer learn-to-curl programs in the fall, with equipment provided, so beginners can try the sport without buying anything.
+#s Sweeping helps the stone go farther. | B
+#s Beginners can try curling without buying equipment. | D
+#s Winning teams often buy drinks for the other team. | C
+#s About one million Canadians play curling. | A
+#s Players use stones made of granite. | A
+#s Older players can use a tool so they don't have to bend. | D
+#s Players report their own mistakes. | C
+#s Team members talk to each other a lot during a game. | B
+#s Curling was invented in Canada. | E
+
+== R4
+#passage
+Is Grocery Delivery Worth It?
+Since the pandemic, grocery delivery apps have become part of many Canadians' routines. With a few taps, customers can have milk, vegetables, and toilet paper delivered to their door within hours. But is the convenience worth the cost?
+Delivery is rarely free. Customers usually pay a delivery fee, a service fee, and often a tip for the driver. In addition, prices on some apps are higher than in the store. A recent consumer study found that the same basket of groceries cost about fifteen percent more through a delivery app than in person.
+Supporters argue that delivery can actually save money in other ways. Shoppers who order online tend to buy fewer impulse items, like snacks displayed near the checkout. Delivery also saves time and transportation costs, and it is very helpful for seniors, people with disabilities, and parents with young children.
+There are also concerns about the workers. Many delivery drivers are independent contractors who do not receive benefits or a guaranteed income. Some cities are now discussing minimum pay rules for app workers.
+Consumer advocate Maria Santos suggests a balanced approach. "Use delivery when it really helps you, but compare prices and fees first," she says. "Many grocery stores also offer free curbside pickup, which can give you the convenience without the extra cost."
+#q What did the consumer study find? | Groceries cost more through delivery apps. | Delivery apps are cheaper than stores. | Prices are the same everywhere. | Delivery is always free.
+#q How might delivery help shoppers save money? | They buy fewer impulse items. | They get discounts on bulk items. | They avoid sales taxes. | They pay lower prices for vegetables.
+#q Who benefits especially from grocery delivery? | Seniors and parents with young children | Students | Store owners | Farmers
+#q What concern is raised about delivery workers? | Many lack benefits and guaranteed income. | They drive too fast. | They don't speak English. | They are too expensive.
+#q What does Maria Santos suggest? | Comparing costs and considering curbside pickup | Never using delivery | Always tipping more | Shopping only at night
+#comment
+I started using a delivery app when I had my baby, and honestly, it was a [6]. I couldn't imagine taking a newborn to a crowded store. But when I [7] my receipts recently, I realized I was spending almost seventy dollars more each month. Now that my daughter is older, I've switched to curbside pickup. It's [8], and I still don't have to go inside. I do worry about the drivers, though. They work very [9] for very little money. I always try to tip [10].
+#b 6 | lifesaver | mistake | problem | waste
+#b 7 | checked | lost | threw away | printed
+#b 8 | free | slow | difficult | expensive
+#b 9 | hard | little | rarely | late
+#b 10 | generously | rarely | never | slowly
+
+== W1
+#title A Problem with a Catering Order
+#info You recently ordered food from a catering company for a party at your home. When the food arrived, there were several problems.
+#task Write an email to the catering company in about 150-200 words. Your email should do the following things:
+#point Describe what you ordered and why.
+#point Explain the problems with the order.
+#point Say what you would like the company to do.
+#sample
+Dear Ms. Delgado,
+I am writing about the catering order I placed with Fresh Table Catering for my parents' 40th anniversary party on Saturday, June 21. I ordered a buffet for thirty guests, including chicken skewers, vegetable lasagna, a large salad and a fruit platter, for a total of $780. I chose your company because a friend recommended you highly.
+Unfortunately, there were several problems. First, the food arrived an hour and fifteen minutes late, so our guests had to wait and some of them left early. Second, the vegetable lasagna was missing completely, even though four of our guests are vegetarian and had nothing to eat except salad. Finally, the chicken skewers were cold when they arrived.
+I was very embarrassed in front of my family, and the evening was not what I had planned. I would like a refund for the missing lasagna, which was $180, and a partial refund of at least 25 percent of the rest of the order for the late delivery and cold food.
+I hope you will resolve this fairly. I look forward to hearing from you.
+Sincerely,
+Olivia Bennett
+== W2
+#title Support for Working Parents
+#info Your company wants to help employees who have young children. Employees are being asked to choose between two options.
+#optA Open a daycare centre in the office building.
+#optB Give parents a monthly childcare payment of $300 per child.
+#sample
+I would choose Option B, a monthly childcare payment for parents.
+The main reason is flexibility. Every family's needs are different. Some parents already have a daycare they trust near their home, some use relatives or a nanny, and others have school-age children who need after-school care instead. A monthly payment would allow each family to choose the care that works best for them, rather than being forced to use one centre.
+Second, an office daycare would only help employees who commute with their children. Many of our employees work from home part of the week or live far from the office. Bringing a young child on a crowded train every morning would be stressful. In addition, the office daycare would probably have a waiting list, so not every parent would get a spot.
+I understand that an on-site daycare would be convenient for some parents, since they could visit their children during lunch. However, it would also be very expensive to build and manage. A monthly payment would be simpler, fairer and more useful for more families.
+
+== S1
+#text A friend of yours wants to learn to play a musical instrument as an adult. Give your friend some advice.
+#sample
+That's a wonderful idea, and it's never too late. First, choose an instrument you really love listening to. If you love piano music, learn piano. You'll stay motivated much longer if you enjoy the sound. Second, don't buy an expensive instrument right away. Many music stores rent instruments by the month, so you can try it for a while before investing a lot of money. Third, take some lessons, at least at the beginning. A teacher can show you proper technique, so you don't develop bad habits that are hard to fix later. Online videos are great too, but they can't correct you. Fourth, practise a little every day instead of a lot once a week. Even fifteen minutes a day makes a big difference. And finally, be patient with yourself. The first few months can sound pretty bad, but if you stick with it, one day you'll play a song you love, and it'll feel amazing.
+== S2
+#text Talk about a special trip you took with your family. Describe where you went and what made it special.
+#sample
+One of the most special trips I've taken was a road trip with my parents and my younger brother to the East Coast two summers ago. We drove from Montreal through New Brunswick to Prince Edward Island and Nova Scotia. It took about two weeks. My dad had always wanted to see the ocean on the East Coast, so this trip was a dream for him. We stayed in small cottages and ate lobster rolls almost every day. The highlight for me was the Cabot Trail in Cape Breton. The views of the cliffs and the ocean were incredible, and we even saw whales from a boat. But what made it really special was spending so much time together. Since my brother and I moved out, we rarely see each other. In the car, we talked, played old music and laughed for hours. My parents still say it was their favourite family trip.
+== S3
+#scene bg=street
+🚌 50 50 90
+🧑‍🦯 24 56 40
+🧑‍🎓 40 48 36
+👵 58 52 36
+🎧 70 44 28
+🪧 86 22 30 Route 9
+#sample
+This picture shows a city bus, and through the windows, you can see several passengers inside. On the left, there's a man with a white cane, so he's probably visually impaired. Next to him, there's a student with a backpack, maybe on the way to school or university. In the middle, there's an older woman sitting down. On the right, there's a person wearing headphones, probably listening to music during the ride. At the top right, there's a sign that says "Route 9," which shows the bus number. Overall, it looks like a normal day on public transit. People of all ages are travelling together. It's a good example of how buses help everyone in the city get where they need to go, whether they're going to work, school or appointments.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🛹 40 64 40
+🧒 40 52 40
+🪨 58 72 20
+🚶 80 60 40
+#sample
+In this picture, a teenage boy is riding a skateboard quickly down the sidewalk. He's looking straight ahead, and he doesn't seem to notice a big rock on the path in front of him. A little farther along, there's a man walking toward him. I think the front wheels of the skateboard will hit the rock and stop suddenly, and the boy will fly forward and fall. Hopefully he's wearing a helmet, although I can't see one. The skateboard might roll toward the man, who will probably jump out of the way. Then the man will walk over to check if the boy is okay. The boy might have some scrapes on his hands and knees, but he'll probably be fine. He'll pick up his skateboard and maybe walk the rest of the way. I think he'll be more careful in the future.
+== S5
+#scenario You received a $2,000 bonus at work. You and your partner are discussing how to use it. Choose the option you prefer.
+#a New Laptop | Replace your old, slow laptop that you use for work and studies.
+#b Vacation Fund | Save the money for a family trip next summer.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know a vacation sounds amazing, and we haven't had one in a while. But I think we should use the bonus to buy a new laptop. My current one is seven years old, and it's so slow that it takes five minutes just to start. I use it every day for work, and I'm also taking that online course in the evenings. I waste at least half an hour every day waiting for it to load. A new laptop would make me more productive, and that could help me get a promotion, which would mean more money for both of us. Also, the laptop would last for five years or more, while a vacation is over in one week. And honestly, if my old laptop breaks completely, we'll have to buy a new one anyway, probably at a bad time. We can still save for the vacation from our regular budget over the next few months.
+== S6
+#situation You are the captain of a recreational soccer team. You have decided that one player, who is also your friend, will not be in the starting lineup for the next game because they have missed several practices.
+#a Talk to your friend and explain your decision.
+#b Talk to the team's coach and ask for advice about the situation.
+#sample
+Hey Jordan, can we talk for a minute before practice? I wanted to tell you something in person, because you're my friend and I respect you. For Saturday's game, I've decided not to put you in the starting lineup. It's not about your skills. You're one of our best players, and everyone knows it. But you've missed four of the last six practices, and the rest of the team has noticed. If I start you, it wouldn't be fair to the players who come every week, and I'd lose their trust as a captain. You'll still play in the second half, though. I know things have been busy with your new job, so if there's anything I can do, like moving practice times, let me know. Once you're back at practices regularly, I'd love to have you starting again. I hope you understand, and that this doesn't affect our friendship.
+== S7
+#q Some people think cities should spend money on public art, like sculptures and murals. Others think the money should be used for other services. What is your opinion? Explain your reasons.
+#sample
+In my opinion, cities should spend a reasonable amount of money on public art. My first reason is that art makes cities more beautiful and enjoyable. A colourful mural can turn a boring grey wall into something people want to stop and look at. When public spaces are attractive, people spend more time outdoors and feel prouder of their neighbourhoods. Second, public art can attract tourists and support local businesses. Some cities are famous for their street art, and visitors come specifically to see it. Third, public art supports local artists and tells the story of a community, including its history and cultures. Of course, I understand that cities also need to pay for important services like healthcare, housing and roads, and these should come first. But public art usually represents only a very small part of a city's budget, and I believe the benefits are worth it.
+== S8
+#text Your friend wants to start exercising more and is thinking of buying a fitness tracker. You found the one below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+⌚ 46 50 80
+❤️ 80 36 30
+#sample
+Hi, I'm at the electronics store, and I found a fitness tracker that might be good for you. It looks like a slim watch, with a rectangular screen about the size of a stamp. The band is soft silicone, and it comes in black, blue or pink, and you can buy other bands later. It counts your steps, tracks your heart rate, and even monitors your sleep, so it can tell you how many hours of deep sleep you got. It also has GPS, so if you go running, it will show your route on your phone. It's waterproof, so you can wear it in the shower or when you swim. The battery lasts about seven days, and it charges with a small magnetic cable. It connects to an app on your phone that shows all your data in simple charts. It's one hundred and twenty-nine dollars. What do you think?

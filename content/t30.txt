@@ -1,0 +1,299 @@
+@title Practice Test 30
+@speakers Narrator:N Leasing:F Hassan:M Bea:F Kai:M Chair:F Reporter:M Gina:F Rory:M Asha:F Host:M Monica:F Dale:M
+
+== L1
+#ctx You will hear a conversation between a man and a leasing agent at an apartment building.
+#sec
+Leasing: Good morning, Parkside Apartments.
+Hassan: Hi, I'm calling about the one-bedroom apartment I saw advertised online, unit 504. Is it still available?
+Leasing: Yes, it is. It's available from the first of next month. Would you like to see it?
+Hassan: Yes, please. But first, could you tell me a bit more? The ad said the rent is eighteen hundred dollars. Does that include utilities?
+Leasing: It includes heat and hot water. Electricity and internet are extra. Most tenants pay about sixty dollars a month for electricity.
+Hassan: Okay. And is there parking?
+#q Why is the man calling? | To ask about an apartment for rent | To complain about his rent | To report a problem | To cancel his lease
+#q When is the apartment available? | From the first of next month | Immediately | In two months | Next week
+#q What is included in the rent? | Heat and hot water | Electricity | Internet | Parking
+#sec
+Leasing: Underground parking is one hundred dollars a month extra. There's also free bike storage.
+Hassan: I don't have a car, so the bike storage is good. Are pets allowed? I have a cat.
+Leasing: Cats are allowed. There's a one-time pet fee of two hundred dollars, and you'd need to show proof of vaccination.
+Hassan: That's fine. When could I see the apartment?
+Leasing: We have showings on Wednesday at five-thirty and Saturday at eleven. There are already a few people interested, so I'd recommend coming on Wednesday.
+Hassan: Wednesday works. What should I bring?
+#q! How much does underground parking cost? | One hundred dollars a month | Sixty dollars a month | Two hundred dollars | It is free.
+#q What is required for the man's cat? | A pet fee and proof of vaccination | A larger deposit | A pet licence from the city | Nothing
+#q Why does the agent recommend Wednesday? | Other people are interested. | Saturday is fully booked. | The manager is there on Wednesday. | It is cheaper to visit on Wednesday.
+#sec
+Leasing: If you're interested after seeing it, you can apply on the spot. Bring photo ID, a recent pay stub or a letter from your employer, and a reference from your current landlord.
+Hassan: I just started a new job last month. Is a letter from my new employer okay?
+Leasing: Yes, as long as it shows your salary and start date. We'd also do a quick credit check.
+Hassan: Perfect. See you Wednesday.
+#q What should the man bring to apply? | ID, proof of income, and a landlord reference | Only his passport | A cheque for the first month | A letter from his bank
+#q What must the employer's letter show? | His salary and start date | His job title only | His previous jobs | His home address
+
+== L2
+#ctx You will hear a conversation between two friends.
+Bea: Kai, I need some advice. I've been offered two jobs, and I can't decide.
+Kai: That's a good problem to have! What are they?
+Bea: One is at a big bank downtown. The salary is higher, about sixty-eight thousand, and the benefits are excellent.
+Kai: And the other?
+Bea: A small environmental non-profit. It pays sixty thousand, but the work is exactly what I studied, and I'd be leading a project from the start.
+Kai: What about the commute?
+Bea: The bank is a forty-minute train ride. The non-profit is a fifteen-minute walk from my apartment, and I could work from home two days a week.
+Kai: Hmm. If you add up the time and transit costs, the difference in pay isn't as big as it looks.
+Bea: True. I'd save about a hundred and fifty dollars a month on transit.
+Kai: And you'd probably be happier doing work you care about. What does your gut tell you?
+Bea: Honestly, the non-profit. I just worry about job security.
+Kai: Ask them how their funding works. If it's stable, I think you have your answer.
+#q What is Bea's problem? | She has to choose between two job offers. | She lost her job. | She doesn't like her boss. | She wants to go back to school.
+#q What is one advantage of the bank job? | Higher salary | Shorter commute | More interesting work | Working from home
+#q Why is the non-profit job attractive to Bea? | It matches what she studied. | It pays more. | It has better benefits. | It is downtown.
+#q What does Kai point out? | The pay difference is smaller when commuting costs are included. | The bank job is more secure. | Non-profits always pay less. | She should ask for more money.
+#q! What does Kai suggest Bea ask the non-profit about? | Their funding | Their vacation policy | Their office location | Their dress code
+
+== L3
+#ctx You will hear the chair of a conference giving opening announcements.
+Chair: Good morning, everyone, and welcome to the twelfth annual Prairie Health Care Conference. I'm Dr. Monica Reyes, the conference chair. We're delighted to have more than six hundred participants this year from across Western Canada.
+Chair: A few announcements before our first speaker. All sessions this morning are in the main hall. After lunch, sessions will be split into three rooms, and the room numbers are printed on the back of your name tag.
+Chair: Lunch will be served in the exhibition area from twelve to one-fifteen. If you requested a vegetarian, gluten-free, or halal meal, please look for the table with a green sign.
+Chair: The Wi-Fi password is on the screen behind me. Please put your phones on silent during presentations.
+Chair: To receive your certificate of attendance, which many of you need for professional development hours, you must scan your name tag at the entrance to each session.
+Chair: Finally, there's a networking reception this evening from six to eight at the Riverside Hotel, just across the street. Light food will be served, and it's a great chance to meet colleagues.
+#q! How many participants are attending? | More than six hundred | Twelve | About sixty | About three hundred
+#q Where can participants find the afternoon room numbers? | On the back of their name tags | On the website | At the information desk | On the screen
+#q Where should people with special meal requests go? | To the table with a green sign | To the main hall | To the kitchen | To the hotel
+#q What must participants do to receive a certificate? | Scan their name tag at each session | Attend the reception | Complete an online survey | Ask the chair
+#q When is the networking reception? | This evening | At lunch | Tomorrow morning | After the first speaker
+#q Where will the reception take place? | At a hotel across the street | In the main hall | In the exhibition area | In room three
+
+== L4
+#ctx You will hear a news report.
+Reporter: A school district in Quebec has become the first in Canada to switch its entire fleet of school buses to electric vehicles.
+Reporter: The district, which serves about twelve thousand students in the Laurentians region, replaced eighty-five diesel buses over the past four years. Most of the new buses were made by a Quebec company.
+Reporter: Each electric bus costs about twice as much as a diesel bus, but the district says it saves money on fuel and maintenance. The provincial and federal governments also paid for part of the cost.
+Reporter: Bus drivers say the new buses are much quieter, which makes it easier to hear and talk to students. Parents have also noticed that children no longer breathe in diesel fumes while waiting at bus stops.
+Reporter: One challenge has been cold weather. On very cold days, the batteries don't last as long, so the district has added heated garages to charge the buses overnight.
+#q What has the school district done? | Switched all its buses to electric | Stopped using buses | Bought new diesel buses | Reduced bus routes
+#q! How many buses were replaced? | Eighty-five | Twelve thousand | Four | Twenty
+#q How does the district save money? | On fuel and maintenance | By hiring fewer drivers | By reducing routes | By charging parents
+#q What have drivers noticed? | The buses are quieter. | The buses are slower. | Students behave worse. | The buses are smaller.
+#q What challenge has cold weather caused? | Batteries don't last as long. | Roads are blocked. | Buses won't start. | Drivers can't work.
+
+== L5
+#ctx You will hear three friends planning a surprise party.
+Gina: Okay, Rory, Asha, Dan's fortieth birthday is in three weeks, and his wife asked us to help plan a surprise party.
+Rory: Fun! Where should we have it?
+Asha: Their house would be easiest, but it's hard to keep a secret if he's home.
+Gina: True. What about the back room at Luigi's? It's his favourite restaurant, and it holds about thirty people.
+Rory: Perfect. How do we get him there without him guessing?
+Asha: His wife could tell him they're going out for a quiet dinner, just the two of them.
+Gina: Great idea. Then we'll all be waiting in the back room.
+Rory: What about the guest list? Should we invite people from his work?
+Asha: Definitely his close team. But we have to be careful. If too many people know, someone might mention it by accident.
+Gina: Let's create a private online invitation and ask people not to post anything on social media.
+Rory: Good thinking. What about a gift?
+Asha: Everyone could chip in for something big. He's been talking about a new road bike for months.
+Gina: That's a great idea. Rory, could you collect money from the guests?
+Rory: Sure. I'll set up an e-transfer address.
+Asha: And I'll call Luigi's tomorrow to book the room.
+Gina: And I'll make the invitations tonight.
+#q Who asked the friends to plan the party? | Dan's wife | Dan's boss | Dan's parents | Luigi
+#q Why is the house not a good location? | It's hard to keep the party secret. | It's too small. | It's too far away. | The neighbours might complain.
+#q Why do they choose Luigi's? | It's Dan's favourite restaurant. | It's the cheapest. | It's near the office. | It has a dance floor.
+#q How will Dan be brought to the restaurant? | His wife will invite him to a quiet dinner. | His friends will drive him. | He will be told the truth. | His co-workers will invite him.
+#q Why is Asha careful about inviting too many co-workers? | Someone might reveal the secret. | The room is too small. | Dan doesn't like them. | It will be too expensive.
+#q What will guests be asked not to do? | Post on social media | Bring gifts | Bring children | Arrive early
+#q What will the group gift be? | A road bike | A trip | A watch | Concert tickets
+#q What will Asha do tomorrow? | Book the room | Make invitations | Collect money | Buy the bike
+
+== L6
+#ctx You will hear a discussion on a radio program about drive-through restaurants.
+Host: Some Canadian cities have stopped allowing new drive-through restaurants, especially in walkable neighbourhoods. Is that a reasonable decision? I'm joined by Dale Henderson, who owns several coffee franchises, and Monica Lee, an urban planner.
+Monica: Drive-throughs create long lines of idling cars, which means more air pollution and noise. They also make sidewalks less safe, since cars cross the sidewalk to enter and exit. In neighbourhoods where we want people to walk and cycle, they don't really fit.
+Dale: I understand that, but for many customers, drive-throughs are important. Parents with sleeping babies in the car, people with disabilities, and workers in a hurry depend on them. During the pandemic, drive-throughs kept many of my businesses open.
+Monica: That's true, and I'm not saying we should close existing ones. But in new developments, especially near transit stations, I think we should design for people, not cars.
+Dale: I'd argue that customers will just drive to drive-throughs in other areas. You're not reducing driving, just moving it.
+Monica: Some of that may happen. But research shows that when neighbourhoods are designed to be walkable, people do drive less overall.
+Dale: What if we allowed drive-throughs, but with rules? For example, requiring lanes that don't cross the main sidewalk, or limiting idling.
+Monica: I'd be open to that in suburban areas, where most people drive anyway. In dense neighbourhoods, though, I'd still prefer not to add new ones.
+#q What is one of Monica's concerns about drive-throughs? | They create air pollution and noise. | They sell unhealthy food. | They employ few people. | They are too expensive to build.
+#q Who depends on drive-throughs, according to Dale? | Parents, people with disabilities, and busy workers | Only tourists | Mainly students | Only truck drivers
+#q What does Monica say about existing drive-throughs? | They should not be closed. | They should be closed immediately. | They should be moved. | They should charge more.
+#q What is Dale's argument about banning drive-throughs? | Customers will just drive elsewhere. | It will help small businesses. | It will reduce traffic. | It will increase walking.
+#q What compromise does Dale suggest? | Allowing drive-throughs with rules | Closing them at night | Allowing them only for coffee shops | Charging a fee to drivers
+#q Where would Monica be open to Dale's idea? | In suburban areas | In dense neighbourhoods | Near transit stations | Downtown
+
+== R1
+#passage
+Dear Ms. Nakamura,
+Our records show that it has been more than eighteen months since your last check-up and cleaning at Riverside Dental. We recommend that adults visit every six to twelve months, so we wanted to remind you to book an appointment.
+Regular check-ups allow us to find small problems, like cavities or gum disease, early, when they are easier and less expensive to treat. They also include a professional cleaning, which removes buildup that brushing alone cannot.
+We also want to let you know about some changes at our clinic. Dr. Lewis, who saw you during your last visit, retired in June. Our new dentist, Dr. Amira Saleh, has joined the team. She has fifteen years of experience and speaks English, French, and Arabic.
+In addition, our clinic now participates in the Canadian Dental Care Plan. If you do not have private dental insurance and your family income is below a certain level, you may qualify for coverage. You can check if you are eligible on the government website.
+To book an appointment, please call us at 905-555-0148 or use the online booking system on our website. Evening appointments are now available on Tuesdays and Thursdays until 8 p.m.
+We look forward to seeing you soon.
+Sincerely,
+The Riverside Dental Team
+#q Why did the clinic send this letter? | It has been a long time since her last visit. | She missed an appointment. | She has an unpaid bill. | Her insurance expired.
+#q According to the letter, why are regular check-ups important? | Problems can be found early. | They are required by law. | They are free for everyone. | They make teeth whiter.
+#q What happened to Dr. Lewis? | He retired. | He moved to another city. | He opened a new clinic. | He is on vacation.
+#q What is true about Dr. Saleh? | She speaks three languages. | She is a new graduate. | She works only on weekends. | She is a specialist.
+#q Who may qualify for the Canadian Dental Care Plan? | People without private insurance and with lower incomes | Everyone over sixty-five | Only children | All patients at the clinic
+#q What new service does the clinic offer? | Evening appointments | Weekend appointments | Home visits | Free cleanings
+#resp
+Dear Riverside Dental Team,
+Thank you for the reminder. I'm sorry it has been so long. I [7] jobs last year and didn't have dental insurance for several months, so I put off my appointment.
+I just started a new position, and I now have insurance again through my [8]. I'd like to book a check-up and cleaning with Dr. Saleh.
+I work during the day, so an evening appointment would be [9]. Is there anything available on a Thursday in the next few weeks?
+Also, one of my back teeth has been [10] sensitive to cold drinks lately. Could the dentist take a look at it during my visit?
+Thank you again for the [11],
+Yuki Nakamura
+#b 7 | changed | lost | found | started
+#b 8 | employer | family | school | doctor
+#b 9 | ideal | difficult | impossible | early
+#b 10 | slightly | never | barely | hardly
+#b 11 | reminder | invitation | refund | bill
+
+== R2
+#diagram
+<div class="dg"><h3>Rocky Trails Bus Tours — Day Trips from Calgary</h3>
+<table><tr><th>Tour</th><th>Duration</th><th>Adult</th><th>Child (5–12)</th><th>Includes</th></tr>
+<tr><td>Banff Highlights</td><td>9 hours</td><td>$129</td><td>$79</td><td>Park pass, gondola ride</td></tr>
+<tr><td>Lake Louise &amp; Moraine</td><td>10 hours</td><td>$149</td><td>$89</td><td>Park pass, lunch</td></tr>
+<tr><td>Drumheller Dinosaurs</td><td>8 hours</td><td>$109</td><td>$65</td><td>Museum entry</td></tr>
+<tr><td>Icefields Parkway</td><td>12 hours</td><td>$219</td><td>$139</td><td>Park pass, glacier walk, lunch</td></tr>
+</table><p>Children under 5: free (no seat guaranteed). Pickup from downtown hotels at 7:00 a.m.<br>Cancellations: full refund up to 48 hours before departure.</p></div>
+#email
+Hi Jacob,
+I've been looking at day tours for when your family visits. Your kids love dinosaurs, so the [1] tour would be perfect. It includes entry to the museum.
+For you and Nina, it would cost [2] each, and for the twins, who are eight, it's [3] each.
+If you also want to see the mountains, the [4] tour includes a gondola ride.
+Pickup is at [5] from downtown hotels, so you'll need to get up early!
+Let me know what you think.
+Rosa
+#b 1 | Drumheller Dinosaurs | Banff Highlights | Lake Louise & Moraine | Icefields Parkway
+#b 2 | $109 | $129 | $65 | $149
+#b 3 | $65 | $79 | $109 | free
+#b 4 | Banff Highlights | Icefields Parkway | Lake Louise & Moraine | Drumheller Dinosaurs
+#b 5 | 7:00 a.m. | 8:00 a.m. | 6:00 a.m. | 9:00 a.m.
+#q Which tour includes a glacier walk? | Icefields Parkway | Banff Highlights | Lake Louise & Moraine | Drumheller Dinosaurs
+#q Which tours include lunch? | Lake Louise & Moraine and Icefields Parkway | Banff Highlights only | All tours | Drumheller Dinosaurs only
+#q What happens if a customer cancels 24 hours before departure? | They do not get a full refund. | They get a full refund. | They can change the date for free. | They pay a $10 fee.
+
+== R3
+#passage
+A. Every spring, thousands of cherry trees bloom across Vancouver, turning streets and parks pink and white. The city has more than forty thousand ornamental cherry trees, many of which were gifts from Japan in the 1930s and 1950s as symbols of friendship.
+B. The blooming season usually lasts from late March to late April, but each tree blooms for only about two weeks. Because there are many different varieties, some bloom early and others later, which spreads the season over several weeks.
+C. The Vancouver Cherry Blossom Festival celebrates the season with concerts, picnics, guided walks, and photography contests. An online map shows which trees are in bloom, updated by volunteers who walk the neighbourhoods and report what they see.
+D. The blossoms are so popular that some neighbourhoods have problems with crowds. Visitors sometimes block sidewalks, park illegally, or even climb trees and break branches to take photos. The city reminds visitors to stay on public property and never pull branches, as this can damage the trees for many years.
+#s Each tree blooms for about two weeks. | B
+#s Some trees were gifts from another country. | A
+#s Volunteers help keep a map updated. | C
+#s Some visitors damage trees to take pictures. | D
+#s Vancouver has over forty thousand cherry trees. | A
+#s Different varieties bloom at different times. | B
+#s The festival includes picnics and walks. | C
+#s Visitors should not pull branches. | D
+#s The trees produce fruit that residents can pick. | E
+
+== R4
+#passage
+Why Vinyl Records Are Spinning Again
+In an age when almost any song can be streamed instantly on a phone, sales of vinyl records have been rising for more than fifteen years. In Canada, vinyl sales have reached their highest levels since the early 1990s, and many independent record stores have opened in cities across the country.
+Part of the appeal is the experience. Listening to a record requires time and attention. You choose an album, put the record on the turntable, and usually listen to a whole side without skipping songs. Many fans say this makes them feel more connected to the music.
+Collectors also enjoy the physical object. Records come with large covers, often with artwork, photos, and lyrics. Some albums are released in coloured vinyl or in limited editions, which makes them collectible.
+Interestingly, many people who buy vinyl are young. Surveys show that a large share of buyers are under thirty-five, and some don't even own a record player. They buy records to support their favourite artists or to display them as decoration.
+However, vinyl has its downsides. Records are much more expensive than streaming, often thirty to fifty dollars per album, and they take up space. Production has also faced delays, as there are only a few factories that press records. Still, as one Toronto record store owner says, "People want something real they can hold in their hands."
+#q What has happened to vinyl sales? | They have been rising for many years. | They have stopped completely. | They have stayed the same. | They are rising only in the United States.
+#q Why do many fans enjoy listening to records? | It requires attention and feels more connected. | It is cheaper than streaming. | It is faster. | It has better radio stations.
+#q What do collectors like about records? | The large covers and special editions | Their small size | Their low price | Their digital copies
+#q What surprising fact about buyers is mentioned? | Some don't own a record player. | Most are over sixty. | They only buy old albums. | They prefer cassettes.
+#q What is one disadvantage of vinyl? | It is expensive and takes up space. | It sounds worse than streaming. | It is hard to find in stores. | It breaks easily.
+#comment
+I'm twenty-two, and I started collecting records last year, after my grandfather [6] me his old turntable. At first, I just wanted to listen to his collection of jazz albums. Now I [7] about forty records! My friends think it's funny, because I could [8] any song on my phone. But I love the ritual of putting on a record and listening to the whole album without [9]. It's become my way to relax after work. The only problem is the price. New records are really [10].
+#b 6 | gave | sold | showed | lent
+#b 7 | own | sell | need | break
+#b 8 | stream | write | sing | delete
+#b 9 | interruptions | music | records | friends
+#b 10 | expensive | cheap | boring | rare
+
+== W1
+#title Problems with an Online Course
+#info You paid for an online course to improve your professional skills. Since the course started, you have had several technical problems.
+#task Write an email to the course provider in about 150-200 words. Your email should do the following things:
+#point Explain which course you are taking and why.
+#point Describe the technical problems.
+#point Say what you want the company to do.
+#sample
+Dear SkillUp Learning Support Team,
+I am writing about the "Project Management Essentials" online course, which I registered for on September 2 at a cost of $349. I chose this course because my employer has asked me to lead a new project next year, and I wanted to improve my planning and leadership skills.
+Unfortunately, I have had several technical problems since the course started. First, the video lessons for Modules 3 and 4 stop playing after about two minutes and show an error message. I have tried different browsers and devices, but the problem continues. Second, I submitted my Module 2 assignment on September 15, but the system still shows it as "not submitted," and I am worried this will affect my grade. Finally, I contacted your support line by chat twice, but I did not receive a reply.
+I would like you to fix the video problems as soon as possible and confirm that my assignment has been received. Since I have lost almost two weeks of study time, I would also appreciate an extension of the course deadline by at least two weeks.
+Thank you for your help.
+Sincerely,
+Ahmed Farouk
+== W2
+#title Company Holiday Celebration
+#info Every year, your company holds a large holiday party for employees. This year, management is considering a different idea.
+#optA Keep the annual holiday party as usual.
+#optB Cancel the party and donate the same amount of money to local charities chosen by employees.
+#sample
+I would choose Option B, donating the money to local charities chosen by employees.
+My main reason is that the money could make a real difference in our community. Our holiday party usually costs over fifteen thousand dollars for food, drinks and the venue. That money could feed many families at the food bank, buy winter coats for children or support a local shelter during the coldest months of the year. I believe most employees would feel proud to be part of that.
+Second, letting employees choose the charities would make everyone feel involved. Each department could suggest an organization that is important to them, and we could vote. This would build team spirit in a meaningful way.
+I understand that the holiday party is a fun tradition and a chance to relax with colleagues. However, not all employees attend, and some find large parties uncomfortable. Perhaps we could still have a simple potluck lunch in the office to celebrate together. For these reasons, I believe donating to charity is the better choice this year.
+
+== S1
+#text A friend of yours has just joined a gym but doesn't know how to get started. Give your friend some advice.
+#sample
+Good for you! Starting at a gym can feel intimidating, but it gets easier quickly. First, book a free session with a trainer if your gym offers one. They'll show you how to use the machines safely and help you make a simple plan. Second, start slowly. Don't try to lift heavy weights or work out every day in the first week. Three times a week for about forty-five minutes is a good start. Third, mix different types of exercise: some cardio, like the bike or treadmill, some strength training, and some stretching. Fourth, go at quieter times if you feel nervous, like mid-morning or late evening. And try a group class. They're fun, and the instructor tells you exactly what to do. Finally, set a realistic goal, like going regularly for a month, and track your progress. Don't compare yourself to others. Everyone there started as a beginner too.
+== S2
+#text Talk about a time when you volunteered or helped your community. Describe what you did.
+#sample
+Two years ago, I volunteered at a refugee welcome centre in my city for about six months. Every Saturday, I helped newly arrived families with practical things, like filling out forms, finding the grocery store and learning how to use the bus system. I remember one family from Syria in particular, with three young children. The father was a teacher, and he was very worried about finding work. I helped him write his first Canadian résumé and practised interview questions with him. A few months later, he got a job as a teaching assistant, and the whole family invited me for dinner to celebrate. They made the most amazing food. That experience meant a lot to me, because when my own family arrived in Canada, people helped us in the same way. Volunteering made me feel connected to my community, and I made friends I still see today.
+== S3
+#scene bg=store
+📚 20 30 50
+📚 50 30 50
+📖 34 62 30
+🧑‍🦳 30 56 40
+👧 60 64 36
+☕ 82 54 30 Café
+🪑 82 70 30
+🪧 50 8 30 New releases
+#sample
+This picture shows a cozy bookstore. In the background, there are tall shelves full of books, and at the top, there's a sign that says "New releases." On the left, an older man is standing and reading a book. He looks like he's deciding whether to buy it. In the middle, near the front, there's a young girl, maybe looking for a children's book. On the right side, there's a small café with a chair, so customers can sit and have coffee while they read. Overall, it looks like a calm and welcoming place where people can spend a long time. I imagine it's a weekend afternoon, and people are enjoying browsing the books without rushing. It's the kind of bookstore where you go in for one book and come out with three.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🏃‍♀️ 30 58 44
+🐕 46 64 34
+🐿️ 70 60 26
+🌳 80 30 60
+🦮 50 70 18
+#sample
+In this picture, a woman is jogging in the park with her dog on a leash. They're running along the path, but on the right side, there's a squirrel near a tree. The dog has just noticed the squirrel, and its ears are up. I think the dog will suddenly run toward the squirrel and pull hard on the leash. The woman might be surprised and lose her balance, or even fall down. The squirrel will quickly run up the tree, and the dog will stand at the bottom, barking. The woman will probably get up, brush herself off and try to calm the dog down. She might be a little embarrassed if other people are watching. After that, they'll continue their run, but she'll probably hold the leash more tightly. Maybe she'll also think about taking the dog to training classes.
+== S5
+#scenario You need to choose childcare for your two-year-old. Two options are available. Choose the one you prefer.
+#a Daycare Centre | Licensed centre with trained staff and 12 children per room. $1,000 per month. 15 minutes away.
+#b Home Daycare | A caregiver who looks after 4 children in her home. $850 per month. On your street.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know the daycare centre has trained staff and a lot of activities, and that's important. But I think the home daycare is the better choice for Maya right now. First, she's only two, and she's quite shy. In a home daycare, there are only four children, so she'll get much more attention and form a close bond with her caregiver. With twelve children in a room, she might feel overwhelmed. Second, it's right on our street. We won't have to drive in traffic every morning and evening, and if she gets sick, one of us can pick her up in two minutes. That's going to make our mornings so much less stressful. Third, it's a hundred and fifty dollars cheaper each month, which adds up to eighteen hundred dollars a year. And Mrs. Hughes has looked after children for twenty years and has great references. Maybe when Maya is older, we can move her to a centre to prepare for school.
+== S6
+#situation You are taking a college course. A classmate, who is also your friend, has asked to copy your assignment because they didn't have time to finish theirs.
+#a Talk to your friend and explain why you won't share your assignment.
+#b Talk to your instructor and ask for advice about the situation.
+#sample
+Hey, Sam. I got your message about the assignment, and I know you've had a really stressful week with work and your sister's wedding. I really want to help you, but I can't let you copy my assignment. If the instructor notices, and they often do, we could both get a zero or even be reported for academic dishonesty. That could affect our whole program, and I don't want either of us to take that risk. But I'd be happy to help you in other ways. We could meet at the library tonight, and I can explain how I approached the questions, so you can write your own answers. You could also email the instructor and ask for a short extension. She's usually understanding if you explain your situation honestly. I'll even help you write the email if you want. Let me know what works for you.
+== S7
+#q Some people think it is important to live close to their family, while others prefer to live far away. Which do you prefer? Explain your reasons.
+#sample
+Personally, I prefer living close to my family. My first reason is support. Life can be stressful, and it's very comforting to know that my parents and siblings are nearby if I need help. When my son was born, my mother came over every day to help us, and I don't know how we would have managed without her. Second, I can help them too. My parents are getting older, and I want to be there for them, to drive them to appointments or just visit on weekends. Third, I enjoy spending time together. We have dinner every Sunday, and my children are growing up with a strong relationship with their grandparents and cousins. I understand that living far away can give people more independence and new opportunities, and sometimes jobs require it. But for me, being close to my family is one of the most important things in life.
+== S8
+#text Your friend has adopted a cat and needs a carrier to take it to the vet. You found the carrier below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🧳 46 54 80
+🐈 50 52 34
+#sample
+Hi, I'm at the pet store, and I found a cat carrier that I think would be great for taking Luna to the vet. It's a soft-sided carrier, about fifty centimetres long, made of strong grey fabric with black trim. It has mesh windows on three sides, so Luna can see out and get fresh air, but it doesn't look too open, which can help nervous cats feel safe. There's a zipper door on the top and another one on the end, so you can put her in from above, which is usually easier with cats. Inside, there's a soft fleece pad that you can take out and wash. It has a padded shoulder strap and handles, and there's a small pocket on the side for treats or vaccination papers. It folds flat when you're not using it, so it's easy to store. It costs forty-nine dollars. What do you think?

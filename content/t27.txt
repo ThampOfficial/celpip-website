@@ -1,0 +1,298 @@
+@title Practice Test 27
+@speakers Narrator:N Joanna:F Jeweller:M Aaron:M Tina:F Guide:F Reporter:M Kayla:F Raj:M Nico:M Host:F Ian:M Leanne:F
+
+== L1
+#ctx You will hear a conversation between a woman and a jeweller.
+#sec
+Jeweller: Good afternoon. What can I do for you?
+Joanna: Hi. I have two things. First, my watch stopped working. I think it just needs a new battery.
+Jeweller: Let me open it. Yes, the battery is dead. I can replace it now. It'll take about ten minutes and cost twelve dollars.
+Joanna: Great. And second, I'd like to have my grandmother's ring made bigger. It's too small for me.
+Jeweller: Let's measure your finger. You're a size seven, and the ring is a five. Going up two sizes is possible with this ring, because it's a simple gold band.
+Joanna: How much would that cost?
+#q How long will the watch battery replacement take? | About ten minutes | About one hour | One day | One week
+#q Why does the woman want the ring changed? | It is too small. | It is damaged. | She wants to add a stone. | It is too large.
+#q! What size is the woman's finger? | Seven | Five | Nine | Six
+#sec
+Jeweller: Resizing up two sizes means adding a small piece of gold. It would be about eighty-five dollars, and it would be ready in one week.
+Joanna: That's fine. Will it look different afterwards?
+Jeweller: No. When we're finished, we polish the whole ring, so you won't see where the gold was added. It'll actually look brighter than it does now.
+Joanna: Wonderful. My grandmother would be happy that I'm wearing it.
+Jeweller: I'm sure she would. Since it's a family piece, I'd also suggest getting it appraised for insurance. We can do that for forty dollars while it's here.
+Joanna: I'll think about that. Can I decide when I pick it up?
+Jeweller: Of course.
+#q Why does resizing cost eighty-five dollars? | Gold needs to be added. | The ring needs a new stone. | The ring will be cleaned. | It must be sent away.
+#q What happens after the ring is resized? | It is polished. | It is engraved. | It is measured again. | It is appraised.
+#q What does the jeweller suggest? | Getting the ring appraised for insurance | Buying a new ring | Adding diamonds | Wearing it on another finger
+#sec
+Jeweller: Here's your receipt for the ring. And here's your watch. It's working now.
+Joanna: Thank you. Oh, one more question. Do you clean jewellery?
+Jeweller: Yes. Simple cleaning is free for customers. Bring in anything you'd like, and we'll do it while you wait.
+Joanna: Lovely. I'll bring my earrings next week when I come for the ring.
+#q What does the jeweller say about cleaning? | It is free for customers. | It costs ten dollars. | It takes one week. | It is not offered.
+#q What will the woman bring next week? | Her earrings | Her grandmother | Another watch | Her insurance papers
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Tina: Aaron, have you heard about the new mentorship program?
+Aaron: I saw the email, but I didn't really read it. What is it?
+Tina: New employees are matched with someone more experienced in the company. They meet once a month for a year to talk about career goals and challenges.
+Aaron: That sounds useful. I've only been here eight months, and sometimes I'm not sure who to ask about things.
+Tina: Exactly. And it's not your manager, so you can talk more openly. I'm actually signing up as a mentor.
+Aaron: Really? That's great. How do you apply?
+Tina: There's a short form on the intranet. They ask about your interests and goals, so they can match you well. The deadline is the end of this month.
+Aaron: Do mentors and mentees have to work in the same department?
+Tina: No, they try to match you with someone in a different department. It helps you understand other parts of the company.
+Aaron: I like that. I'll fill out the form today.
+#q What is the mentorship program? | A program that matches new employees with experienced ones | A training course for managers | A program to hire new staff | A social club
+#q How often do mentors and mentees meet? | Once a month | Once a week | Twice a year | Every day
+#q Why does Tina say the mentor is not the manager? | So employees can speak more openly | Because managers are too busy | Because managers don't know the company | Because it is a company rule
+#q What will Tina do in the program? | Be a mentor | Be a mentee | Organize the program | Interview applicants
+#q Why are people matched with someone from another department? | To learn about other parts of the company | Because there aren't enough mentors | To avoid conflicts | To save time
+
+== L3
+#ctx You will hear a guide speaking to visitors at a botanical garden.
+Guide: Welcome to the Dunmore Botanical Garden! My name is Leanne, and I'll be leading today's walk. The garden covers about twenty hectares and has more than ten thousand types of plants from around the world.
+Guide: We'll start in the Rose Garden, which is at its best right now, in late June. There are over three hundred varieties here. Please don't pick the flowers. It's tempting, but if every visitor took one, there wouldn't be any left.
+Guide: Next, we'll visit the Alpine Garden, which has plants from mountain regions. Many of these plants are very small and grow close to the ground to protect themselves from wind and cold.
+Guide: Our final stop is the tropical greenhouse. It's kept at about twenty-eight degrees with high humidity, so if you wear glasses, they may fog up when you walk in.
+Guide: The walk takes about an hour, and the paths are mostly flat, though there's a gentle hill near the Alpine Garden. Wheelchairs and strollers are fine on all paths.
+Guide: After the tour, you can visit our gift shop, where we sell seeds and plants grown here. All profits go toward research and education programs.
+#q How many types of plants does the garden have? | More than ten thousand | About twenty | Over three hundred | About one thousand
+#q Why does the guide ask visitors not to pick roses? | There would soon be none left. | They are poisonous. | They are very expensive. | They are protected by law.
+#q Why do alpine plants grow close to the ground? | To protect themselves from wind and cold | Because they need less sun | Because the soil is poor | To attract insects
+#q What might happen to people with glasses in the greenhouse? | Their glasses may fog up. | They may need to remove them. | They may see better. | They may need sunglasses.
+#q What does the guide say about accessibility? | Wheelchairs and strollers can use all paths. | Some areas have stairs. | Wheelchairs are not allowed. | Strollers must stay outside.
+#q Where do the profits from the gift shop go? | Research and education | Staff salaries | New buildings | Charity in other countries
+
+== L4
+#ctx You will hear a news report.
+Reporter: Passengers on a BC Ferries vessel crossing to Vancouver Island on Saturday helped rescue two kayakers whose boat had overturned in cold water.
+Reporter: A passenger on the outside deck spotted the two men waving their paddles about five hundred metres from the ferry. She immediately told a crew member, and the captain stopped the ship and launched a rescue boat.
+Reporter: The kayakers had been in the water for about twenty minutes. Both were wearing life jackets, which officials say probably saved their lives. The water temperature was about eleven degrees.
+Reporter: The men were brought on board, given warm blankets, and checked by a first-aid attendant before being taken to hospital as a precaution. They were released the same day.
+Reporter: The Coast Guard is reminding paddlers to always check the weather and wind conditions, wear a life jacket, and carry a whistle or light to signal for help.
+#q How was the overturned kayak noticed? | A passenger saw the kayakers. | The Coast Guard called the ferry. | A camera spotted them. | The kayakers phoned for help.
+#q! How long had the kayakers been in the water? | About twenty minutes | About five minutes | About an hour | About eleven minutes
+#q What probably saved the kayakers' lives? | Their life jackets | The warm water | Their boat | A nearby island
+#q What happened to the kayakers after the rescue? | They were taken to hospital and released the same day. | They stayed in hospital for a week. | They continued kayaking. | They were arrested.
+#q What does the Coast Guard remind paddlers to do? | Check the weather and carry a signal device | Avoid the ocean completely | Paddle only in groups of four | Stay close to ferries
+
+== L5
+#ctx You will hear three roommates planning a housewarming party.
+Kayla: Now that we've finally unpacked, I think we should have a housewarming party.
+Raj: Yes! When were you thinking?
+Kayla: Maybe Saturday the twentieth? That gives us two weeks to prepare.
+Nico: The twentieth is good for me. How many people should we invite?
+Raj: The apartment's not huge. Maybe twenty-five people at most?
+Nico: We should also tell our neighbours. If we invite the people next door and across the hall, they're less likely to complain about noise.
+Kayla: Good idea. And we can put a note in the lobby saying we're having a party and apologizing in advance.
+Raj: What about food? I don't want to spend the whole day cooking.
+Nico: Let's make simple snacks, like chips and dip and a vegetable platter, and ask people to bring drinks.
+Kayla: And maybe order pizza around eight?
+Raj: Sounds good. Should we split the cost of the pizza three ways?
+Kayla: Sure. I'll pay first, and you can send me your share.
+Nico: What time should it end? The building has quiet hours after eleven.
+Raj: Then let's say seven to eleven on the invitation.
+Kayla: Perfect. I'll make an online invitation tonight.
+Nico: And I'll write the note for the neighbours.
+#q Why does Kayla want a party? | They just moved into their apartment. | It's her birthday. | Raj is leaving. | They got new jobs.
+#q! How many people will they invite at most? | Twenty-five | Twenty | Thirty | Fifteen
+#q Why does Nico suggest inviting the neighbours? | To reduce the chance of noise complaints | Because they are friends | Because the landlord requires it | To borrow chairs
+#q What will be left in the lobby? | A note apologizing for noise | Invitations for everyone | Party decorations | A guest list
+#q What will guests be asked to bring? | Drinks | Snacks | Pizza | Chairs
+#q How will the pizza be paid for? | They will split the cost. | Kayla will pay for all of it. | Guests will pay. | The landlord will pay.
+#q Why will the party end at eleven? | The building has quiet hours after eleven. | They have to work the next day. | The pizza place closes. | Guests will leave early.
+#q What will Kayla do tonight? | Make an online invitation | Write the note | Order the pizza | Buy snacks
+
+== L6
+#ctx You will hear a discussion on a radio program about online learning for high school students.
+Host: During the pandemic, most high school students learned online. Now some school boards are offering online courses permanently. Is this a good option for teenagers? I'm joined by Dr. Ian Ford, an education researcher, and Leanne Park, a high school teacher who teaches both online and in person.
+Ian: Online learning can work very well for some students. For example, students in rural areas can take courses that their local school doesn't offer, like advanced physics or Mandarin. Students with health problems or anxiety may also do better learning from home.
+Leanne: I agree that it helps some students. But many of my students struggled online. It's hard for a sixteen-year-old to stay focused in front of a screen for hours with no one checking on them. And they miss the social side of school, like friendships, clubs, and sports.
+Ian: That's true. Research shows that online learning works best for students who are already motivated and organized. Others may fall behind.
+Leanne: Exactly. And it's harder for teachers to notice when a student is having problems. In class, I can see if someone looks confused or upset. Online, they can just turn off their camera.
+Ian: That's why I think a mix is the best approach. Students could take most courses in person but have the option of one or two online courses.
+Leanne: I'd support that, as long as schools have enough teachers and the online courses have small class sizes.
+#q According to Dr. Ford, who can benefit from online courses? | Students in rural areas | All students equally | Only university students | Teachers
+#q What problem did Leanne notice? | Many students had trouble staying focused. | Students learned faster online. | Students preferred online classes. | Parents complained about costs.
+#q What does research show, according to Dr. Ford? | Online learning works best for motivated students. | Online learning is always better. | Students forget online lessons. | Online courses are cheaper for families.
+#q Why is it harder for teachers online? | They can't easily see if students are struggling. | They have more students. | The technology is unreliable. | They work longer hours.
+#q What does Dr. Ford suggest? | A mix of in-person and online courses | Only online courses | Only in-person courses | Shorter school days
+#q What condition does Leanne add? | Enough teachers and small online classes | Higher teacher salaries | Online courses only for seniors | Free laptops for students
+
+== R1
+#passage
+Hi neighbours!
+Spring is finally here, and our street could use some love. Over the winter, a lot of litter has collected along the sidewalks, in the park at the end of the street, and around the bus shelter.
+I'm organizing a neighbourhood clean-up on Saturday, April 26, from 9:00 a.m. to noon. We'll meet at the entrance to Cedar Park. Everyone is welcome, including children, as long as they are with an adult.
+The city has kindly agreed to provide gloves, garbage bags, and litter pickers, which are long tools for picking up trash without touching it. They'll also collect the full bags on Monday morning. Please wear old clothes and sturdy shoes.
+For safety, please do not pick up needles, broken glass, or anything that looks dangerous. Instead, mark the location with an orange flag, which we'll give you, and we'll report it to the city.
+After the clean-up, we'll have a small barbecue in the park. Hot dogs and veggie burgers will be provided, thanks to a donation from Nguyen's Grocery on Main Street.
+If you're planning to come, please reply to this email by April 20 so I can make sure we have enough supplies and food.
+Thanks!
+Sophie Martin
+#q What is the purpose of the email? | To invite neighbours to a clean-up | To complain about litter | To ask for donations | To announce a new park
+#q Where will participants meet? | At the entrance to Cedar Park | At the bus shelter | At the grocery store | At Sophie's house
+#q What will the city provide? | Gloves, bags, and litter pickers | Food and drinks | T-shirts | Money
+#q What should participants do if they find something dangerous? | Mark it with a flag | Pick it up carefully | Ignore it | Call the police
+#q Who donated the food for the barbecue? | A local grocery store | The city | Sophie | The park staff
+#q Why should people reply by April 20? | So there are enough supplies and food | To receive a free T-shirt | To get a parking spot | To sign a safety form
+#resp
+Hi Sophie,
+Thanks for organizing this! Count me in. I'll be [7] with my two kids, aged eight and eleven. They're really excited to help.
+My son is vegetarian, so I'm glad there will be veggie burgers. I can also [8] a big salad for the barbecue if you'd like.
+I've noticed a lot of litter [9] the bushes behind the bus shelter. I'm happy to focus on that area.
+Unfortunately, I have to leave at around 11:30 for a birthday party, so I'll [10] the barbecue. But we'll be there for most of the clean-up.
+Thanks again for bringing our [11] together.
+Alex
+#b 7 | coming | leaving | staying | waiting
+#b 8 | bring | eat | buy | sell
+#b 9 | in | over | from | after
+#b 10 | miss | enjoy | organize | join
+#b 11 | neighbourhood | family | school | city
+
+== R2
+#diagram
+<div class="dg"><h3>Grand Theatre — Ticket Prices: "The Northern Star" (Musical)</h3>
+<table><tr><th>Section</th><th>Tue–Thu</th><th>Fri–Sun</th><th>Notes</th></tr>
+<tr><td>Orchestra (front)</td><td>$95</td><td>$120</td><td>Best view</td></tr>
+<tr><td>Orchestra (rear)</td><td>$75</td><td>$95</td><td>—</td></tr>
+<tr><td>Balcony</td><td>$55</td><td>$70</td><td>Stairs only, no elevator</td></tr>
+<tr><td>Rush seats</td><td>$30</td><td>Not available</td><td>Sold 1 hour before show, cash only</td></tr>
+</table><p>Students and seniors (65+): 20% off Tuesday–Thursday shows.<br>Accessible seating is available in the rear orchestra. Groups of 10 or more: 15% off any show.</p></div>
+#email
+Hi Grandma,
+I'd love to take you to see "The Northern Star" for your birthday! I know you can't climb stairs easily, so the [1] is not a good choice for us.
+I think the [2] section would be best, since it has accessible seating.
+If we go on a Wednesday, we'll each get [3] off, because you're a senior and I'm a student.
+I also looked at the rush seats, but they're sold only [4] before the show, and I don't want to risk not getting them.
+I'll book the tickets this week. Would you prefer a [5] or Thursday evening?
+Love,
+Emily
+#b 1 | balcony | rear orchestra | front orchestra | lobby
+#b 2 | rear orchestra | balcony | front orchestra | rush
+#b 3 | 20% | 15% | $20 | 10%
+#b 4 | one hour | one day | two hours | one week
+#b 5 | Tuesday | Saturday | Sunday | Friday
+#q How much would one front orchestra ticket cost on a Saturday? | $120 | $95 | $75 | $70
+#q What is required to buy rush seats? | Cash | A student card | A group of ten | Booking online
+#q What discount is offered to large groups? | 15% off any show | 20% off weekend shows | Free tickets for organizers | $30 tickets
+
+== R3
+#passage
+A. Many Canadians are surprised to see coyotes and foxes in the middle of cities. In Toronto, Calgary, and Vancouver, these animals now live in parks, ravines, and even backyards. Experts estimate that some Canadian cities have hundreds of coyotes living within city limits.
+B. Urban areas offer these animals plenty of food. Coyotes and foxes eat mice, rabbits, and squirrels, but they also eat fallen fruit, pet food left outside, and garbage. Some people feed wild animals on purpose, which experts say is one of the main causes of problems.
+C. When coyotes are fed by people, they lose their natural fear of humans. They may begin to approach people, follow joggers, or act aggressively, especially in spring when they are protecting their young. In some cases, cities have had to remove animals that became too bold.
+D. To live safely with urban wildlife, cities recommend securing garbage bins, keeping pets indoors at night, and keeping small dogs on a leash. If you see a coyote, experts suggest making yourself look big, waving your arms, and shouting to scare it away. This is called "hazing," and it helps animals remember to avoid people.
+#s Feeding wild animals can make them lose their fear of people. | C
+#s Shouting and waving can scare coyotes away. | D
+#s Some cities have hundreds of coyotes. | A
+#s Pet food left outside can attract wild animals. | B
+#s Coyotes may be more aggressive when they have babies. | C
+#s Pets should be kept inside at night. | D
+#s Coyotes live in city parks and ravines. | A
+#s Some people deliberately feed wildlife. | B
+#s Most coyotes in cities carry dangerous diseases. | E
+
+== R4
+#passage
+Do You Really Need Eight Glasses of Water a Day?
+For years, many people have believed that everyone should drink eight glasses of water every day. But where did this rule come from, and is it true?
+Experts say there is little scientific evidence for the eight-glass rule. The amount of water a person needs depends on their body size, how active they are, the climate, and their health. A construction worker in a hot summer needs much more water than an office worker in winter.
+It is also important to remember that water doesn't only come from drinking glasses of water. Tea, coffee, milk, and soup all count, and many foods, such as fruits and vegetables, contain a lot of water. In fact, about twenty percent of our daily water comes from food.
+For most healthy adults, experts say the best guide is simple: drink when you're thirsty. Another useful sign is the colour of your urine. Pale yellow usually means you're well hydrated.
+However, some people need to pay more attention. Older adults often feel less thirsty and may become dehydrated without noticing. Athletes and people who work outside in the heat also need to drink regularly, even before they feel thirsty.
+Dietitian Dr. Amy Liu says the message is to stop worrying about exact numbers. "Your body is very good at telling you what it needs," she says. "Listen to it."
+#q What do experts say about the eight-glass rule? | There is little scientific evidence for it. | It is the best guide for everyone. | It is too little water. | It only applies to children.
+#q What does a person's water needs depend on? | Body size, activity, and climate | Only age | Only diet | Only the time of day
+#q Where does about twenty percent of our water come from? | Food | Coffee | Tap water | Sports drinks
+#q Why should older adults pay more attention to drinking water? | They often feel less thirsty. | They drink too much water. | They exercise more. | Their bodies need more salt.
+#q What is Dr. Liu's main message? | Listen to your body. | Drink exactly eight glasses. | Avoid coffee. | Drink only when exercising.
+#comment
+I always carried a large water bottle and forced myself to drink [6] litres a day because I read that it was healthy. Honestly, I was going to the washroom all the [7], and it was annoying at work. After reading this, I feel [8]. Now I drink when I'm thirsty and have more fruit and soup. I do [9] my elderly father, though. He hardly drinks anything during the day, so I've started [10] him to have tea in the afternoon.
+#b 6 | three | half | no | few
+#b 7 | time | day | night | week
+#b 8 | relieved | worried | thirsty | confused
+#b 9 | worry about | forget | complain about | laugh at
+#b 10 | reminding | stopping | forcing | asking
+
+== W1
+#title A Dangerous Crossing
+#info There is no crosswalk on the busy street outside your children's school. Many students cross the street every day, and you are worried about their safety.
+#task Write an email to your city councillor in about 150-200 words. Your email should do the following things:
+#point Describe the location and the situation.
+#point Explain why you are concerned.
+#point Suggest what the city should do.
+#sample
+Dear Councillor Mendes,
+I am writing as a parent of two children who attend Oakridge Elementary School. I would like to bring your attention to the dangerous situation on Harrison Road, directly in front of the school's main entrance.
+Every morning and afternoon, dozens of children cross Harrison Road to get to and from school, and there is no crosswalk or traffic light. The nearest light is about four hundred metres away, so almost no one uses it. Harrison Road is very busy, and many drivers go well above the 30 km/h school-zone speed limit.
+I am seriously concerned that a child will be hurt. Last week, my daughter and her friend had to jump back onto the sidewalk when a car did not stop for them. Other parents have described similar near misses, and some have stopped allowing their children to walk to school at all.
+I would like to ask the city to install a crosswalk with flashing lights at the school entrance, and to consider adding speed bumps on this section of the road. A crossing guard during school hours would also make a big difference.
+Thank you for your attention. I look forward to your response.
+Sincerely,
+Rachel Kim
+== W2
+#title Use of an Empty Lot
+#info There is an empty lot in your neighbourhood that belongs to the city. The city is asking residents what it should become.
+#optA A community garden where residents can rent small plots to grow food.
+#optB A new playground for children.
+#sample
+I would choose Option A, a community garden.
+My first reason is that a garden would bring together people of all ages. Seniors, families, students and new immigrants could all rent plots and work side by side. In a neighbourhood like ours, with many apartment buildings, most people do not have their own yards. A community garden would give them a chance to grow fresh vegetables and spend time outdoors.
+Second, a garden would benefit the environment. Plants and flowers would attract bees and butterflies, and gardeners could compost their food scraps. It would also turn an empty, often littered lot into a green and attractive space that improves the whole street.
+I understand that children need places to play, and a playground would certainly be used. However, there is already a large playground in Maple Park, just a ten-minute walk from the lot. Our neighbourhood does not have any community garden at the moment. For these reasons, I believe a community garden would be the most valuable addition.
+
+== S1
+#text A friend of yours is hosting a dinner party for the first time and is nervous about it. Give your friend some advice.
+#sample
+Don't worry, dinner parties can be really fun if you keep things simple. First, choose a menu you've already cooked before. A dinner party isn't the right time to try a complicated new recipe. Something like a roast chicken, a pasta dish or a big curry is easy and feeds a lot of people. Second, prepare as much as possible in advance. Make dessert the day before, cut the vegetables in the morning, and set the table early. That way, you won't be stuck in the kitchen when your guests arrive. Third, ask your guests about allergies or diet restrictions when you invite them, so there are no surprises. Fourth, it's completely fine to accept help. If someone offers to bring wine or a salad, say yes. And finally, remember that people come for the company, not just the food. If something burns, just laugh about it and order pizza. Relax and enjoy your evening.
+== S2
+#text Talk about a time when you lost something important. Describe what happened.
+#sample
+A couple of years ago, I lost my passport three days before a trip to visit my family in Colombia. I was packing and couldn't find it anywhere. I searched every drawer, every bag and even the car. I started to panic, because I had already paid for the flight and my mother was planning a big party for my arrival. I called the passport office, and they told me I could apply for an urgent replacement, but I needed to bring several documents and pay an extra fee. I spent the whole next day at the passport office. Luckily, they gave me a new passport the following afternoon, just in time for my flight. The funny thing is that, two weeks after I came back, I found my old passport inside a winter boot in the closet. I have no idea how it got there. Now I always keep important documents in one special folder.
+== S3
+#scene bg=snow
+🏔️ 50 16 70
+🚡 76 30 40
+⛷️ 30 50 40
+🏂 56 62 40
+🧒 20 76 30
+🏠 86 70 40 Lodge
+🌲 8 40 50
+#sample
+This picture shows a ski hill on a sunny winter day. In the background, there's a big mountain covered in snow. On the right side, there's a chairlift or gondola that takes people to the top of the mountain. In the middle, there are two people coming down the slope. One is skiing on the left, and the other is snowboarding in the middle. They look like they're having fun. In the bottom left corner, there's a child, maybe taking a beginner lesson. On the right side, near the bottom, there's a building labelled "Lodge." That's probably where people go to warm up, eat lunch or rent equipment. There are also some pine trees on the left. Overall, it looks like a perfect day for winter sports, with lots of snow and people enjoying the outdoors.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=indoor
+🚪 70 40 50
+📦 46 44 60
+🧔 30 50 46
+🖼️ 82 22 30
+#sample
+In this picture, a man is trying to carry a very large box through a doorway. The box looks much bigger than the door, and he's holding it in front of him, so he probably can't see very well. Next to the doorway, there's a picture hanging on the wall. I think the man will try to push the box through, but it will get stuck in the door frame. Then he might try turning it sideways, and the corner of the box will hit the picture on the wall, knocking it down. The glass might break. The man will be frustrated, and he'll probably have to open the box and carry the item in pieces. If it's furniture, like a table or a bookshelf, he might have to put it together in the room instead. Next time, he'll probably measure the door before buying something so big.
+== S5
+#scenario Your child's teacher is leaving at the end of the school year. You and another parent want to give a gift from the class. Two ideas have been suggested. Choose the one you prefer.
+#a Gift Card | A $200 gift card to a bookstore, collected from all families.
+#b Handmade Memory Book | Each child creates a page with a drawing and a message, bound into a book.
+#persuade The other parent prefers the other option. Persuade them that your choice is better.
+#sample
+I know a gift card is practical, and Ms. Lee loves books. But I think a handmade memory book would be much more meaningful. First, it's personal. A gift card is nice, but she'll use it in a few weeks, and it'll be forgotten. A book with drawings and messages from every child in the class is something she can keep for the rest of her career, and look at whenever she misses her students. Second, it involves the children. They'll love making their pages and thinking about what to say to her. It's also a good way for them to say goodbye. Third, it's fairer for families. Some families can't easily contribute money, and with the memory book, everyone can participate equally. It only costs a little to print and bind it. And if we want, we could still include a small gift card inside the book. But the book should be the main gift.
+== S6
+#situation Your close friend is getting married in another country in three months. You have just found out that you cannot afford the trip.
+#a Talk to your friend and explain that you can't attend the wedding.
+#b Talk to your manager and ask if you can work extra hours to pay for the trip.
+#sample
+Hi, Maria. Do you have a minute to talk? I've been thinking about your wedding a lot, and I have some sad news. I've been looking at flights and hotels for Portugal, and with my car repairs and my rent going up this year, I just can't afford the trip right now. I've tried to make it work in every way I could think of, and I feel terrible, because you're one of my closest friends and I really wanted to be there. Please know it has nothing to do with how much I care about you. I'd love to still be part of your day in some way. Maybe I could join the ceremony by video call, or record a message to be played at the reception. And when you come back to Canada, I'd love to take you and your husband out for a special celebration dinner. I'm so happy for you both.
+== S7
+#q Some people think unhealthy snacks and sugary drinks should be banned from schools. Others think students should be free to choose. What is your opinion? Explain your reasons.
+#sample
+In my opinion, unhealthy snacks and sugary drinks should be banned from school vending machines and cafeterias. My first reason is health. Childhood obesity and type 2 diabetes have increased a lot in recent years, and many children eat too much sugar. Schools should be places that encourage healthy habits, not make unhealthy food easy to buy. Second, healthy food helps students learn. When children eat sugary snacks, their energy rises quickly and then drops, which makes it harder to concentrate in class. Nutritious food, like fruit, yogurt and whole grain snacks, gives them steady energy. Third, schools teach students about nutrition in health class, so selling junk food sends a mixed message. Of course, students should still be able to bring whatever they want from home, and parents should make those choices. But I believe schools should only sell food that supports students' health.
+== S8
+#text Your friend is expecting a baby, and you want to help choose a stroller. You found the one below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🛒 46 54 80
+👶 70 40 30
+#sample
+Hi, I'm at the baby store, and I found a stroller that I think you'd really like. It's grey with black trim, so it looks modern and won't show dirt easily. It has four big wheels with rubber tires, so it would be good on bumpy sidewalks and even gravel paths in the park. The seat can face forward or backward, so the baby can look at you when they're small and see the world when they're older. The seat also lies completely flat, which is good for naps. There's a large sun canopy that extends almost to the front bumper, and it has a small window on top so you can check on the baby. Under the seat, there's a big basket for the diaper bag and groceries. The best part is that it folds with one hand, and it fits in the trunk of a small car. It's four hundred and fifty dollars. What do you think?

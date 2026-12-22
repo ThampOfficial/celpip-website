@@ -1,0 +1,1272 @@
+{
+ "id": "t28",
+ "title": "Practice Test 28",
+ "speakers": {
+  "Narrator": "N",
+  "Victor": "M",
+  "Tech": "F",
+  "Ruth": "F",
+  "Glen": "M",
+  "Coordinator": "F",
+  "Reporter": "M",
+  "Ava": "F",
+  "Ethan": "M",
+  "Mia": "F",
+  "Host": "M",
+  "Sharon": "F",
+  "Paolo": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a technician at a phone repair shop.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Tech",
+        "Hi there. What happened to your phone?"
+       ],
+       [
+        "Victor",
+        "I dropped it on the sidewalk this morning. The screen is cracked, and now part of it doesn't respond when I touch it."
+       ],
+       [
+        "Tech",
+        "Let me see. Okay, it's not just the glass. The touch layer underneath is damaged too, so we'll need to replace the whole screen."
+       ],
+       [
+        "Victor",
+        "How much will that cost?"
+       ],
+       [
+        "Tech",
+        "For this model, it's one hundred and ninety dollars with an original-quality screen, or one hundred and thirty with a cheaper version."
+       ],
+       [
+        "Victor",
+        "What's the difference?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened to the man's phone?",
+        "opts": [
+         "He dropped it and the screen cracked.",
+         "It fell in water.",
+         "The battery stopped working.",
+         "It was stolen."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the whole screen need to be replaced?",
+        "opts": [
+         "The shop doesn't fix glass only.",
+         "The touch layer is damaged.",
+         "The phone is old.",
+         "The glass is too thick."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the man want to know?",
+        "opts": [
+         "The difference between the two screens",
+         "How long the warranty is",
+         "What time the shop closes",
+         "Whether he can buy a new phone"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Tech",
+        "The original-quality screen has better colours and uses less battery. The cheaper one works fine, but the colours aren't as bright, and some customers notice the battery runs down faster."
+       ],
+       [
+        "Victor",
+        "I use my phone a lot for work, so I'll take the original-quality one."
+       ],
+       [
+        "Tech",
+        "Good choice. It comes with a one-year warranty. The cheaper one only has three months."
+       ],
+       [
+        "Victor",
+        "How long will it take?"
+       ],
+       [
+        "Tech",
+        "About forty-five minutes. If you leave it with us, you can grab a coffee next door."
+       ],
+       [
+        "Victor",
+        "Will I lose my photos and messages?"
+       ],
+       [
+        "Tech",
+        "No, replacing the screen doesn't affect your data. But it's always a good idea to back up your phone regularly."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man choose the original-quality screen?",
+        "opts": [
+         "It is faster to install.",
+         "It is cheaper.",
+         "He uses his phone a lot for work.",
+         "The technician insists."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long is the warranty on the original-quality screen?",
+        "opts": [
+         "Six months",
+         "Three months",
+         "One year",
+         "Two years"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the technician say about the man's data?",
+        "opts": [
+         "It will not be affected.",
+         "It must be backed up first.",
+         "It will be deleted.",
+         "It will be moved to a new phone."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Victor",
+        "Okay. Oh, and could you also put on a screen protector? I don't want this to happen again."
+       ],
+       [
+        "Tech",
+        "Sure. A tempered glass protector is twenty dollars, and I'd suggest a case with raised edges too. Most broken screens happen when phones land face down without a case."
+       ],
+       [
+        "Victor",
+        "I'll take both. Thanks."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the technician suggest besides a screen protector?",
+        "opts": [
+         "A phone insurance plan",
+         "A new charger",
+         "A case with raised edges",
+         "A longer warranty"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "According to the technician, when do most broken screens happen?",
+        "opts": [
+         "When phones land face down without a case",
+         "When phones are too old",
+         "When phones overheat",
+         "When people use cheap chargers"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ruth",
+        "Glen, have you seen a grey cat around here? Our cat, Smoky, didn't come home last night."
+       ],
+       [
+        "Glen",
+        "Oh no. I don't think so, but I'll keep an eye out. Is he usually outside?"
+       ],
+       [
+        "Ruth",
+        "He goes out in the garden during the day, but he always comes back for dinner. That's why I'm worried."
+       ],
+       [
+        "Glen",
+        "Cats sometimes get stuck in garages or sheds. My neighbour's cat was locked in my garage for two days once. Have you asked people to check theirs?"
+       ],
+       [
+        "Ruth",
+        "Not yet. That's a good idea. I'll ask around the block."
+       ],
+       [
+        "Glen",
+        "You should also post on the neighbourhood website. People are really helpful on there. Include a clear photo."
+       ],
+       [
+        "Ruth",
+        "I'll do that. And I'm going to call the animal shelter too. Smoky has a microchip, so if someone brings him in, they'll call me."
+       ],
+       [
+        "Glen",
+        "Good. Also, put his food bowl outside your door tonight. Sometimes the smell helps them find their way home."
+       ],
+       [
+        "Ruth",
+        "Thanks, Glen. I really appreciate it."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Ruth's problem?",
+        "opts": [
+         "A cat is in her garden.",
+         "She found a lost cat.",
+         "Her cat is sick.",
+         "Her cat is missing."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is Ruth worried?",
+        "opts": [
+         "Her cat is very old.",
+         "Her cat always comes home for dinner.",
+         "There are coyotes nearby.",
+         "Her cat never goes outside."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happened to Glen's neighbour's cat?",
+        "opts": [
+         "It was taken to a shelter.",
+         "It was hit by a car.",
+         "It was locked in a garage.",
+         "It ran away for a month."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Glen suggest posting online?",
+        "opts": [
+         "A clear photo",
+         "Ruth's phone number only",
+         "A reward",
+         "A map"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why might putting a food bowl outside help?",
+        "opts": [
+         "The smell may guide the cat home.",
+         "It keeps the cat warm.",
+         "Other cats will come.",
+         "It attracts birds."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a coordinator explaining programs at a seniors' centre.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Coordinator",
+        "Good morning, everyone, and welcome to the Lakeside Seniors' Centre. I'm Sharon, the program coordinator. I'm happy to see so many new faces this fall."
+       ],
+       [
+        "Coordinator",
+        "Membership is twenty-five dollars a year, and it gives you access to all our drop-in activities, like cards, billiards, and the computer room. Some classes, like painting and yoga, have an extra fee of about five dollars per session."
+       ],
+       [
+        "Coordinator",
+        "Our most popular program is the Tuesday lunch. For eight dollars, you get a hot meal and dessert. You need to sign up by Monday at noon so our cooks know how much food to make."
+       ],
+       [
+        "Coordinator",
+        "We also offer free tech help on Thursday mornings. Volunteers from the high school can help you with your phone, tablet, or computer. Bring your device and any passwords you'll need."
+       ],
+       [
+        "Coordinator",
+        "For members who can no longer drive, our volunteer drivers can take you to medical appointments. Please book at least three days in advance."
+       ],
+       [
+        "Coordinator",
+        "Finally, we're planning a bus trip to the fall fair in October. Spaces are limited to forty people, so sign up at the front desk soon."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the yearly membership include?",
+        "opts": [
+         "The bus trip",
+         "Drop-in activities",
+         "Tuesday lunches",
+         "All classes"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much does the Tuesday lunch cost?",
+        "opts": [
+         "Five dollars",
+         "Eight dollars",
+         "Twenty-five dollars",
+         "It is free."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why must members sign up for lunch by Monday at noon?",
+        "opts": [
+         "So the cooks know how much food to make",
+         "Because seats are limited",
+         "To pay in advance",
+         "So they can choose their meal"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who helps members with technology?",
+        "opts": [
+         "The coordinator",
+         "Other members",
+         "Staff from a phone company",
+         "High school volunteers"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is required to use the volunteer drivers?",
+        "opts": [
+         "Booking three days in advance",
+         "Having a doctor's note",
+         "Living near the centre",
+         "Paying a fee"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why should members sign up for the bus trip soon?",
+        "opts": [
+         "The bus is small.",
+         "Spaces are limited.",
+         "The price will increase.",
+         "The trip is next week."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "The town of Truro, Nova Scotia, has received a federal grant of two million dollars to restore its historic Capitol Theatre, which has been closed for almost ten years."
+       ],
+       [
+        "Reporter",
+        "The theatre opened in 1929 and was once the centre of the town's cultural life, hosting movies, concerts, and local plays. It closed in 2015 after the roof began to leak and the building was declared unsafe."
+       ],
+       [
+        "Reporter",
+        "A group of residents formed a society to save the theatre and spent years raising money through bake sales, concerts, and online donations. They collected about six hundred thousand dollars before the federal grant was announced."
+       ],
+       [
+        "Reporter",
+        "The restoration will repair the roof, add an elevator, and restore the original decorative ceiling. The society hopes to reopen the theatre in two years."
+       ],
+       [
+        "Reporter",
+        "Local business owners say the reopening could bring more visitors downtown in the evenings and help restaurants and shops."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When did the theatre first open?",
+        "opts": [
+         "In 2015",
+         "Two years ago",
+         "Ten years ago",
+         "In 1929"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why did the theatre close?",
+        "opts": [
+         "It was sold.",
+         "The building was declared unsafe.",
+         "A fire damaged it.",
+         "It lost money."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How did residents raise money?",
+        "opts": [
+         "With bake sales, concerts, and online donations",
+         "Through a lottery",
+         "By selling the land",
+         "With higher taxes"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will the restoration include?",
+        "opts": [
+         "A parking garage",
+         "A new café",
+         "A second stage",
+         "An elevator"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How might the reopening help the town?",
+        "opts": [
+         "By bringing more visitors downtown",
+         "By creating a new school",
+         "By reducing traffic",
+         "By lowering taxes"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three teenagers planning a car wash fundraiser.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ava",
+        "Okay, our soccer team needs to raise eight hundred dollars for the tournament in Calgary. Coach said a car wash usually works well."
+       ],
+       [
+        "Ethan",
+        "My cousin's team did one last summer and made about six hundred in one day."
+       ],
+       [
+        "Mia",
+        "Where would we do it? We need water and a big parking lot."
+       ],
+       [
+        "Ava",
+        "The gas station on Highland Road has done them before. The manager said we can use their lot and water hose on a Saturday, as long as we clean up afterward."
+       ],
+       [
+        "Ethan",
+        "Perfect. What should we charge?"
+       ],
+       [
+        "Mia",
+        "Ten dollars a car? And maybe fifteen for trucks and vans, since they're bigger."
+       ],
+       [
+        "Ava",
+        "I like that. But some people might give more if we say it's a donation. My mom says people are often generous for youth sports."
+       ],
+       [
+        "Ethan",
+        "Let's do both: suggest ten dollars but accept donations. We should also have a sign explaining what the money is for."
+       ],
+       [
+        "Mia",
+        "And we need supplies. Buckets, sponges, soap, and towels."
+       ],
+       [
+        "Ava",
+        "My family has buckets and sponges. We'll need to buy soap that's safe for cars, though."
+       ],
+       [
+        "Ethan",
+        "I'll bring towels. And we need volunteers. At least eight people, so we can work in two teams."
+       ],
+       [
+        "Mia",
+        "I'll ask the rest of the team in our group chat tonight."
+       ],
+       [
+        "Ava",
+        "Great. And I'll make the sign and post about it on the community page."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much money does the team need?",
+        "opts": [
+         "Fifteen hundred dollars",
+         "Ten dollars",
+         "Six hundred dollars",
+         "Eight hundred dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where will the car wash take place?",
+        "opts": [
+         "In Ava's driveway",
+         "At the school",
+         "At the soccer field",
+         "At a gas station parking lot"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What condition did the manager give?",
+        "opts": [
+         "They must pay rent.",
+         "They must wash his car first.",
+         "They must clean up afterward.",
+         "They must finish by noon."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much will they charge for trucks?",
+        "opts": [
+         "Five dollars",
+         "Fifteen dollars",
+         "Twenty dollars",
+         "Ten dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Ava suggest accepting donations?",
+        "opts": [
+         "Coins are hard to count.",
+         "The prices are too low.",
+         "People are often generous for youth sports.",
+         "It's required by the gas station."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will be written on the sign?",
+        "opts": [
+         "The gas station's prices",
+         "The team's scores",
+         "The coach's name",
+         "What the money is for"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Ethan bring?",
+        "opts": [
+         "Soap",
+         "Towels",
+         "Sponges",
+         "Buckets"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Mia do tonight?",
+        "opts": [
+         "Buy soap",
+         "Call the gas station",
+         "Ask teammates to volunteer",
+         "Make a sign"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about mental health days at work.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some companies now give employees \"mental health days,\" paid days off that they can use when they feel stressed or burnt out, without needing to be sick. Is this a good idea? I'm joined by Sharon Wu, a workplace psychologist, and Paolo Ricci, who owns a construction company."
+       ],
+       [
+        "Sharon",
+        "I strongly support mental health days. Research shows that when people are overwhelmed, a short break can prevent much bigger problems, like burnout, which can lead to long-term leave. Giving employees permission to rest before they reach that point is good for them and for the company."
+       ],
+       [
+        "Paolo",
+        "I care about my workers' well-being, but I have some concerns. In construction, if one person doesn't show up, the whole crew can be affected. A job site can't just stop because someone takes a day off at short notice."
+       ],
+       [
+        "Sharon",
+        "That's a fair challenge for some industries. Many companies ask employees to give as much notice as possible, except in emergencies. Others schedule them in advance, almost like a personal day."
+       ],
+       [
+        "Paolo",
+        "Planning ahead would help. But my other worry is that some people may use them just as extra vacation days."
+       ],
+       [
+        "Sharon",
+        "Some will, but studies of companies that offer these days show that most employees use them responsibly. And if people feel trusted, they're often more loyal."
+       ],
+       [
+        "Paolo",
+        "That's a good point. We have a hard time keeping workers. If this helped people stay longer, it might be worth it."
+       ],
+       [
+        "Sharon",
+        "Exactly. It can actually save money if it reduces turnover."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is a mental health day?",
+        "opts": [
+         "An unpaid day off",
+         "A paid day off for stress or burnout",
+         "A day to see a doctor",
+         "A day of mental health training"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Sharon support mental health days?",
+        "opts": [
+         "They are cheap.",
+         "They improve sales.",
+         "Employees asked for them.",
+         "They can prevent burnout."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Paolo's main concern?",
+        "opts": [
+         "It is against the law.",
+         "It is too expensive.",
+         "His workers don't get stressed.",
+         "One absence can affect the whole crew."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How do some companies deal with notice?",
+        "opts": [
+         "They ask for as much notice as possible.",
+         "They don't allow notice.",
+         "They require one month's notice.",
+         "They let managers choose the days."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do studies show, according to Sharon?",
+        "opts": [
+         "Employees take more sick days.",
+         "Most employees abuse the days.",
+         "Productivity falls.",
+         "Most employees use the days responsibly."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does Paolo become more interested by the end?",
+        "opts": [
+         "His workers asked for it.",
+         "It might help him keep workers.",
+         "The government requires it.",
+         "It would reduce his taxes."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Mr. and Mrs. Osei,",
+    "I wanted to give you an update on Kwame's progress, since we've now had ten tutoring sessions in math.",
+    "When we started in September, Kwame was having difficulty with fractions and word problems, and he told me he felt nervous during tests. I'm happy to report that he has made real progress. He can now add, subtract, and multiply fractions with very few mistakes, and his last quiz at school was 82 percent, up from 61 percent in September.",
+    "Word problems are still a challenge. Kwame understands the math, but he sometimes rushes through the question and misses important information. We've been practising a strategy where he underlines the key numbers and words before he starts. I encourage you to remind him to use this strategy when he does homework.",
+    "He has also become much more confident. Last week, he explained a problem to me step by step without any help, which he couldn't do two months ago.",
+    "I would suggest continuing with weekly sessions until the end of term, and then reducing to every two weeks if he keeps improving. Please let me know if you have any questions or if you'd like to meet in person.",
+    "Best regards,",
+    "Hannah Ross",
+    "Math Tutor"
+   ],
+   "resp": [
+    "Dear Ms. Ross,",
+    "Thank you so much for your update. We are very [7] to hear about Kwame's progress. He talks about your sessions at home, and he seems much less [8] about math now.",
+    "We'll remind him to underline the key words when he does his [9]. His teacher also said she noticed a big difference.",
+    "We agree with your suggestion to continue weekly sessions until the end of term. Could we [10] meeting in person in December to discuss next term?",
+    "Thank you again for your [11] and support.",
+    "Kind regards,",
+    "Ama Osei"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To update parents on their child's progress",
+      "To complain about a teacher",
+      "To ask for payment",
+      "To cancel tutoring"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What difficulty did Kwame have in September?",
+     "opts": [
+      "Reading",
+      "Writing essays",
+      "Fractions and word problems",
+      "Science experiments"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How has Kwame's quiz score changed?",
+     "opts": [
+      "It doubled.",
+      "It decreased.",
+      "It increased by about twenty percent.",
+      "It stayed the same."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why does Kwame make mistakes in word problems?",
+     "opts": [
+      "He doesn't like reading.",
+      "He forgets formulas.",
+      "He rushes and misses information.",
+      "He doesn't understand the math."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What sign shows that Kwame is more confident?",
+     "opts": [
+      "He got 100 percent on a test.",
+      "He asked for more homework.",
+      "He joined a math club.",
+      "He explained a problem without help."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does the tutor recommend?",
+     "opts": [
+      "Changing to a different subject",
+      "Weekly sessions until the end of term",
+      "Stopping tutoring now",
+      "Daily sessions"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "pleased",
+      "surprised",
+      "sorry",
+      "worried"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "anxious",
+      "excited",
+      "interested",
+      "careful"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "tests",
+      "chores",
+      "dinner",
+      "homework"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "arrange",
+      "cancel",
+      "finish",
+      "avoid"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "patience",
+      "price",
+      "schedule",
+      "homework"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Harbourfront Music Festival — Tickets</h3>\n<table><tr><th>Ticket</th><th>Price</th><th>Access</th></tr>\n<tr><td>Single day</td><td>$85</td><td>One day, general area</td></tr>\n<tr><td>3-day pass</td><td>$210</td><td>All three days, general area</td></tr>\n<tr><td>VIP 3-day pass</td><td>$450</td><td>All days, VIP viewing area, private washrooms</td></tr>\n<tr><td>Youth (13–17)</td><td>$45 per day</td><td>Must be with an adult</td></tr>\n<tr><td>Child (under 13)</td><td>Free</td><td>Must be with an adult</td></tr>\n</table><p>Camping: $60 per tent for all three nights (3-day pass holders only).<br>No glass bottles. Reusable water bottles can be refilled for free.</p></div>",
+   "email": [
+    "Hi Jordan,",
+    "I'm so excited for the festival! I've bought the [1] for $210, so I can see all the bands over the weekend.",
+    "I also booked camping, which costs [2] for the whole weekend. You could share my tent!",
+    "My little sister is fifteen, so she'll need a [3] ticket and has to stay with me.",
+    "Remember not to bring any [4], because they're not allowed.",
+    "Bring a reusable bottle instead, since you can refill it for [5].",
+    "See you there!",
+    "Mel"
+   ],
+   "qs": [
+    {
+     "q": "What extra feature does the VIP pass include?",
+     "opts": [
+      "Free camping",
+      "Private washrooms",
+      "Free food",
+      "Backstage access"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How much would two days cost for a sixteen-year-old?",
+     "opts": [
+      "$170",
+      "Nothing",
+      "$90",
+      "$45"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who can book camping?",
+     "opts": [
+      "Anyone",
+      "VIP holders only",
+      "Children",
+      "3-day pass holders only"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "3-day pass",
+      "single day ticket",
+      "youth ticket",
+      "VIP pass"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$60",
+      "$45",
+      "$210",
+      "$85"
+     ],
+     "ans": 0
+    },
+    "3": {
+     "opts": [
+      "youth",
+      "child",
+      "adult",
+      "VIP"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "water bottles",
+      "glass bottles",
+      "food",
+      "tents"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "$10",
+      "$5",
+      "free",
+      "$2"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Pickleball, a sport that combines elements of tennis, badminton, and table tennis, has become one of the fastest-growing sports in Canada. Players use solid paddles to hit a light plastic ball with holes over a low net. It can be played by two or four people.",
+    "B. The game was invented in the United States in 1965 by three fathers who wanted to create a game for their children during summer vacation. The unusual name has several explanations, but one popular story says it was named after one family's dog, Pickles.",
+    "C. One reason for pickleball's popularity is that it is easy to learn. The court is smaller than a tennis court, so players do not need to run as much, and the ball moves more slowly. This makes it especially popular with older adults, although more young people are also starting to play.",
+    "D. The sport's growth has caused some problems. Many cities do not have enough courts, so players often use tennis courts instead, which can lead to conflicts with tennis players. In some neighbourhoods, residents have also complained about the noise of the paddles hitting the ball, which can be heard from far away."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "The sport was created for children on holiday.",
+     "ans": "B"
+    },
+    {
+     "s": "There are not enough courts in many places.",
+     "ans": "D"
+    },
+    {
+     "s": "The ball is plastic and has holes.",
+     "ans": "A"
+    },
+    {
+     "s": "Players do not have to run as much as in tennis.",
+     "ans": "C"
+    },
+    {
+     "s": "The sport may be named after a pet.",
+     "ans": "B"
+    },
+    {
+     "s": "Some neighbours dislike the sound.",
+     "ans": "D"
+    },
+    {
+     "s": "It combines features of several other sports.",
+     "ans": "A"
+    },
+    {
+     "s": "The game is popular with seniors.",
+     "ans": "C"
+    },
+    {
+     "s": "Pickleball is now an Olympic sport.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Stand Up for Your Health?",
+    "Standing desks, which allow workers to stand while using a computer, have become popular in offices and home offices. Many people buy them hoping to avoid the health risks of sitting all day, which have been linked to heart disease, diabetes, and back pain.",
+    "But researchers say standing all day is not the answer either. Studies have found that standing for long periods can cause leg and foot pain and may increase the risk of varicose veins. The real problem, experts say, is not sitting itself, but staying in one position for too long.",
+    "The best approach is to change positions often. Some experts recommend alternating between sitting and standing every thirty to sixty minutes. Short walks, stretching, and taking the stairs also help.",
+    "Standing desks can be useful tools if they are used correctly. The screen should be at eye level, and the keyboard should be at elbow height. A soft mat under the feet can reduce discomfort.",
+    "Occupational therapist Sarah Kim says employers can help by encouraging movement. \"Walking meetings, reminders to take breaks, and placing printers or water stations a short walk away can make a big difference,\" she says. \"You don't need expensive equipment to move more.\""
+   ],
+   "comment": [
+    "I bought a standing desk last year and [6] stood for six hours on my first day. By the evening, my feet were so [7] that I could barely walk. Now I switch between sitting and standing every [8] or so, and I feel much better. I also take a short walk at lunch. I agree with Sarah Kim that small [9] can make a big difference. My company recently started walking meetings, and I actually find them more [10] than meetings in a room."
+   ],
+   "qs": [
+    {
+     "q": "Why do many people buy standing desks?",
+     "opts": [
+      "Because employers require them",
+      "Because they are cheaper",
+      "To save space",
+      "To avoid the health risks of sitting"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What do researchers say about standing all day?",
+     "opts": [
+      "It is the best solution.",
+      "It can also cause problems.",
+      "It improves concentration.",
+      "It burns many calories."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What do experts say is the real problem?",
+     "opts": [
+      "Using computers",
+      "Staying in one position too long",
+      "Sitting at all",
+      "Working long hours"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How should a standing desk be set up?",
+     "opts": [
+      "Keyboard above the shoulders",
+      "Screen below eye level",
+      "Without a mat",
+      "Screen at eye level and keyboard at elbow height"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Sarah Kim suggest employers do?",
+     "opts": [
+      "Ban sitting",
+      "Shorten the workday",
+      "Encourage movement in simple ways",
+      "Buy standing desks for everyone"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "rarely",
+      "proudly",
+      "slowly",
+      "never"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "warm",
+      "clean",
+      "strong",
+      "sore"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "hour",
+      "week",
+      "day",
+      "minute"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "mistakes",
+      "changes",
+      "breaks",
+      "desks"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "expensive",
+      "boring",
+      "productive",
+      "difficult"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain how you got the gift card.",
+    "Describe the problem.",
+    "Say what you would like the store to do."
+   ],
+   "title": "A Gift Card Problem",
+   "info": "Your friend gave you a $100 gift card for an online clothing store. When you tried to use it, the store's website said the card had no balance.",
+   "task": "Write an email to the store's customer service department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service Team,\nI am writing about a problem with a gift card from your store. My friend gave me a $100 Urban Threads gift card for my birthday on May 3. She bought it at your store at Metrotown Mall on April 28, and she still has the receipt. The card number is 6021-4482-1930.\nOn May 10, I tried to use the card to buy a jacket on your website. However, when I entered the card number, a message said that the balance was $0. I have never used this card before, and my friend confirmed that it was activated at the store when she paid for it. I also called your customer service line twice, but I waited on hold for over thirty minutes both times and was not able to speak to anyone.\nThis situation has been very frustrating, especially since the card was a gift. I would like you to investigate the problem and restore the full $100 balance to the card, or send me a new gift card of the same value. I can send you a photo of the card and a copy of my friend's receipt if needed.\nThank you for your help.\nSincerely,\nAmira Hassan"
+  },
+  "t2": {
+   "title": "Building Improvement",
+   "info": "Your condo building has saved money for an improvement project. Residents are being asked to vote on two options.",
+   "options": [
+    "Renovate the small gym in the basement with new equipment.",
+    "Build a rooftop garden with seating, plants, and barbecues."
+   ],
+   "sample": "I would vote for Option B, a rooftop garden.\nMy first reason is that a rooftop garden would be enjoyed by more residents. Not everyone in our building exercises at the gym, but almost everyone enjoys fresh air, sunshine and a nice view. Families, seniors and young professionals could all use the garden to relax, read, or have a barbecue with friends. Since none of us has a private yard, it would give us valuable outdoor space.\nSecond, a rooftop garden would help build community. At the moment, most residents hardly know each other. Shared outdoor spaces with seating and barbecues encourage people to talk and spend time together. We could even organize events like summer movie nights.\nI understand that the gym equipment is old, and some residents would like better machines. However, there are several affordable gyms within walking distance of our building. A rooftop garden, on the other hand, is something we can't find anywhere nearby. It would also increase the value of our units. For these reasons, I believe the rooftop garden is the best choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is going on a very long flight for the first time. Give your friend some advice to make the trip more comfortable.",
+   "sample": "Long flights can be tiring, but a few things really help. First, choose your seat carefully. If you like to sleep, a window seat is best because you can lean against the wall. If you get up often, choose an aisle seat. Second, wear comfortable, loose clothes and bring layers. Planes can be very cold. A neck pillow, an eye mask and earplugs or noise-cancelling headphones also make a big difference. Third, drink plenty of water and try not to drink too much alcohol or coffee, because the air on planes is very dry. Fourth, get up and walk around every couple of hours, and stretch your legs. It's good for your circulation. Bring snacks you like in case you don't enjoy the plane food. And finally, download movies, podcasts or books before you go, since Wi-Fi on planes can be expensive or slow. Have a great trip!"
+  },
+  "t2": {
+   "text": "Talk about a challenge you faced at work or school and how you dealt with it.",
+   "sample": "One of the biggest challenges I faced was when I started my first job in Canada as a customer service representative. My English was good, but I had never spoken on the phone in English all day, and some customers spoke very fast or used expressions I didn't understand. In the first week, I felt very stressed, and I was afraid of making mistakes. Instead of giving up, I made a plan. I wrote down common questions and phrases in a notebook and practised them at home. I also asked a more experienced co-worker if I could listen to some of her calls. She was very kind and gave me great tips, like asking customers politely to repeat themselves. After about a month, I felt much more confident. Three months later, I received a positive comment from a customer, and my manager mentioned it in a team meeting. That experience taught me that preparation and asking for help can solve most problems."
+  },
+  "t3": {
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🫧",
+      "x": 30.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧺",
+      "x": 50.0,
+      "y": 66.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 50.0,
+      "y": 52.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧦",
+      "x": 62.0,
+      "y": 72.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍🦱",
+      "x": 80.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 82.0,
+      "y": 42.0,
+      "s": 18.0,
+      "label": ""
+     },
+     {
+      "e": "🪙",
+      "x": 20.0,
+      "y": 74.0,
+      "s": 22.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a laundromat. On the left side, there's a row of washing machines, and you can see bubbles, so at least one machine is running. In the middle of the picture, a woman is standing next to a laundry basket. She looks like she's sorting clothes, and there's a sock on the floor near her, maybe one she dropped. On the right side, there's a man sitting and looking at his phone, probably waiting for his laundry to finish. In the bottom left corner, there are some coins, which people use to pay for the machines. Overall, it looks like a normal day at the laundromat. I imagine that the people here don't have washing machines at home, so they come here to do their laundry, and they pass the time on their phones or by chatting."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🐠",
+      "x": 56.0,
+      "y": 46.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🫙",
+      "x": 56.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 34.0,
+      "y": 50.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🛋️",
+      "x": 80.0,
+      "y": 74.0,
+      "s": 44.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, there's a goldfish swimming in a round fish bowl on a table. Next to the table, there's a cat, and it's staring at the fish very carefully. Its body looks ready to jump. I think the cat will jump onto the table and try to catch the fish with its paw. It might knock the fish bowl over, and the water will spill all over the table and the floor. The fish will be on the table, flapping around. Then the owner will hear the noise and come running from the living room. They'll quickly put the fish back into some water and clean up the mess. The cat will probably run away and hide under the sofa. After this, the owner will probably move the fish bowl somewhere the cat can't reach, like a high shelf with a cover."
+  },
+  "t5": {
+   "scenario": "You want to plan a fun Saturday for your children. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Science Museum",
+    "desc": "Indoor exhibits and an IMAX movie. $90 for the family."
+   },
+   "b": {
+    "name": "Hiking Trip",
+    "desc": "A two-hour drive to a waterfall trail, with a picnic. Only the cost of gas and food."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know you'd love to go to the science museum, and the kids would enjoy it. But I think the hiking trip would be better this Saturday. First, the weather is supposed to be beautiful, sunny and twenty-two degrees, and we've had so many rainy weekends. It would be a shame to spend such a nice day indoors. We can save the museum for a rainy day. Second, the kids spend too much time on screens these days. A day outside, climbing over rocks and looking for frogs, would be great for them, and it's good exercise for all of us. Third, it's much cheaper. The museum is ninety dollars, plus lunch at the expensive café there. For the hike, we just need gas and a picnic. And finally, I think a waterfall would be really memorable for the kids. We can take photos and maybe even put our feet in the water."
+  },
+  "t6": {
+   "situation": "You promised to have dinner with your partner's parents this Sunday. However, you just found out that you have to work a shift that day.",
+   "a": "Talk to your partner's parent and explain that you can't come.",
+   "b": "Talk to your manager and ask to switch your shift.",
+   "sample": "Hi, Mrs. Lopez, it's Daniel. I'm sorry to call you about this, but I have some bad news about Sunday. My manager just told me that two of my co-workers are sick, and I have to work a shift on Sunday afternoon and evening. I really tried to find someone to replace me, but no one was available. I feel terrible because I know you've been planning this dinner for weeks, and I was really looking forward to your famous lasagna. Of course, Sofia can still come, and I hope you all have a lovely evening. Would it be possible to have dinner together another weekend instead? I'm free next Saturday and Sunday, and I'd love to bring dessert to make up for it. Again, I'm really sorry, and thank you for understanding. Please say hello to Mr. Lopez for me."
+  },
+  "t7": {
+   "q": "Some people think the number of tourists in popular places should be limited, while others think everyone should be free to visit. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, the number of tourists in very popular places should be limited, at least during the busiest times. My first reason is protecting the environment. Too many visitors can damage natural areas, like beaches, forests and mountain trails. Plants are trampled, garbage increases, and animals are disturbed. Limiting numbers gives nature a chance to recover. Second, it improves the experience for visitors. When a famous place is extremely crowded, people spend hours in lines and can't really enjoy it. A reservation system means fewer people and a better visit for everyone. Third, local residents are affected. In some cities, housing becomes too expensive because of short-term rentals for tourists, and streets are always crowded. Of course, tourism is important for local economies, and I don't think we should stop people from travelling. But reasonable limits can protect special places so that future generations can enjoy them too."
+  },
+  "t8": {
+   "text": "Your friend is worried about package theft at their front door. You found the item below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🔔",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "📷",
+      "x": 74.0,
+      "y": 40.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the electronics store, and I found a video doorbell that could really help with the package problem you mentioned. It's a small rectangular device, about the size of a TV remote, and it replaces your regular doorbell button. It's black with a round button at the bottom that lights up blue. At the top, there's a camera with a wide-angle lens, so it can see your whole front porch, including packages on the ground. When someone comes to the door, or even just walks near it, it sends a notification to your phone, and you can see live video and talk to the person through the app. It also has night vision. It can connect to your existing doorbell wires or run on a rechargeable battery. The basic video storage is free for twenty-four hours, but there's a monthly plan if you want to save videos longer. It costs one hundred and forty dollars. What do you think?"
+  }
+ }
+}
