@@ -1,0 +1,1283 @@
+{
+ "id": "t34",
+ "title": "Practice Test 34",
+ "speakers": {
+  "Narrator": "N",
+  "Ruby": "F",
+  "Gardener": "M",
+  "Tom": "M",
+  "Kara": "F",
+  "Librarian": "F",
+  "Reporter": "M",
+  "Ana": "F",
+  "Jake": "M",
+  "Priya": "F",
+  "Host": "M",
+  "Coach": "M",
+  "Maria": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and an employee at a garden centre.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Gardener",
+        "Hi, can I help you find something?"
+       ],
+       [
+        "Ruby",
+        "Yes, please. I just moved into a house, and the back yard is mostly in shade because of a big tree. I'd like to plant some flowers, but nothing seems to grow there."
+       ],
+       [
+        "Gardener",
+        "That's a common problem. How many hours of sun does that area get?"
+       ],
+       [
+        "Ruby",
+        "Maybe one or two hours in the late afternoon."
+       ],
+       [
+        "Gardener",
+        "Okay, so it's full shade. Most colourful flowers need much more sun than that. But there are several plants that do well in shade. Hostas are very popular. They have big green or blue leaves, and they come back every year."
+       ],
+       [
+        "Ruby",
+        "I'd like some flowers too, not just leaves."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the woman's problem?",
+        "opts": [
+         "Her yard is mostly shaded.",
+         "Her soil is too dry.",
+         "She has too much sun.",
+         "Her plants are dying from disease."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many hours of sun does the area get?",
+        "opts": [
+         "All day",
+         "No sun at all",
+         "One or two hours",
+         "About six hours"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the gardener say about hostas?",
+        "opts": [
+         "They need full sun.",
+         "They come back every year.",
+         "They grow only indoors.",
+         "They have bright flowers."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Gardener",
+        "Then try astilbe or bleeding hearts. Astilbe has feathery pink, white, or red flowers in summer, and bleeding hearts bloom in spring. Both like shade and moist soil."
+       ],
+       [
+        "Ruby",
+        "My soil is quite dry under the tree, though."
+       ],
+       [
+        "Gardener",
+        "Tree roots take a lot of water. You'll need to water more often, especially in the first year. Adding compost to the soil will also help it hold moisture. We sell bags of compost for eight dollars each."
+       ],
+       [
+        "Ruby",
+        "How many bags would I need?"
+       ],
+       [
+        "Gardener",
+        "For a garden bed about two metres by three, I'd use four or five bags."
+       ],
+       [
+        "Ruby",
+        "Okay. I'll take five bags, three hostas, and two astilbe plants."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the woman's soil stay dry?",
+        "opts": [
+         "Tree roots take the water.",
+         "The soil is sandy.",
+         "She doesn't water enough.",
+         "It doesn't rain much."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How can compost help?",
+        "opts": [
+         "It adds sunlight.",
+         "It protects plants from insects.",
+         "It helps soil hold moisture.",
+         "It kills weeds."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many bags of compost will the woman buy?",
+        "opts": [
+         "Four",
+         "Five",
+         "Three",
+         "Two"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Gardener",
+        "Great choices. One more tip: plant them in the evening or on a cloudy day so they don't get stressed. And put a layer of mulch on top to keep the soil cool."
+       ],
+       [
+        "Ruby",
+        "Do you deliver?"
+       ],
+       [
+        "Gardener",
+        "Yes, for orders over one hundred dollars, delivery is free within the city. Your order is about one hundred and ten, so you qualify."
+       ],
+       [
+        "Ruby",
+        "Wonderful. Tomorrow morning would be perfect."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When does the gardener suggest planting?",
+        "opts": [
+         "Only in fall",
+         "In the early morning only",
+         "In the evening or on a cloudy day",
+         "At noon"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does the woman get free delivery?",
+        "opts": [
+         "She lives nearby.",
+         "She is a new customer.",
+         "Her order is over one hundred dollars.",
+         "It is a holiday."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Kara",
+        "Tom, are you cold? I'm freezing. I've been wearing my coat at my desk all morning."
+       ],
+       [
+        "Tom",
+        "Really? I'm actually a bit warm. I sit right next to the window, and the sun comes in all afternoon."
+       ],
+       [
+        "Kara",
+        "That's the problem. The thermostat is on your side of the office, so it's set for your area. Over by the printer, where I sit, it's always cold because of the air vent above my desk."
+       ],
+       [
+        "Tom",
+        "Huh. I didn't realize that. Have you told Facilities?"
+       ],
+       [
+        "Kara",
+        "I emailed them last month, but nothing happened."
+       ],
+       [
+        "Tom",
+        "Maybe they could close or redirect the vent above your desk. That's an easy fix."
+       ],
+       [
+        "Kara",
+        "That would help. Or maybe I could move to the empty desk near the kitchen. It's warmer there."
+       ],
+       [
+        "Tom",
+        "Good idea. You should ask our manager. I don't think anyone is using that desk."
+       ],
+       [
+        "Kara",
+        "I'll ask her this afternoon. In the meantime, I'm buying a small heater."
+       ],
+       [
+        "Tom",
+        "Be careful. I think heaters aren't allowed in the building because of the fire rules."
+       ],
+       [
+        "Kara",
+        "Oh, really? Okay, I'll just bring a thicker sweater then."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Kara's problem?",
+        "opts": [
+         "She is too warm.",
+         "Her computer is broken.",
+         "She is cold at her desk.",
+         "She sits too far from the window."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is Tom warm?",
+        "opts": [
+         "He sits near the kitchen.",
+         "He sits near a sunny window.",
+         "His heater is on.",
+         "He wears a coat."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is causing Kara's problem?",
+        "opts": [
+         "A broken window",
+         "Her coat",
+         "An air vent above her desk",
+         "The printer"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Kara plan to ask the manager?",
+        "opts": [
+         "Whether the heat can be turned up",
+         "Whether she can work from home",
+         "Whether she can buy a heater",
+         "Whether she can move desks"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does Tom warn Kara about a heater?",
+        "opts": [
+         "Heaters are too expensive.",
+         "Heaters make too much noise.",
+         "Heaters may not be allowed because of fire rules.",
+         "Heaters use too much electricity."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a librarian explaining the library's digital services.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Librarian",
+        "Good evening, everyone, and thank you for joining this session on our digital library. I'm Priya, one of the librarians here. Many people don't realize how much you can borrow without ever coming into the building."
+       ],
+       [
+        "Librarian",
+        "With your library card, you can borrow e-books and audiobooks through our free app. You can have up to ten items at a time, and each one is borrowed for three weeks. When the time is up, the book simply disappears from your device, so there are no late fees."
+       ],
+       [
+        "Librarian",
+        "Popular titles often have waiting lists. If you place a hold, the app will notify you when the book is ready, and you'll have three days to borrow it before it goes to the next person."
+       ],
+       [
+        "Librarian",
+        "We also offer free access to a movie streaming service. You can watch up to eight movies or TV episodes per month."
+       ],
+       [
+        "Librarian",
+        "For language learners, your card gives you access to an online language course with more than forty languages, including English and French for newcomers."
+       ],
+       [
+        "Librarian",
+        "If you need help setting up the app, our volunteers run tech help sessions every Saturday morning. Just bring your phone or tablet."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many digital items can a member borrow at once?",
+        "opts": [
+         "Up to ten",
+         "Up to forty",
+         "Up to eight",
+         "Up to three"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens when a digital loan ends?",
+        "opts": [
+         "The book must be returned in person.",
+         "The loan is renewed automatically.",
+         "The book disappears from the device.",
+         "The member pays a late fee."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long do members have to borrow a held book once it is ready?",
+        "opts": [
+         "Three days",
+         "One week",
+         "One day",
+         "Three weeks"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is the limit on the streaming service?",
+        "opts": [
+         "Ten per week",
+         "Eight movies or episodes per month",
+         "Unlimited",
+         "Three per day"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What can language learners access?",
+        "opts": [
+         "Free dictionaries",
+         "An online language course",
+         "Private tutors",
+         "Language exchange events"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When can people get help setting up the app?",
+        "opts": [
+         "Every evening",
+         "Saturday mornings",
+         "Weekday afternoons",
+         "By appointment only"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A retired firefighter from St. John's, Newfoundland, has completed a walk across Canada, covering more than seven thousand kilometres in eleven months to raise money for children's mental health programs."
+       ],
+       [
+        "Reporter",
+        "Sixty-three-year-old Gerald Power started his walk in Victoria, British Columbia, last February, and finished on Saturday at Signal Hill in St. John's, where hundreds of people were waiting to greet him."
+       ],
+       [
+        "Reporter",
+        "Power says he decided to make the walk after seeing how difficult it was for families in rural communities to get mental health support for their children."
+       ],
+       [
+        "Reporter",
+        "Along the way, he walked through snowstorms in the Rockies and intense summer heat on the prairies. He wore out nine pairs of shoes. Local residents often offered him meals and a place to sleep."
+       ],
+       [
+        "Reporter",
+        "His walk raised more than eight hundred thousand dollars, which will help fund counsellors in rural schools in all ten provinces."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long did the walk take?",
+        "opts": [
+         "One year and a half",
+         "Seven months",
+         "Nine months",
+         "Eleven months"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where did the walk start?",
+        "opts": [
+         "In Victoria",
+         "In St. John's",
+         "On the prairies",
+         "In the Rockies"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why did Gerald Power decide to walk?",
+        "opts": [
+         "To raise money for firefighters",
+         "To help children's mental health programs",
+         "To celebrate his retirement",
+         "To set a world record"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many pairs of shoes did he wear out?",
+        "opts": [
+         "Nine",
+         "Three",
+         "Seven",
+         "Eleven"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will the money fund?",
+        "opts": [
+         "Counsellors in rural schools",
+         "Hospital equipment",
+         "Walking trails",
+         "New fire stations"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers planning a holiday gift exchange.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ana",
+        "So, should we do a gift exchange this year for the team holiday lunch?"
+       ],
+       [
+        "Jake",
+        "Sure. Last year was fun, but some people spent fifty dollars and others brought a candle from the dollar store. It felt a bit awkward."
+       ],
+       [
+        "Priya",
+        "Let's set a clear limit. Maybe twenty-five dollars?"
+       ],
+       [
+        "Ana",
+        "That sounds fair. How should we organize it? Secret Santa, where everyone draws a name?"
+       ],
+       [
+        "Jake",
+        "Or the game where you can steal someone else's gift? That's more fun."
+       ],
+       [
+        "Priya",
+        "It's fun, but some people get upset when their gift is stolen. I'd prefer Secret Santa. Then each person gets something chosen for them."
+       ],
+       [
+        "Ana",
+        "I agree. And not everyone celebrates Christmas, so we should call it a \"holiday gift exchange,\" not Secret Santa."
+       ],
+       [
+        "Jake",
+        "Good point. Should it be required?"
+       ],
+       [
+        "Priya",
+        "No, definitely optional. Some people might not be able to afford it, or might just prefer not to."
+       ],
+       [
+        "Ana",
+        "I'll send an email asking who wants to join. People can also write a few things they like, to help the person choosing the gift."
+       ],
+       [
+        "Jake",
+        "I can use an online tool to draw names randomly. It sends each person their name by email, so it stays secret."
+       ],
+       [
+        "Priya",
+        "Perfect. And I'll book the restaurant for the lunch on December 18."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What was the problem with last year's gift exchange?",
+        "opts": [
+         "It took too long.",
+         "Nobody joined.",
+         "Gifts were lost.",
+         "People spent very different amounts."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What spending limit do they suggest?",
+        "opts": [
+         "Thirty dollars",
+         "Twenty-five dollars",
+         "Ten dollars",
+         "Fifty dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Priya prefer Secret Santa to the stealing game?",
+        "opts": [
+         "It is cheaper.",
+         "Some people get upset when gifts are stolen.",
+         "It is faster.",
+         "The manager prefers it."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Ana suggest calling it a \"holiday gift exchange\"?",
+        "opts": [
+         "It sounds more professional.",
+         "The manager asked her to.",
+         "Not everyone celebrates Christmas.",
+         "Secret Santa is a trademark."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do they agree about participation?",
+        "opts": [
+         "It should be optional.",
+         "It should be required.",
+         "Only managers should join.",
+         "Only people who attended last year should join."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can participants include to help the gift giver?",
+        "opts": [
+         "Their clothing size",
+         "A photo",
+         "A few things they like",
+         "A wish list with prices"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How will names be drawn?",
+        "opts": [
+         "From a hat",
+         "With an online tool",
+         "Alphabetically",
+         "By the manager"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Priya do?",
+        "opts": [
+         "Book the restaurant",
+         "Send the email",
+         "Buy gifts",
+         "Draw names"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about keeping score in children's sports.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "In some youth sports leagues, games for young children are played without keeping score or standings. Is that a good idea? I'm joined by Coach Daniel Reyes, who coaches under-ten hockey, and Dr. Maria Silva, a child psychologist."
+       ],
+       [
+        "Maria",
+        "For children under about eight, research suggests that focusing on scores can take away from the fun. Young kids learn best when they can try new skills without worrying about winning or losing. When parents and coaches focus too much on the score, children often feel pressure and some quit sports altogether."
+       ],
+       [
+        "Coach",
+        "I agree that the focus should be on fun and skills. But kids keep score in their heads anyway. If you ask them after a game, they'll tell you exactly who won. Pretending there's no score doesn't really change that."
+       ],
+       [
+        "Maria",
+        "That's true, and I'm not saying children should never experience winning and losing. It's an important part of growing up. The question is the age and how much attention adults give to it."
+       ],
+       [
+        "Coach",
+        "I'd also say that learning to lose is valuable. Kids learn to handle disappointment, shake hands, and try harder next time."
+       ],
+       [
+        "Maria",
+        "Absolutely. I think a good approach is no standings or championships for the youngest children, and then gradually introducing competition as they get older."
+       ],
+       [
+        "Coach",
+        "That's close to what our league does. Under-eight teams don't have standings, but older teams do. And the biggest issue, honestly, isn't the score. It's parents yelling from the stands."
+       ],
+       [
+        "Maria",
+        "I couldn't agree more."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "According to Dr. Silva, how can focusing on scores affect young children?",
+        "opts": [
+         "It has no effect.",
+         "It improves their skills.",
+         "It makes them more social.",
+         "It can reduce their enjoyment."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What point does the coach make?",
+        "opts": [
+         "Scores should be banned for all ages.",
+         "Parents should keep score.",
+         "Children keep score anyway.",
+         "Children don't care about winning."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the coach say children learn from losing?",
+        "opts": [
+         "To stop playing",
+         "How to handle disappointment",
+         "To blame others",
+         "That sports are unfair"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What approach does Dr. Silva suggest?",
+        "opts": [
+         "Keeping score from the start",
+         "Introducing competition gradually with age",
+         "Never keeping score",
+         "Only having championships"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How does the coach's league handle standings?",
+        "opts": [
+         "Parents decide.",
+         "All teams have standings.",
+         "Only older teams have standings.",
+         "No teams have standings."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do both speakers agree is a big problem?",
+        "opts": [
+         "Expensive equipment",
+         "Children not trying hard",
+         "Bad coaching",
+         "Parents yelling from the stands"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Valued Customer,",
+    "To better protect your accounts, Prairie Community Bank is introducing new security features starting on April 1.",
+    "First, when you log in to online banking from a new device, we will send a six-digit code to your mobile phone by text message. You will need to enter this code to complete the login. This helps make sure that only you can access your account, even if someone learns your password.",
+    "Second, you can now set a daily spending limit on your debit card through our mobile app. If your card is lost or stolen, you can also lock it instantly in the app, and unlock it if you find it.",
+    "Please make sure we have your current mobile phone number. You can check and update your contact information by logging in to online banking or visiting any branch.",
+    "Remember: Prairie Community Bank will never ask for your password, PIN, or security code by email, text message, or phone call. If you receive a message like this, do not reply or click any links. Instead, call our fraud line at 1-800-555-0199, which is available twenty-four hours a day.",
+    "Thank you for banking with us.",
+    "Customer Security Team",
+    "Prairie Community Bank"
+   ],
+   "resp": [
+    "Dear Prairie Community Bank,",
+    "Thank you for the information about the new security features. I think the spending limit option is a great [7], especially for my teenage son, who has a debit card linked to my account.",
+    "However, I have one concern. My mother is eighty-two and doesn't use a mobile phone. She [8] online banking on her home computer. How will she receive the security code?",
+    "Also, last week I received a text message that [9] to be from your bank, asking me to confirm my PIN. I didn't [10], but I wanted to report it. I'll call the fraud line as well.",
+    "Thank you for keeping our accounts [11].",
+    "Sincerely,",
+    "Linda Marchand"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of this letter?",
+     "opts": [
+      "To close accounts",
+      "To announce higher fees",
+      "To inform customers about new security features",
+      "To advertise a new credit card"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When will customers receive a code by text?",
+     "opts": [
+      "When they visit a branch",
+      "Every time they use their card",
+      "When they log in from a new device",
+      "Once a month"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What can customers do in the app if their card is lost?",
+     "opts": [
+      "Lock it instantly",
+      "Close their account",
+      "Order cash",
+      "Change their PIN only"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why should customers check their phone number?",
+     "opts": [
+      "To win a prize",
+      "So they can receive security codes",
+      "So the bank can call about offers",
+      "To get a new card"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What will the bank never ask for by email or phone?",
+     "opts": [
+      "Their account type",
+      "Their address",
+      "A password, PIN, or security code",
+      "Their name"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What should customers do if they receive a suspicious message?",
+     "opts": [
+      "Reply with their details",
+      "Ignore all bank messages",
+      "Click the link to check",
+      "Call the fraud line"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "idea",
+      "cost",
+      "mistake",
+      "problem"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "sells",
+      "avoids",
+      "uses",
+      "builds"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "claimed",
+      "promised",
+      "refused",
+      "forgot"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "read",
+      "reply",
+      "report",
+      "delete"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "closed",
+      "open",
+      "safe",
+      "busy"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>The Maker's Corner — Weekend Workshops</h3>\n<table><tr><th>Workshop</th><th>Day</th><th>Time</th><th>Price</th><th>Take home</th></tr>\n<tr><td>Candle Making</td><td>Saturday</td><td>10:00–12:00</td><td>$55</td><td>3 scented candles</td></tr>\n<tr><td>Macramé Plant Hanger</td><td>Saturday</td><td>2:00–4:30</td><td>$65</td><td>1 plant hanger</td></tr>\n<tr><td>Watercolour Basics</td><td>Sunday</td><td>10:00–1:00</td><td>$70</td><td>2 paintings + brushes</td></tr>\n<tr><td>Kids' Clay (ages 6–12)</td><td>Sunday</td><td>2:00–3:30</td><td>$35</td><td>1 clay figure (ready in 2 weeks)</td></tr>\n</table><p>All materials included. Bring a friend and you each save $5.<br>Gift certificates available. Cancellations: full refund up to 72 hours before.</p></div>",
+   "email": [
+    "Hi Tara,",
+    "For your birthday, I've booked us into the [1] workshop on Saturday afternoon. I know you love plants, and we'll each take home a plant hanger.",
+    "Since we're booking together, we'll each save [2].",
+    "I also signed up my daughter for the Kids' Clay workshop on Sunday. Her figure won't be ready right away, though. We'll have to pick it up [3] later.",
+    "Don't worry about bringing anything, because all [4] are included.",
+    "If anything changes, I can cancel for a full refund up to [5] before.",
+    "Happy early birthday!",
+    "Joanne"
+   ],
+   "qs": [
+    {
+     "q": "Which workshop is the longest?",
+     "opts": [
+      "Macramé Plant Hanger",
+      "Kids' Clay",
+      "Candle Making",
+      "Watercolour Basics"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How many candles does each participant take home?",
+     "opts": [
+      "3",
+      "1",
+      "5",
+      "2"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much would two friends pay together for the Watercolour workshop?",
+     "opts": [
+      "$140",
+      "$130",
+      "$135",
+      "$70"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Watercolour Basics",
+      "Candle Making",
+      "Kids' Clay",
+      "Macramé Plant Hanger"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "$55",
+      "$5",
+      "$10",
+      "$65"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "three days",
+      "one week",
+      "two weeks",
+      "one month"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "snacks",
+      "tools",
+      "materials",
+      "brushes"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "72 hours",
+      "one week",
+      "48 hours",
+      "24 hours"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Trans Canada Trail, now known as the Great Trail, is one of the longest recreational trails in the world. It stretches about twenty-eight thousand kilometres and connects the Atlantic, Pacific, and Arctic oceans. It passes through every province and territory.",
+    "B. The trail was officially connected in 2017, Canada's 150th birthday, after more than twenty-five years of work. It is made up of hundreds of local trails, linked together by communities, volunteers, and governments. About a third of the trail is on water routes, which must be travelled by canoe or kayak.",
+    "C. Different sections of the trail allow different activities. Some parts are used for walking, cycling, and horseback riding in summer, and for cross-country skiing and snowmobiling in winter. Some sections are paved paths in cities, while others are remote wilderness routes.",
+    "D. Only a small number of people have travelled the entire trail. Most users enjoy short sections near their homes. The organization that manages the trail says its main goal is to encourage Canadians to spend more time outdoors and to connect communities across the country."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some parts of the trail are only accessible by boat.",
+     "ans": "B"
+    },
+    {
+     "s": "The trail touches three oceans.",
+     "ans": "A"
+    },
+    {
+     "s": "Few people have completed the whole trail.",
+     "ans": "D"
+    },
+    {
+     "s": "Some sections can be used for skiing in winter.",
+     "ans": "C"
+    },
+    {
+     "s": "The trail was completed in Canada's 150th year.",
+     "ans": "B"
+    },
+    {
+     "s": "Some sections are paved city paths.",
+     "ans": "C"
+    },
+    {
+     "s": "The trail goes through every province and territory.",
+     "ans": "A"
+    },
+    {
+     "s": "The trail aims to get people outside more.",
+     "ans": "D"
+    },
+    {
+     "s": "Motorcycles are allowed on all sections of the trail.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Can an App Teach You a Language?",
+    "Language learning apps are more popular than ever. Millions of Canadians use them on their phones, often for just a few minutes a day while commuting or waiting in line. The apps turn learning into a game, with points, levels, and reminders that encourage users to practise every day.",
+    "Research suggests that apps can be effective for building vocabulary and basic grammar. One study found that beginners who used a popular app for about thirty hours reached a level similar to a first semester of university language classes in reading and listening.",
+    "However, experts point out important limitations. Most apps focus on recognizing words and completing short sentences, but they offer few chances to speak in real conversations. Speaking and understanding fast, natural speech are often the hardest skills to learn, and they require practice with real people.",
+    "Motivation is another challenge. Many users start with enthusiasm but stop after a few weeks. The daily reminders can help, but they don't replace a clear personal goal, such as preparing for a trip or a job.",
+    "Language teacher Sophie Lavoie recommends using apps as one part of a broader plan. \"An app is a great way to build a habit,\" she says. \"But combine it with conversation groups, podcasts, or a tutor. Languages are for communicating with people, so practise with people.\""
+   ],
+   "comment": [
+    "I've used a language app every day for over a year to learn Spanish, and my streak is now 410 days! I can read simple stories and understand basic [6]. But last summer, when I travelled to Mexico, I could barely [7] a conversation. People spoke so fast that I felt [8]. Since then, I've joined a conversation group at the community centre. It was scary at first, but it's [9] me a lot. I agree with Sophie Lavoie. The app is great for [10], but you need real people to really learn."
+   ],
+   "qs": [
+    {
+     "q": "Why are language apps popular?",
+     "opts": [
+      "They replace teachers completely.",
+      "They are required by schools.",
+      "They are only for children.",
+      "They make learning feel like a game."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What did one study find about beginners?",
+     "opts": [
+      "They preferred classroom learning.",
+      "They became fluent quickly.",
+      "They reached a level similar to a first university semester.",
+      "They learned nothing."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is a limitation of most apps?",
+     "opts": [
+      "They are too expensive.",
+      "They are too long.",
+      "They offer few chances for real conversation.",
+      "They focus only on speaking."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What problem do many users have?",
+     "opts": [
+      "They cannot download apps.",
+      "They learn too quickly.",
+      "They stop after a few weeks.",
+      "They get bored with conversation."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Sophie Lavoie recommend?",
+     "opts": [
+      "Avoiding apps completely",
+      "Combining apps with practice with real people",
+      "Using only apps",
+      "Taking only grammar classes"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "grammar",
+      "songs",
+      "movies",
+      "jokes"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "read",
+      "type",
+      "write",
+      "follow"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "proud",
+      "lost",
+      "bored",
+      "relaxed"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "confused",
+      "worried",
+      "cost",
+      "helped"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "travelling",
+      "speaking fluently",
+      "building a habit",
+      "making friends"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about the tour you booked.",
+    "Explain how the cancellation affected your trip.",
+    "Say what you want the company to do."
+   ],
+   "title": "A Cancelled Tour",
+   "info": "You booked a full-day guided tour during your vacation. On the morning of the tour, it was cancelled without much explanation.",
+   "task": "Write an email to the tour company in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service Team,\nI am writing about the \"Icefields and Glaciers\" full-day tour that I booked through your website for July 22. I paid $398 for two adults, and my booking number is GT-55190. We chose this tour because it was the highlight of our trip to Jasper, and we had planned the rest of our vacation around it.\nOn the morning of the tour, we waited at the hotel pickup point from 7:15 a.m. until 8:00 a.m., but no bus arrived. When I finally reached your office by phone, I was told that the tour had been cancelled \"for operational reasons.\" No one had contacted us in advance, even though I had provided my phone number and email address.\nThis cancellation seriously affected our trip. It was our last full day in Jasper, so we were not able to rebook, and we missed the chance to see the glaciers, which was the main reason for our visit. We also paid for an extra night at the hotel only because of the tour.\nI would like a full refund of $398 as soon as possible. I would also appreciate some compensation for the extra hotel night and an explanation for why we were not informed.\nI look forward to your reply.\nSincerely,\nSandra Kim"
+  },
+  "t2": {
+   "title": "School Field Trips",
+   "info": "A high school is planning its field trips for next year. Parents and students are asked to choose between two options.",
+   "options": [
+    "One international trip for senior students, such as a week in France, partly paid by families.",
+    "Several free day trips each year to local museums, businesses, and nature areas."
+   ],
+   "sample": "I would choose Option B, several free day trips to local places.\nMy main reason is fairness. An international trip would cost families thousands of dollars, even with the school paying part of it. Many families cannot afford that, and students who can't go might feel left out or embarrassed. Free day trips would allow every student to take part, regardless of their family's income.\nSecond, several local trips would give students more learning experiences throughout the year. They could visit a science museum, a hospital, a farm, a court, or a technology company. These visits would connect what they learn in class to real life and might even help them think about future careers.\nThird, local trips are easier to organize and safer. An international trip requires passports, insurance and many weeks of planning, and it only benefits one group of students.\nI understand that travelling abroad is an amazing experience that can open students' minds. However, schools could share information about exchange programs or scholarships for those interested. For these reasons, I believe local day trips are the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours feels stressed because their home is very messy and cluttered. Give your friend some advice.",
+   "sample": "I totally understand. A messy home can make you feel stressed all the time. First, don't try to clean everything in one day. Start with one small area, like a single drawer or a kitchen counter. When you finish it, you'll feel motivated to keep going. Second, use the three-box method. Take three boxes and label them \"keep,\" \"donate\" and \"throw away.\" Pick up each item and decide quickly. If you haven't used something in a year, you probably don't need it. Third, give everything a home. Things get messy when they don't have a place, so use baskets, hooks and shelves to organize. Fourth, spend ten minutes every evening putting things back where they belong. It's much easier than cleaning for hours on the weekend. And finally, take your donations to a charity right away, so they don't stay in your hallway for months. You'll feel so much lighter when it's done."
+  },
+  "t2": {
+   "text": "Talk about a person you admire. Describe who they are and why you admire them.",
+   "sample": "The person I admire most is my aunt Rosa. She came to Canada from Peru when she was thirty, with two young children and almost no English. Her husband had passed away, so she had to do everything alone. She worked as a cleaner during the day and took English classes at night. It took her six years, but she eventually went back to school and became a dental hygienist, which was her dream. She also helped many other newcomers in her community, translating for them at doctor's appointments and helping them find jobs. What I admire most is that she never complained. Even when life was very hard, she was always smiling and generous. When I moved to Canada, she let me live with her for six months and taught me so much about life here. She showed me that hard work and kindness can overcome almost anything."
+  },
+  "t3": {
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🧳",
+      "x": 30.0,
+      "y": 64.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🧳",
+      "x": 50.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🛄",
+      "x": 50.0,
+      "y": 40.0,
+      "s": 60.0,
+      "label": "Baggage claim"
+     },
+     {
+      "e": "👨‍👩‍👧",
+      "x": 74.0,
+      "y": 58.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "👩‍💼",
+      "x": 20.0,
+      "y": 54.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🕒",
+      "x": 86.0,
+      "y": 14.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🛂",
+      "x": 10.0,
+      "y": 20.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows the baggage claim area at an airport. In the middle at the back, there's a big sign that says \"Baggage claim,\" and below it, there's the belt where suitcases come out. A couple of suitcases are on the belt. On the left side, there's a businesswoman waiting for her luggage. On the right side, there's a family of three. They look like they've just come back from a vacation and are probably waiting for their bags too. In the top right corner, there's a clock, and in the top left, there's a sign for passport control. Overall, it looks like passengers have just arrived after a flight, and they're tired and waiting patiently. Everyone is probably hoping that their suitcase will come out soon so they can go home."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🪑",
+      "x": 50.0,
+      "y": 64.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🎨",
+      "x": 72.0,
+      "y": 52.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🪧",
+      "x": 30.0,
+      "y": 46.0,
+      "s": 30.0,
+      "label": "Wet paint"
+     },
+     {
+      "e": "🧔",
+      "x": 74.0,
+      "y": 58.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "📰",
+      "x": 80.0,
+      "y": 52.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, there's a park bench that has just been painted, because there's a sign next to it that says \"Wet paint.\" On the right, a man is walking toward the bench. He's reading a newspaper, so he isn't looking at the sign at all. I think he's going to sit down on the bench without noticing the paint. When he stands up, he'll have green paint stripes all over the back of his pants and maybe his jacket. He'll probably feel really embarrassed and annoyed when he realizes what happened. Maybe a person nearby will point it out and laugh a little. Then he'll look back and finally see the sign. He'll have to go home and change his clothes, and he'll probably be more careful about reading signs in the future."
+  },
+  "t5": {
+   "scenario": "You are planning a birthday party for your seven-year-old child. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Home Party",
+    "desc": "Games and cake in your back yard for 12 children. About $150."
+   },
+   "b": {
+    "name": "Trampoline Park",
+    "desc": "Party room and one hour of jumping for 12 children. $350, food included."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know a party at home is cheaper, and it can be fun. But I really think the trampoline park would be better this year. First, think about the work. At home, we'd have to clean the house before and after, plan games, prepare food and entertain twelve excited seven-year-olds for three hours. At the trampoline park, the staff organize everything, and the food is included. We can actually relax and enjoy watching Emma have fun. Second, the weather. Her birthday is in early April, and it could easily rain or even snow. If it's bad weather, twelve kids will be stuck inside our small living room. Third, the kids would have so much fun. Jumping on trampolines for an hour will use up all their energy, and Emma has been asking for a trampoline party since her friend had one. Yes, it's two hundred dollars more, but we could have a smaller family dinner at home on her actual birthday."
+  },
+  "t6": {
+   "situation": "While parking in front of your building, you accidentally scratched your neighbour's car. Your neighbour was not there at the time.",
+   "a": "Talk to your neighbour and tell them what happened.",
+   "b": "Talk to your insurance company about the accident.",
+   "sample": "Hi, Mr. Chen, sorry to bother you. I'm Maria from apartment 3B. I'm afraid I need to tell you about an accident. This morning, when I was parking in front of the building, I misjudged the space and scratched the back door of your blue car with my front bumper. I'm really sorry. It's a scratch about twenty centimetres long, and there's a small dent too. I took some photos, if you'd like to see them. Of course, I'll take full responsibility. I'm happy to pay for the repair directly, or we can go through my insurance, whatever you prefer. If you'd like, I can get a quote from the body shop on King Street this week, or you can take it to your own mechanic and send me the bill. Here's my phone number. Again, I'm very sorry for the trouble."
+  },
+  "t7": {
+   "q": "Some people think cooking should be a required subject in schools. Others think there are more important subjects. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, cooking should be a required subject in schools, at least for a year or two. My first reason is health. Many young people eat a lot of fast food and processed meals because they never learned to cook. If students learn to make simple, healthy meals, they're more likely to eat well for the rest of their lives, which could reduce problems like obesity and diabetes. Second, cooking is a basic life skill. When young people move out on their own, they need to feed themselves. Knowing how to cook can save them a lot of money compared to eating out. Third, cooking teaches other skills too, like measuring and fractions, following instructions, working in a team and learning about different cultures through food. Of course, schools also need time for math, science and languages. But I believe a short cooking course would be one of the most useful classes students ever take."
+  },
+  "t8": {
+   "text": "Your friend is very busy and is thinking about buying a robot vacuum cleaner. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🤖",
+      "x": 46.0,
+      "y": 60.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🏠",
+      "x": 78.0,
+      "y": 36.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the electronics store, and I found a robot vacuum that I think would save you a lot of time. It's round and flat, about thirty-five centimetres wide and only about eight centimetres high, so it can go under your sofa and bed. It's black with a small silver button on top. It has two little spinning brushes on the sides that sweep dirt from corners, and a bigger brush underneath. It uses sensors to avoid falling down stairs and to move around furniture. You control it with an app on your phone. You can set it to clean every day while you're at work, and it can even create a map of your apartment. When the battery is low, it goes back to its charging station by itself. It's especially good for pet hair, which would help with your dog. It costs three hundred and forty-nine dollars. What do you think?"
+  }
+ }
+}

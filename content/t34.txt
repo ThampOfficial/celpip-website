@@ -1,0 +1,296 @@
+@title Practice Test 34
+@speakers Narrator:N Ruby:F Gardener:M Tom:M Kara:F Librarian:F Reporter:M Ana:F Jake:M Priya:F Host:M Coach:M Maria:F
+
+== L1
+#ctx You will hear a conversation between a woman and an employee at a garden centre.
+#sec
+Gardener: Hi, can I help you find something?
+Ruby: Yes, please. I just moved into a house, and the back yard is mostly in shade because of a big tree. I'd like to plant some flowers, but nothing seems to grow there.
+Gardener: That's a common problem. How many hours of sun does that area get?
+Ruby: Maybe one or two hours in the late afternoon.
+Gardener: Okay, so it's full shade. Most colourful flowers need much more sun than that. But there are several plants that do well in shade. Hostas are very popular. They have big green or blue leaves, and they come back every year.
+Ruby: I'd like some flowers too, not just leaves.
+#q What is the woman's problem? | Her yard is mostly shaded. | Her soil is too dry. | Her plants are dying from disease. | She has too much sun.
+#q How many hours of sun does the area get? | One or two hours | About six hours | No sun at all | All day
+#q! What does the gardener say about hostas? | They come back every year. | They need full sun. | They have bright flowers. | They grow only indoors.
+#sec
+Gardener: Then try astilbe or bleeding hearts. Astilbe has feathery pink, white, or red flowers in summer, and bleeding hearts bloom in spring. Both like shade and moist soil.
+Ruby: My soil is quite dry under the tree, though.
+Gardener: Tree roots take a lot of water. You'll need to water more often, especially in the first year. Adding compost to the soil will also help it hold moisture. We sell bags of compost for eight dollars each.
+Ruby: How many bags would I need?
+Gardener: For a garden bed about two metres by three, I'd use four or five bags.
+Ruby: Okay. I'll take five bags, three hostas, and two astilbe plants.
+#q Why does the woman's soil stay dry? | Tree roots take the water. | It doesn't rain much. | The soil is sandy. | She doesn't water enough.
+#q How can compost help? | It helps soil hold moisture. | It kills weeds. | It adds sunlight. | It protects plants from insects.
+#q How many bags of compost will the woman buy? | Five | Four | Three | Two
+#sec
+Gardener: Great choices. One more tip: plant them in the evening or on a cloudy day so they don't get stressed. And put a layer of mulch on top to keep the soil cool.
+Ruby: Do you deliver?
+Gardener: Yes, for orders over one hundred dollars, delivery is free within the city. Your order is about one hundred and ten, so you qualify.
+Ruby: Wonderful. Tomorrow morning would be perfect.
+#q When does the gardener suggest planting? | In the evening or on a cloudy day | At noon | In the early morning only | Only in fall
+#q Why does the woman get free delivery? | Her order is over one hundred dollars. | She is a new customer. | She lives nearby. | It is a holiday.
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Kara: Tom, are you cold? I'm freezing. I've been wearing my coat at my desk all morning.
+Tom: Really? I'm actually a bit warm. I sit right next to the window, and the sun comes in all afternoon.
+Kara: That's the problem. The thermostat is on your side of the office, so it's set for your area. Over by the printer, where I sit, it's always cold because of the air vent above my desk.
+Tom: Huh. I didn't realize that. Have you told Facilities?
+Kara: I emailed them last month, but nothing happened.
+Tom: Maybe they could close or redirect the vent above your desk. That's an easy fix.
+Kara: That would help. Or maybe I could move to the empty desk near the kitchen. It's warmer there.
+Tom: Good idea. You should ask our manager. I don't think anyone is using that desk.
+Kara: I'll ask her this afternoon. In the meantime, I'm buying a small heater.
+Tom: Be careful. I think heaters aren't allowed in the building because of the fire rules.
+Kara: Oh, really? Okay, I'll just bring a thicker sweater then.
+#q What is Kara's problem? | She is cold at her desk. | Her computer is broken. | She sits too far from the window. | She is too warm.
+#q Why is Tom warm? | He sits near a sunny window. | His heater is on. | He wears a coat. | He sits near the kitchen.
+#q What is causing Kara's problem? | An air vent above her desk | A broken window | The printer | Her coat
+#q What does Kara plan to ask the manager? | Whether she can move desks | Whether she can work from home | Whether the heat can be turned up | Whether she can buy a heater
+#q! Why does Tom warn Kara about a heater? | Heaters may not be allowed because of fire rules. | Heaters use too much electricity. | Heaters are too expensive. | Heaters make too much noise.
+
+== L3
+#ctx You will hear a librarian explaining the library's digital services.
+Librarian: Good evening, everyone, and thank you for joining this session on our digital library. I'm Priya, one of the librarians here. Many people don't realize how much you can borrow without ever coming into the building.
+Librarian: With your library card, you can borrow e-books and audiobooks through our free app. You can have up to ten items at a time, and each one is borrowed for three weeks. When the time is up, the book simply disappears from your device, so there are no late fees.
+Librarian: Popular titles often have waiting lists. If you place a hold, the app will notify you when the book is ready, and you'll have three days to borrow it before it goes to the next person.
+Librarian: We also offer free access to a movie streaming service. You can watch up to eight movies or TV episodes per month.
+Librarian: For language learners, your card gives you access to an online language course with more than forty languages, including English and French for newcomers.
+Librarian: If you need help setting up the app, our volunteers run tech help sessions every Saturday morning. Just bring your phone or tablet.
+#q How many digital items can a member borrow at once? | Up to ten | Up to three | Up to eight | Up to forty
+#q What happens when a digital loan ends? | The book disappears from the device. | The member pays a late fee. | The book must be returned in person. | The loan is renewed automatically.
+#q! How long do members have to borrow a held book once it is ready? | Three days | Three weeks | One week | One day
+#q What is the limit on the streaming service? | Eight movies or episodes per month | Ten per week | Unlimited | Three per day
+#q What can language learners access? | An online language course | Private tutors | Language exchange events | Free dictionaries
+#q When can people get help setting up the app? | Saturday mornings | Every evening | Weekday afternoons | By appointment only
+
+== L4
+#ctx You will hear a news report.
+Reporter: A retired firefighter from St. John's, Newfoundland, has completed a walk across Canada, covering more than seven thousand kilometres in eleven months to raise money for children's mental health programs.
+Reporter: Sixty-three-year-old Gerald Power started his walk in Victoria, British Columbia, last February, and finished on Saturday at Signal Hill in St. John's, where hundreds of people were waiting to greet him.
+Reporter: Power says he decided to make the walk after seeing how difficult it was for families in rural communities to get mental health support for their children.
+Reporter: Along the way, he walked through snowstorms in the Rockies and intense summer heat on the prairies. He wore out nine pairs of shoes. Local residents often offered him meals and a place to sleep.
+Reporter: His walk raised more than eight hundred thousand dollars, which will help fund counsellors in rural schools in all ten provinces.
+#q! How long did the walk take? | Eleven months | Seven months | One year and a half | Nine months
+#q Where did the walk start? | In Victoria | In St. John's | In the Rockies | On the prairies
+#q Why did Gerald Power decide to walk? | To help children's mental health programs | To celebrate his retirement | To set a world record | To raise money for firefighters
+#q How many pairs of shoes did he wear out? | Nine | Seven | Eleven | Three
+#q What will the money fund? | Counsellors in rural schools | New fire stations | Hospital equipment | Walking trails
+
+== L5
+#ctx You will hear three co-workers planning a holiday gift exchange.
+Ana: So, should we do a gift exchange this year for the team holiday lunch?
+Jake: Sure. Last year was fun, but some people spent fifty dollars and others brought a candle from the dollar store. It felt a bit awkward.
+Priya: Let's set a clear limit. Maybe twenty-five dollars?
+Ana: That sounds fair. How should we organize it? Secret Santa, where everyone draws a name?
+Jake: Or the game where you can steal someone else's gift? That's more fun.
+Priya: It's fun, but some people get upset when their gift is stolen. I'd prefer Secret Santa. Then each person gets something chosen for them.
+Ana: I agree. And not everyone celebrates Christmas, so we should call it a "holiday gift exchange," not Secret Santa.
+Jake: Good point. Should it be required?
+Priya: No, definitely optional. Some people might not be able to afford it, or might just prefer not to.
+Ana: I'll send an email asking who wants to join. People can also write a few things they like, to help the person choosing the gift.
+Jake: I can use an online tool to draw names randomly. It sends each person their name by email, so it stays secret.
+Priya: Perfect. And I'll book the restaurant for the lunch on December 18.
+#q What was the problem with last year's gift exchange? | People spent very different amounts. | Nobody joined. | Gifts were lost. | It took too long.
+#q! What spending limit do they suggest? | Twenty-five dollars | Fifty dollars | Ten dollars | Thirty dollars
+#q Why does Priya prefer Secret Santa to the stealing game? | Some people get upset when gifts are stolen. | It is faster. | It is cheaper. | The manager prefers it.
+#q Why does Ana suggest calling it a "holiday gift exchange"? | Not everyone celebrates Christmas. | It sounds more professional. | Secret Santa is a trademark. | The manager asked her to.
+#q What do they agree about participation? | It should be optional. | It should be required. | Only managers should join. | Only people who attended last year should join.
+#q What can participants include to help the gift giver? | A few things they like | Their clothing size | A wish list with prices | A photo
+#q How will names be drawn? | With an online tool | From a hat | By the manager | Alphabetically
+#q What will Priya do? | Book the restaurant | Send the email | Draw names | Buy gifts
+
+== L6
+#ctx You will hear a discussion on a radio program about keeping score in children's sports.
+Host: In some youth sports leagues, games for young children are played without keeping score or standings. Is that a good idea? I'm joined by Coach Daniel Reyes, who coaches under-ten hockey, and Dr. Maria Silva, a child psychologist.
+Maria: For children under about eight, research suggests that focusing on scores can take away from the fun. Young kids learn best when they can try new skills without worrying about winning or losing. When parents and coaches focus too much on the score, children often feel pressure and some quit sports altogether.
+Coach: I agree that the focus should be on fun and skills. But kids keep score in their heads anyway. If you ask them after a game, they'll tell you exactly who won. Pretending there's no score doesn't really change that.
+Maria: That's true, and I'm not saying children should never experience winning and losing. It's an important part of growing up. The question is the age and how much attention adults give to it.
+Coach: I'd also say that learning to lose is valuable. Kids learn to handle disappointment, shake hands, and try harder next time.
+Maria: Absolutely. I think a good approach is no standings or championships for the youngest children, and then gradually introducing competition as they get older.
+Coach: That's close to what our league does. Under-eight teams don't have standings, but older teams do. And the biggest issue, honestly, isn't the score. It's parents yelling from the stands.
+Maria: I couldn't agree more.
+#q According to Dr. Silva, how can focusing on scores affect young children? | It can reduce their enjoyment. | It improves their skills. | It makes them more social. | It has no effect.
+#q What point does the coach make? | Children keep score anyway. | Children don't care about winning. | Scores should be banned for all ages. | Parents should keep score.
+#q What does the coach say children learn from losing? | How to handle disappointment | That sports are unfair | To stop playing | To blame others
+#q What approach does Dr. Silva suggest? | Introducing competition gradually with age | Keeping score from the start | Never keeping score | Only having championships
+#q How does the coach's league handle standings? | Only older teams have standings. | No teams have standings. | All teams have standings. | Parents decide.
+#q What do both speakers agree is a big problem? | Parents yelling from the stands | Children not trying hard | Expensive equipment | Bad coaching
+
+== R1
+#passage
+Dear Valued Customer,
+To better protect your accounts, Prairie Community Bank is introducing new security features starting on April 1.
+First, when you log in to online banking from a new device, we will send a six-digit code to your mobile phone by text message. You will need to enter this code to complete the login. This helps make sure that only you can access your account, even if someone learns your password.
+Second, you can now set a daily spending limit on your debit card through our mobile app. If your card is lost or stolen, you can also lock it instantly in the app, and unlock it if you find it.
+Please make sure we have your current mobile phone number. You can check and update your contact information by logging in to online banking or visiting any branch.
+Remember: Prairie Community Bank will never ask for your password, PIN, or security code by email, text message, or phone call. If you receive a message like this, do not reply or click any links. Instead, call our fraud line at 1-800-555-0199, which is available twenty-four hours a day.
+Thank you for banking with us.
+Customer Security Team
+Prairie Community Bank
+#q What is the main purpose of this letter? | To inform customers about new security features | To announce higher fees | To advertise a new credit card | To close accounts
+#q When will customers receive a code by text? | When they log in from a new device | Every time they use their card | Once a month | When they visit a branch
+#q What can customers do in the app if their card is lost? | Lock it instantly | Order cash | Change their PIN only | Close their account
+#q Why should customers check their phone number? | So they can receive security codes | So the bank can call about offers | To get a new card | To win a prize
+#q What will the bank never ask for by email or phone? | A password, PIN, or security code | Their address | Their name | Their account type
+#q What should customers do if they receive a suspicious message? | Call the fraud line | Reply with their details | Click the link to check | Ignore all bank messages
+#resp
+Dear Prairie Community Bank,
+Thank you for the information about the new security features. I think the spending limit option is a great [7], especially for my teenage son, who has a debit card linked to my account.
+However, I have one concern. My mother is eighty-two and doesn't use a mobile phone. She [8] online banking on her home computer. How will she receive the security code?
+Also, last week I received a text message that [9] to be from your bank, asking me to confirm my PIN. I didn't [10], but I wanted to report it. I'll call the fraud line as well.
+Thank you for keeping our accounts [11].
+Sincerely,
+Linda Marchand
+#b 7 | idea | problem | mistake | cost
+#b 8 | uses | sells | avoids | builds
+#b 9 | claimed | refused | forgot | promised
+#b 10 | reply | read | delete | report
+#b 11 | safe | busy | closed | open
+
+== R2
+#diagram
+<div class="dg"><h3>The Maker's Corner — Weekend Workshops</h3>
+<table><tr><th>Workshop</th><th>Day</th><th>Time</th><th>Price</th><th>Take home</th></tr>
+<tr><td>Candle Making</td><td>Saturday</td><td>10:00–12:00</td><td>$55</td><td>3 scented candles</td></tr>
+<tr><td>Macramé Plant Hanger</td><td>Saturday</td><td>2:00–4:30</td><td>$65</td><td>1 plant hanger</td></tr>
+<tr><td>Watercolour Basics</td><td>Sunday</td><td>10:00–1:00</td><td>$70</td><td>2 paintings + brushes</td></tr>
+<tr><td>Kids' Clay (ages 6–12)</td><td>Sunday</td><td>2:00–3:30</td><td>$35</td><td>1 clay figure (ready in 2 weeks)</td></tr>
+</table><p>All materials included. Bring a friend and you each save $5.<br>Gift certificates available. Cancellations: full refund up to 72 hours before.</p></div>
+#email
+Hi Tara,
+For your birthday, I've booked us into the [1] workshop on Saturday afternoon. I know you love plants, and we'll each take home a plant hanger.
+Since we're booking together, we'll each save [2].
+I also signed up my daughter for the Kids' Clay workshop on Sunday. Her figure won't be ready right away, though. We'll have to pick it up [3] later.
+Don't worry about bringing anything, because all [4] are included.
+If anything changes, I can cancel for a full refund up to [5] before.
+Happy early birthday!
+Joanne
+#b 1 | Macramé Plant Hanger | Candle Making | Watercolour Basics | Kids' Clay
+#b 2 | $5 | $10 | $65 | $55
+#b 3 | two weeks | one week | three days | one month
+#b 4 | materials | snacks | tools | brushes
+#b 5 | 72 hours | one week | 24 hours | 48 hours
+#q Which workshop is the longest? | Watercolour Basics | Candle Making | Macramé Plant Hanger | Kids' Clay
+#q How many candles does each participant take home? | 3 | 1 | 2 | 5
+#q How much would two friends pay together for the Watercolour workshop? | $130 | $140 | $70 | $135
+
+== R3
+#passage
+A. The Trans Canada Trail, now known as the Great Trail, is one of the longest recreational trails in the world. It stretches about twenty-eight thousand kilometres and connects the Atlantic, Pacific, and Arctic oceans. It passes through every province and territory.
+B. The trail was officially connected in 2017, Canada's 150th birthday, after more than twenty-five years of work. It is made up of hundreds of local trails, linked together by communities, volunteers, and governments. About a third of the trail is on water routes, which must be travelled by canoe or kayak.
+C. Different sections of the trail allow different activities. Some parts are used for walking, cycling, and horseback riding in summer, and for cross-country skiing and snowmobiling in winter. Some sections are paved paths in cities, while others are remote wilderness routes.
+D. Only a small number of people have travelled the entire trail. Most users enjoy short sections near their homes. The organization that manages the trail says its main goal is to encourage Canadians to spend more time outdoors and to connect communities across the country.
+#s Some parts of the trail are only accessible by boat. | B
+#s The trail touches three oceans. | A
+#s Few people have completed the whole trail. | D
+#s Some sections can be used for skiing in winter. | C
+#s The trail was completed in Canada's 150th year. | B
+#s Some sections are paved city paths. | C
+#s The trail goes through every province and territory. | A
+#s The trail aims to get people outside more. | D
+#s Motorcycles are allowed on all sections of the trail. | E
+
+== R4
+#passage
+Can an App Teach You a Language?
+Language learning apps are more popular than ever. Millions of Canadians use them on their phones, often for just a few minutes a day while commuting or waiting in line. The apps turn learning into a game, with points, levels, and reminders that encourage users to practise every day.
+Research suggests that apps can be effective for building vocabulary and basic grammar. One study found that beginners who used a popular app for about thirty hours reached a level similar to a first semester of university language classes in reading and listening.
+However, experts point out important limitations. Most apps focus on recognizing words and completing short sentences, but they offer few chances to speak in real conversations. Speaking and understanding fast, natural speech are often the hardest skills to learn, and they require practice with real people.
+Motivation is another challenge. Many users start with enthusiasm but stop after a few weeks. The daily reminders can help, but they don't replace a clear personal goal, such as preparing for a trip or a job.
+Language teacher Sophie Lavoie recommends using apps as one part of a broader plan. "An app is a great way to build a habit," she says. "But combine it with conversation groups, podcasts, or a tutor. Languages are for communicating with people, so practise with people."
+#q Why are language apps popular? | They make learning feel like a game. | They are required by schools. | They replace teachers completely. | They are only for children.
+#q What did one study find about beginners? | They reached a level similar to a first university semester. | They became fluent quickly. | They learned nothing. | They preferred classroom learning.
+#q What is a limitation of most apps? | They offer few chances for real conversation. | They are too expensive. | They focus only on speaking. | They are too long.
+#q What problem do many users have? | They stop after a few weeks. | They learn too quickly. | They get bored with conversation. | They cannot download apps.
+#q What does Sophie Lavoie recommend? | Combining apps with practice with real people | Using only apps | Avoiding apps completely | Taking only grammar classes
+#comment
+I've used a language app every day for over a year to learn Spanish, and my streak is now 410 days! I can read simple stories and understand basic [6]. But last summer, when I travelled to Mexico, I could barely [7] a conversation. People spoke so fast that I felt [8]. Since then, I've joined a conversation group at the community centre. It was scary at first, but it's [9] me a lot. I agree with Sophie Lavoie. The app is great for [10], but you need real people to really learn.
+#b 6 | grammar | jokes | songs | movies
+#b 7 | follow | write | read | type
+#b 8 | lost | proud | bored | relaxed
+#b 9 | helped | worried | cost | confused
+#b 10 | building a habit | speaking fluently | making friends | travelling
+
+== W1
+#title A Cancelled Tour
+#info You booked a full-day guided tour during your vacation. On the morning of the tour, it was cancelled without much explanation.
+#task Write an email to the tour company in about 150-200 words. Your email should do the following things:
+#point Give details about the tour you booked.
+#point Explain how the cancellation affected your trip.
+#point Say what you want the company to do.
+#sample
+Dear Customer Service Team,
+I am writing about the "Icefields and Glaciers" full-day tour that I booked through your website for July 22. I paid $398 for two adults, and my booking number is GT-55190. We chose this tour because it was the highlight of our trip to Jasper, and we had planned the rest of our vacation around it.
+On the morning of the tour, we waited at the hotel pickup point from 7:15 a.m. until 8:00 a.m., but no bus arrived. When I finally reached your office by phone, I was told that the tour had been cancelled "for operational reasons." No one had contacted us in advance, even though I had provided my phone number and email address.
+This cancellation seriously affected our trip. It was our last full day in Jasper, so we were not able to rebook, and we missed the chance to see the glaciers, which was the main reason for our visit. We also paid for an extra night at the hotel only because of the tour.
+I would like a full refund of $398 as soon as possible. I would also appreciate some compensation for the extra hotel night and an explanation for why we were not informed.
+I look forward to your reply.
+Sincerely,
+Sandra Kim
+== W2
+#title School Field Trips
+#info A high school is planning its field trips for next year. Parents and students are asked to choose between two options.
+#optA One international trip for senior students, such as a week in France, partly paid by families.
+#optB Several free day trips each year to local museums, businesses, and nature areas.
+#sample
+I would choose Option B, several free day trips to local places.
+My main reason is fairness. An international trip would cost families thousands of dollars, even with the school paying part of it. Many families cannot afford that, and students who can't go might feel left out or embarrassed. Free day trips would allow every student to take part, regardless of their family's income.
+Second, several local trips would give students more learning experiences throughout the year. They could visit a science museum, a hospital, a farm, a court, or a technology company. These visits would connect what they learn in class to real life and might even help them think about future careers.
+Third, local trips are easier to organize and safer. An international trip requires passports, insurance and many weeks of planning, and it only benefits one group of students.
+I understand that travelling abroad is an amazing experience that can open students' minds. However, schools could share information about exchange programs or scholarships for those interested. For these reasons, I believe local day trips are the better choice.
+
+== S1
+#text A friend of yours feels stressed because their home is very messy and cluttered. Give your friend some advice.
+#sample
+I totally understand. A messy home can make you feel stressed all the time. First, don't try to clean everything in one day. Start with one small area, like a single drawer or a kitchen counter. When you finish it, you'll feel motivated to keep going. Second, use the three-box method. Take three boxes and label them "keep," "donate" and "throw away." Pick up each item and decide quickly. If you haven't used something in a year, you probably don't need it. Third, give everything a home. Things get messy when they don't have a place, so use baskets, hooks and shelves to organize. Fourth, spend ten minutes every evening putting things back where they belong. It's much easier than cleaning for hours on the weekend. And finally, take your donations to a charity right away, so they don't stay in your hallway for months. You'll feel so much lighter when it's done.
+== S2
+#text Talk about a person you admire. Describe who they are and why you admire them.
+#sample
+The person I admire most is my aunt Rosa. She came to Canada from Peru when she was thirty, with two young children and almost no English. Her husband had passed away, so she had to do everything alone. She worked as a cleaner during the day and took English classes at night. It took her six years, but she eventually went back to school and became a dental hygienist, which was her dream. She also helped many other newcomers in her community, translating for them at doctor's appointments and helping them find jobs. What I admire most is that she never complained. Even when life was very hard, she was always smiling and generous. When I moved to Canada, she let me live with her for six months and taught me so much about life here. She showed me that hard work and kindness can overcome almost anything.
+== S3
+#scene bg=indoor
+🧳 30 64 36
+🧳 50 70 30
+🛄 50 40 60 Baggage claim
+👨‍👩‍👧 74 58 46
+👩‍💼 20 54 40
+🕒 86 14 24
+🛂 10 20 30
+#sample
+This picture shows the baggage claim area at an airport. In the middle at the back, there's a big sign that says "Baggage claim," and below it, there's the belt where suitcases come out. A couple of suitcases are on the belt. On the left side, there's a businesswoman waiting for her luggage. On the right side, there's a family of three. They look like they've just come back from a vacation and are probably waiting for their bags too. In the top right corner, there's a clock, and in the top left, there's a sign for passport control. Overall, it looks like passengers have just arrived after a flight, and they're tired and waiting patiently. Everyone is probably hoping that their suitcase will come out soon so they can go home.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🪑 50 64 60
+🎨 72 52 24
+🪧 30 46 30 Wet paint
+🧔 74 58 44
+📰 80 52 20
+#sample
+In this picture, there's a park bench that has just been painted, because there's a sign next to it that says "Wet paint." On the right, a man is walking toward the bench. He's reading a newspaper, so he isn't looking at the sign at all. I think he's going to sit down on the bench without noticing the paint. When he stands up, he'll have green paint stripes all over the back of his pants and maybe his jacket. He'll probably feel really embarrassed and annoyed when he realizes what happened. Maybe a person nearby will point it out and laugh a little. Then he'll look back and finally see the sign. He'll have to go home and change his clothes, and he'll probably be more careful about reading signs in the future.
+== S5
+#scenario You are planning a birthday party for your seven-year-old child. Two options have been suggested. Choose the one you prefer.
+#a Home Party | Games and cake in your back yard for 12 children. About $150.
+#b Trampoline Park | Party room and one hour of jumping for 12 children. $350, food included.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know a party at home is cheaper, and it can be fun. But I really think the trampoline park would be better this year. First, think about the work. At home, we'd have to clean the house before and after, plan games, prepare food and entertain twelve excited seven-year-olds for three hours. At the trampoline park, the staff organize everything, and the food is included. We can actually relax and enjoy watching Emma have fun. Second, the weather. Her birthday is in early April, and it could easily rain or even snow. If it's bad weather, twelve kids will be stuck inside our small living room. Third, the kids would have so much fun. Jumping on trampolines for an hour will use up all their energy, and Emma has been asking for a trampoline party since her friend had one. Yes, it's two hundred dollars more, but we could have a smaller family dinner at home on her actual birthday.
+== S6
+#situation While parking in front of your building, you accidentally scratched your neighbour's car. Your neighbour was not there at the time.
+#a Talk to your neighbour and tell them what happened.
+#b Talk to your insurance company about the accident.
+#sample
+Hi, Mr. Chen, sorry to bother you. I'm Maria from apartment 3B. I'm afraid I need to tell you about an accident. This morning, when I was parking in front of the building, I misjudged the space and scratched the back door of your blue car with my front bumper. I'm really sorry. It's a scratch about twenty centimetres long, and there's a small dent too. I took some photos, if you'd like to see them. Of course, I'll take full responsibility. I'm happy to pay for the repair directly, or we can go through my insurance, whatever you prefer. If you'd like, I can get a quote from the body shop on King Street this week, or you can take it to your own mechanic and send me the bill. Here's my phone number. Again, I'm very sorry for the trouble.
+== S7
+#q Some people think cooking should be a required subject in schools. Others think there are more important subjects. What is your opinion? Explain your reasons.
+#sample
+In my opinion, cooking should be a required subject in schools, at least for a year or two. My first reason is health. Many young people eat a lot of fast food and processed meals because they never learned to cook. If students learn to make simple, healthy meals, they're more likely to eat well for the rest of their lives, which could reduce problems like obesity and diabetes. Second, cooking is a basic life skill. When young people move out on their own, they need to feed themselves. Knowing how to cook can save them a lot of money compared to eating out. Third, cooking teaches other skills too, like measuring and fractions, following instructions, working in a team and learning about different cultures through food. Of course, schools also need time for math, science and languages. But I believe a short cooking course would be one of the most useful classes students ever take.
+== S8
+#text Your friend is very busy and is thinking about buying a robot vacuum cleaner. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🤖 46 60 70
+🏠 78 36 30
+#sample
+Hi, I'm at the electronics store, and I found a robot vacuum that I think would save you a lot of time. It's round and flat, about thirty-five centimetres wide and only about eight centimetres high, so it can go under your sofa and bed. It's black with a small silver button on top. It has two little spinning brushes on the sides that sweep dirt from corners, and a bigger brush underneath. It uses sensors to avoid falling down stairs and to move around furniture. You control it with an app on your phone. You can set it to clean every day while you're at work, and it can even create a map of your apartment. When the battery is low, it goes back to its charging station by itself. It's especially good for pet hair, which would help with your dog. It costs three hundred and forty-nine dollars. What do you think?

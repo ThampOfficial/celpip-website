@@ -1,0 +1,299 @@
+@title Practice Test 32
+@speakers Narrator:N Agent:F Gordon:M Leah:F Sunil:M Manager:F Reporter:M Rana:F Will:M Ivy:F Host:F Martin:M Dana:F
+
+== L1
+#ctx You will hear a conversation between a man and a travel agent.
+#sec
+Agent: Good afternoon, Horizon Travel. How can I help?
+Gordon: Hi. My wife and I are celebrating our thirtieth wedding anniversary in February, and we'd like to go on a Caribbean cruise.
+Agent: Congratulations! How long would you like to be away?
+Gordon: About a week. We'd prefer to fly from Toronto and start the cruise in Florida.
+Agent: There's a seven-night cruise leaving Miami on February eleventh. It stops in Jamaica, Mexico, and the Cayman Islands.
+Gordon: That sounds lovely. How much would that be?
+#q Why is the man planning a cruise? | For a wedding anniversary | For a business trip | For his retirement | For his daughter's wedding
+#q Where does the man want the cruise to start? | In Florida | In Toronto | In Jamaica | In Mexico
+#q! How many nights is the cruise? | Seven | Eleven | Thirty | Three
+#sec
+Agent: An inside cabin is two thousand one hundred dollars per person. An ocean-view cabin with a window is two thousand six hundred, and a balcony cabin is three thousand two hundred.
+Gordon: For our anniversary, I'd like the balcony. My wife loves watching the ocean.
+Agent: Good choice. That price includes all meals on the ship, entertainment, and the port fees. Drinks and excursions on land are extra.
+Gordon: What about flights?
+Agent: Flights from Toronto to Miami are about six hundred dollars each return. I'd recommend arriving the day before the cruise, in case of flight delays. I can book a hotel near the port for one night.
+Gordon: That's smart. Yes, please do that.
+#q Which cabin does the man choose? | A balcony cabin | An inside cabin | An ocean-view cabin | A suite
+#q What is included in the cruise price? | Meals, entertainment, and port fees | Drinks | Land excursions | Flights
+#q Why does the agent suggest arriving the day before? | In case of flight delays | Because hotels are cheaper | To visit Miami | Because the cruise leaves early
+#sec
+Agent: One more thing. I'd strongly recommend travel insurance. If one of you gets sick before or during the trip, it covers cancellations and medical costs outside Canada.
+Gordon: How much is it?
+Agent: For both of you, about two hundred and eighty dollars for the whole trip.
+Gordon: Okay, let's add it. Can I pay a deposit today?
+Agent: Yes, the deposit is five hundred dollars per person. The rest is due sixty days before departure.
+#q What does travel insurance cover? | Cancellations and medical costs | Lost luggage only | Drinks on board | Flight upgrades
+#q When is the rest of the payment due? | Sixty days before departure | Today | On the day of the cruise | After the trip
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Leah: Sunil, can I ask your advice about something?
+Sunil: Of course. What's up?
+Leah: It's about Brian on our team. In every meeting, he interrupts me before I can finish my point. Yesterday he did it three times. It's really frustrating.
+Sunil: I've noticed that too, actually. He does it to other people as well, not just you.
+Leah: I don't want to make a big deal of it, but I feel like my ideas aren't being heard.
+Sunil: Have you tried saying something in the moment? Something calm, like, "Sorry, Brian, I'd like to finish my point."
+Leah: I'm worried it would sound rude.
+Sunil: Not if you say it politely. Or you could talk to him privately after a meeting. He might not even realize he's doing it.
+Leah: That's true. I think I'll talk to him privately first.
+Sunil: Good idea. And if it doesn't change, you could mention it to our manager. She runs the meetings, so she could make sure everyone gets a turn.
+#q What is Leah's problem? | A co-worker interrupts her in meetings. | She is not invited to meetings. | Her manager ignores her emails. | She has too much work.
+#q What does Sunil say about Brian? | He interrupts other people too. | He only interrupts Leah. | He is the team leader. | He is new to the team.
+#q Why is Leah hesitant to speak up in the meeting? | She thinks it might sound rude. | She is afraid of Brian. | She doesn't speak English well. | Her manager doesn't allow it.
+#q What does Leah decide to do first? | Talk to Brian privately | Complain to the manager | Ignore the problem | Send Brian an email
+#q! How could the manager help, according to Sunil? | By making sure everyone gets a turn | By moving Brian to another team | By cancelling meetings | By speaking to Leah
+
+== L3
+#ctx You will hear a manager giving an orientation to new hotel employees.
+Manager: Good morning, everyone, and welcome to the Grand Harbour Hotel. I'm Dana, the human resources manager. You're joining us at a very busy time. We're expecting nearly full occupancy this summer.
+Manager: First, uniforms. You'll receive two sets today. The hotel cleans them for free; just drop them in the laundry bins in the staff locker room before your shift ends.
+Manager: Please use the staff entrance at the back of the building, not the main lobby. Your ID card opens the door and also records when you start and finish work, so always tap in and out.
+Manager: Every employee receives a free meal during each shift in the staff cafeteria on the lower level. You'll also get a discount of fifty percent at the hotel restaurant and spa, and you can book hotel rooms at a special staff rate.
+Manager: Guest privacy is extremely important. Never share a guest's room number with anyone, even if they say they're a family member. Send them to the front desk manager instead.
+Manager: Finally, you'll each be paired with an experienced staff member, called a buddy, for your first two weeks. Your buddy will show you around and answer any questions.
+#q Why is this a busy time for the hotel? | It expects nearly full occupancy. | It is renovating. | It is hiring many managers. | A conference is happening.
+#q What should employees do with dirty uniforms? | Put them in laundry bins in the locker room | Wash them at home | Return them to the manager | Throw them away
+#q What does the ID card record? | When employees start and finish work | Their uniform size | Their meal choices | Guest information
+#q What do employees receive during each shift? | A free meal | A bonus | A spa treatment | A parking pass
+#q What should employees do if someone asks for a guest's room number? | Send them to the front desk manager | Give the number if it is family | Call the police | Ignore the question
+#q What is a buddy? | An experienced employee who helps new staff | A security guard | A manager | A guest
+
+== L4
+#ctx You will hear a news report.
+Reporter: For the first time in four years, the small town of Shelburne, Nova Scotia, has a full-time family doctor.
+Reporter: Dr. Aisha Bello, who recently finished her training in Halifax, opened her practice in the town's medical centre this week. More than two thousand residents had been without a family doctor and were relying on emergency rooms and virtual appointments for care.
+Reporter: The town worked hard to attract her. It offered a signing bonus, a free apartment for the first year, and help finding a job for her husband, who is a teacher.
+Reporter: Dr. Bello says she chose Shelburne because she grew up in a small town in Nigeria and wanted to work in a close-knit community. She is accepting new patients, starting with seniors and families with young children.
+Reporter: The province hopes this approach will work in other rural communities that are struggling to find doctors.
+#q What is new in the town? | A full-time family doctor | A new hospital | A walk-in clinic | A school
+#q! How long was the town without a full-time family doctor? | Four years | Two years | One year | Ten years
+#q What did the town offer to attract the doctor? | A bonus, an apartment, and job help for her husband | A higher salary only | A free car | A new clinic building
+#q Why did Dr. Bello choose the town? | She wanted to work in a close-knit community. | It was close to Halifax. | She has family there. | It offered the highest salary.
+#q Who will she accept as patients first? | Seniors and families with young children | Students | Tourists | People with jobs
+
+== L5
+#ctx You will hear three co-workers planning a series of lunchtime talks.
+Rana: So, HR has agreed to let us organize a monthly lunch-and-learn series, where employees share skills or knowledge during lunch.
+Will: That's great. What kind of topics?
+Ivy: Anything really. I was thinking someone from IT could talk about online security. People keep falling for phishing emails.
+Rana: Good idea. And maybe someone could do a session on public speaking. A lot of people are nervous about presentations.
+Will: I could do one on Excel shortcuts. People are always asking me for help.
+Ivy: Perfect. How long should each session be?
+Rana: Forty-five minutes, so people have time to eat and get back to work.
+Will: Should it be in person or online?
+Ivy: Both. Some people work from home on Fridays, so we could stream it and record it.
+Rana: Good. And the company has agreed to provide lunch for the first three sessions to encourage people to come.
+Will: Free lunch will definitely help.
+Ivy: Should we survey everyone first about what topics they want?
+Rana: Yes, let's do that. Ivy, can you set up a quick online survey?
+Ivy: Sure. I'll send it out tomorrow.
+Will: And I'll book the large meeting room for the first Thursday of each month.
+Rana: Great. I'll ask IT about the online security talk.
+#q What is a lunch-and-learn? | A lunchtime session where employees share knowledge | A cooking class | A team-building trip | A training course after work
+#q Why does Ivy suggest a session on online security? | People keep falling for phishing emails. | IT asked for it. | It is required by law. | The company was hacked.
+#q What will Will talk about? | Excel shortcuts | Public speaking | Online security | Healthy eating
+#q! How long will each session be? | Forty-five minutes | An hour | Thirty minutes | Two hours
+#q Why will sessions also be streamed? | Some people work from home on Fridays. | The room is too small. | Managers prefer it. | It is cheaper.
+#q What has the company agreed to do? | Provide lunch for the first three sessions | Pay the speakers | Give employees time off | Buy new equipment
+#q What will Ivy do tomorrow? | Send out a survey | Book the room | Contact IT | Order lunch
+#q When will the sessions take place? | On the first Thursday of each month | Every Friday | Every Monday | On the last day of the month
+
+== L6
+#ctx You will hear a discussion on a radio program about fining parents when children skip school.
+Host: Some countries fine parents if their children regularly miss school without a good reason. Should Canada do the same? I'm joined by Martin Lefebvre, a school principal, and Dana Hughes, a family support worker.
+Martin: Attendance is a serious problem in some of our schools. Since the pandemic, the number of students who are absent more than ten percent of the time has nearly doubled. Students who miss a lot of school fall behind, and it's very hard for them to catch up. I think fines could send a clear message that school is not optional.
+Dana: I understand the concern, but in my experience, fines would mostly hurt families who are already struggling. When children miss school regularly, there's usually a deeper reason: anxiety, bullying, a parent's illness, or a family that can't afford transportation. A fine doesn't solve any of those problems.
+Martin: That's often true. But some parents simply don't see attendance as important, and nothing else seems to work.
+Dana: In those cases, I think meeting with families and understanding the situation works better. Some schools have hired attendance workers who visit families at home. The results have been very positive.
+Martin: We tried that at our school last year, and attendance improved. But it requires money for staff.
+Dana: Definitely. But it's cheaper in the long run than students dropping out.
+Martin: I suppose fines should be a last resort, not the first step.
+#q What problem does Martin describe? | More students are frequently absent. | Students are failing exams. | Teachers are leaving. | Schools are too crowded.
+#q Why does Martin think fines might help? | They show that school is not optional. | They raise money for schools. | Parents asked for them. | They reduce class sizes.
+#q What does Dana say is usually behind regular absences? | A deeper problem in the student's life | Laziness | Poor teachers | Bad weather
+#q What approach does Dana recommend? | Meeting with families to understand the situation | Fining all parents | Suspending students | Ignoring the problem
+#q What did Martin's school try last year? | Attendance workers visiting families | Fines for parents | Shorter school days | Online classes
+#q What is Martin's final opinion? | Fines should be a last resort. | Fines should be used immediately. | Fines are always wrong. | Schools should close earlier.
+
+== R1
+#passage
+Dear Residents of Willow Court,
+We are pleased to announce that the laundry room on the ground floor will be upgraded with new washers and dryers on Monday, May 12. The new machines are more energy-efficient and will use about thirty percent less water.
+With the new machines, we are also changing how you pay. Instead of coins, the machines will use a mobile app called LaundryPal. You can download the app for free, add money with a credit card or debit card, and start a machine by scanning the code on it. The app will also send you a notification when your laundry is finished, so you don't have to wait in the laundry room.
+Residents who don't have a smartphone can buy a reloadable laundry card from the building office. The card can be topped up with cash during office hours.
+Prices will remain the same: $2.50 per wash and $2.00 per dry.
+The laundry room will be closed on May 12 from 8:00 a.m. to 6:00 p.m. while the new machines are installed. We recommend doing your laundry before that day.
+Please contact the building office if you have any questions or need help setting up the app.
+Sincerely,
+Willow Court Management
+#q What is the main purpose of the letter? | To announce new laundry machines and payment system | To increase laundry prices | To close the laundry room permanently | To ask residents to use less water
+#q What is one advantage of the new machines? | They use less water. | They are faster. | They are larger. | They are free.
+#q How will residents pay with the new system? | Through a mobile app or a laundry card | With coins | With cash at the office only | By adding charges to rent
+#q What will the app do? | Notify residents when laundry is finished | Schedule cleaning of the room | Order detergent | Report broken machines automatically
+#q What can residents without smartphones do? | Buy a reloadable laundry card | Use coins | Ask a neighbour | Go to a laundromat
+#q When will the laundry room be closed? | During installation on May 12 | Every Monday | For one week | On weekends
+#resp
+Dear Management,
+Thank you for the information about the new laundry machines. I'm happy that they will [7] less water.
+However, I'm a little worried about the app. My elderly mother, who lives in unit 104, doesn't [8] a smartphone. She also can't come to the office during the day because she [9] at a daycare until 5 p.m. Would it be possible for someone to [10] her card in the evening?
+Also, will the app work if our building's Wi-Fi is down? Sometimes the [11] is very weak in the basement.
+Thank you,
+Michael Ng
+#b 7 | use | waste | need | heat
+#b 8 | own | sell | want | break
+#b 9 | volunteers | sleeps | shops | eats
+#b 10 | top up | throw away | lose | design
+#b 11 | signal | water | light | heat
+
+== R2
+#diagram
+<div class="dg"><h3>Green Valley Golf Centre — Driving Range &amp; Lessons</h3>
+<table><tr><th>Service</th><th>Price</th><th>Details</th></tr>
+<tr><td>Small bucket</td><td>$12</td><td>40 balls</td></tr>
+<tr><td>Large bucket</td><td>$20</td><td>80 balls</td></tr>
+<tr><td>Club rental</td><td>$5</td><td>One club</td></tr>
+<tr><td>Private lesson</td><td>$75</td><td>45 minutes with a pro</td></tr>
+<tr><td>Beginner group clinic</td><td>$150</td><td>4 weekly sessions, max 6 people, clubs included</td></tr>
+</table><p>Range open 7 a.m.–9 p.m. Lights after 7 p.m.<br>Juniors (under 16): half price on buckets. Lessons cancelled with less than 24 hours' notice are charged in full.</p></div>
+#email
+Hi Jamie,
+I've decided to finally learn golf! Since I don't own any clubs yet, I signed up for the [1], because clubs are included.
+It's only [2] people per group, so I should get lots of help from the instructor.
+I'll go for four weeks, and it costs [3] in total.
+After the clinic, I'd like to practise at the range. My son is twelve, so he can come with me and get a [4] bucket for half price.
+I like that the range has lights, so we can practise in the evenings until [5].
+See you soon,
+Pierre
+#b 1 | beginner group clinic | private lesson | club rental | large bucket
+#b 2 | six | four | eight | ten
+#b 3 | $150 | $75 | $300 | $20
+#b 4 | junior | large | private | free
+#b 5 | 9 p.m. | 7 p.m. | 10 p.m. | 8 p.m.
+#q How many balls are in a large bucket? | 80 | 40 | 60 | 100
+#q How much would a person pay for a large bucket and one rental club? | $25 | $20 | $17 | $32
+#q What happens if someone cancels a lesson 12 hours before? | They pay the full price. | They get a full refund. | They pay half. | They can reschedule for free.
+
+== R3
+#passage
+A. Ice wine is a sweet dessert wine made from grapes that have frozen naturally on the vine. Canada, especially the Niagara region of Ontario and the Okanagan Valley in British Columbia, is the world's largest producer. Canadian ice wine has won many international awards.
+B. Making ice wine is difficult and risky. Grapes must stay on the vine long after the normal harvest, often until December or January. During this time, birds, animals, and bad weather can destroy the crop. By law, the grapes must be picked when the temperature is minus eight degrees or colder, often in the middle of the night.
+C. When frozen grapes are pressed, most of the water stays behind as ice. Only a small amount of very sweet, concentrated juice comes out. As a result, one grape vine may produce enough for only one small bottle, which is why ice wine is expensive.
+D. Ice wine is popular with tourists, and many wineries hold winter festivals with tastings, food pairings, and outdoor events. A large share of Canadian ice wine is exported, especially to countries in Asia, where it is a popular gift.
+#s Grapes must be picked at a very low temperature. | B
+#s Canada produces more ice wine than any other country. | A
+#s Much of the ice wine is sold to other countries. | D
+#s Only a little juice can be pressed from frozen grapes. | C
+#s Animals may eat the grapes before they are picked. | B
+#s Wineries hold winter events for visitors. | D
+#s Ice wine is made from grapes frozen on the vine. | A
+#s Ice wine costs a lot because so little is produced. | C
+#s Ice wine is made mostly from apples. | E
+
+== R4
+#passage
+Leaving the City: Why Some Canadians Are Moving to Small Towns
+For decades, young Canadians moved from small towns to big cities in search of jobs and opportunities. Recently, some are moving in the opposite direction. Data shows that many small towns in Ontario, Nova Scotia, and British Columbia have grown faster than large cities in recent years.
+The main reason is housing costs. In cities like Toronto and Vancouver, the average home price is far beyond what many families can afford. In smaller towns, people can often buy a house with a yard for the price of a small apartment in the city.
+Remote work has also made the change possible. Since the pandemic, many companies allow employees to work from home, at least part of the time. This means people no longer need to live close to the office.
+However, the move is not always easy. Some small towns have limited health care, few public transit options, and slower internet. Newcomers from the city sometimes find it hard to make friends in communities where people have known each other for generations. Local residents also worry that rising demand is making housing less affordable for them.
+Community planner Eric Thompson says towns should plan for growth. "Newcomers can bring energy and new businesses," he says. "But towns need to invest in services and housing so that everyone benefits."
+#q What trend does the article describe? | Some Canadians are moving to small towns. | Small towns are shrinking. | More people are moving to Toronto. | Young people are moving abroad.
+#q What is the main reason for the trend? | Lower housing costs | Better schools | Higher salaries | Cleaner air
+#q How has remote work affected the trend? | People don't need to live near the office. | People prefer to work in offices. | Companies have moved to small towns. | Internet in small towns has improved.
+#q What challenge do some newcomers face? | Making friends | Finding schools | Learning French | Paying higher taxes
+#q What does Eric Thompson recommend? | Towns should invest in services and housing. | Towns should stop newcomers. | Cities should lower prices. | People should stay in cities.
+#comment
+We moved from Toronto to a small town near Owen Sound two years ago. We sold our tiny condo and [6] a house with a big garden. My husband works from home, and I found a job at the local [7]. The biggest surprise was how [8] it was to meet people at first. Everyone seemed to know each other already. Joining the volunteer fire department helped my husband a lot. I agree with the planner, though. Since we moved, house prices here have [9] a lot, and some young locals can't afford to stay. Towns need to plan [10].
+#b 6 | bought | rented | built | sold
+#b 7 | school | airport | subway | stadium
+#b 8 | difficult | easy | fun | boring
+#b 9 | risen | fallen | stopped | changed
+#b 10 | carefully | quickly | rarely | badly
+
+== W1
+#title A Missing Final Paycheque
+#info You recently left your job at a restaurant to start a new job. It has been a month since your last day, and you still haven't received your final paycheque.
+#task Write an email to your former manager in about 150-200 words. Your email should do the following things:
+#point Explain when you worked there and when you left.
+#point Describe the problem with your final pay.
+#point Say what you would like your former manager to do.
+#sample
+Dear Mr. Russo,
+I hope you and the team are doing well. I worked as a server at Bella Cucina from March 2023 until my last shift on September 30 of this year. As you know, I gave two weeks' notice because I accepted a full-time position at a hotel.
+I am writing because I have not yet received my final paycheque, which should include my last two weeks of work and my vacation pay. Normally, we are paid every second Friday, so I expected to receive the payment by October 13. It has now been a month since I left, and nothing has been deposited into my bank account. I sent a text message to the office two weeks ago, but I did not receive a reply.
+I am sure this is just an oversight, but I need this money to pay my rent and bills. According to provincial employment law, final pay must be provided within a certain time after an employee leaves.
+I would appreciate it if you could check with the payroll company and arrange the payment as soon as possible. Please let me know when I can expect it.
+Thank you, and I enjoyed working with you.
+Sincerely,
+Jasmine Chen
+== W2
+#title Transit Expansion
+#info Your city has funding to improve public transit. The city is asking residents to choose between two projects.
+#optA Extend the subway line by three stations into the suburbs.
+#optB Increase bus service across the city so buses come more often.
+#sample
+I would choose Option B, increasing bus service across the city.
+My main reason is that more frequent buses would help people in every neighbourhood, not just those near the new subway stations. Right now, many buses only come every thirty minutes, especially in the evenings and on weekends. If you miss one, you have to wait a long time, which makes transit inconvenient. More frequent service would make buses a real alternative to driving for thousands of residents.
+Second, improving bus service is much faster and cheaper than building a subway. A subway extension could take ten years to complete and might cost billions of dollars. Adding more buses and drivers could happen within a year, and people would see the benefits right away.
+I understand that a subway is faster and can carry many more people, and the suburbs are growing. However, the city could add express bus routes to the suburbs in the meantime. For these reasons, I believe increasing bus service is the most practical and helpful choice.
+
+== S1
+#text A friend of yours has just moved to Canada and is nervous about driving in snow for the first time. Give your friend some advice.
+#sample
+Driving in snow can be scary at first, but with some preparation, you'll be fine. First, make sure your car has winter tires. They grip the road much better than all-season tires, and in some provinces, they're required. Second, drive slowly and leave much more space between you and the car in front, about three times more than in summer, because it takes longer to stop on ice. Third, brake and turn gently. Sudden movements can make the car slide. If you do start to slide, don't panic. Take your foot off the gas and steer in the direction you want to go. Fourth, clean all the snow off your car before driving, including the roof and lights. And keep an emergency kit in the car with a blanket, a shovel, a snow brush and some snacks. Finally, if the weather is really bad, it's okay to just stay home.
+== S2
+#text Talk about a time when you changed your mind about something important. Describe what happened.
+#sample
+For many years, I was sure I never wanted to live in a big city. I grew up in a small village in Portugal, and I loved the quiet life, knowing all my neighbours and being close to nature. When I got a job offer in Toronto, I almost refused it, because I thought I would hate the noise and crowds. My sister convinced me to try it for one year. At first, it was hard. Everything was fast, and I felt lonely. But slowly, I started to discover things I loved. I joined a Portuguese community centre and made friends. I found beautiful parks and ravines, and I loved trying food from all over the world. After a year, I realized I didn't want to leave. Now, six years later, I still live in Toronto. That experience taught me that sometimes you need to try something before you can truly judge it.
+== S3
+#scene bg=indoor
+🖼️ 20 30 40
+🖼️ 50 30 40
+🗿 80 50 40
+👩 30 64 40
+👨 54 66 40
+🧒 70 72 30
+🪑 10 74 30
+#sample
+This picture shows an art gallery or museum. On the walls, there are two large framed paintings, and on the right side, there's a sculpture on display. In front of the paintings, a woman and a man are standing and looking at the artwork. They seem interested, maybe discussing what they think the painting means. On the right, a child is standing near the sculpture, maybe looking at it with curiosity. On the left side, there's a bench where visitors can sit and rest. Overall, it looks like a quiet, peaceful place. People are walking slowly and taking their time to look at the art. I imagine it's a weekend, and families and couples have come to enjoy an exhibition together.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+👴 40 58 44
+🛍️ 48 64 26
+🚦 76 30 40
+🚗 84 64 50
+🦺 24 52 36
+#sample
+In this picture, an elderly man is crossing the street, carrying a heavy grocery bag. He's walking slowly, and he's only about halfway across. The traffic light on the corner looks like it's about to change, and there's a car waiting, ready to go. On the left side of the picture, there's a crossing guard or a worker in a safety vest. I think the light will change before the man reaches the other side. The driver might honk, which would make the man nervous. Then the crossing guard will probably step into the street, hold up a hand to stop the car, and help the man finish crossing safely. Maybe the guard will even carry his bag for him. The driver will wait patiently once they understand the situation. In the end, the man will get home safely, and he'll probably thank the guard for helping him.
+== S5
+#scenario You and your partner are planning New Year's Eve. Two ideas have been suggested. Choose the one you prefer.
+#a Home Party | Invite ten friends for dinner and games at your apartment.
+#b Downtown Fireworks | Go to the free fireworks celebration downtown with thousands of people.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know the downtown fireworks are exciting, and it's a big celebration. But I think a party at home would be a much better way to start the new year. First, think about the weather. It's usually minus fifteen on New Year's Eve, and we'd be standing outside for hours in the crowd. Last time we went, we couldn't feel our toes. At home, we'll be warm and comfortable. Second, getting home after the fireworks is a nightmare. The trains are packed, taxis are impossible to find, and it took us almost two hours last year. Third, we'd actually get to spend time with our friends. In a huge crowd, you can barely talk to anyone. At home, we can cook a nice dinner, play games and catch up. And we can still watch the fireworks on TV at midnight. We could even step out on the balcony and see some of them from there.
+== S6
+#situation A co-worker has presented your ideas in meetings as if they were their own several times. Your manager seems to think your co-worker came up with them.
+#a Talk to your co-worker about the problem.
+#b Talk to your manager about the situation.
+#sample
+Hey, Chris, do you have a few minutes? I wanted to talk about something that's been bothering me. In the last two team meetings, you presented the ideas about the new client newsletter and the social media schedule. Those were ideas I shared with you over lunch the week before, and I was planning to present them myself. I'm sure you didn't mean any harm, and maybe you thought we were working on them together. But it was a bit frustrating, because our manager now thinks they were your ideas. I'd really like us to work well together, and I'm happy to collaborate on projects. But in the future, could we agree to mention who came up with an idea when we present it? For example, you could say, "Building on Anna's idea." That way, we both get credit for our work. Does that sound fair?
+== S7
+#q Some people think high school students should have part-time jobs, while others think they should focus only on school. What is your opinion? Explain your reasons.
+#sample
+In my opinion, having a part-time job during high school can be very good for students, as long as it doesn't take too many hours. My first reason is that it teaches responsibility. Students learn to show up on time, follow instructions and work with others, skills that are useful for the rest of their lives. Second, earning their own money helps students understand its value. When you work four hours to buy a new pair of shoes, you think more carefully about how you spend money. Many students can also start saving for college or university. Third, a part-time job gives experience that looks good on future job applications. However, school should still come first. If students work more than about ten or fifteen hours a week, their grades and sleep can suffer. So I believe a few hours a week, mostly on weekends, is the right balance.
+== S8
+#text Your friend wants to cook healthy meals but has very little time on weekdays. You found the item below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🍲 46 50 80
+⏲️ 78 64 30
+#sample
+Hi, I'm at the kitchen store, and I found something I think would be perfect for you: a slow cooker. It's oval-shaped, about the size of a big shoebox, and it holds six litres, so it's enough for a family meal with leftovers. The outside is stainless steel, and inside there's a heavy ceramic pot that you can take out and put in the dishwasher. It has a glass lid, so you can see the food cooking without opening it. On the front, there's a digital panel where you can choose low or high heat and set a timer for up to twenty hours. When the time is finished, it switches to a keep-warm setting automatically. So you could put in vegetables, chicken and spices in the morning, go to work, and come home to a hot dinner. It's seventy-nine dollars, and it comes with a small recipe book. What do you think?

@@ -1,0 +1,295 @@
+@title Practice Test 35
+@speakers Narrator:N Agent:M Heather:F Lisa:F Marco:M Realtor:F Reporter:M Cam:M Jess:F Raj:M Host:F Ben:M Shirin:F
+
+== L1
+#ctx You will hear a conversation between a woman and an agent at a cleaning company.
+#sec
+Agent: Sparkle Home Cleaning, how can I help?
+Heather: Hi. I'm looking for someone to clean my house every two weeks. I've just started a new job, and I don't have time anymore.
+Agent: Of course. How big is your home?
+Heather: It's a three-bedroom house with two bathrooms.
+Agent: For a home that size, a regular cleaning takes about three hours with two cleaners. That's one hundred and forty dollars per visit.
+Heather: What's included?
+#q Why does the woman want a cleaning service? | She has started a new job. | She is moving. | She hurt her back. | She is having a party.
+#q How often does she want cleaning? | Every two weeks | Every week | Once a month | Every day
+#q! How long does a regular cleaning take for her home? | About three hours | About two hours | About one hour | About five hours
+#sec
+Agent: Dusting, vacuuming, mopping floors, cleaning the kitchen and bathrooms, and making beds. Inside the oven and fridge are extra, at twenty-five dollars each.
+Heather: Okay. I'd also like a deep clean for the first visit. The house hasn't been properly cleaned in a while.
+Agent: That's a good idea. A deep clean includes baseboards, inside cupboards, and windows. It takes about six hours and costs two hundred and sixty dollars. After that, regular visits are much easier.
+Heather: Do I need to provide cleaning products?
+Agent: No, we bring everything. All our products are environmentally friendly. If anyone in your home has allergies, let us know, and we'll use fragrance-free products.
+#q What is extra in a regular cleaning? | Cleaning inside the oven and fridge | Vacuuming | Cleaning bathrooms | Making beds
+#q What does a deep clean include? | Baseboards, cupboards, and windows | Laundry and ironing | Garden work | Carpet replacement
+#q What does the agent say about products? | The company brings environmentally friendly products. | The customer must buy them. | Products cost extra. | Only strong chemicals are used.
+#sec
+Heather: My son has asthma, so fragrance-free would be best. Do I need to be home?
+Agent: Not necessarily. Many customers give us a key or a door code. Our cleaners are insured and have passed background checks.
+Heather: That's reassuring. Can you start next Wednesday?
+Agent: Yes. Our team can be there at nine. I'll email you the details.
+#q Why does the woman ask for fragrance-free products? | Her son has asthma. | She doesn't like smells. | She has a dog. | She is pregnant.
+#q What does the agent say about the cleaners? | They are insured and have passed background checks. | They are all new. | They work only on weekends. | They need the customer to be home.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Lisa: Marco, would you take a salsa class with me? The community centre is starting a beginner course next month.
+Marco: Salsa? I'm a terrible dancer. I have no rhythm at all.
+Lisa: That's what beginner classes are for! Nobody will be an expert. And it's a great workout.
+Marco: How long is the course?
+Lisa: Eight weeks, every Tuesday from seven to eight-thirty. It's ninety dollars per person, or one fifty for a couple.
+Marco: We're not a couple, though.
+Lisa: Ha, I know. But they said friends who sign up together can get the couple price.
+Marco: Hmm. Seventy-five each is reasonable. What should I wear?
+Lisa: Comfortable clothes and shoes with smooth soles, so you can turn easily. Running shoes are too grippy.
+Marco: I have some old dress shoes. Okay, I'll try it. But if I step on your feet, it's your fault for inviting me.
+Lisa: Deal. I'll register us both tonight.
+#q What does Lisa invite Marco to do? | Take a salsa class | Go to a party | Join a gym | Watch a dance show
+#q Why is Marco unsure? | He thinks he is a bad dancer. | He is busy on Tuesdays. | It is too expensive. | He doesn't like music.
+#q! How much will each of them pay? | Seventy-five dollars | Ninety dollars | One hundred and fifty dollars | Eight dollars
+#q What kind of shoes does Lisa recommend? | Shoes with smooth soles | Running shoes | Boots | Sandals
+#q What will Lisa do tonight? | Register them both | Buy new shoes | Practise dancing | Call the instructor
+
+== L3
+#ctx You will hear a real estate agent speaking at an open house.
+Realtor: Hi, everyone, and welcome to 48 Birch Lane. I'm Shirin Ahmadi, the listing agent. Please feel free to look around. I'll give you a quick overview first.
+Realtor: This is a four-bedroom family home built in 1995. The sellers have lived here for twenty years, and they've taken excellent care of it. The kitchen was renovated three years ago, and the roof was replaced last summer.
+Realtor: The basement is finished and has a separate entrance, so it could be used as a rental suite to help with the mortgage. Please note that you'd need a permit from the city to rent it legally.
+Realtor: The back yard is large and backs onto a park, so there are no neighbours behind you. There's also an elementary school about a five-minute walk away.
+Realtor: The asking price is eight hundred and ninety-nine thousand dollars. The sellers will review all offers next Monday evening.
+Realtor: Please take off your shoes when you go upstairs, and if you have questions, I'll be here in the kitchen. There's a sheet with all the details on the counter.
+#q! When was the house built? | In 1995 | Twenty years ago | Three years ago | Last summer
+#q What was replaced last summer? | The roof | The kitchen | The windows | The furnace
+#q What is special about the basement? | It has a separate entrance. | It has a pool. | It is unfinished. | It has two kitchens.
+#q What would be needed to rent the basement legally? | A city permit | A new kitchen | The sellers' permission | A larger door
+#q What is behind the back yard? | A park | A school | A busy road | Neighbours' houses
+#q When will the sellers review offers? | Next Monday evening | Today | At the end of the month | Tomorrow morning
+
+== L4
+#ctx You will hear a news report.
+Reporter: A sudden snowstorm left more than two hundred travellers stranded in the small town of Rogers Pass, British Columbia, on Tuesday, after the highway was closed due to avalanche risk.
+Reporter: With only one hotel in the area, the local school opened its gym as an emergency shelter. Volunteers set up cots and blankets, and a local restaurant provided hot soup and sandwiches for free.
+Reporter: Many travellers were truck drivers and families heading home after the holidays. One mother said her children treated it like a big sleepover, playing games in the gym until midnight.
+Reporter: The highway reopened on Wednesday afternoon, after crews used explosives to safely trigger small avalanches and clear the snow.
+Reporter: Officials are reminding drivers to check road conditions before travelling through mountain passes in winter and to carry emergency supplies, including food, water, and warm clothing.
+#q Why were the travellers stranded? | The highway closed due to avalanche risk. | Their cars broke down. | Flights were cancelled. | A bridge collapsed.
+#q Where did the travellers stay? | In a school gym | In the hotel | In their cars | At a church
+#q Who provided free food? | A local restaurant | The government | The travellers | The school
+#q How did one mother describe her children's reaction? | They treated it like a big sleepover. | They were very scared. | They cried all night. | They wanted to go home.
+#q What did crews do before reopening the highway? | Triggered small avalanches safely | Built a tunnel | Waited for spring | Closed the town
+
+== L5
+#ctx You will hear three co-workers organizing a team volunteer day.
+Cam: Our company gives each team one paid day per year to volunteer. We need to choose what to do.
+Jess: I'd love to help at the animal shelter. They always need people to walk dogs and clean.
+Raj: The shelter is nice, but they can only take five volunteers at a time. We're twelve people.
+Cam: What about Habitat for Humanity? They build affordable homes, and they take large groups.
+Jess: That sounds fun, but don't you need construction skills?
+Raj: No, they train you on the day. My brother did it with his company, and they spent the day painting and installing floors.
+Cam: There's one problem. They require everyone to wear steel-toe boots. Not everyone has those.
+Raj: My brother said they lend boots if you call ahead and tell them your sizes.
+Jess: Okay, I'm convinced. When should we go?
+Cam: They have group dates in May and June. May is our busiest month, so June would be better.
+Raj: I'll contact them and book a date in June.
+Jess: I'll collect everyone's boot sizes.
+Cam: And I'll check with our manager that the date is approved.
+#q How many paid volunteer days does each team get? | One per year | One per month | Two per year | Five per year
+#q Why is the animal shelter not a good choice? | It can only take five volunteers at once. | It is too far away. | It is closed in summer. | It needs experienced people.
+#q! What does Habitat for Humanity do? | Builds affordable homes | Feeds the homeless | Cleans parks | Teaches children
+#q What did Raj's brother's team do? | Painted and installed floors | Built a roof | Planted trees | Cooked meals
+#q What safety equipment is required? | Steel-toe boots | Hard hats only | Gloves only | Safety glasses only
+#q How can the team get boots? | Borrow them by calling ahead | Buy them from the company | Bring their own only | Rent them from a store
+#q Why does Cam prefer June? | May is their busiest month. | The weather is better. | It is cheaper. | Their manager is away in May.
+#q What will Jess do? | Collect boot sizes | Book the date | Ask the manager | Call the shelter
+
+== L6
+#ctx You will hear a discussion on a radio program about requiring grocery stores to donate unsold food.
+Host: In France, large supermarkets are required by law to donate unsold food that is still safe to eat. Should Canada do the same? I'm joined by Ben Okafor, director of a food bank, and Shirin Rahman, who manages a grocery store.
+Ben: Food banks across Canada are seeing record demand. At the same time, millions of tonnes of edible food are thrown away by stores every year. A donation law would help solve both problems. In France, food donations increased significantly after the law was introduced.
+Shirin: Many grocery stores already donate. My store sends bread, produce, and dairy to local charities every week. The problem isn't that stores don't want to donate. It's the logistics. Food needs to be picked up quickly and stored properly, especially fresh and frozen items.
+Ben: That's true. Many small food banks don't have refrigerated trucks or enough freezer space. If there's a law, the government would also need to fund that equipment.
+Shirin: Exactly. Without that support, the law could just create more paperwork for stores and more pressure for charities that can't handle it.
+Ben: I'd also add that stores should be protected from legal responsibility if they donate in good faith. Some stores worry they'll be sued if someone gets sick.
+Shirin: Most provinces already have laws that protect donors, but many store managers don't know about them. Better information would help.
+Host: So you both support more donations, but with conditions?
+Ben: Yes. A law could work, but only with investment in food bank capacity.
+#q What happened in France after the law was introduced? | Food donations increased. | Stores closed. | Food prices rose. | Food banks closed.
+#q What does Shirin say is the main problem? | The logistics of moving and storing food | Stores don't want to donate | Customers complain | Food is unsafe
+#q What do many small food banks lack, according to Ben? | Refrigerated trucks and freezer space | Volunteers | Clients | Buildings
+#q What does Shirin worry the law might create without support? | More paperwork and pressure on charities | More food waste | Higher prices | Job losses
+#q What does Ben say about legal responsibility? | Stores should be protected if they donate in good faith. | Stores should be responsible for all donated food. | Charities should be sued. | There are no laws about it.
+#q What do both speakers agree on? | A law could work with investment in food banks. | A law would never work. | Stores already donate enough. | Food banks should close.
+
+== R1
+#passage
+Dear Families,
+Our preschool class will be going on a field trip to Riverside Farm on Thursday, May 22. The children have been learning about farm animals, and this trip will give them a chance to see cows, goats, chickens, and horses up close.
+We will leave the daycare by school bus at 9:30 a.m. and return by 2:00 p.m. Please make sure your child arrives no later than 9:00 a.m. that day. Children who arrive after the bus has left will stay at the daycare with another class.
+Each child should bring a packed lunch in a bag with their name on it, a water bottle, and a sun hat. Please also put sunscreen on your child before they arrive. We recommend closed-toe shoes, as the farm can be muddy.
+For safety, we need four parent volunteers to join us. Each volunteer will be responsible for a small group of three children. Volunteers must have a current criminal record check on file with the daycare.
+The trip costs $12 per child, which covers the bus and farm admission. Please return the signed permission form and payment by Friday, May 16.
+If your child has allergies to animals, hay, or certain foods, please let us know as soon as possible.
+Thank you,
+Ms. Ortega and Mr. Liu
+#q What is the main purpose of the letter? | To give information about a field trip | To announce a new teacher | To ask for donations | To cancel classes
+#q Why are the children going to the farm? | They have been learning about farm animals. | It is the end of the year. | Parents asked for it. | It is free.
+#q What happens to children who arrive late? | They stay with another class. | Their parents must drive them. | They wait for the next bus. | They go home.
+#q What should children bring? | A packed lunch, water bottle, and sun hat | Money for lunch | Rubber boots only | A camera
+#q What must parent volunteers have? | A current criminal record check | A driver's licence | First-aid training | Farm experience
+#q What does the $12 fee cover? | The bus and farm admission | Lunch | A souvenir | Snacks
+#resp
+Dear Ms. Ortega and Mr. Liu,
+Thank you for organizing the farm trip. Leo is very [7] about seeing the horses.
+I would like to volunteer as one of the parents. My criminal record check is already on [8] from when I helped at the winter party.
+I also wanted to let you know that Leo is [9] to hay. He usually sneezes and gets itchy eyes. His doctor said it's mild, but I'll give him his allergy medicine before he [10]. Could you make sure he doesn't play in the hay barn?
+I've attached the signed form, and I'll pay the $12 [11] the end of the week.
+Best regards,
+Sarah Bennett
+#b 7 | excited | worried | bored | angry
+#b 8 | file | sale | hold | time
+#b 9 | allergic | close | used | similar
+#b 10 | arrives | sleeps | eats | leaves
+#b 11 | by | since | until | from
+
+== R2
+#diagram
+<div class="dg"><h3>QuickTire — Winter Tire Packages</h3>
+<table><tr><th>Package</th><th>Price (set of 4)</th><th>Includes</th></tr>
+<tr><td>Economy</td><td>$520</td><td>Tires only</td></tr>
+<tr><td>Standard</td><td>$720</td><td>Tires + installation</td></tr>
+<tr><td>Complete</td><td>$1,040</td><td>Tires on steel rims + installation</td></tr>
+<tr><td>Seasonal storage</td><td>$80 per season</td><td>Cleaning and storage of off-season tires</td></tr>
+</table><p>Installation only (customer's own tires): $60. Tires on rims can be swapped in 20 minutes; tires without rims take about 1 hour.<br>Book before October 31 and save 10% on any package.</p></div>
+#email
+Hi Ollie,
+I finally bought winter tires for my car. I chose the [1] package because it includes rims. That way, changing tires each season will only take about [2].
+Because I booked in early October, I saved [3].
+My garage is full, so I'll also pay [4] to store my summer tires at the shop.
+If you already have winter tires, you only need to pay [5] for installation.
+Talk soon,
+Jen
+#b 1 | Complete | Economy | Standard | Seasonal
+#b 2 | 20 minutes | one hour | two hours | ten minutes
+#b 3 | 10% | $10 | 20% | $60
+#b 4 | $80 | $60 | $520 | $40
+#b 5 | $60 | $80 | $520 | nothing
+#q Which package does not include installation? | Economy | Standard | Complete | None of them
+#q How much would the Standard package cost with the early booking discount? | $648 | $720 | $520 | $700
+#q How long does it take to install tires without rims? | About one hour | 20 minutes | 10 minutes | Two hours
+
+== R3
+#passage
+A. A time capsule is a container filled with objects and messages, sealed and buried or stored so that people in the future can open it. Many Canadian schools, towns, and companies have created time capsules to mark important anniversaries.
+B. Typical items include newspapers, photographs, letters, coins, and everyday objects like a phone or a popular toy. People often write letters to the future, describing their lives and making predictions about what the world will be like.
+C. Preserving the contents is a challenge. Moisture is the biggest enemy, as it can destroy paper and photographs. Experts recommend using airtight metal or plastic containers and avoiding objects that contain batteries or food, which can leak or rot. Digital files are also risky, because the technology needed to open them may no longer exist.
+D. Sometimes, time capsules are forgotten. Some towns have lost track of where their capsules were buried. To prevent this, many organizations now register their time capsules in online databases and place a clear marker at the location with the date it should be opened.
+#s Some time capsules have been lost. | D
+#s People often write letters to the future. | B
+#s Moisture can damage the contents. | C
+#s Time capsules are often made for anniversaries. | A
+#s Digital files may be impossible to open later. | C
+#s Some organizations register their capsules online. | D
+#s Everyday objects are often included. | B
+#s Capsules are sealed for people in the future. | A
+#s Most time capsules are opened after only one year. | E
+
+== R4
+#passage
+Unplugging: The Rise of Digital Detox Retreats
+For many Canadians, the first thing they do in the morning and the last thing they do at night is check their phones. Studies suggest that the average adult spends more than four hours a day on a smartphone. In response, a growing number of resorts and retreat centres are offering "digital detox" holidays, where guests give up their devices for several days.
+At these retreats, phones are often locked away when guests arrive. Instead of scrolling through social media, guests hike, practise yoga, cook meals together, or simply read and rest. Some retreats also offer workshops on building healthier technology habits.
+Many participants say the experience helps them feel calmer and more present. They notice that they sleep better and enjoy conversations more. Some say the first day is the hardest, as they keep reaching for a phone that isn't there.
+Critics point out that these retreats can be expensive, sometimes costing over a thousand dollars for a weekend. They also question whether the benefits last after guests return home.
+Psychologist Dr. Rebecca Nolan suggests that people don't need a retreat to change their habits. "Try small steps," she says. "Keep your phone out of the bedroom, turn off notifications, or choose one evening a week without screens. You'll get many of the same benefits for free."
+#q How much time does the average adult spend on a smartphone daily? | More than four hours | About one hour | About two hours | More than eight hours
+#q What happens to phones at many retreats? | They are locked away. | They are used only for photos. | They are sold. | They are allowed only at night.
+#q What do many participants report? | Feeling calmer and sleeping better | Feeling bored | Wanting to buy new phones | Working more efficiently
+#q What criticism is mentioned? | Retreats can be expensive. | Retreats are too short. | Retreats are dangerous. | Retreats are too busy.
+#q What does Dr. Nolan suggest? | Small changes at home | Going to a retreat every month | Giving up phones permanently | Using phones only at work
+#comment
+I went on a digital detox weekend last fall, and I have to admit, the first day was [6]. I kept [7] my pocket for my phone. But by the second day, I felt so relaxed. I slept nine hours and had long conversations with people I'd just met. Since coming home, I've followed Dr. Nolan's advice. I keep my phone in the kitchen at night and [8] most notifications. I don't think you need an expensive retreat, but it was a good way to [9] how much I depended on my phone. Now I feel more in [10].
+#b 6 | difficult | wonderful | boring | relaxing
+#b 7 | checking | emptying | washing | closing
+#b 8 | turned off | turned on | read | answered
+#b 9 | realize | forget | ignore | prove
+#b 10 | control | trouble | danger | debt
+
+== W1
+#title A Billing Error
+#info You subscribe to a monthly magazine. You recently noticed that you were charged twice for the same month on your credit card.
+#task Write an email to the magazine's customer service department in about 150-200 words. Your email should do the following things:
+#point Explain your subscription.
+#point Describe the billing problem.
+#point Say what you would like the company to do.
+#sample
+Dear Customer Service,
+I have been a subscriber to Canadian Outdoors magazine for about three years. I have a monthly digital and print subscription, which costs $9.99 per month and is automatically charged to my credit card on the first day of each month. My subscriber number is CO-118420.
+When I checked my credit card statement this week, I noticed that I was charged twice for the month of March. There were two charges of $9.99, one on March 1 and another on March 3. I only have one subscription, and I received only one copy of the March issue. I also noticed that the price on my April statement increased to $12.99, even though I did not receive any notice of a price increase.
+I would like you to refund the extra $9.99 charge for March as soon as possible. I would also appreciate an explanation of the April price change. If the price has increased, I believe subscribers should be informed in advance, and I would like to be charged the old price until I receive proper notice.
+Thank you for your help. I look forward to your reply.
+Sincerely,
+Omar Siddiqui
+== W2
+#title Winter or Summer Facility
+#info Your town has money to build one new outdoor recreation facility. Residents are asked to choose between two options.
+#optA An outdoor ice rink that can be used in winter.
+#optB A splash pad, with water fountains and sprayers for children to play in during summer.
+#sample
+I would choose Option A, an outdoor ice rink.
+My main reason is that our town has very long winters, often from November to March, and there are few free activities for families during those months. An outdoor rink would give children, teenagers and adults a place to skate, play hockey and get fresh air during the darkest, coldest time of the year. This could help people stay active and improve their mood in winter.
+Second, a rink can be used by all ages. Young children could learn to skate, teenagers could play pickup hockey, and seniors could enjoy a gentle skate in the afternoon. The town could also organize events like winter festivals and skating parties.
+I understand that a splash pad would be fun for young children in the summer. However, our town already has a beach and a public pool where families can cool off during hot weather. In winter, on the other hand, there is almost nothing free to do outdoors. For these reasons, I believe an outdoor ice rink would be the most valuable addition.
+
+== S1
+#text A friend of yours has just joined a new team at work and feels nervous about fitting in. Give your friend some advice.
+#sample
+It's normal to feel nervous when you join a new team, but you'll be fine. First, take time to get to know people. Introduce yourself, learn their names, and ask about their roles. People appreciate when someone shows interest in them. Second, listen more than you talk at first. Observe how the team works, how meetings run and how people communicate. Every team has its own culture. Third, ask questions. Nobody expects you to know everything in your first weeks, and asking shows that you want to do things right. Fourth, join social activities, like team lunches or coffee breaks, even if you feel shy. That's where you really build relationships. And finally, do good work and be reliable. If you meet your deadlines and offer to help others, people will quickly see you as a valuable member of the team. Give it a couple of months, and it'll feel like home.
+== S2
+#text Talk about a time when a stranger helped you. Describe what happened.
+#sample
+A few years ago, I was driving home late at night from Calgary during a snowstorm, and my car slid off the road into a ditch. I wasn't hurt, but the car was stuck, and my phone had almost no battery. It was freezing outside, and I was really scared. After about twenty minutes, a pickup truck stopped. An older man got out and asked if I was okay. He had a tow rope, and he spent almost half an hour helping me pull my car out of the ditch. He even let me sit in his warm truck while he worked. When the car was finally back on the road, he followed me for ten kilometres to make sure I got to the next town safely. I tried to give him money, but he refused and said, "Just help someone else one day." I've never forgotten that, and I try to do the same whenever I can.
+== S3
+#scene bg=indoor
+☕ 50 40 30
+🧑‍🍳 50 30 36 Barista
+💻 20 60 36
+👩‍💻 22 52 40
+👫 70 60 44
+🥐 84 40 26
+🪴 92 72 34
+#sample
+This picture shows a cozy coffee shop. Behind the counter in the middle, there's a barista making coffee, and there's a cup on the counter, probably ready for a customer. On the left side, a woman is working on her laptop. Maybe she's a student studying or someone working remotely. On the right, there's a couple sitting together, probably having a conversation over coffee. On the counter on the right, there are some pastries, like croissants. In the bottom right corner, there's a plant, which makes the café feel warm and welcoming. Overall, it looks like a relaxed and comfortable place where people come to work, meet friends or just enjoy a coffee. I imagine it smells really good, and there's some quiet music playing in the background.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=beach
+🏰 40 66 36
+🧒 30 72 34
+👧 52 74 34
+🌊 50 46 40
+🌊 70 52 36
+👩 86 70 40
+#sample
+In this picture, two children are building a big sandcastle on the beach. They look very proud of it. Behind them, the waves are getting closer, and I think the tide is coming in. On the right side, there's a woman, probably their mother, sitting on the beach and relaxing. I think a big wave will come in soon and wash over the sandcastle, destroying part of it or maybe all of it. The children will probably be surprised and disappointed. They might run back to their mother, or they might laugh and try to rebuild it farther up the beach. Their mother might come over to help them move to a safer spot, away from the water. In the end, I think they'll build an even bigger sandcastle, and they'll keep an eye on the waves this time.
+== S5
+#scenario You want to volunteer at a summer music festival. Two roles are available. Choose the one you prefer.
+#a Stage Crew | Help set up and take down equipment. Early mornings and late nights. Free festival pass.
+#b Information Booth | Answer visitors' questions and give out maps. Four-hour afternoon shifts. Free festival pass and T-shirt.
+#persuade Your friend, who wants to volunteer with you, prefers the other option. Persuade your friend that your choice is better.
+#sample
+I know the stage crew sounds exciting, because we might meet the bands. But I think the information booth is a better choice for us. First, the hours. Stage crew means starting at six in the morning and finishing after midnight, when everything is taken down. We'd be exhausted and wouldn't have energy to enjoy the concerts. At the information booth, we'd only work four-hour afternoon shifts, so we'd have our evenings free to see the main shows. Second, it's much less physical. Stage crew involves carrying heavy speakers and cables all day, and you hurt your back last month. At the booth, we'd be sitting in the shade most of the time. Third, we'd get to meet people from all over the country and help them, which is fun. And as a bonus, we'd also get a free T-shirt. We get the same festival pass either way, so why not choose the easier role and enjoy the festival more?
+== S6
+#situation You accidentally agreed to two different plans on the same Saturday: helping one friend paint their apartment and going to another friend's birthday brunch.
+#a Talk to the friend whose apartment you agreed to paint and explain the situation.
+#b Talk to the friend with the birthday brunch and explain the situation.
+#sample
+Hi, Jenny. I need to talk to you about Saturday, and I'm really sorry. I just realized I made a mistake with my calendar. I agreed to help you paint your apartment, but weeks ago, I had already promised Amira I'd come to her birthday brunch that morning. It's her thirtieth, and she's planned it for a long time, so I really can't miss it. I feel terrible, because I know you're counting on me. But I don't want to leave you without help. The brunch ends at around one, so I could come over right after and paint with you all afternoon and evening. I could also bring pizza for dinner, my treat. Or, if you prefer, I could come on Sunday instead and stay all day. I'm also happy to buy the brushes and rollers we'll need. Again, I'm sorry for the mix-up. What works best for you?
+== S7
+#q Some people think we should buy local products, even if they are more expensive. Others prefer to buy the cheapest products available. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's worth buying local products when possible, even if they cost a little more. My first reason is that it supports the local economy. When I buy vegetables from a local farm or bread from a neighbourhood bakery, my money stays in my community and helps create jobs for people who live here. Second, local products are often fresher and better quality. Fruit and vegetables that don't have to travel thousands of kilometres can be picked when they're ripe, so they taste better. Third, it's better for the environment, because transporting goods long distances creates pollution. That said, I understand that many families are struggling with high prices, and not everyone can afford to always buy local. So I think people should do what they can, like buying local for a few items they use often, such as eggs, honey or seasonal produce. Small choices can make a difference.
+== S8
+#text Your friend's daughter is turning six, and your friend wants to buy her first bicycle. You found the bike below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🚲 46 54 90
+🎀 78 30 30
+#sample
+Hi, I'm at the bike shop, and I found a bike that would be perfect for Mia's birthday. It's a children's bike with sixteen-inch wheels, which the salesperson said is the right size for most five- to seven-year-olds. It's bright purple with white flowers on the frame, and there are colourful streamers on the handlebars. It comes with training wheels that you can take off later when she's ready to ride without them. It has two kinds of brakes: hand brakes on the handlebars and also pedal brakes, so she can stop by pedalling backwards, which is easier for young kids. There's a little white basket on the front for her toys and a bell. The seat is padded and can be raised as she grows. It's quite light, so she should be able to lift it herself. It costs one hundred and forty-nine dollars, and they'll put it together for free. What do you think?

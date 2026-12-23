@@ -1,0 +1,1274 @@
+{
+ "id": "t31",
+ "title": "Practice Test 31",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "M",
+  "Yasmin": "F",
+  "Theo": "M",
+  "Alicia": "F",
+  "Guide": "M",
+  "Reporter": "F",
+  "Jen": "F",
+  "Omar": "M",
+  "Pat": "F",
+  "Host": "M",
+  "Lucia": "F",
+  "Ken": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a clerk at a bike rental shop.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Hi there! Looking to rent some bikes?"
+       ],
+       [
+        "Yasmin",
+        "Yes, please. My husband and I are visiting from Montreal, and we'd like to ride around Stanley Park."
+       ],
+       [
+        "Clerk",
+        "Great choice. The seawall path around the park is about ten kilometres, and it's mostly flat. How long would you like the bikes for?"
+       ],
+       [
+        "Yasmin",
+        "Maybe three hours? We'd like to stop for lunch somewhere."
+       ],
+       [
+        "Clerk",
+        "A three-hour rental is twenty-four dollars per bike. Or for just six dollars more, you can have them for the whole day."
+       ],
+       [
+        "Yasmin",
+        "Hmm. We have dinner plans at six, but the whole day might be nice. We could ride to Granville Island after the park."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why are the woman and her husband renting bikes?",
+        "opts": [
+         "To ride around a park as tourists",
+         "To commute to work",
+         "To try bikes before buying",
+         "To join a race"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long is the seawall path around the park?",
+        "opts": [
+         "About twenty-four kilometres",
+         "About three kilometres",
+         "About ten kilometres",
+         "About six kilometres"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the clerk offer for six dollars more?",
+        "opts": [
+         "Helmets",
+         "A lunch voucher",
+         "A guided tour",
+         "A full-day rental"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Then the full day is a good idea. That's thirty dollars each. Helmets are included, and they're required by law in BC."
+       ],
+       [
+        "Yasmin",
+        "Okay. We'll take the full-day rental. Do you need a deposit?"
+       ],
+       [
+        "Clerk",
+        "Yes, I'll need a credit card as a security deposit. We don't charge it unless the bike is damaged or not returned."
+       ],
+       [
+        "Yasmin",
+        "That's fine. Do the bikes come with locks?"
+       ],
+       [
+        "Clerk",
+        "Yes, each bike has a lock in the basket. Please always lock the bike to something solid, like a bike rack, even if you're only stopping for a few minutes. Bike theft is common downtown."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is true about helmets?",
+        "opts": [
+         "They are included and required.",
+         "They cost extra.",
+         "They are optional.",
+         "They must be bought separately."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the clerk need a credit card?",
+        "opts": [
+         "As a security deposit",
+         "To book a tour",
+         "To charge the full price",
+         "To check ID"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What advice does the clerk give about locks?",
+        "opts": [
+         "Always lock the bike to something solid.",
+         "Take the bike inside restaurants.",
+         "Locks are only needed at night.",
+         "Locks are not necessary in the park."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Yasmin",
+        "Good to know. Where should we stop for lunch in the park?"
+       ],
+       [
+        "Clerk",
+        "There's a nice café near the beach at Third Beach, about halfway around. And make sure to stop at the totem poles at Brockton Point. They're one of the most popular spots in the city."
+       ],
+       [
+        "Yasmin",
+        "Perfect. What time do you close?"
+       ],
+       [
+        "Clerk",
+        "Eight o'clock. If you're late, there's a fee of five dollars per hour."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where does the clerk suggest having lunch?",
+        "opts": [
+         "At the rental shop",
+         "At a café near Third Beach",
+         "At Granville Island",
+         "At Brockton Point"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happens if the bikes are returned late?",
+        "opts": [
+         "Nothing happens.",
+         "The bikes are reported stolen.",
+         "The deposit is kept.",
+         "A fee of five dollars per hour is charged."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Alicia",
+        "Theo, the community soccer league is looking for volunteer coaches for the under-eight teams. You played soccer for years. Want to do it?"
+       ],
+       [
+        "Theo",
+        "Coaching little kids? I don't know. I've never coached anyone."
+       ],
+       [
+        "Alicia",
+        "They don't need experts. The league gives you a two-hour training session and a guide with practice games. At that age, it's mostly about having fun and learning to pass."
+       ],
+       [
+        "Theo",
+        "How much time does it take?"
+       ],
+       [
+        "Alicia",
+        "One practice a week, on Wednesday evenings, and games on Saturday mornings. The season is ten weeks."
+       ],
+       [
+        "Theo",
+        "Wednesday is fine, but I work every second Saturday."
+       ],
+       [
+        "Alicia",
+        "That's okay. Each team has two coaches, so you could take turns. I'm planning to coach too. We could be a team."
+       ],
+       [
+        "Theo",
+        "Oh, that changes things. If we're together, I'll do it."
+       ],
+       [
+        "Alicia",
+        "Great! You'll need a criminal record check, though. All volunteers working with children need one. The league pays for it."
+       ],
+       [
+        "Theo",
+        "Fair enough. Send me the link to sign up."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Alicia asking Theo to do?",
+        "opts": [
+         "Be a volunteer soccer coach",
+         "Join an adult soccer team",
+         "Referee games",
+         "Buy uniforms for children"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is Theo unsure at first?",
+        "opts": [
+         "He has never coached before.",
+         "He doesn't play soccer anymore.",
+         "He is too busy.",
+         "He doesn't like children."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the league provide to coaches?",
+        "opts": [
+         "Payment",
+         "Free uniforms",
+         "Transportation",
+         "A training session and a guide"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How will Theo handle his Saturday work schedule?",
+        "opts": [
+         "He will quit his job.",
+         "He will miss some practices.",
+         "He will take turns with another coach.",
+         "He will ask for a different team."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What must all volunteers complete?",
+        "opts": [
+         "A criminal record check",
+         "A first-aid course",
+         "A medical check",
+         "A soccer exam"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking to visitors at a recycling facility.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Guide",
+        "Welcome to the Northside Materials Recovery Facility. I'm Ken, and I'll be showing you what happens to the items you put in your blue bin. Please keep your safety glasses and vests on at all times."
+       ],
+       [
+        "Guide",
+        "Every day, about two hundred tonnes of recycling arrives here by truck. It goes onto a series of conveyor belts. First, workers remove things that shouldn't be here, like plastic bags, garden hoses, and electronics. These items can wrap around the machines and stop the whole system."
+       ],
+       [
+        "Guide",
+        "Next, machines separate materials. Large screens lift cardboard and paper off the line. Magnets pull out steel cans, and a special machine pushes aluminum cans off the belt. Finally, optical scanners identify different types of plastic using light and blow them into separate bins with puffs of air."
+       ],
+       [
+        "Guide",
+        "The sorted materials are pressed into large blocks, called bales, and sold to companies that turn them into new products."
+       ],
+       [
+        "Guide",
+        "The biggest problem we have is contamination. When people put food-covered containers or non-recyclable items in the bin, they can ruin a whole load. So please rinse containers and check your city's guide."
+       ],
+       [
+        "Guide",
+        "At the end of the tour, you'll each receive a free recycling guide fridge magnet."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much recycling arrives each day?",
+        "opts": [
+         "About two tonnes",
+         "About twenty tonnes",
+         "About two thousand tonnes",
+         "About two hundred tonnes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why are plastic bags removed first?",
+        "opts": [
+         "They are worth a lot of money.",
+         "They are recycled separately at another facility.",
+         "They can wrap around machines.",
+         "They are too heavy."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How are steel cans separated?",
+        "opts": [
+         "With air",
+         "With light scanners",
+         "By hand",
+         "With magnets"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How are different plastics identified?",
+        "opts": [
+         "With optical scanners",
+         "With magnets",
+         "By weight",
+         "By workers"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is the biggest problem at the facility?",
+        "opts": [
+         "Broken machines",
+         "Too few trucks",
+         "Contamination",
+         "Lack of workers"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will visitors receive at the end?",
+        "opts": [
+         "A fridge magnet",
+         "A certificate",
+         "A T-shirt",
+         "A recycling bin"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "Students at Westwood High School in Edmonton have opened a free food pantry inside their school, after a survey showed that many classmates regularly came to school hungry."
+       ],
+       [
+        "Reporter",
+        "The idea came from the student council. Their survey found that about one in five students sometimes skipped meals because their families couldn't afford enough food."
+       ],
+       [
+        "Reporter",
+        "The pantry, located in a former storage room, offers snacks, fruit, bread, and simple meals that students can take home. To protect privacy, students can visit at any time during the day, and no names are recorded."
+       ],
+       [
+        "Reporter",
+        "A local grocery chain donates fresh food twice a week, and teachers have also contributed. Since the pantry opened last month, more than one hundred and fifty students have used it."
+       ],
+       [
+        "Reporter",
+        "The student council hopes other schools in the district will open similar pantries and has created a guide to help them."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did students open the pantry?",
+        "opts": [
+         "A survey showed many students were hungry.",
+         "The cafeteria closed.",
+         "The school had extra food.",
+         "A teacher suggested it."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "According to the survey, how many students sometimes skipped meals?",
+        "opts": [
+         "Almost all",
+         "About one in five",
+         "About half",
+         "About one in ten"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How is students' privacy protected?",
+        "opts": [
+         "Only teachers can see who visits.",
+         "Students use a code.",
+         "Students must visit after school.",
+         "No names are recorded."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who donates fresh food?",
+        "opts": [
+         "The school district",
+         "A local grocery chain",
+         "Parents",
+         "The city"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What has the student council created?",
+        "opts": [
+         "A school garden",
+         "A fundraising event",
+         "A guide for other schools",
+         "A cooking class"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three family members choosing a summer camp for their children.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Jen",
+        "So we need to choose a camp for the kids in July. Grandma has offered to help pay, which is really kind."
+       ],
+       [
+        "Omar",
+        "That's great. The kids want to go to the overnight camp on Lake Simcoe that their friends went to last year."
+       ],
+       [
+        "Pat",
+        "Overnight? Zara's only seven. Isn't that too young to be away for a whole week?"
+       ],
+       [
+        "Jen",
+        "The camp takes children from age seven, but I agree she might be homesick. Adam is ten, so he'd probably be fine."
+       ],
+       [
+        "Omar",
+        "What if Adam goes to the overnight camp, and Zara goes to a day camp here in the city?"
+       ],
+       [
+        "Pat",
+        "That works, but then someone has to drive Zara every day."
+       ],
+       [
+        "Jen",
+        "The day camp at the community centre has a bus that picks kids up from the library. That's only two blocks from our house."
+       ],
+       [
+        "Omar",
+        "Perfect. And how much is the overnight camp?"
+       ],
+       [
+        "Jen",
+        "Seven hundred and fifty dollars for one week. The day camp is two hundred and twenty."
+       ],
+       [
+        "Pat",
+        "I can cover the day camp, and I'll give a hundred toward the overnight camp."
+       ],
+       [
+        "Omar",
+        "Thank you, Mom. That's really generous."
+       ],
+       [
+        "Jen",
+        "I'll register them both this weekend. The overnight camp fills up quickly."
+       ],
+       [
+        "Omar",
+        "And I'll make a packing list for Adam. Last year, my nephew forgot his sleeping bag."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who has offered to help pay for camp?",
+        "opts": [
+         "The children's grandmother",
+         "The children's uncle",
+         "The school",
+         "The camp"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is Pat worried about Zara?",
+        "opts": [
+         "She wants to stay home.",
+         "She has allergies.",
+         "She might be too young for an overnight camp.",
+         "She doesn't like swimming."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do they decide for Zara?",
+        "opts": [
+         "She will go to a day camp.",
+         "She will go to the overnight camp.",
+         "She will not go to camp.",
+         "She will stay with her grandmother."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How will Zara get to the day camp?",
+        "opts": [
+         "Her mother will drive her",
+         "Her grandmother will drive her",
+         "By bus from the library",
+         "She will walk"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much is the overnight camp?",
+        "opts": [
+         "Seven hundred and fifty dollars",
+         "One hundred dollars",
+         "Five hundred dollars",
+         "Two hundred and twenty dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Pat pay for?",
+        "opts": [
+         "Nothing",
+         "Only the overnight camp",
+         "The day camp and part of the overnight camp",
+         "Both camps fully"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why will Jen register this weekend?",
+        "opts": [
+         "The kids asked her to.",
+         "The overnight camp fills up quickly.",
+         "Prices will rise.",
+         "The deadline is Monday."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Omar make?",
+        "opts": [
+         "A packing list",
+         "A budget",
+         "Name labels",
+         "A schedule"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about short-term rentals.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Short-term rental platforms allow people to rent out their homes or apartments to tourists. Some cities say this is making housing harder to find. I'm joined by Lucia Fernandes, who rents out her basement suite to tourists, and Ken Alexander, a housing researcher."
+       ],
+       [
+        "Lucia",
+        "For me, renting my basement to visitors has made it possible to afford my mortgage. I live upstairs, I meet people from all over the world, and I recommend local restaurants. I see it as a small family business."
+       ],
+       [
+        "Ken",
+        "People like Lucia aren't really the problem. The concern is investors who buy several apartments only to rent them to tourists. In some neighbourhoods, those units used to be homes for long-term residents. When they become tourist rentals, there are fewer apartments available, and rents go up."
+       ],
+       [
+        "Lucia",
+        "That makes sense. But some cities have made rules that hurt people like me too. In my city, I have to buy a licence, pay extra taxes, and register with the government."
+       ],
+       [
+        "Ken",
+        "Those rules are mostly designed to make sure that short-term rentals only happen in a person's principal residence, so that investors can't take whole buildings off the long-term market. In cities that introduced these rules, thousands of units have returned to long-term rentals."
+       ],
+       [
+        "Lucia",
+        "If the rules really target investors, I can accept some paperwork."
+       ],
+       [
+        "Ken",
+        "And many cities also want hosts to follow safety rules, like having smoke detectors and fire exits, which protects guests too."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Lucia rent out her basement?",
+        "opts": [
+         "Because she lives elsewhere",
+         "Because she is an investor",
+         "To avoid taxes",
+         "To help pay her mortgage"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "According to Ken, who causes the main problem?",
+        "opts": [
+         "Investors who buy several units for tourists",
+         "Tourists",
+         "Hotels",
+         "Homeowners who rent out a room"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens when units become tourist rentals, according to Ken?",
+        "opts": [
+         "Hotels lose money.",
+         "There are fewer apartments for residents.",
+         "Rents go down.",
+         "Tourism decreases."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Lucia dislike about her city's rules?",
+        "opts": [
+         "They are not enforced.",
+         "They help investors.",
+         "They are too simple.",
+         "They affect small hosts like her."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the main purpose of the rules, according to Ken?",
+        "opts": [
+         "To increase hotel prices",
+         "To stop all tourism",
+         "To collect more taxes",
+         "To limit rentals to a person's main home"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Lucia willing to accept?",
+        "opts": [
+         "A complete ban",
+         "Some paperwork if the rules target investors",
+         "No rules at all",
+         "Higher taxes for everyone"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Parents and Players,",
+    "Congratulations to our Under-14 girls' basketball team for qualifying for the provincial championships in Kamloops from March 14 to 16! This is the first time our club has reached the provincials in eight years.",
+    "The team will travel together by charter bus, leaving from the Glenwood Community Centre parking lot at 7:00 a.m. on Friday, March 14. We will return on Sunday evening at around 8:00 p.m. Players must be at the bus by 6:45 a.m.",
+    "The team will stay at the Riverside Inn, with three or four players per room. Two coaches and four parent chaperones will stay at the hotel as well. Parents who wish to attend the tournament are welcome, but they will need to arrange their own travel and accommodation.",
+    "The total cost per player is $280, which includes transportation, hotel, and breakfast each day. Lunch and dinner are not included, so please give your child some spending money. If this cost is a problem for your family, please contact me privately. The club has a fund to help families.",
+    "Please sign and return the attached permission form, along with your payment, by February 28. Players should bring their home and away uniforms, a water bottle, and healthy snacks.",
+    "Go Glenwood!",
+    "Coach Lisa Tran"
+   ],
+   "resp": [
+    "Dear Coach Tran,",
+    "Congratulations to the team! My daughter, Priya, is so [7] about the tournament.",
+    "I've attached the signed permission form, and I'll send the payment by e-transfer [8] the end of the week.",
+    "I'd also like to volunteer as one of the parent chaperones, if you still need [9]. I'm a nurse, so I could also help if any players get [10] or hurt.",
+    "Priya has a mild peanut allergy. She always carries her medication, but I wanted to make sure the coaches are [11].",
+    "Best regards,",
+    "Anita Sharma"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask parents to coach",
+      "To announce tryouts",
+      "To share travel information for a tournament",
+      "To cancel the season"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is special about this tournament for the club?",
+     "opts": [
+      "It is their first time qualifying in eight years.",
+      "It is an international event.",
+      "It is held in their city.",
+      "It is their first tournament ever."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "When must players arrive at the bus?",
+     "opts": [
+      "By 8:00 p.m.",
+      "By 7:00 a.m.",
+      "By 6:00 a.m.",
+      "By 6:45 a.m."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What must parents who want to attend do?",
+     "opts": [
+      "Pay an extra $280",
+      "Ride on the team bus",
+      "Arrange their own travel and accommodation",
+      "Become chaperones"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is not included in the $280 cost?",
+     "opts": [
+      "Lunch and dinner",
+      "Hotel",
+      "Breakfast",
+      "Transportation"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What should families do if they cannot afford the cost?",
+     "opts": [
+      "Ask other parents",
+      "Contact the coach privately",
+      "Skip the tournament",
+      "Pay later"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "excited",
+      "bored",
+      "angry",
+      "worried"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "by",
+      "until",
+      "since",
+      "after"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "nobody",
+      "someone",
+      "something",
+      "anywhere"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "sick",
+      "tired",
+      "lost",
+      "hungry"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "busy",
+      "ready",
+      "aware",
+      "angry"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Harmony Music Studio — Piano Lessons</h3>\n<table><tr><th>Lesson length</th><th>Weekly (per month)</th><th>Every 2 weeks (per month)</th><th>Single lesson</th></tr>\n<tr><td>30 minutes</td><td>$120</td><td>$65</td><td>$35</td></tr>\n<tr><td>45 minutes</td><td>$170</td><td>$90</td><td>$48</td></tr>\n<tr><td>60 minutes</td><td>$220</td><td>$115</td><td>$60</td></tr>\n</table><p>Recommended: 30 minutes for ages 5–8, 45 minutes for ages 9–12, 60 minutes for teens and adults.<br>Missed lessons can be made up only with 24 hours' notice. Siblings: 10% off the second student. One-time registration: $25 per family.</p></div>",
+   "email": [
+    "Hi Dan,",
+    "I've signed the kids up for piano at Harmony Music Studio. Since Lily is six, she'll have [1] lessons, and Noah, who's eleven, will have 45-minute lessons.",
+    "They'll both go every week, so Lily's lessons will be [2] a month.",
+    "We'll get [3] off Noah's lessons because he's the second student.",
+    "There's also a one-time [4] registration fee for the whole family.",
+    "If they're sick, I'll need to call the studio at least [5] before the lesson to make it up.",
+    "Talk later,",
+    "Kate"
+   ],
+   "qs": [
+    {
+     "q": "How much does a single 60-minute lesson cost?",
+     "opts": [
+      "$220",
+      "$115",
+      "$48",
+      "$60"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What length of lesson is recommended for adults?",
+     "opts": [
+      "60 minutes",
+      "45 minutes",
+      "90 minutes",
+      "30 minutes"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much would 45-minute lessons every two weeks cost per month?",
+     "opts": [
+      "$170",
+      "$65",
+      "$48",
+      "$90"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "15-minute",
+      "30-minute",
+      "45-minute",
+      "60-minute"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "$35",
+      "$65",
+      "$120",
+      "$170"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "10%",
+      "$25",
+      "25%",
+      "$10"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "$50",
+      "$35",
+      "$10",
+      "$25"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "24 hours",
+      "48 hours",
+      "one week",
+      "one hour"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Night markets, inspired by markets in Asia, have become popular summer events in several Canadian cities. The Richmond Night Market near Vancouver, for example, attracts about one million visitors each season, and similar markets have opened in Toronto, Calgary, and Ottawa.",
+    "B. Food is the main attraction. Visitors can try dishes from many cultures, such as Taiwanese bubble tea, Korean fried chicken, Filipino skewers, and Japanese takoyaki. Many vendors are small family businesses, and for some, the market is a way to test a new idea before opening a restaurant.",
+    "C. The markets also offer entertainment and shopping. There are often live performances, carnival games, and stalls selling phone accessories, clothing, and toys. Because they open in the evening, they are especially popular with families and young people looking for something to do after work or school.",
+    "D. Organizers face challenges, including finding large enough spaces and managing crowds and traffic. Some residents near market sites have complained about noise and parking. Many markets now encourage visitors to take public transit and offer free shuttle buses from nearby stations."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some vendors use the market to try a business idea.",
+     "ans": "B"
+    },
+    {
+     "s": "One market attracts about one million people each season.",
+     "ans": "A"
+    },
+    {
+     "s": "Some markets offer shuttle buses.",
+     "ans": "D"
+    },
+    {
+     "s": "Visitors can play games at the markets.",
+     "ans": "C"
+    },
+    {
+     "s": "Night markets were inspired by markets in Asia.",
+     "ans": "A"
+    },
+    {
+     "s": "Residents have complained about noise.",
+     "ans": "D"
+    },
+    {
+     "s": "Many vendors are run by families.",
+     "ans": "B"
+    },
+    {
+     "s": "Markets are popular after work and school hours.",
+     "ans": "C"
+    },
+    {
+     "s": "All night markets in Canada are open year-round.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should High Schools Teach Personal Finance?",
+    "Many young Canadians graduate from high school without knowing how to make a budget, how credit cards work, or how to file a tax return. Some provinces, including Ontario, have recently added personal finance lessons to the high school curriculum, and others are considering it.",
+    "Supporters say these skills are essential. Young adults are often offered credit cards as soon as they turn eighteen, and many don't understand how quickly interest can grow. Surveys show that Canadians who learned about money at a young age are more likely to save and less likely to have serious debt.",
+    "Some educators, however, worry that the curriculum is already full. Adding another subject could take time away from science, math, or the arts. Others question whether a few lessons in school will make a real difference, since money habits are often learned at home.",
+    "There is also the question of who should teach these lessons. Many teachers say they don't feel confident teaching topics like investing or mortgages, and they would need training.",
+    "Financial educator Rachel Lam suggests including finance in subjects that already exist. \"You can teach interest rates in math class, and taxes in civics,\" she says. \"Students learn best when the examples are real and connected to their lives.\""
+   ],
+   "comment": [
+    "I graduated two years ago and got my first credit card the same month. Nobody ever [6] me how interest worked, and within a year, I [7] almost three thousand dollars. It took me a long time to pay it off. I wish I had learned about this in school. I [8] with Rachel Lam's idea. In my math class, we learned formulas that I've never [9] since. Using real examples, like credit card interest, would have been much more [10]."
+   ],
+   "qs": [
+    {
+     "q": "What problem does the article describe?",
+     "opts": [
+      "Students take too many classes.",
+      "Teachers earn too little.",
+      "Many young people lack basic money skills.",
+      "Banks refuse to give credit to students."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why do supporters think personal finance is essential?",
+     "opts": [
+      "It helps students get into university.",
+      "It improves math grades.",
+      "Young adults may not understand credit and interest.",
+      "Banks require it."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What concern do some educators have?",
+     "opts": [
+      "Students won't be interested.",
+      "It costs too much.",
+      "The curriculum is already full.",
+      "It is too easy."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do many teachers say they would need?",
+     "opts": [
+      "New textbooks",
+      "Training",
+      "Smaller classes",
+      "More money"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Rachel Lam suggest?",
+     "opts": [
+      "Including finance in existing subjects",
+      "Letting banks teach it",
+      "Creating a separate class",
+      "Teaching finance only at home"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "explained",
+      "refused",
+      "forgot",
+      "asked"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "owed",
+      "saved",
+      "earned",
+      "spent"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "agree",
+      "disagree",
+      "compete",
+      "argue"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "used",
+      "learned",
+      "taught",
+      "written"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "difficult",
+      "useful",
+      "boring",
+      "expensive"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the problem and where it is.",
+    "Explain how it is affecting you.",
+    "Say what you would like the property manager to do."
+   ],
+   "title": "Mould in Your Apartment",
+   "info": "You rent an apartment, and you have noticed black mould growing in the bathroom. You are worried about your family's health.",
+   "task": "Write an email to your property manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Lambert,\nI am writing to report a problem in my apartment, unit 312 at 450 Cedar Road. Over the past month, black mould has been growing on the bathroom ceiling and around the bathtub. It started as a few small spots, but it has now spread to an area about the size of a large towel. I have tried cleaning it with bathroom cleaner, but it comes back within a few days.\nI believe the problem is caused by the bathroom fan, which stopped working in October. Without it, the bathroom stays very humid after we shower, and the window is too small to let the moisture out.\nI am worried about my family's health. My eight-year-old son has asthma, and his doctor told us that mould can make his symptoms worse. He has had more coughing at night recently, and he has needed his inhaler more often.\nI would like you to repair or replace the bathroom fan as soon as possible and arrange for a professional to remove the mould safely. Please let me know when someone can come. I am available most weekday mornings.\nThank you for your attention.\nSincerely,\nFatima Ali"
+  },
+  "t2": {
+   "title": "Town Investment",
+   "info": "Your town has received money from the provincial government for a community project. Residents are asked to choose between two options.",
+   "options": [
+    "Build a new library branch in the growing north end of town.",
+    "Renovate and expand the existing community centre downtown."
+   ],
+   "sample": "I would choose Option A, building a new library branch in the north end.\nMy main reason is that the north end has grown very quickly over the past ten years, with hundreds of new families moving into new housing developments. However, there are almost no public services there. The nearest library is downtown, which is a twenty-five-minute drive away, and many families, especially those without cars, cannot easily get there. A new branch would give children a place to study, read and attend programs close to home.\nSecond, modern libraries offer much more than books. They provide free internet, computer access, job search help and programs for seniors and newcomers. A new branch would quickly become a community hub for the whole north end.\nI understand that the community centre downtown is old and needs repairs, and many people use it. However, it is still working, and the town could repair it gradually with its regular budget. A new library branch, on the other hand, would require a large one-time investment like this one. For these reasons, I believe the library is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is moving in with their partner for the first time. Give your friend some advice.",
+   "sample": "Congratulations! Moving in together is exciting, but it can also be an adjustment. First, talk about money before you move. Decide how you'll split rent, bills and groceries. Some couples split everything fifty-fifty, and others split based on income. There's no right answer, but it's important to agree. Second, discuss chores. Who cooks, who cleans the bathroom, who takes out the garbage? It sounds unromantic, but it prevents a lot of arguments later. Third, make sure you each have some personal space, even if it's just a corner of the apartment or a regular evening when you see your own friends. Fourth, be patient with each other's habits. Maybe your partner leaves dishes in the sink or likes the room colder than you. Talk about these things calmly instead of letting them build up. And finally, have fun decorating your new home together. It's a great way to start this new chapter."
+  },
+  "t2": {
+   "text": "Talk about a time when you were late for something important. Describe what happened.",
+   "sample": "I was once very late for my own job interview, which was a nightmare. It was for a position at a large hospital in Toronto. I planned to take the subway, which normally takes about thirty minutes. But that morning, there was a power problem, and the subway stopped completely between two stations for forty minutes. I was trapped underground with no phone signal, getting more and more stressed. When we finally reached the next station, I ran up to the street and took a taxi. I arrived twenty minutes late, sweating and out of breath. I apologized and explained what happened. Luckily, the interviewer had heard about the subway problem on the news, and she was very understanding. She even laughed and offered me a glass of water. I did the interview, and a week later, I got the job. Since then, I always leave at least an hour early for important appointments."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🏗️",
+      "x": 50.0,
+      "y": 24.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "👷",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👷‍♀️",
+      "x": 60.0,
+      "y": 62.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚧",
+      "x": 80.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🚜",
+      "x": 16.0,
+      "y": 72.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🧱",
+      "x": 44.0,
+      "y": 76.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "⚠️",
+      "x": 90.0,
+      "y": 44.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a construction site in the city. In the background, there's a tall crane, so they're probably building a new apartment or office building. In the front, there are two construction workers wearing hard hats and safety vests. One is on the left, maybe directing the other workers, and the other is on the right, probably carrying materials. On the bottom left, there's a tractor or digger, which they use to move dirt. In the middle, near the bottom, there's a pile of bricks. On the right side, there are orange barriers and a warning sign to keep pedestrians away from the dangerous area. Overall, it looks like a busy day at the construction site. The workers seem focused, and everything looks organized and safe."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🪑",
+      "x": 40.0,
+      "y": 70.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧍‍♀️",
+      "x": 40.0,
+      "y": 46.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "📦",
+      "x": 52.0,
+      "y": 18.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🫙",
+      "x": 60.0,
+      "y": 24.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 66.0,
+      "y": 80.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is standing on a kitchen chair, reaching up to a high shelf to get a box or a jar. The chair looks a bit unstable, and she's leaning to one side. On the floor, near the chair, there's a cat walking around. I think the cat might brush against the chair or jump onto it, and the chair will wobble. The woman will try to keep her balance by grabbing the shelf, but she might knock the jar off, and it could fall and break on the floor. Hopefully she won't fall herself. If she does, she might get a bruise or twist her ankle. After this, she'll probably decide to buy a proper step ladder, so she can reach high shelves safely. She might also keep heavy things on lower shelves in the future."
+  },
+  "t5": {
+   "scenario": "You have a new job downtown and are deciding how to commute. Two options are possible. Choose the one you prefer.",
+   "a": {
+    "name": "Cycling",
+    "desc": "25 minutes each way. Bike lanes most of the way. Shower available at work."
+   },
+   "b": {
+    "name": "Bus",
+    "desc": "35 minutes each way, with one transfer. Monthly pass costs $105."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know you think the bus is easier, especially in bad weather, but I really want to try cycling to work. First, it's actually faster. It takes twenty-five minutes, while the bus takes thirty-five, and that's if I don't miss the transfer. In rush hour, buses are often late or full. Second, it saves money. A monthly pass is a hundred and five dollars, which is over twelve hundred dollars a year. My bike is already paid for. Third, it's great exercise. I've been wanting to get fit, and riding fifty minutes a day means I won't have to pay for a gym. And there are showers at work, so I won't arrive sweaty. I promise I'll be careful. There are bike lanes almost the whole way, and I'll get good lights and rain gear. On days with really bad weather, like heavy snow, I can always take the bus."
+  },
+  "t6": {
+   "situation": "You booked a vacation day next Friday months ago. Today, your manager asked you to work that day because of an important client meeting.",
+   "a": "Talk to your manager and explain why you want to keep your vacation day.",
+   "b": "Talk to a co-worker and ask if they can attend the meeting instead.",
+   "sample": "Hi Robert, thanks for letting me know about the meeting with Delta Corp. I understand that it's important, and I really want it to go well. But I'd like to keep my vacation day next Friday if possible. I booked it back in March, and it's for my daughter's school graduation ceremony in the morning. It's a really big day for her, and I promised I'd be there. I don't want to let her down. Here's what I can do, though. I'll prepare all the presentation materials and notes this week, so everything is ready. Anika knows the project almost as well as I do, and she said she'd be happy to attend the meeting. I could also join by phone for the first thirty minutes, before the ceremony starts, if you'd like me to introduce the project. Would that work for you?"
+  },
+  "t7": {
+   "q": "Some people think cities should build more bike lanes, even if it means less parking for cars. Others disagree. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, cities should build more bike lanes, even if some parking spaces are lost. My first reason is safety. Many people would like to cycle but are afraid of riding next to busy traffic. Protected bike lanes make cycling much safer, and cities that build them see fewer serious accidents. Second, more cycling is good for everyone. It reduces traffic, air pollution and noise, and it helps people stay healthy. Even drivers benefit, because every person on a bike is one less car on the road. Third, studies have shown that bike lanes can actually help local businesses, because cyclists tend to stop and shop more often than drivers. That said, cities should plan carefully. Some people, like those with disabilities or delivery drivers, really need parking. So cities should keep accessible parking spaces and loading zones. But overall, I believe the benefits of bike lanes are worth it."
+  },
+  "t8": {
+   "text": "Your friend has allergies and is thinking of buying an air purifier. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🌀",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🍃",
+      "x": 76.0,
+      "y": 30.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the appliance store, and I found an air purifier that might help with your allergies. It's a tall, round tower, about seventy centimetres high, so it could stand on the floor next to your bed. It's white with a light-grey fabric cover around the bottom, so it looks quite modern and not like a machine. It has a true HEPA filter, which the box says removes ninety-nine point nine percent of dust, pollen and pet hair. On the top, there's a touch screen with a little light ring. The light changes colour depending on the air quality: blue for clean, orange or red for poor air. It has three fan speeds and a sleep mode, which is very quiet and turns off the lights. It's good for rooms up to about forty square metres. The filter needs to be changed about every six months, and replacement filters cost thirty-five dollars. The purifier is two hundred dollars. What do you think?"
+  }
+ }
+}

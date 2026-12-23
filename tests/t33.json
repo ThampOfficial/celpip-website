@@ -1,0 +1,1275 @@
+{
+ "id": "t33",
+ "title": "Practice Test 33",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "F",
+  "Adrian": "M",
+  "Nora": "F",
+  "Felix": "M",
+  "Instructor": "M",
+  "Reporter": "F",
+  "Ella": "F",
+  "Ravi": "M",
+  "Sue": "F",
+  "Host": "M",
+  "Tasha": "F",
+  "Brett": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a clerk at a dry cleaner.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Good morning. Dropping off?"
+       ],
+       [
+        "Adrian",
+        "Yes. I have a suit with a stain on the jacket. I spilled red wine on it at a wedding on Saturday."
+       ],
+       [
+        "Clerk",
+        "Let me take a look. Hmm, it's on the sleeve and a bit on the front. Did you put anything on it after it happened?"
+       ],
+       [
+        "Adrian",
+        "I rubbed it with a napkin and some soda water."
+       ],
+       [
+        "Clerk",
+        "Soda water is fine, but rubbing can push the stain deeper into the fabric. Next time, just dab it gently. We'll do our best. Red wine on wool can usually be removed, especially if it's fresh."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the man at the dry cleaner?",
+        "opts": [
+         "He needs a suit made.",
+         "He wants to buy a suit.",
+         "His suit needs to be shortened.",
+         "His suit jacket has a wine stain."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When did the stain happen?",
+        "opts": [
+         "Last month",
+         "On Saturday at a wedding",
+         "This morning",
+         "At a restaurant yesterday"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the clerk say about rubbing a stain?",
+        "opts": [
+         "It removes stains quickly.",
+         "It is required before cleaning.",
+         "It is the best method.",
+         "It can push the stain deeper."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Adrian",
+        "How much will it cost?"
+       ],
+       [
+        "Clerk",
+        "Cleaning a two-piece suit is twenty-two dollars. Stain treatment is an extra eight, so thirty dollars in total."
+       ],
+       [
+        "Adrian",
+        "Okay. When will it be ready?"
+       ],
+       [
+        "Clerk",
+        "Our regular service is three days, so Thursday afternoon. If you need it sooner, we have same-day service for an extra ten dollars, if you drop it off before nine."
+       ],
+       [
+        "Adrian",
+        "Thursday is fine. I don't need it until next week."
+       ],
+       [
+        "Clerk",
+        "Great. Is there anything in the pockets?"
+       ],
+       [
+        "Adrian",
+        "Oh, let me check. Yes, a business card and a pen. Thanks."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much will the man pay in total?",
+        "opts": [
+         "Thirty dollars",
+         "Forty dollars",
+         "Twenty-two dollars",
+         "Eight dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When will the suit be ready?",
+        "opts": [
+         "Next week",
+         "Thursday afternoon",
+         "Tomorrow",
+         "Today"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the man find in his pocket?",
+        "opts": [
+         "A business card and a pen",
+         "His keys",
+         "His wallet",
+         "A receipt"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Here's your ticket. One more thing. If the stain can't be removed completely, we'll call you before charging you for the treatment."
+       ],
+       [
+        "Adrian",
+        "That's fair. Also, do you shorten pants? These ones are a bit long."
+       ],
+       [
+        "Clerk",
+        "Yes, our tailor is here on Tuesdays and Fridays. If you bring them in, she can pin them."
+       ],
+       [
+        "Adrian",
+        "Perfect. I'll come back on Friday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will the dry cleaner do if the stain cannot be removed?",
+        "opts": [
+         "Call before charging for treatment",
+         "Try again for free",
+         "Give a full refund",
+         "Replace the jacket"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why will the man come back on Friday?",
+        "opts": [
+         "To have his pants shortened",
+         "To pick up the suit",
+         "To drop off another suit",
+         "To pay"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Nora",
+        "Felix, did you hear that the city is changing the number seven bus route?"
+       ],
+       [
+        "Felix",
+        "No! That's the bus I take to work. What's changing?"
+       ],
+       [
+        "Nora",
+        "Starting next month, it won't go down Elm Street anymore. It'll go along Main Street instead, which is three blocks away."
+       ],
+       [
+        "Felix",
+        "Three blocks? That's not too bad, but in winter, it'll be a cold walk."
+       ],
+       [
+        "Nora",
+        "That's what I thought. And for my mother, it's a bigger problem. She uses a walker and can't walk that far."
+       ],
+       [
+        "Felix",
+        "That's terrible. Why are they changing it?"
+       ],
+       [
+        "Nora",
+        "They said it'll make the route ten minutes faster, and Main Street has more passengers."
+       ],
+       [
+        "Felix",
+        "Hmm. Is there anything we can do?"
+       ],
+       [
+        "Nora",
+        "The city is holding a public meeting next Tuesday at the library. Residents can give feedback. I'm going to ask if they can keep at least one stop on Elm Street for seniors."
+       ],
+       [
+        "Felix",
+        "I'll come with you. If more people show up, they might listen."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is changing?",
+        "opts": [
+         "Library hours",
+         "Bus prices",
+         "A bus route",
+         "A street name"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is the change a problem for Nora's mother?",
+        "opts": [
+         "She can't walk far with her walker.",
+         "She doesn't take the bus.",
+         "She works early.",
+         "She lives on Main Street."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is the city changing the route?",
+        "opts": [
+         "To make it faster and serve more passengers",
+         "To save money on buses",
+         "Because residents asked for it",
+         "Because Elm Street is closed"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is happening next Tuesday?",
+        "opts": [
+         "The route change begins",
+         "A bus strike",
+         "A public meeting at the library",
+         "A community party"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Nora ask for at the meeting?",
+        "opts": [
+         "Free bus passes",
+         "One stop on Elm Street for seniors",
+         "A later start date",
+         "A new bus route"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an instructor speaking at the start of a beginner kayaking lesson.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Instructor",
+        "Hi, everyone, and welcome to Coastal Paddling. I'm Brett, and today you'll learn the basics of sea kayaking. Don't worry if you've never been in a kayak before. Most of our students haven't."
+       ],
+       [
+        "Instructor",
+        "First, safety. Everyone must wear a life jacket, even if you're a strong swimmer. Make sure it fits snugly. If I can lift it over your ears, it's too loose."
+       ],
+       [
+        "Instructor",
+        "We'll start on the beach. I'll show you how to hold the paddle and how to get into the kayak without tipping it. Then we'll practise in the shallow bay, where the water is calm and only about a metre deep."
+       ],
+       [
+        "Instructor",
+        "The most important skill today is the wet exit, getting out of the kayak if it flips over. It sounds scary, but it's actually easy, and I'll be right next to you. The water is about fourteen degrees, so you'll feel cold, but we'll be close to shore."
+       ],
+       [
+        "Instructor",
+        "Please put your phones and keys in the waterproof bags we provide. Every year, someone drops a phone in the ocean."
+       ],
+       [
+        "Instructor",
+        "After the lesson, there's hot chocolate in the shop. And if you enjoyed it, we offer a guided tour to Seal Island on weekends."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the instructor say about beginners?",
+        "opts": [
+         "Most students have never kayaked before.",
+         "Beginners should paddle alone.",
+         "Only experienced people can join.",
+         "Beginners must take a swimming test."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How can students check if their life jacket is too loose?",
+        "opts": [
+         "If it can be lifted over their ears",
+         "If it is too heavy",
+         "If it is hard to breathe",
+         "If it has no zipper"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where will students practise first?",
+        "opts": [
+         "Near Seal Island",
+         "In a shallow, calm bay",
+         "In a swimming pool",
+         "In the open ocean"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the most important skill today?",
+        "opts": [
+         "Carrying the kayak",
+         "Getting out if the kayak flips",
+         "Paddling fast",
+         "Steering in waves"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should students do with their phones?",
+        "opts": [
+         "Leave them in the car",
+         "Put them in waterproof bags",
+         "Keep them in their pockets",
+         "Give them to the instructor"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is offered on weekends?",
+        "opts": [
+         "Free lessons",
+         "Kayak races",
+         "Fishing trips",
+         "A guided tour to Seal Island"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "After a ten-year break, a mobile library bus is once again visiting rural communities in northern Saskatchewan."
+       ],
+       [
+        "Reporter",
+        "The bus, known as the Book Bus, carries about three thousand books, as well as tablets and free Wi-Fi. It stops in twelve small communities, visiting each one every two weeks."
+       ],
+       [
+        "Reporter",
+        "The regional library closed its original mobile library in 2014 because of budget cuts. Many residents were left more than one hundred kilometres from the nearest library branch."
+       ],
+       [
+        "Reporter",
+        "The new service was made possible through a partnership with a local credit union, which paid for the bus, and the provincial government, which covers the costs of the driver and librarian."
+       ],
+       [
+        "Reporter",
+        "Librarian Joyce Wapass says the most popular items so far are children's books and large-print novels for seniors. She also helps residents fill out online government forms and apply for jobs."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has returned to rural communities?",
+        "opts": [
+         "A medical clinic",
+         "A school bus",
+         "A mobile library bus",
+         "A grocery delivery service"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How often does the bus visit each community?",
+        "opts": [
+         "Every week",
+         "Once a month",
+         "Every day",
+         "Every two weeks"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why did the original mobile library close?",
+        "opts": [
+         "Few people used it",
+         "Budget cuts",
+         "The bus broke down",
+         "The librarian retired"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who paid for the new bus?",
+        "opts": [
+         "A bookstore",
+         "The federal government",
+         "A local credit union",
+         "The residents"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What other service does the librarian provide?",
+        "opts": [
+         "Driving lessons",
+         "Help with online forms and job applications",
+         "Banking services",
+         "Medical checks"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing food waste in the office kitchen.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ella",
+        "Have you seen the office fridge lately? It's full of old food. Some of it has been there for weeks."
+       ],
+       [
+        "Ravi",
+        "I know. And on Fridays, the cleaning staff throw everything away, including food people wanted to keep."
+       ],
+       [
+        "Sue",
+        "Plus, after every meeting, there are leftover sandwiches and pastries that end up in the garbage."
+       ],
+       [
+        "Ella",
+        "So what can we do?"
+       ],
+       [
+        "Ravi",
+        "For the fridge, maybe everyone should label their food with their name and the date. Then on Fridays, only food older than a week gets thrown out."
+       ],
+       [
+        "Sue",
+        "Good idea. I can put a box of labels and markers next to the fridge."
+       ],
+       [
+        "Ella",
+        "What about meeting leftovers?"
+       ],
+       [
+        "Ravi",
+        "We could send a message on the team chat when there's food left after a meeting. People are usually happy to take it."
+       ],
+       [
+        "Sue",
+        "And whatever isn't eaten by the end of the day, we could donate. There's a shelter two blocks away that accepts prepared food."
+       ],
+       [
+        "Ella",
+        "I'll call them to ask about their rules. Some places can only accept food that's been kept at certain temperatures."
+       ],
+       [
+        "Ravi",
+        "Also, we should order less food for meetings. We always order for twenty people, and only twelve show up."
+       ],
+       [
+        "Sue",
+        "True. I'll talk to the admin team about asking people to confirm before meetings."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What problem does Ella mention?",
+        "opts": [
+         "Expensive lunches",
+         "Old food in the office fridge",
+         "No kitchen",
+         "A broken fridge"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happens on Fridays?",
+        "opts": [
+         "Free lunch is provided.",
+         "Meetings are cancelled.",
+         "Cleaning staff throw away all fridge food.",
+         "The kitchen is closed."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Ravi suggest for the fridge?",
+        "opts": [
+         "Banning food in the fridge",
+         "Cleaning it every day",
+         "Buying a bigger fridge",
+         "Labelling food with names and dates"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Sue put next to the fridge?",
+        "opts": [
+         "Labels and markers",
+         "A sign",
+         "A calendar",
+         "A garbage bin"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How will people learn about meeting leftovers?",
+        "opts": [
+         "By email",
+         "From a sign",
+         "From the manager",
+         "Through the team chat"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why will Ella call the shelter?",
+        "opts": [
+         "To ask for volunteers",
+         "To order food",
+         "To ask about their rules",
+         "To schedule a tour"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is too much food ordered for meetings?",
+        "opts": [
+         "Fewer people attend than expected.",
+         "People are very hungry.",
+         "Managers want leftovers.",
+         "The caterer requires it."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Sue talk to the admin team about?",
+        "opts": [
+         "Ordering different food",
+         "Asking people to confirm attendance",
+         "Cancelling meetings",
+         "Moving the kitchen"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about employers checking job applicants' social media.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Many employers now look at job applicants' social media profiles before hiring. Is that fair? I'm joined by Tasha Green, a recruiter, and Brett Morgan, a privacy lawyer."
+       ],
+       [
+        "Tasha",
+        "From an employer's point of view, it can be useful. If someone posts very offensive content or shares confidential information about their previous employer, that's important to know. Many companies represent their brand online, and they need to be sure employees won't damage their reputation."
+       ],
+       [
+        "Brett",
+        "I understand that, but there are real risks. Social media often reveals personal details that employers aren't legally allowed to consider, like a person's religion, age, health, or whether they have children. Once an employer has seen that information, it's hard to prove it didn't affect the decision."
+       ],
+       [
+        "Tasha",
+        "That's a fair concern. In my company, someone from HR who isn't involved in the hiring decision checks profiles and only reports things related to the job, like illegal activity or harassment."
+       ],
+       [
+        "Brett",
+        "That's a much better practice. I'd also recommend that employers tell applicants in advance that they may check public profiles."
+       ],
+       [
+        "Tasha",
+        "We do mention it in our job postings now. And honestly, most people have nothing to worry about."
+       ],
+       [
+        "Brett",
+        "Probably true. But my advice to job seekers is still to check their privacy settings and remember that anything public can be seen by anyone, including future employers."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Tasha think checking social media can be useful?",
+        "opts": [
+         "To check their age",
+         "To learn about applicants' hobbies",
+         "To find their friends",
+         "To find content that could harm the company"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What risk does Brett mention?",
+        "opts": [
+         "Social media is not accurate.",
+         "It takes too much time.",
+         "Applicants may post fake profiles.",
+         "Employers may see information they can't legally consider."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How does Tasha's company handle social media checks?",
+        "opts": [
+         "They don't check at all.",
+         "The hiring manager checks everything.",
+         "They ask applicants for passwords.",
+         "A separate HR person checks and reports only job-related issues."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Brett recommend employers do?",
+        "opts": [
+         "Tell applicants in advance",
+         "Ask for references only",
+         "Stop hiring online",
+         "Use special software"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Tasha say about job postings?",
+        "opts": [
+         "They avoid mentioning it.",
+         "They require a profile.",
+         "They ask for social media passwords.",
+         "They now mention social media checks."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Brett's advice to job seekers?",
+        "opts": [
+         "Check privacy settings",
+         "Delete all social media",
+         "Post more often",
+         "Use fake names"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Mr. Okonkwo,",
+    "We are writing to inform you of a change to your upcoming trip with Northern Skies Airlines. Your booking reference is NSK-7R2Q9.",
+    "Due to a change in our winter flight schedule, your flight NS 412 from Edmonton to Halifax on December 20 will now depart at 2:15 p.m. instead of 10:40 a.m. As a result, your connecting flight in Toronto has also been changed. You will now arrive in Halifax at 11:55 p.m., about four hours later than originally planned.",
+    "If the new schedule works for you, no action is required. Your seat selections and baggage allowance remain the same.",
+    "If the new times are not suitable, you have the following options at no extra cost:",
+    "– Change to another Northern Skies flight within three days before or after your original date, if seats are available.",
+    "– Cancel your trip and receive a full refund to your original form of payment.",
+    "To make a change or request a refund, please visit the \"Manage My Booking\" section on our website or call our customer service centre within fourteen days of receiving this message.",
+    "We apologize for any inconvenience and thank you for choosing Northern Skies.",
+    "Customer Service Team",
+    "Northern Skies Airlines"
+   ],
+   "resp": [
+    "Dear Customer Service,",
+    "I received your message about the schedule change for my flight on December 20. Unfortunately, the new arrival time [7] work for me. My parents are elderly, and they planned to pick me up at the airport. They don't feel [8] driving at midnight in winter.",
+    "I'd like to [9] to the 10:40 a.m. flight on December 19 instead, if seats are available. I would also like to keep my [10] seat.",
+    "Please confirm the change by email. Thank you for your [11].",
+    "Regards,",
+    "Chidi Okonkwo"
+   ],
+   "qs": [
+    {
+     "q": "Why did the airline send this message?",
+     "opts": [
+      "To confirm a new booking",
+      "To inform the passenger of a schedule change",
+      "To ask for payment",
+      "To offer a seat upgrade"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is the new departure time?",
+     "opts": [
+      "10:40 a.m.",
+      "4:00 p.m.",
+      "2:15 p.m.",
+      "11:55 p.m."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much later will the passenger arrive in Halifax?",
+     "opts": [
+      "About two hours later",
+      "About thirty minutes later",
+      "About four hours later",
+      "One day later"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What should the passenger do if the new schedule is acceptable?",
+     "opts": [
+      "Call the airline",
+      "Visit the website",
+      "Nothing",
+      "Confirm by email"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What option is offered at no extra cost?",
+     "opts": [
+      "A free hotel night",
+      "Upgrading to business class",
+      "A voucher for a future trip",
+      "Changing to another flight within three days"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When must the passenger request a change or refund?",
+     "opts": [
+      "Within twenty-four hours",
+      "Before December 20 only",
+      "Within three days",
+      "Within fourteen days"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "might",
+      "does",
+      "doesn't",
+      "will"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "proud",
+      "comfortable",
+      "hungry",
+      "excited"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "change",
+      "cancel",
+      "delay",
+      "upgrade"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "window",
+      "broken",
+      "middle",
+      "business"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "delay",
+      "change",
+      "help",
+      "money"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Maple Hill Farm — Fall Festival</h3>\n<table><tr><th>Activity</th><th>Price</th><th>Notes</th></tr>\n<tr><td>General admission</td><td>$15 (ages 3+)</td><td>Corn maze, petting zoo, playground</td></tr>\n<tr><td>Wagon ride to pumpkin patch</td><td>Included</td><td>Every 20 minutes</td></tr>\n<tr><td>Pick-your-own pumpkins</td><td>$1 per kg</td><td>Pay at exit</td></tr>\n<tr><td>Apple picking</td><td>$25 per bag</td><td>Bag holds about 7 kg</td></tr>\n<tr><td>Haunted barn (ages 10+)</td><td>$8</td><td>Weekends only, after 5 p.m.</td></tr>\n</table><p>Children under 3: free. Save $2 per ticket when you buy online.<br>Dogs are not allowed. Open daily 10 a.m.–6 p.m., Sept 20–Oct 31.</p></div>",
+   "email": [
+    "Hi Mike,",
+    "I'm planning a trip to Maple Hill Farm with the kids on Saturday. Admission includes the corn maze and the [1], so the kids can see the animals.",
+    "If I buy tickets online, I'll save [2] per ticket.",
+    "We'll take the wagon ride to the pumpkin patch, which is [3], and each of the kids can choose a pumpkin. We'll pay for them at the [4].",
+    "Josh really wants to go to the haunted barn, but he's only eight, so he's not [5] yet.",
+    "See you later,",
+    "Leah"
+   ],
+   "qs": [
+    {
+     "q": "How much would a 6 kg pumpkin cost?",
+     "opts": [
+      "$25",
+      "$1",
+      "$15",
+      "$6"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When is the haunted barn open?",
+     "opts": [
+      "Only on Halloween",
+      "Every day",
+      "In the morning",
+      "On weekends after 5 p.m."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is not allowed at the farm?",
+     "opts": [
+      "Cameras",
+      "Strollers",
+      "Dogs",
+      "Children under 3"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "wagon ride",
+      "haunted barn",
+      "petting zoo",
+      "apple orchard"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "$8",
+      "$15",
+      "$2",
+      "$1"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "$8",
+      "$1",
+      "included",
+      "$25"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "patch",
+      "entrance",
+      "barn",
+      "exit"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "brave enough",
+      "tall enough",
+      "old enough",
+      "strong enough"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The small town of Churchill, on the coast of Hudson Bay in northern Manitoba, is known as the \"Polar Bear Capital of the World.\" Every fall, hundreds of polar bears gather near the town as they wait for the sea ice to form so they can hunt seals.",
+    "B. Churchill cannot be reached by road. Visitors must arrive by plane or by a train that takes about two days from Winnipeg. Despite this, the town attracts about ten thousand tourists each year, many of whom come during the bear season in October and November.",
+    "C. Most visitors watch bears from special vehicles called tundra buggies, which have large wheels and high windows. These keep people safe while allowing them to get close to the bears. Walking outside town during bear season is extremely dangerous.",
+    "D. Living with polar bears requires special rules. Residents leave their car and house doors unlocked so that anyone can escape into them if a bear appears. There is also a \"polar bear jail,\" a building where bears that come too close to town are kept for a short time before being moved away by helicopter."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Residents leave doors unlocked for safety.",
+     "ans": "D"
+    },
+    {
+     "s": "The town cannot be reached by car.",
+     "ans": "B"
+    },
+    {
+     "s": "Bears wait for ice so they can hunt.",
+     "ans": "A"
+    },
+    {
+     "s": "Visitors use special vehicles to see bears safely.",
+     "ans": "C"
+    },
+    {
+     "s": "Bears that come too close may be moved by helicopter.",
+     "ans": "D"
+    },
+    {
+     "s": "Walking outside town in bear season is very risky.",
+     "ans": "C"
+    },
+    {
+     "s": "About ten thousand tourists visit each year.",
+     "ans": "B"
+    },
+    {
+     "s": "Churchill is on the coast of Hudson Bay.",
+     "ans": "A"
+    },
+    {
+     "s": "Polar bears in Churchill are fed by tourists.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Children Still Learn Cursive Writing?",
+    "In many Canadian schools, children no longer learn cursive, the joined-up style of handwriting that their parents and grandparents practised for years. With computers and tablets now common in classrooms, some educators see cursive as an outdated skill. However, several provinces have recently decided to bring it back.",
+    "Supporters of cursive say it has benefits beyond writing letters. Some research suggests that writing by hand, especially in cursive, helps children remember information better than typing. The physical movements of joining letters may also develop fine motor skills and coordination.",
+    "There are practical reasons too. People who cannot read cursive may have trouble reading historical documents, family letters, or even a grandparent's birthday card. A signature, which many official documents still require, is usually written in a cursive style.",
+    "Critics argue that teaching time is limited, and it would be better spent on skills like typing, coding, or reading comprehension. They also point out that what matters most is that children can write clearly and quickly, whether in cursive or print.",
+    "Occupational therapist Lisa Huang suggests a balanced approach. \"Children benefit from handwriting practice, but it doesn't have to take hours,\" she says. \"Even fifteen minutes a few times a week can help.\""
+   ],
+   "comment": [
+    "My daughter is in grade four, and she couldn't [6] the birthday card her grandmother sent her, because it was written in cursive. She was really [7]. So I've started teaching her at home, about ten minutes a day. She actually enjoys it and says it feels like [8]. I don't think cursive should [9] typing, but I agree with Lisa Huang that a little practice is [10]."
+   ],
+   "qs": [
+    {
+     "q": "What change has happened in many Canadian schools?",
+     "opts": [
+      "Students write more essays.",
+      "Cursive is no longer taught.",
+      "Students must use only tablets.",
+      "Typing classes were removed."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What benefit of handwriting do supporters mention?",
+     "opts": [
+      "It may help children remember information.",
+      "It is required for exams.",
+      "It improves spelling automatically.",
+      "It is faster than typing."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why might people who can't read cursive have problems?",
+     "opts": [
+      "They may struggle with old documents and family letters.",
+      "They cannot use computers.",
+      "They cannot pass school.",
+      "They cannot sign their names."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What do critics believe?",
+     "opts": [
+      "Teaching time is better spent on other skills.",
+      "Cursive should be taught for hours each day.",
+      "Children should not write by hand.",
+      "Print writing should be banned."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Lisa Huang suggest?",
+     "opts": [
+      "Daily hours of cursive",
+      "No handwriting at all",
+      "Short regular handwriting practice",
+      "Only typing practice"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "buy",
+      "read",
+      "find",
+      "write"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "excited",
+      "bored",
+      "disappointed",
+      "relieved"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "typing",
+      "drawing",
+      "punishment",
+      "homework"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "improve",
+      "support",
+      "replace",
+      "follow"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "dangerous",
+      "useless",
+      "worthwhile",
+      "expensive"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your stay.",
+    "Describe the item you left behind.",
+    "Explain what you would like the hotel to do."
+   ],
+   "title": "An Item Left at a Hotel",
+   "info": "You recently stayed at a hotel for a business trip. When you got home, you realized you had left an important item in your room.",
+   "task": "Write an email to the hotel in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Front Desk Manager,\nI stayed at your hotel, the Westwood Inn in Regina, from November 4 to November 7 for a business conference. My room number was 618, and my reservation was under the name Daniel Okafor.\nWhen I arrived home in Winnipeg yesterday, I realized that I had left my laptop charger and a small black leather notebook in the room. I think I left them in the top drawer of the desk next to the window. The notebook is very important to me, because it contains notes from the conference and contact details of several new clients. It has my initials, D.O., on the front cover.\nI would be very grateful if you could check whether housekeeping found these items. If they are found, could you please mail them to my home address at 85 River Road, Winnipeg, Manitoba, R3L 0E5? I am happy to pay for the shipping costs. You can charge them to the credit card I used for my booking.\nThank you very much for your help. Please let me know as soon as possible if the items have been found.\nSincerely,\nDaniel Okafor"
+  },
+  "t2": {
+   "title": "Canada Day Fireworks",
+   "info": "Your town is deciding how to celebrate Canada Day. Residents have been asked to choose between two options.",
+   "options": [
+    "Allow residents to set off their own fireworks in their neighbourhoods.",
+    "Hold one large public fireworks show at the waterfront park."
+   ],
+   "sample": "I would choose Option B, one large public fireworks show at the waterfront park.\nMy first reason is safety. Every year, people are injured by fireworks, and many of these injuries happen when untrained people set them off at home. Children are especially at risk. A public show would be run by professionals who follow strict safety rules, which greatly reduces the chance of accidents and fires.\nSecond, a single show would bring the community together. Families from all neighbourhoods could gather at the park, enjoy food trucks and music, and watch the fireworks together. This would create a sense of celebration and pride on our national holiday.\nThird, fireworks in neighbourhoods cause problems for many residents. They frighten pets, disturb people who need to sleep, and leave garbage on streets and lawns. With one show, the noise is limited to one place and one time.\nI understand that some people enjoy lighting their own fireworks. However, I believe the safety and community benefits of a public show are more important."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to start a vegetable garden for the first time. Give your friend some advice.",
+   "sample": "That's a great idea! There's nothing better than eating vegetables you grew yourself. First, start small. A small garden bed or a few containers on a balcony is enough for your first year. If you plant too much, it can become overwhelming. Second, choose a sunny spot. Most vegetables need at least six hours of direct sunlight a day. Third, pick easy vegetables to begin with, like lettuce, radishes, beans, zucchini and cherry tomatoes. They grow quickly and don't need much special care. Fourth, use good soil. Buy some quality garden soil or compost, because healthy soil makes healthy plants. And water regularly, especially during hot weather, preferably in the morning. Finally, pay attention to the planting dates for your area. In most of Canada, you should wait until after the last frost, usually in late May. Be patient, and enjoy watching things grow."
+  },
+  "t2": {
+   "text": "Talk about a time when you took a risk. Describe what happened.",
+   "sample": "The biggest risk I've taken was leaving my stable job as an accountant to start my own bakery. I had always loved baking, and for years, I sold cakes to friends and co-workers. But opening a real shop meant using all of my savings and taking out a loan. My family was worried, and so was I. The first six months were very difficult. I worked fourteen hours a day, and some weeks, I barely had enough customers to pay the rent. There were times I thought I had made a terrible mistake. But slowly, people started to hear about us. A local food blogger wrote a review of our cinnamon buns, and suddenly we had lines out the door on weekends. Now, three years later, I have four employees, and the bakery is doing well. Taking that risk taught me that following your passion is scary, but it can be worth it."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🎤",
+      "x": 50.0,
+      "y": 30.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🎸",
+      "x": 34.0,
+      "y": 34.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🥁",
+      "x": 66.0,
+      "y": 34.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🤝‍🧑",
+      "x": 30.0,
+      "y": 70.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👧",
+      "x": 60.0,
+      "y": 72.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🍔",
+      "x": 86.0,
+      "y": 64.0,
+      "s": 30.0,
+      "label": "Food"
+     },
+     {
+      "e": "🌙",
+      "x": 10.0,
+      "y": 8.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows an outdoor concert in a park on a summer evening. At the top left, you can see the moon, so it's getting dark. In the middle at the back, there's a stage with a singer holding a microphone, a guitarist on the left and a drummer on the right. In front of the stage, there are groups of people enjoying the music. On the left, there are two friends, and in the middle, a family with a child. They might be sitting on blankets on the grass. On the right side, there's a food stand selling burgers, so people can buy something to eat during the concert. Overall, it looks like a fun, relaxed community event, and everyone seems to be enjoying a warm summer night together."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚲",
+      "x": 44.0,
+      "y": 56.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👦",
+      "x": 44.0,
+      "y": 44.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👟",
+      "x": 52.0,
+      "y": 72.0,
+      "s": 18.0,
+      "label": ""
+     },
+     {
+      "e": "🧵",
+      "x": 56.0,
+      "y": 74.0,
+      "s": 14.0,
+      "label": ""
+     },
+     {
+      "e": "🚧",
+      "x": 80.0,
+      "y": 62.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a boy is riding his bike quickly down the street. I can see that one of his shoelaces is untied and is hanging very close to the pedal and the chain. Ahead of him, there's a construction barrier on the road. I think his shoelace will get caught in the chain or pedal, and the bike will suddenly stop or he'll lose control. He might fall off the bike, or he might have to stop suddenly to avoid hitting the barrier. Hopefully he's wearing a helmet. If he falls, he might scrape his knees and hands, but he'll probably be okay. Then he'll sit on the sidewalk to untangle his shoelace from the chain, and he'll tie his shoes properly before riding again. Maybe next time he'll double-knot his laces before getting on his bike."
+  },
+  "t5": {
+   "scenario": "You are moving into your first apartment and need furniture. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "New Furniture",
+    "desc": "Buy a matching bed, sofa, and table from a store. About $2,500, delivered."
+   },
+   "b": {
+    "name": "Second-Hand Furniture",
+    "desc": "Buy used items online and from thrift stores. About $800, but you must pick them up."
+   },
+   "persuade": "Your friend, who is helping you move, prefers the other option. Persuade your friend that your choice is better.",
+   "sample": "I know new furniture would look nice and match perfectly, but I really think buying second-hand is the better choice for me right now. First, the price. New furniture would cost around twenty-five hundred dollars, and second-hand is about eight hundred. That's a difference of seventeen hundred dollars, which I could use for my first and last month's rent and some emergency savings. Second, a lot of second-hand furniture is actually better quality. Older wooden tables and dressers are often much stronger than cheap new furniture made from particleboard. Third, it's better for the environment, because I'm reusing things instead of buying new ones. And finally, it's kind of fun. I can find unique pieces that have character, instead of having an apartment that looks like a store catalogue. I know picking things up is more work, but if you can help me with your truck, I'll buy you dinner."
+  },
+  "t6": {
+   "situation": "Your sibling has asked to borrow money from you again. They borrowed money twice before and only paid back part of it.",
+   "a": "Talk to your sibling and explain why you won't lend them money this time.",
+   "b": "Talk to your parent and ask for advice about the situation.",
+   "sample": "Hey, Sam. I got your message about needing five hundred dollars. I know things are hard right now, and I really want to help you. But I've decided not to lend you money this time. You still owe me about seven hundred from the last two times, and I've been struggling a bit myself since my rent went up. It's starting to affect our relationship, and I don't want money to come between us. I hope you understand. But I'd still like to help in other ways. If you want, we could sit down together this weekend and look at your budget, to see where you might be able to save. I could also help you look for a part-time job, or check if you qualify for any government programs. And you know you can always come over for dinner. I love you, and I want to see you get back on your feet."
+  },
+  "t7": {
+   "q": "Some people think it is better to save money for the future, while others think it is better to spend money on experiences like travel. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's important to find a balance, but I lean toward spending some money on experiences. My first reason is that experiences create memories that last forever. I still remember trips I took ten years ago, but I can't remember most of the things I bought. Travelling, going to concerts or taking a class makes life richer and teaches us new things. Second, we never know what will happen in the future. People sometimes save everything for retirement, and then they're not healthy enough to enjoy it. Third, experiences often bring us closer to people we love, like a family trip or a weekend with friends. That said, saving is still very important. Everyone needs an emergency fund and money for retirement. So my approach is to save a fixed percentage of my income every month, and then enjoy spending some of the rest on experiences without feeling guilty."
+  },
+  "t8": {
+   "text": "Your friend is going camping in the fall and needs a warm sleeping bag. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🛌",
+      "x": 46.0,
+      "y": 52.0,
+      "s": 90.0,
+      "label": ""
+     },
+     {
+      "e": "❄️",
+      "x": 80.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the outdoor store, and I found a sleeping bag that could be perfect for your fall camping trip. It's a mummy-style bag, which means it's wider at the shoulders and narrower at the feet, so it keeps the heat close to your body. It's dark blue on the outside with a light grey lining inside. It's rated for minus seven degrees, so it should be warm enough for cold nights in October. There's a hood with a drawstring that you can tighten around your face. The zipper goes down the side, and it has a cover so cold air doesn't get in. It's filled with synthetic insulation, so it still stays warm even if it gets a little damp. When you pack it, it goes into a small bag with straps that squeeze it down to about the size of a basketball. It costs one hundred and thirty-nine dollars. Should I buy it?"
+  }
+ }
+}
