@@ -1,0 +1,1270 @@
+{
+ "id": "t50",
+ "title": "Practice Test 50",
+ "speakers": {
+  "Narrator": "N",
+  "Pharmacist": "F",
+  "Steve": "M",
+  "Carmen": "F",
+  "Jay": "M",
+  "Manager": "F",
+  "Reporter": "M",
+  "Holly": "F",
+  "Ryan": "M",
+  "Asha": "F",
+  "Host": "M",
+  "Erin": "F",
+  "Tony": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a pharmacist.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Pharmacist",
+        "Hi there. How can I help you?"
+       ],
+       [
+        "Steve",
+        "Hi. I'm going camping in the mountains next week, and I get really bad allergies in spring. My nose runs all day, and my eyes get itchy. Could you recommend something?"
+       ],
+       [
+        "Pharmacist",
+        "Sure. Are you taking any other medications right now?"
+       ],
+       [
+        "Steve",
+        "Just something for high blood pressure."
+       ],
+       [
+        "Pharmacist",
+        "Okay, that's important to know. Some allergy medicines contain a decongestant, which can raise blood pressure, so you should avoid those. I'd recommend a non-drowsy antihistamine tablet. It's taken once a day and won't interfere with your blood pressure medication."
+       ],
+       [
+        "Steve",
+        "Will it make me sleepy? I'll be driving to the campsite."
+       ],
+       [
+        "Pharmacist",
+        "This one is non-drowsy for most people. But try it at home first, before you drive, to see how it affects you."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man need help?",
+        "opts": [
+         "He has bad spring allergies.",
+         "He hurt his ankle.",
+         "He can't sleep.",
+         "He has a cold."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What other medication is he taking?",
+        "opts": [
+         "Vitamins",
+         "Antibiotics",
+         "Something for high blood pressure",
+         "Painkillers"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should he avoid medicines with a decongestant?",
+        "opts": [
+         "They can raise blood pressure.",
+         "They make people sleepy.",
+         "They are too expensive.",
+         "They don't work for allergies."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Steve",
+        "What about my itchy eyes?"
+       ],
+       [
+        "Pharmacist",
+        "There are allergy eye drops that can help. Use one or two drops in each eye up to four times a day. If you wear contact lenses, remove them before using the drops and wait fifteen minutes before putting them back in."
+       ],
+       [
+        "Steve",
+        "I do wear contacts. Good to know."
+       ],
+       [
+        "Pharmacist",
+        "Also, when you're outside, wearing sunglasses can help keep pollen out of your eyes. And try to shower before bed to wash off pollen from your skin and hair."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How often can he use the eye drops?",
+        "opts": [
+         "Up to four times a day",
+         "Every hour",
+         "Once a day",
+         "Twice a week"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What should he do if he wears contact lenses?",
+        "opts": [
+         "Nothing",
+         "Stop wearing them for a week",
+         "Remove them before using the drops",
+         "Use the drops on the lenses"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the pharmacist suggest wearing outside?",
+        "opts": [
+         "Sunglasses",
+         "Gloves",
+         "A mask",
+         "A hat"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Steve",
+        "Thanks. How much will this cost?"
+       ],
+       [
+        "Pharmacist",
+        "The tablets are fourteen ninety-nine for a box of thirty, and the eye drops are eleven fifty."
+       ],
+       [
+        "Steve",
+        "Okay. I'll take both."
+       ],
+       [
+        "Pharmacist",
+        "If your symptoms get worse, or if you have trouble breathing, see a doctor right away."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much are the allergy tablets?",
+        "opts": [
+         "Four ninety-nine",
+         "Thirty dollars",
+         "Eleven fifty",
+         "Fourteen ninety-nine"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When should he see a doctor?",
+        "opts": [
+         "Before camping",
+         "Only if he loses his tablets",
+         "If symptoms get worse or he has trouble breathing",
+         "After one day"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Carmen",
+        "Jay, I've been thinking about adopting a rescue dog. But I've heard it can be challenging."
+       ],
+       [
+        "Jay",
+        "It can be, but it's also really rewarding. I adopted Bella from a shelter three years ago."
+       ],
+       [
+        "Carmen",
+        "What was it like at first?"
+       ],
+       [
+        "Jay",
+        "Honestly, the first few weeks were hard. She was very nervous and hid under the bed. She'd been abandoned, so she didn't trust people."
+       ],
+       [
+        "Carmen",
+        "Oh, poor thing. What did you do?"
+       ],
+       [
+        "Jay",
+        "I gave her a lot of space and let her come to me. I also kept a regular routine for meals and walks, which helped her feel safe. After about two months, she started to relax."
+       ],
+       [
+        "Carmen",
+        "That's good to hear. Did you take her to training?"
+       ],
+       [
+        "Jay",
+        "Yes, we did a basic obedience class. It really helped us bond. The shelter even gave us a discount on the class."
+       ],
+       [
+        "Carmen",
+        "I live in an apartment. Do you think that's a problem?"
+       ],
+       [
+        "Jay",
+        "Not necessarily. Many small and older dogs do fine in apartments, as long as they get daily walks. Ask the shelter staff. They know each dog's personality and can help you find a good match."
+       ],
+       [
+        "Carmen",
+        "Thanks, Jay. I'll visit the shelter this weekend."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Carmen thinking about doing?",
+        "opts": [
+         "Adopting a rescue dog",
+         "Moving to a house",
+         "Buying a puppy",
+         "Volunteering at a shelter"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How did Bella behave at first?",
+        "opts": [
+         "She was very friendly.",
+         "She was nervous and hid under the bed.",
+         "She ran away.",
+         "She barked all the time."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What helped Bella feel safe?",
+        "opts": [
+         "Staying in a crate",
+         "Lots of toys",
+         "A regular routine for meals and walks",
+         "Living with other dogs"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What did the shelter offer Jay?",
+        "opts": [
+         "Free dog food",
+         "A discount on a training class",
+         "A free vet visit",
+         "A dog bed"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Jay suggest Carmen do?",
+        "opts": [
+         "Move to a house",
+         "Buy a big dog",
+         "Ask shelter staff to help find a good match",
+         "Wait a few years"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a manager speaking to new employees during their first-day orientation.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Manager",
+        "Good morning, everyone, and welcome to Green Valley Grocery! I'm Laura, the store manager. We're very happy to have you on our team."
+       ],
+       [
+        "Manager",
+        "Today, you'll spend the morning with me learning about our store policies, and in the afternoon, you'll shadow an experienced team member in your department."
+       ],
+       [
+        "Manager",
+        "First, schedules. Your work schedule will be posted every Thursday for the following week. You can see it on our scheduling app. If you need a day off, please request it at least two weeks in advance."
+       ],
+       [
+        "Manager",
+        "If you're sick and can't come to work, call the store at least two hours before your shift starts. Don't just send a text message to a co-worker."
+       ],
+       [
+        "Manager",
+        "All employees receive a ten percent discount on groceries. After three months, it increases to fifteen percent."
+       ],
+       [
+        "Manager",
+        "Safety is very important. If you see a spill on the floor, put a yellow warning sign next to it right away, and then clean it or ask someone to help."
+       ],
+       [
+        "Manager",
+        "Finally, our customers are our priority. If a customer asks you where something is, don't just point. Walk with them to the product. It makes a big difference."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will new employees do in the afternoon?",
+        "opts": [
+         "Watch training videos",
+         "Go home early",
+         "Shadow an experienced team member",
+         "Have a test"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When are schedules posted?",
+        "opts": [
+         "Every Thursday",
+         "Every Sunday",
+         "Every Monday",
+         "Every two weeks"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How far in advance should employees request a day off?",
+        "opts": [
+         "At least one week",
+         "At least two days",
+         "At least two weeks",
+         "At least one month"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should employees do if they're sick?",
+        "opts": [
+         "Email the manager the next day",
+         "Text a co-worker",
+         "Call the store at least two hours before their shift",
+         "Come to work anyway"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What discount do employees receive after three months?",
+        "opts": [
+         "Ten percent",
+         "Twenty percent",
+         "Fifteen percent",
+         "Five percent"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should employees do when a customer asks where something is?",
+        "opts": [
+         "Point to the aisle",
+         "Call the manager",
+         "Walk with them to the product",
+         "Give them a map"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A new survey has found that more Canadians are choosing to vacation within the country rather than travelling abroad."
+       ],
+       [
+        "Reporter",
+        "According to the survey of three thousand Canadians, sixty-two percent plan to take a domestic vacation this summer, up from forty-five percent five years ago."
+       ],
+       [
+        "Reporter",
+        "The main reasons given were the high cost of international flights, the weak Canadian dollar, and a growing interest in exploring Canada's natural attractions."
+       ],
+       [
+        "Reporter",
+        "National parks, such as Banff and Jasper in Alberta and Cape Breton Highlands in Nova Scotia, are among the most popular destinations. Parks Canada has warned that some campgrounds are already fully booked for July and August."
+       ],
+       [
+        "Reporter",
+        "Tourism businesses in smaller communities say they're seeing more visitors than ever, though some say a lack of workers has made it difficult to keep up with demand."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did the survey find?",
+        "opts": [
+         "Fewer Canadians are travelling.",
+         "Canadians are taking shorter trips.",
+         "More Canadians are vacationing within Canada.",
+         "More Canadians are travelling abroad."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many Canadians were surveyed?",
+        "opts": [
+         "Six thousand",
+         "Thirty thousand",
+         "Three hundred",
+         "Three thousand"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What percentage plan a domestic vacation this summer?",
+        "opts": [
+         "Sixty-two percent",
+         "Forty-five percent",
+         "Seventy-five percent",
+         "Thirty percent"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is one reason given for the change?",
+        "opts": [
+         "The high cost of international flights",
+         "More holidays",
+         "New airports",
+         "Bad weather abroad"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What problem do some tourism businesses face?",
+        "opts": [
+         "Too few visitors",
+         "Bad reviews",
+         "High taxes",
+         "A lack of workers"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a weekend cycling trip.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Holly",
+        "So, are we still doing the cycling trip on the Kettle Valley Rail Trail next weekend?"
+       ],
+       [
+        "Ryan",
+        "Definitely! I've been looking forward to it. How far are we planning to ride?"
+       ],
+       [
+        "Asha",
+        "The section from Penticton to Naramata and back is about forty kilometres. It's mostly flat, because it's an old railway line."
+       ],
+       [
+        "Holly",
+        "That sounds manageable. But I haven't ridden that far in a while."
+       ],
+       [
+        "Ryan",
+        "We can take lots of breaks. There are some wineries and a beach along the way where we could stop."
+       ],
+       [
+        "Asha",
+        "Good idea. Should we bring our own bikes or rent them there?"
+       ],
+       [
+        "Holly",
+        "My bike is a road bike with thin tires. The trail is gravel, so it might not be great."
+       ],
+       [
+        "Ryan",
+        "There's a bike rental shop in Penticton that rents hybrid bikes for forty dollars a day. They also rent e-bikes for seventy."
+       ],
+       [
+        "Holly",
+        "Hmm, an e-bike might be nice for me, in case I get tired."
+       ],
+       [
+        "Asha",
+        "What about food? There aren't many places to buy food on the trail."
+       ],
+       [
+        "Ryan",
+        "Let's pack a picnic lunch and lots of water. It'll be hot."
+       ],
+       [
+        "Asha",
+        "I'll book the rental bikes tonight, so we're sure to get them."
+       ],
+       [
+        "Holly",
+        "And I'll bring sunscreen and snacks for everyone."
+       ],
+       [
+        "Ryan",
+        "I'll check the weather forecast and the trail conditions before we go."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where are they going cycling?",
+        "opts": [
+         "Stanley Park",
+         "Vancouver Island",
+         "Whistler",
+         "The Kettle Valley Rail Trail"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How long is the ride?",
+        "opts": [
+         "About one hundred kilometres",
+         "About forty kilometres",
+         "About ten kilometres",
+         "About twenty kilometres"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is the trail mostly flat?",
+        "opts": [
+         "It was built for children.",
+         "It's an old railway line.",
+         "It's in a city.",
+         "It follows a river."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why might Holly's bike not be suitable?",
+        "opts": [
+         "It is too old.",
+         "It is too small.",
+         "It is broken.",
+         "It has thin tires and the trail is gravel."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much does an e-bike rental cost?",
+        "opts": [
+         "Forty dollars a day",
+         "Seventy dollars a day",
+         "Thirty dollars a day",
+         "One hundred dollars a day"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will they do for food?",
+        "opts": [
+         "Eat before they go",
+         "Buy food on the trail",
+         "Pack a picnic lunch",
+         "Eat at a winery"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Asha do tonight?",
+        "opts": [
+         "Check the weather",
+         "Pack lunch",
+         "Buy snacks",
+         "Book the rental bikes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Ryan check before they go?",
+        "opts": [
+         "The price of bikes",
+         "The weather forecast and trail conditions",
+         "The train schedule",
+         "Hotel prices"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether cities should provide free Wi-Fi in public places.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some cities now offer free Wi-Fi in parks, libraries, and on public transit. Should all cities do this? I'm joined by Erin Walsh, a city councillor, and Tony Ricci, a cybersecurity expert."
+       ],
+       [
+        "Erin",
+        "I strongly support free public Wi-Fi. Internet access is now essential for things like applying for jobs, accessing government services, and doing homework. But many low-income families can't afford a home internet plan. Free Wi-Fi helps close that gap."
+       ],
+       [
+        "Tony",
+        "I agree that internet access is important. But public Wi-Fi networks have security risks. Hackers can sometimes intercept information sent over open networks, like passwords or banking details."
+       ],
+       [
+        "Erin",
+        "That's a valid concern. Our city's network uses encryption, and we post safety tips at every hotspot, like avoiding online banking on public networks."
+       ],
+       [
+        "Tony",
+        "That helps. Another concern is cost. Installing and maintaining Wi-Fi across a whole city can be very expensive for taxpayers."
+       ],
+       [
+        "Erin",
+        "The cost is not as high as people think. In our city, it costs about two dollars per resident per year. And it brings economic benefits. Tourists use it, and local businesses in areas with free Wi-Fi report more customers."
+       ],
+       [
+        "Tony",
+        "Those are good points. I think the key is that cities need to invest in strong security and educate users about the risks."
+       ],
+       [
+        "Erin",
+        "I completely agree. We also offer free digital literacy workshops at our libraries."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Erin support free public Wi-Fi?",
+        "opts": [
+         "It makes the city look modern.",
+         "It is required by law.",
+         "It's free to install.",
+         "Internet access is essential and some families can't afford it."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What security risk does Tony mention?",
+        "opts": [
+         "People spend too much time online.",
+         "Phones can overheat.",
+         "Networks are too slow.",
+         "Hackers can intercept information."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How does Erin's city protect users?",
+        "opts": [
+         "It uses encryption and posts safety tips.",
+         "It blocks all websites.",
+         "It limits use to one hour.",
+         "It requires passwords from the police."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much does the Wi-Fi cost per resident per year in Erin's city?",
+        "opts": [
+         "About twenty dollars",
+         "It is free.",
+         "About two dollars",
+         "About two hundred dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What economic benefit does Erin mention?",
+        "opts": [
+         "More factories have opened.",
+         "Housing prices have fallen.",
+         "Taxes have decreased.",
+         "Local businesses report more customers."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Erin's city offer at libraries?",
+        "opts": [
+         "Free coffee",
+         "Free digital literacy workshops",
+         "Free laptops",
+         "Free phones"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Parents and Guardians,",
+    "Sunny Days Child Care Centre would like to inform you about our new pick-up and drop-off procedures, which will start on Monday, October 6.",
+    "Due to increased traffic in the parking lot, we have created a new drop-off zone at the side entrance on Willow Street. Parents dropping off children between 7:30 and 9:00 a.m. should use this entrance. The main entrance will be used only for pick-up after 3:00 p.m.",
+    "For the safety of all children, parents must sign their child in and out every day using the tablet at the entrance. Children will not be released to anyone who is not listed on their authorized pick-up form. If someone new will be picking up your child, please inform us in writing at least one day in advance. They will need to show photo ID.",
+    "Our centre closes at 6:00 p.m. Parents who arrive after closing time will be charged a late fee of $1 per minute, as our staff must stay with the children.",
+    "Please remember to label all your child's belongings, including clothing, water bottles, and lunch containers. We also ask that you provide an extra set of clothes, which will be kept in your child's cubby.",
+    "Thank you for your cooperation.",
+    "Sincerely,",
+    "Maria Lopez, Centre Director"
+   ],
+   "resp": [
+    "Dear Ms. Lopez,",
+    "Thank you for your letter about the new procedures. I have a [7] about the new drop-off time.",
+    "I start work at 7:30 a.m., so I usually drop off my son, Lucas, at about 7:10 a.m. Is the side entrance [8] at that time, or should I continue to use the main entrance?",
+    "Also, starting next month, my mother will be picking up Lucas on Tuesdays and Thursdays. I will send you a written [9] with her information this week. She doesn't drive, so she will [10] to the centre.",
+    "Finally, I'll make sure all of Lucas's belongings are [11].",
+    "Thank you,",
+    "Kevin Brown"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To introduce new staff",
+      "To announce a fee increase",
+      "To invite parents to an event",
+      "To inform parents about new pick-up and drop-off procedures"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Where should parents drop off children in the morning?",
+     "opts": [
+      "In the parking lot",
+      "At the side entrance on Willow Street",
+      "At the back door",
+      "At the main entrance"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What must parents do every day?",
+     "opts": [
+      "Bring a snack",
+      "Talk to the teacher",
+      "Call the centre",
+      "Sign their child in and out on a tablet"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What must parents do if someone new will pick up their child?",
+     "opts": [
+      "Send a text message",
+      "Nothing",
+      "Call on the same day",
+      "Inform the centre in writing at least one day in advance"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happens if parents arrive after 6:00 p.m.?",
+     "opts": [
+      "They are charged $1 per minute.",
+      "Nothing happens.",
+      "Their child is sent home by taxi.",
+      "They receive a warning."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What should parents provide for their child's cubby?",
+     "opts": [
+      "Toys",
+      "An extra set of clothes",
+      "Books",
+      "Snacks"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "question",
+      "problem",
+      "gift",
+      "complaint"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "closed",
+      "open",
+      "busy",
+      "locked"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "note",
+      "photo",
+      "payment",
+      "gift"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "drive",
+      "walk",
+      "fly",
+      "swim"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "washed",
+      "labelled",
+      "lost",
+      "sold"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Coastal Kayak Adventures — Tours</h3>\n<table><tr><th>Tour</th><th>Length</th><th>Level</th><th>Price</th></tr>\n<tr><td>Sunset Paddle</td><td>2 hours</td><td>Beginner</td><td>$75</td></tr>\n<tr><td>Island Explorer</td><td>Half day (4 hours)</td><td>Beginner</td><td>$120</td></tr>\n<tr><td>Whale Watch Paddle</td><td>Full day (7 hours)</td><td>Intermediate</td><td>$210 (lunch included)</td></tr>\n<tr><td>Two-Day Camping Trip</td><td>2 days</td><td>Intermediate</td><td>$450 (all meals included)</td></tr>\n</table><p>Minimum age: 12 (Sunset Paddle: 8). Life jackets and dry bags provided.<br>Tours run in light rain. Full refund if cancelled due to high winds.</p></div>",
+   "email": [
+    "Hi Jake,",
+    "I booked us on a kayak tour for my birthday! Since neither of us has much experience, I chose the [1] tour, which lasts four hours.",
+    "It's [2] per person, which isn't too bad.",
+    "We don't need to bring life jackets, because they're [3].",
+    "The tour runs even if there's [4], so bring a rain jacket just in case.",
+    "If it's cancelled because of [5], we'll get our money back.",
+    "Can't wait!",
+    "Sam"
+   ],
+   "qs": [
+    {
+     "q": "What is the minimum age for the Sunset Paddle?",
+     "opts": [
+      "8",
+      "16",
+      "18",
+      "12"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Which tour includes lunch?",
+     "opts": [
+      "Sunset Paddle",
+      "None",
+      "Island Explorer",
+      "Whale Watch Paddle"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What level is the Two-Day Camping Trip?",
+     "opts": [
+      "Advanced",
+      "All levels",
+      "Intermediate",
+      "Beginner"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Whale Watch Paddle",
+      "Two-Day Camping Trip",
+      "Sunset Paddle",
+      "Island Explorer"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "$75",
+      "$120",
+      "$450",
+      "$210"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "provided",
+      "required",
+      "expensive",
+      "optional"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "high winds",
+      "light rain",
+      "thunder",
+      "snow"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "high winds",
+      "sunshine",
+      "light rain",
+      "low tides"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Hockey is often called Canada's national winter sport, and for many Canadians, it's much more than a game. Children learn to skate at a young age, and backyard rinks, built by flooding lawns in winter, are a common sight in many neighbourhoods.",
+    "B. The modern game of hockey is believed to have developed in Canada in the 1800s. The first recorded indoor game was played in Montreal in 1875. Rules were gradually created, including the use of a flat, round puck instead of a ball.",
+    "C. In recent years, women's hockey has grown rapidly. Canada's women's team has won many Olympic gold medals, and a professional women's league was launched in 2024, giving female players more opportunities to play professionally.",
+    "D. However, hockey can be an expensive sport. Equipment, ice time, and travel for tournaments can cost families thousands of dollars per year. Some organizations now offer free equipment programs and reduced fees to help more children participate, regardless of their family's income."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "A professional women's league launched in 2024.",
+     "ans": "C"
+    },
+    {
+     "s": "The first recorded indoor game was in Montreal.",
+     "ans": "B"
+    },
+    {
+     "s": "Backyard rinks are common in many neighbourhoods.",
+     "ans": "A"
+    },
+    {
+     "s": "Some programs offer free equipment.",
+     "ans": "D"
+    },
+    {
+     "s": "Hockey can cost families thousands of dollars per year.",
+     "ans": "D"
+    },
+    {
+     "s": "A flat puck replaced a ball.",
+     "ans": "B"
+    },
+    {
+     "s": "Children often learn to skate young.",
+     "ans": "A"
+    },
+    {
+     "s": "Canada's women's team has won many Olympic medals.",
+     "ans": "C"
+    },
+    {
+     "s": "Hockey was invented in Europe in the 1950s.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is Working from a Café a Good Idea?",
+    "With more people working remotely, cafés have become popular workplaces for freelancers, students, and employees who want a change from their home office. But working from a café has both advantages and disadvantages.",
+    "Many people say they are more productive in a café. The background noise and activity can create a feeling of energy, and some research suggests that a moderate level of noise can actually improve creativity. Being around other people can also reduce the loneliness that many remote workers feel.",
+    "However, there are some challenges. Cafés can be crowded and noisy at busy times, which makes it difficult to concentrate or take phone calls. Finding an available electrical outlet to charge a laptop can also be a problem. And public Wi-Fi networks may not be secure, which can be risky for people working with confidential information.",
+    "There are also questions of etiquette. Some café owners have complained that customers buy one coffee and stay for six hours, taking up tables that other customers could use. In response, some cafés have introduced time limits or reserved certain tables for laptop users.",
+    "\"It's important to be a good customer,\" says small business owner Lena Park. \"If you're staying for several hours, buy something every couple of hours, and avoid the busiest times, like lunch.\""
+   ],
+   "comment": [
+    "I'm a freelance graphic designer, and I often work from cafés. I find it helps me [6] better than working at home, where I get distracted by housework. I always try to be a [7] customer. I buy a coffee when I arrive and a snack or lunch later. I also avoid going at lunchtime, when the café is [8]. My favourite café has a special table for laptop users, with plenty of outlets. The only thing I [9] is that I can't take video calls there, because it's too noisy. So I [10] my calls for the days I work at home."
+   ],
+   "qs": [
+    {
+     "q": "Why do many people feel more productive in a café?",
+     "opts": [
+      "Cafés have faster internet.",
+      "Coffee is free.",
+      "The background noise and activity create energy.",
+      "Cafés are completely quiet."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What can moderate noise improve, according to research?",
+     "opts": [
+      "Sleep",
+      "Creativity",
+      "Typing speed",
+      "Memory"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one challenge of working in a café?",
+     "opts": [
+      "Finding an electrical outlet",
+      "Getting food",
+      "Paying for Wi-Fi",
+      "Finding a parking spot"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why have some café owners complained?",
+     "opts": [
+      "Customers leave a mess.",
+      "Customers are too noisy.",
+      "Customers don't tip.",
+      "Some customers buy one coffee and stay for hours."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Lena Park recommend?",
+     "opts": [
+      "Working only at lunch time",
+      "Buying something every couple of hours",
+      "Never working in cafés",
+      "Bringing your own coffee"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "relax",
+      "concentrate",
+      "eat",
+      "sleep"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "quiet",
+      "rude",
+      "new",
+      "good"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "closed",
+      "empty",
+      "cheap",
+      "busy"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "prefer",
+      "love",
+      "enjoy",
+      "dislike"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "cancel",
+      "record",
+      "forget",
+      "schedule"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain the situation.",
+    "Describe how it is affecting your child.",
+    "Ask the teacher to take specific actions."
+   ],
+   "title": "A Problem at Your Child's School",
+   "info": "Your child has been coming home upset because another student has been teasing them at school. The problem has continued for several weeks.",
+   "task": "Write an email to your child's teacher in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Carter,\nI am writing to you about a problem that my daughter, Emma, has been experiencing at school. Emma is in your Grade 4 class.\nFor the past three weeks, Emma has come home upset several times. She told me that another student in your class has been teasing her almost every day, mostly during recess and lunch. He calls her names, makes fun of her glasses, and has told other children not to play with her. Emma did not want to tell me at first because she was embarrassed.\nThis situation is really affecting her. She has trouble sleeping, and she has asked to stay home from school twice this week, saying she has a stomach ache. Emma used to love school, and she was always excited to go, so this is a big change.\nI would appreciate it if you could watch the situation more closely, especially during recess and lunch. I would also like you to speak with the other student and, if necessary, his parents. Could we also arrange a meeting to discuss how we can work together to help Emma feel safe and happy at school again?\nThank you for your help.\nSincerely,\nLinda Park"
+  },
+  "t2": {
+   "title": "Celebrating Canada Day",
+   "info": "Your town is planning its Canada Day celebration and has a limited budget. Residents are being asked to choose between two options.",
+   "options": [
+    "A large fireworks show at the end of the day.",
+    "A free community concert with local musicians and food trucks during the afternoon."
+   ],
+   "sample": "I would choose Option B, a free community concert with local musicians and food trucks.\nMy main reason is that a concert would last for several hours and would allow residents to spend time together as a community. Families could bring blankets and picnic, children could dance, and neighbours could meet and talk. In contrast, a fireworks show lasts only about fifteen or twenty minutes, and people usually go home right after it ends.\nSecond, a concert would support local musicians and small businesses. Our town has many talented artists, and this would be a great chance for them to perform for a large audience. The food trucks would also bring business to local owners.\nI understand that fireworks are a Canada Day tradition, and many children love them. However, fireworks can be very loud, which can upset pets, babies and some veterans. They can also create a fire risk during dry summers. Perhaps the concert could end with a small light show or a group singing of the national anthem. For these reasons, I believe a community concert is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to start reading more books but never finds the time. Give your friend some advice.",
+   "sample": "I know it can be hard to find time to read, but here are some tips that really help me. First, set a small goal, like reading for fifteen minutes a day, or ten pages before bed. Small goals are easier to keep. Second, always carry a book with you, or download e-books on your phone. That way, you can read while you're waiting for the bus, at the doctor's office, or during your lunch break. Third, try audiobooks. You can listen while you're driving, cooking or exercising, so you don't need extra time. Fourth, choose books that you really enjoy, not books that you think you should read. If a book is boring, it's okay to stop and try another one. Fifth, reduce screen time before bed and read instead. It also helps you sleep better. And finally, join a book club. It's a great way to stay motivated and meet people."
+  },
+  "t2": {
+   "text": "Talk about a family tradition that is important to you. Describe it and explain why it matters to you.",
+   "sample": "One family tradition that's very important to me is our Sunday dinner. Every Sunday evening, my whole family gets together at my parents' house for a big dinner. This includes my parents, my two brothers, their wives and children, and sometimes my grandmother. Everyone brings a dish, but my mother always makes her famous roast chicken with potatoes. We've been doing this for as long as I can remember. After dinner, we usually play board games or cards, and the children play together in the backyard. Sometimes the conversations get loud, especially when we talk about sports, but we always laugh a lot. This tradition matters to me because everyone is so busy during the week with work and school, and it's our special time to stay connected. When I moved away for university, I really missed it. Now that I live close by again, I never miss a Sunday dinner."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "🖥️",
+      "x": 50.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍💻",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🍕",
+      "x": 56.0,
+      "y": 76.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🌙",
+      "x": 86.0,
+      "y": 10.0,
+      "s": 24.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows an office, and it looks like it's late at night, because I can see the moon in the top right corner. In the middle, there's a computer screen, and in front of it, there's a man working at a desk. Next to him, on the right, there's a woman who seems to be helping him or looking at his screen. At the bottom, there's a pizza on the desk, so maybe they ordered dinner because they've been working late. Overall, it looks like they're working on an important project with a deadline. They seem focused, and they're probably trying to finish their work before they can go home. It looks like a stressful but cooperative situation."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "beach",
+    "items": [
+     {
+      "e": "🏰",
+      "x": 40.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌊",
+      "x": 74.0,
+      "y": 56.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 56.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a child is building a big sandcastle on the beach with an adult, probably his father. The sandcastle looks very detailed, with towers and walls. On the right side, a big wave is coming toward the beach, and it looks like it's getting very close to the sandcastle. I think the wave will reach the sandcastle and wash part of it away, or maybe even destroy the whole thing. The child will probably be very disappointed and might start crying, because he spent a lot of time building it. The father will probably comfort him and suggest building a new sandcastle farther away from the water, where the waves can't reach it. Then they'll start building again, maybe even bigger this time, and the child will feel happy again."
+  },
+  "t5": {
+   "scenario": "Your workplace is choosing a charity to support with a fundraising event this year. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Local Food Bank",
+    "desc": "Supports families in your city who need food. Money stays in the community."
+   },
+   "b": {
+    "name": "Children's Hospital",
+    "desc": "Funds research and equipment for sick children across the province."
+   },
+   "persuade": "Your co-worker prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know the children's hospital is a wonderful cause, but I think we should support the local food bank this year. First, the money would directly help families in our own city, maybe even some of our neighbours. With the high cost of living, the food bank has seen a huge increase in demand, and they're struggling to keep their shelves full. Second, our donation would make a bigger difference to the food bank. The children's hospital receives large donations from big companies and has major fundraising campaigns every year, while the food bank depends on small donations from local groups like ours. Third, we could get more involved. Besides raising money, our team could volunteer at the food bank, sorting donations or packing food boxes. That would be a great team-building experience and would help us see the impact of our work. We could also support the hospital next year."
+  },
+  "t6": {
+   "situation": "You recently started a new job, and your manager keeps sending you emails and messages late at night and on weekends, expecting quick replies.",
+   "a": "Talk to your manager about the problem.",
+   "b": "Talk to a co-worker about how they handle it.",
+   "sample": "Hi, Rachel, do you have a few minutes? I wanted to talk to you about something. First, I really enjoy working here, and I'm learning a lot from you. But I've noticed that I often receive emails and messages from you late at night and on weekends, and I feel like I need to reply right away. Sometimes I'm with my family or trying to rest, and I find it hard to relax because I'm always checking my phone. I'm very committed to my work, and I want to do a good job. But I think having some time to rest will actually help me be more productive. Could we agree on some guidelines? For example, unless it's urgent, I could reply to messages the next working day. And if something is urgent, you could call me. Would that work for you?"
+  },
+  "t7": {
+   "q": "Some people think that children should learn to code computers in elementary school. Others think it's more important to focus on basic subjects like reading and math. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should learn some basic coding in elementary school, but it shouldn't replace reading and math. My first reason is that technology is part of almost every job today, and coding teaches children how computers work. Even simple coding activities, like making a character move in a game, can help children understand technology instead of just using it. Second, coding develops important skills, like problem-solving, logical thinking and creativity. When their code doesn't work, children have to figure out what went wrong and try again, which teaches patience. Third, coding can actually support math skills, because it involves patterns, sequences and numbers. However, I believe reading and math are still the foundation of learning. Children need strong reading and math skills to succeed in every subject, including coding. So I think coding should be included as part of math or science classes, perhaps one hour a week."
+  },
+  "t8": {
+   "text": "Your friend wants a lamp for reading in bed. You found the lamp below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "💡",
+      "x": 46.0,
+      "y": 40.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "📚",
+      "x": 78.0,
+      "y": 70.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the home store, and I found a lamp that would be perfect for reading in bed. It's a small bedside lamp, about forty centimetres tall, with a round wooden base and a white fabric shade, so it would match your bedroom furniture. The best feature is that it has a touch control. You just touch the base to turn it on, and you can touch it again to change the brightness. There are three levels, from a soft light for relaxing to a bright light for reading. You can also change the colour of the light, from warm yellow to cool white. At the back of the base, there's a USB port, so you can charge your phone at night. It uses an LED bulb, which saves energy and lasts for many years. It costs forty-nine dollars, but if you buy two, you get them both for eighty. What do you think?"
+  }
+ }
+}

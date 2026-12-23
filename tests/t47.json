@@ -1,0 +1,1258 @@
+{
+ "id": "t47",
+ "title": "Practice Test 47",
+ "speakers": {
+  "Narrator": "N",
+  "Mechanic": "M",
+  "Lisa": "F",
+  "Ana": "F",
+  "Rob": "M",
+  "Tourguide": "F",
+  "Reporter": "M",
+  "Chen": "M",
+  "Dina": "F",
+  "Eli": "M",
+  "Host": "F",
+  "Sophie": "F",
+  "Marcus": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a mechanic at a bike repair shop.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Mechanic",
+        "Hi there. What can I do for you today?"
+       ],
+       [
+        "Lisa",
+        "Hi. My bike's been making a clicking noise when I change gears, and sometimes the chain slips off."
+       ],
+       [
+        "Mechanic",
+        "Let me take a look. Hmm, your chain is very stretched, and the gears are worn out. How long have you had this bike?"
+       ],
+       [
+        "Lisa",
+        "About four years. I ride it to work every day, about fifteen kilometres each way."
+       ],
+       [
+        "Mechanic",
+        "That's a lot of riding. Chains usually need replacing every two to three thousand kilometres. With your commute, you probably ride more than six thousand kilometres a year."
+       ],
+       [
+        "Lisa",
+        "Wow. I've never replaced the chain."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What problem is the woman having with her bike?",
+        "opts": [
+         "The tire is flat.",
+         "The brakes don't work.",
+         "The seat is broken.",
+         "It makes a clicking noise and the chain slips."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How far does she ride to work each way?",
+        "opts": [
+         "About fifteen kilometres",
+         "About five kilometres",
+         "About fifty kilometres",
+         "About thirty kilometres"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How often do chains usually need replacing?",
+        "opts": [
+         "Every year",
+         "Every ten thousand kilometres",
+         "Every month",
+         "Every two to three thousand kilometres"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Mechanic",
+        "I'd recommend replacing the chain and the rear gears. A new chain is forty dollars, and the gears are sixty-five, plus thirty-five for labour. So about one hundred and forty dollars."
+       ],
+       [
+        "Lisa",
+        "Okay. Is that something I could do myself next time?"
+       ],
+       [
+        "Mechanic",
+        "Replacing the chain is fairly easy. We actually offer a free bike maintenance workshop on the first Saturday of every month. You'll learn how to clean your chain, fix a flat tire, and adjust your brakes."
+       ],
+       [
+        "Lisa",
+        "That sounds useful. When will my bike be ready?"
+       ],
+       [
+        "Mechanic",
+        "We're quite busy, so it'll be ready by Thursday afternoon."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much will the repair cost in total?",
+        "opts": [
+         "About two hundred dollars",
+         "About forty dollars",
+         "About one hundred and forty dollars",
+         "About sixty-five dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When is the free maintenance workshop?",
+        "opts": [
+         "Every Thursday evening",
+         "The first Saturday of every month",
+         "Every Sunday",
+         "Once a year"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When will the bike be ready?",
+        "opts": [
+         "Thursday afternoon",
+         "Next week",
+         "Today",
+         "Tomorrow morning"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Lisa",
+        "Thursday? I need to get to work before then."
+       ],
+       [
+        "Mechanic",
+        "We have rental bikes for twenty dollars a day. Or for customers whose bikes are in for repair, it's ten dollars a day."
+       ],
+       [
+        "Lisa",
+        "Great, I'll rent one."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much does a rental bike cost for repair customers?",
+        "opts": [
+         "Free",
+         "Ten dollars a day",
+         "Twenty dollars a day",
+         "Five dollars a day"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will the woman do?",
+        "opts": [
+         "Work from home",
+         "Rent a bike",
+         "Take the bus",
+         "Walk to work"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ana",
+        "Rob, did you see the email about the new open-office layout?"
+       ],
+       [
+        "Rob",
+        "Yes. They're removing all the private offices and cubicles. Everyone will sit at shared desks."
+       ],
+       [
+        "Ana",
+        "I'm worried about it. I do a lot of phone calls with clients, and it'll be hard to talk with people all around me."
+       ],
+       [
+        "Rob",
+        "The email said there will be small phone booths and quiet rooms that we can book."
+       ],
+       [
+        "Ana",
+        "That helps a bit, but how many? There are fifty of us on this floor."
+       ],
+       [
+        "Rob",
+        "I think there will be six phone booths and two quiet rooms."
+       ],
+       [
+        "Ana",
+        "That doesn't sound like enough. And what about our things? Will we have lockers?"
+       ],
+       [
+        "Rob",
+        "Yes, each person gets a locker for personal items. And we can sit wherever we want each day."
+       ],
+       [
+        "Ana",
+        "Hmm. I'm not sure I'll like not having my own desk."
+       ],
+       [
+        "Rob",
+        "I know what you mean. But on the positive side, it might help different teams communicate more. Right now, I barely see people from the marketing team."
+       ],
+       [
+        "Ana",
+        "True. Maybe I should give it a chance. Do you know if we can give feedback?"
+       ],
+       [
+        "Rob",
+        "There's a survey next week. You should definitely fill it out and mention the phone booths."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What change is the company making?",
+        "opts": [
+         "Removing private offices and cubicles",
+         "Moving to a new building",
+         "Allowing remote work",
+         "Hiring more staff"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is Ana worried?",
+        "opts": [
+         "She has a long commute.",
+         "She makes a lot of phone calls with clients.",
+         "Her desk is too small.",
+         "She doesn't like her co-workers."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many phone booths will there be?",
+        "opts": [
+         "Six",
+         "Two",
+         "Fifty",
+         "Ten"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What positive effect does Rob mention?",
+        "opts": [
+         "Everyone will have a bigger desk.",
+         "The office will be quieter.",
+         "People can work from home.",
+         "Different teams might communicate more."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will happen next week?",
+        "opts": [
+         "A survey",
+         "A meeting with the CEO",
+         "The new layout opens",
+         "A team party"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a tour guide speaking at the start of a walking tour of Old Quebec.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Tourguide",
+        "Bonjour and welcome to Old Quebec! My name is Claire, and I'll be your guide for this two-hour walking tour. Old Quebec is the only walled city north of Mexico, and it was named a UNESCO World Heritage Site in 1985."
+       ],
+       [
+        "Tourguide",
+        "We'll start here at the Château Frontenac, which is often called the most photographed hotel in the world. It opened in 1893 and was built by a railway company to encourage tourism."
+       ],
+       [
+        "Tourguide",
+        "From here, we'll walk down the Breakneck Stairs to the Lower Town, which is the oldest part of the city. The stairs are steep, so please hold the railing. If you'd prefer not to take the stairs, there's a funicular, a small cable car, that costs about five dollars."
+       ],
+       [
+        "Tourguide",
+        "In the Lower Town, we'll visit Place Royale, where Samuel de Champlain founded Quebec City in 1608. We'll also see the famous mural that shows four hundred years of the city's history."
+       ],
+       [
+        "Tourguide",
+        "Along the way, we'll stop at a bakery to try a traditional maple pastry, which is included in your ticket."
+       ],
+       [
+        "Tourguide",
+        "The tour ends near the city walls, where you'll have free time to explore the shops and cafés."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long is the walking tour?",
+        "opts": [
+         "Three hours",
+         "One hour",
+         "Two hours",
+         "All day"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What makes Old Quebec unique?",
+        "opts": [
+         "It is the only walled city north of Mexico.",
+         "It has the tallest building in Canada.",
+         "It has no cars.",
+         "It is the oldest city in the world."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why was the Château Frontenac built?",
+        "opts": [
+         "As a government office",
+         "As a hospital",
+         "To encourage tourism",
+         "As a castle for the king"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What can people use instead of the stairs?",
+        "opts": [
+         "An elevator",
+         "A taxi",
+         "A bus",
+         "A funicular"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When was Quebec City founded?",
+        "opts": [
+         "In 1700",
+         "In 1893",
+         "In 1608",
+         "In 1985"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is included in the ticket?",
+        "opts": [
+         "Lunch",
+         "A traditional maple pastry",
+         "A museum entrance",
+         "A boat tour"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "The City of Edmonton is launching a pilot program that will allow residents to rent electric snow blowers from public libraries this winter."
+       ],
+       [
+        "Reporter",
+        "The program is part of the city's plan to reduce air and noise pollution. Gas-powered snow blowers can produce a lot of emissions and are very noisy."
+       ],
+       [
+        "Reporter",
+        "Residents with a library card can borrow an electric snow blower for up to three days, free of charge. Ten libraries are participating, with five snow blowers each."
+       ],
+       [
+        "Reporter",
+        "The city says the program is aimed especially at residents who don't have the space or money to buy their own equipment, such as seniors and people living in townhouses."
+       ],
+       [
+        "Reporter",
+        "If the pilot is successful, the city plans to expand it next year and may also offer electric lawn mowers in the summer."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What can residents borrow from libraries this winter?",
+        "opts": [
+         "Heaters",
+         "Winter tires",
+         "Snow shovels",
+         "Electric snow blowers"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is the city launching the program?",
+        "opts": [
+         "To create jobs",
+         "To promote reading",
+         "To reduce air and noise pollution",
+         "To make money"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long can residents borrow the equipment?",
+        "opts": [
+         "One day",
+         "One month",
+         "Up to three days",
+         "Up to one week"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many snow blowers are available in total?",
+        "opts": [
+         "Five",
+         "Thirty",
+         "Ten",
+         "Fifty"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What may the city offer in the summer?",
+        "opts": [
+         "Garden tools",
+         "Electric lawn mowers",
+         "Bikes",
+         "Pool equipment"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a trip to a music festival.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Chen",
+        "So, the music festival in Squamish is in August. Are we all still going?"
+       ],
+       [
+        "Dina",
+        "Definitely! The lineup this year is amazing. But tickets are expensive, about three hundred dollars for the weekend."
+       ],
+       [
+        "Eli",
+        "I already checked. If we buy them before the end of the month, there's an early bird discount of fifty dollars."
+       ],
+       [
+        "Chen",
+        "Great. Let's buy them this week. What about accommodation? Hotels in Squamish are fully booked."
+       ],
+       [
+        "Dina",
+        "The festival has a campground. Camping passes are eighty dollars for the whole weekend."
+       ],
+       [
+        "Eli",
+        "I have a big tent for four people, so we wouldn't need to buy one. But we'd need sleeping bags and a cooler."
+       ],
+       [
+        "Chen",
+        "I have sleeping bags. And my brother has a cooler we can borrow."
+       ],
+       [
+        "Dina",
+        "What about getting there? It's about an hour from Vancouver."
+       ],
+       [
+        "Eli",
+        "There's a festival shuttle bus from downtown, but it's thirty dollars each way. If we drive, we'd need a parking pass too."
+       ],
+       [
+        "Chen",
+        "I can drive. If we split gas and parking, it would be cheaper than the shuttle."
+       ],
+       [
+        "Dina",
+        "Perfect. I'll make a list of what we need to bring, like food, sunscreen and rain gear."
+       ],
+       [
+        "Eli",
+        "And I'll buy the tickets and camping passes tonight, so we get the discount."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When is the music festival?",
+        "opts": [
+         "In August",
+         "In June",
+         "In September",
+         "In July"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much are festival tickets for the weekend?",
+        "opts": [
+         "About eighty dollars",
+         "About fifty dollars",
+         "About three hundred dollars",
+         "About one hundred dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How can they get a discount?",
+        "opts": [
+         "By buying at the gate",
+         "By volunteering",
+         "By buying four tickets",
+         "By buying tickets before the end of the month"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why can't they stay in a hotel?",
+        "opts": [
+         "Hotels are too expensive.",
+         "Hotels are fully booked.",
+         "Hotels are too far.",
+         "They prefer camping."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much are camping passes?",
+        "opts": [
+         "Fifty dollars",
+         "Three hundred dollars",
+         "Thirty dollars",
+         "Eighty dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who will lend them a cooler?",
+        "opts": [
+         "Eli",
+         "Chen's brother",
+         "The festival",
+         "Dina"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How will they get to the festival?",
+        "opts": [
+         "Chen will drive.",
+         "They will take a train.",
+         "They will take the shuttle.",
+         "They will bike."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Eli do tonight?",
+        "opts": [
+         "Book a hotel",
+         "Rent a car",
+         "Make a list",
+         "Buy tickets and camping passes"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether companies should be allowed to monitor employees working from home.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "With more people working from home, some companies are using software to monitor their employees, tracking things like keyboard activity and screenshots. Is this acceptable? I'm joined by Sophie Laurent, a privacy lawyer, and Marcus Bell, a business owner."
+       ],
+       [
+        "Marcus",
+        "As an employer, I need to make sure my employees are actually working when they're paid to work. In an office, I can see that. At home, I can't, so monitoring software helps me know that work is getting done."
+       ],
+       [
+        "Sophie",
+        "I understand the concern, but some monitoring software is extremely invasive. Taking screenshots every few minutes or turning on webcams can reveal private information about employees and their families."
+       ],
+       [
+        "Marcus",
+        "I agree that webcams go too far. At my company, we only track which apps are open and how much time is spent on tasks."
+       ],
+       [
+        "Sophie",
+        "That's less invasive, but it still focuses on activity, not results. Someone might be typing all day but producing poor work, while another person is thinking and planning, which doesn't show up as activity."
+       ],
+       [
+        "Marcus",
+        "That's a good point. We've actually found that measuring results, like completed projects and customer satisfaction, is more useful than tracking activity."
+       ],
+       [
+        "Sophie",
+        "Exactly. And in some provinces, such as Ontario, employers with twenty-five or more employees must now have a written policy telling employees how they are being monitored."
+       ],
+       [
+        "Marcus",
+        "I think that's fair. Employees should know exactly what's being tracked."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Marcus use monitoring software?",
+        "opts": [
+         "To make sure employees are working",
+         "To track sales",
+         "To protect against hackers",
+         "To check employees' health"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What concern does Sophie raise?",
+        "opts": [
+         "Some software is extremely invasive.",
+         "Employees don't use computers.",
+         "Software slows down computers.",
+         "Software is too expensive."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Marcus say goes too far?",
+        "opts": [
+         "Emails",
+         "Webcams",
+         "Tracking apps",
+         "Time sheets"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What problem does Sophie see with tracking activity?",
+        "opts": [
+         "It's too accurate.",
+         "It doesn't measure results.",
+         "It's illegal.",
+         "It costs too much."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What has Marcus found more useful?",
+        "opts": [
+         "Taking screenshots",
+         "Measuring results",
+         "Tracking keyboard activity",
+         "Using webcams"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What rule exists in Ontario?",
+        "opts": [
+         "Monitoring is banned.",
+         "Employers with 25+ employees need a written monitoring policy.",
+         "Employees must work in offices.",
+         "Webcams must always be on."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Library Members,",
+    "The Oakridge Public Library is excited to announce our Summer Reading Challenge for children and teens, running from June 24 to August 23.",
+    "The challenge is open to all young people aged three to seventeen. Participants can register at any library branch or online. When you register, you'll receive a reading log and a welcome kit with stickers and a bookmark.",
+    "The goal is simple: read for at least fifteen minutes a day, for at least forty days during the summer. Reading can include books, comics, magazines, e-books, and audiobooks. Younger children can also count time spent being read to by an adult.",
+    "Every time participants visit the library with their completed reading log, they can collect a small prize, such as a pencil or a temporary tattoo. Participants who complete the challenge will receive a medal and be entered into a draw for a new tablet.",
+    "Throughout the summer, we will also host free events, including a magic show, a reptile visit, and a comic book drawing workshop. Space is limited, so please register for events online.",
+    "The challenge ends with a celebration party on August 30 in the library's community room.",
+    "We hope to see you this summer!",
+    "Oakridge Public Library"
+   ],
+   "resp": [
+    "Dear Oakridge Public Library,",
+    "My children are very excited about the Summer Reading [7]. My son is eight and my daughter is five.",
+    "However, we will be [8] for three weeks in July to visit family in Portugal. Can my children still count the books they read while they're away? They'll [9] some books from your library before we leave.",
+    "Also, my daughter is still learning to read. Would it count if she [10] to audiobooks in the car?",
+    "Finally, could you please tell me how to [11] for the reptile visit? My son loves snakes!",
+    "Thank you,",
+    "Isabel Costa"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the notice?",
+     "opts": [
+      "To ask for book donations",
+      "To advertise a summer camp",
+      "To announce new library hours",
+      "To announce a summer reading program"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Who can take part in the challenge?",
+     "opts": [
+      "Adults only",
+      "Only children under twelve",
+      "Anyone of any age",
+      "Young people aged three to seventeen"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is the reading goal?",
+     "opts": [
+      "Fifteen minutes a day for at least forty days",
+      "One book a week",
+      "Twenty books in total",
+      "One hour a day"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What counts as reading for younger children?",
+     "opts": [
+      "Playing games",
+      "Being read to by an adult",
+      "Drawing pictures",
+      "Watching TV"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What do participants receive when they complete the challenge?",
+     "opts": [
+      "A gift card",
+      "A free tablet",
+      "A medal and an entry into a draw",
+      "Free books"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What should people do to attend events?",
+     "opts": [
+      "Arrive early",
+      "Pay a fee",
+      "Register online",
+      "Bring a friend"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "Party",
+      "Challenge",
+      "Test",
+      "Show"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "moving",
+      "travelling",
+      "studying",
+      "working"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "lose",
+      "borrow",
+      "sell",
+      "write"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "sings",
+      "writes",
+      "listens",
+      "talks"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "pay",
+      "complain",
+      "wait",
+      "register"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Peak Ski Resort — Lift Ticket Prices</h3>\n<table><tr><th>Ticket</th><th>Adult (19–64)</th><th>Youth (13–18)</th><th>Child (6–12)</th></tr>\n<tr><td>Full day</td><td>$120</td><td>$95</td><td>$60</td></tr>\n<tr><td>Afternoon (from 12:30)</td><td>$90</td><td>$70</td><td>$45</td></tr>\n<tr><td>Night skiing (4–9 p.m.)</td><td>$50</td><td>$40</td><td>$30</td></tr>\n</table><p>Children 5 and under and seniors 75+ ski free. Buy online 3 days ahead and save 15%.<br>Ski rental: $55/day (adult), $35/day (child). Group lessons start at 10 a.m. and 1 p.m.</p></div>",
+   "email": [
+    "Hi Dad,",
+    "We're going skiing at Peak Resort on Saturday! Since we're leaving home late, we'll buy [1] tickets, which start at 12:30.",
+    "For me, that's $90, and for Lucas, who is 10, it's [2].",
+    "Mia is only 4, so she skis [3].",
+    "If I buy the tickets online at least [4] ahead, I'll save 15%.",
+    "Lucas wants to take a group lesson, so we'll try to arrive in time for the [5] lesson.",
+    "Talk soon,",
+    "Sarah"
+   ],
+   "qs": [
+    {
+     "q": "How much is a full-day ticket for a youth?",
+     "opts": [
+      "$60",
+      "$120",
+      "$70",
+      "$95"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What time does night skiing end?",
+     "opts": [
+      "10 p.m.",
+      "4 p.m.",
+      "9 p.m.",
+      "Midnight"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much is adult ski rental per day?",
+     "opts": [
+      "$60",
+      "$35",
+      "$55",
+      "$50"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "night",
+      "afternoon",
+      "full-day",
+      "season"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "$60",
+      "$45",
+      "$70",
+      "$30"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "free",
+      "for $30",
+      "half price",
+      "at the youth price"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "1 week",
+      "1 day",
+      "2 weeks",
+      "3 days"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "1 p.m.",
+      "9 a.m.",
+      "10 a.m.",
+      "4 p.m."
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Bees play an essential role in our food supply. About one-third of the food we eat, including many fruits, vegetables, and nuts, depends on pollination by bees and other insects. Without them, foods like apples, blueberries, and almonds would become rare and expensive.",
+    "B. Unfortunately, bee populations have been declining in many parts of the world. Scientists believe there are several causes, including the loss of wildflowers, the use of certain pesticides, diseases, and climate change.",
+    "C. Many people think only of honeybees, but Canada is home to more than eight hundred species of wild bees. Many of them live alone rather than in hives, and they often nest in the ground or in hollow plant stems. Wild bees are often even better pollinators than honeybees.",
+    "D. There are simple ways that people can help. Planting native flowers that bloom at different times of the year provides food for bees all season. Gardeners can also avoid using pesticides and leave some areas of bare soil or dead plant stems where wild bees can nest."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Gardeners can leave dead plant stems for bees to nest in.",
+     "ans": "D"
+    },
+    {
+     "s": "Canada has more than eight hundred species of wild bees.",
+     "ans": "C"
+    },
+    {
+     "s": "About one-third of our food depends on pollination.",
+     "ans": "A"
+    },
+    {
+     "s": "Pesticides may be causing bee populations to decline.",
+     "ans": "B"
+    },
+    {
+     "s": "Planting native flowers helps bees.",
+     "ans": "D"
+    },
+    {
+     "s": "Many wild bees live alone.",
+     "ans": "C"
+    },
+    {
+     "s": "Apples and blueberries depend on bees.",
+     "ans": "A"
+    },
+    {
+     "s": "Climate change may be a cause of decline.",
+     "ans": "B"
+    },
+    {
+     "s": "Honeybees were first brought to Canada last year.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Rise of Pickleball",
+    "If you've walked past a community centre or park recently, you may have heard a distinctive \"pop\" sound. It's the sound of pickleball, one of the fastest-growing sports in North America.",
+    "Pickleball combines elements of tennis, badminton, and table tennis. It is played on a small court with a low net, using solid paddles and a plastic ball with holes. Games can be played with two or four players, and the rules are simple to learn.",
+    "One reason for its popularity is that it's easy for beginners. Because the court is small and the ball moves slowly, people of all ages and fitness levels can play. It's especially popular among seniors, who enjoy staying active without the intense running required in tennis. However, more and more young people are now playing too.",
+    "Pickleball is also very social. Players often rotate partners and chat between games, making it easy to meet new people.",
+    "Not everyone is happy about pickleball's growth, however. In some neighbourhoods, residents living near courts have complained about the constant noise from paddles hitting the ball. Some cities have responded by installing sound barriers or limiting playing hours."
+   ],
+   "comment": [
+    "My wife and I started playing pickleball after we retired, and now we [6] three times a week at our local community centre. It's a great way to stay [7] without hurting our knees, like when we used to play tennis. We've also made so many new friends. After games, we often go for coffee [8]. I understand why some neighbours are [9] about the noise, though. Our community centre now [10] play after 8 p.m., which seems fair to me."
+   ],
+   "qs": [
+    {
+     "q": "What is pickleball?",
+     "opts": [
+      "A new type of golf",
+      "A card game",
+      "A type of food",
+      "A sport that combines tennis, badminton, and table tennis"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why is pickleball easy for beginners?",
+     "opts": [
+      "It has no rules.",
+      "The court is small and the ball moves slowly.",
+      "It is played sitting down.",
+      "It doesn't need equipment."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who is pickleball especially popular with?",
+     "opts": [
+      "Only children",
+      "Only men",
+      "Seniors",
+      "Professional athletes"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What makes pickleball social?",
+     "opts": [
+      "It is played online.",
+      "Players rotate partners and chat between games.",
+      "Games last all day.",
+      "It requires large teams."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What problem has pickleball caused in some neighbourhoods?",
+     "opts": [
+      "Traffic problems",
+      "Noise complaints",
+      "Injuries",
+      "Damage to parks"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "run",
+      "play",
+      "swim",
+      "work"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "tired",
+      "active",
+      "quiet",
+      "busy"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "early",
+      "together",
+      "quickly",
+      "alone"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "calm",
+      "happy",
+      "upset",
+      "proud"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "allows",
+      "stops",
+      "encourages",
+      "starts"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the problem in the park.",
+    "Explain your plan for the clean-up day.",
+    "Ask the city for specific help."
+   ],
+   "title": "Organizing a Neighbourhood Clean-up",
+   "info": "You want to organize a clean-up day in your neighbourhood park, which has a lot of litter. You need permission and some help from the city.",
+   "task": "Write an email to your city's parks department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Parks Department,\nMy name is Daniel Wong, and I live near Maple Grove Park on 7th Avenue. I am writing to ask for permission to organize a community clean-up day in the park.\nOver the past year, the amount of litter in the park has increased a lot. There are plastic bottles, food containers and cigarette butts on the grass and near the playground. There is also garbage along the edge of the pond, which I am worried could harm the ducks and other wildlife. Many families with young children use this park every day.\nI would like to organize the clean-up on Saturday, May 10, from 9:00 a.m. to noon. I have already spoken to about twenty neighbours who are interested in helping, and a local coffee shop has offered to donate drinks and snacks for the volunteers.\nI would like to ask if the city could provide gloves, garbage bags and litter pickers for the volunteers. It would also be very helpful if a city truck could collect the bags of garbage after the event. Finally, I would like to suggest adding more garbage bins in the park, especially near the playground.\nThank you for your consideration.\nSincerely,\nDaniel Wong"
+  },
+  "t2": {
+   "title": "Teaching Financial Skills",
+   "info": "Your local high school wants to add a new course to help students prepare for adult life. Parents are being asked to choose between two options.",
+   "options": [
+    "A personal finance course that teaches budgeting, saving, credit, and taxes.",
+    "A life skills course that teaches cooking, basic home repairs, and first aid."
+   ],
+   "sample": "I would choose Option A, a personal finance course.\nMy main reason is that many young people leave high school without understanding how money works, and this can cause serious problems later. Students may soon be signing up for credit cards, taking student loans and renting their first apartments. Without knowing how interest works or how to make a budget, they can easily fall into debt that takes years to pay off.\nSecond, financial skills are useful for everyone, no matter what career they choose. Learning how to save, how to file taxes and how to compare loans would help students make better decisions throughout their lives. It could even help them plan for their future goals, such as buying a home or starting a business.\nI understand that life skills like cooking and first aid are also very important. However, these skills are often taught at home, or students can learn them through community programs and online videos. Personal finance, on the other hand, is a topic many parents feel uncomfortable teaching. For these reasons, I believe a personal finance course is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to grow vegetables for the first time but only has a small balcony. Give your friend some advice.",
+   "sample": "That's a great idea! You can definitely grow vegetables on a small balcony. First, check how much sunlight your balcony gets. Most vegetables, like tomatoes and peppers, need at least six hours of sun a day. If your balcony is shady, try leafy greens like lettuce and spinach, which need less sun. Second, use containers with drainage holes at the bottom, so the roots don't sit in water. You can also use vertical planters or hanging baskets to save space. Third, buy good-quality potting soil, not soil from the garden, because it drains better in containers. Fourth, start small. Choose easy plants, like cherry tomatoes, herbs such as basil and mint, and radishes, which grow quickly. Fifth, water regularly, because containers dry out faster than garden beds, especially in hot weather. And finally, have fun with it. Even if some plants don't grow well, you'll learn a lot for next year."
+  },
+  "t2": {
+   "text": "Talk about a time when you had to make a difficult decision. Describe the situation and what you decided.",
+   "sample": "One of the most difficult decisions I've ever made was whether to leave my job in banking to go back to school. I had worked at a bank for five years, and I had a good salary and a stable job. But I wasn't happy. I had always dreamed of becoming a physiotherapist, because I love helping people recover from injuries. The problem was that the program was three years long, and I would have to stop working full-time. I was worried about money, because I had a mortgage, and I was also afraid that I was too old to start again at thirty-two. I talked about it with my wife for many weeks, and we made a detailed budget. Finally, I decided to go back to school and work part-time at the bank on weekends. It was very hard, but I graduated two years ago, and now I love my job. I'm so glad I took the risk."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "👩‍🏫",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "📽️",
+      "x": 50.0,
+      "y": 30.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👥",
+      "x": 66.0,
+      "y": 66.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "📈",
+      "x": 76.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "💧",
+      "x": 18.0,
+      "y": 76.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a meeting or a presentation in an office. On the left side, there's a woman standing at the front, who seems to be giving a presentation. Behind her, at the top, there's a projector screen, and on the right side, there's a chart showing an upward trend, so maybe she's talking about the company's growth or sales. At the bottom right, there's a group of people sitting and listening to her. They seem to be paying attention. In the bottom left corner, there's a bottle of water, probably for the presenter. Overall, it looks like a professional business meeting. I think the presenter is sharing good news about the company's results, and afterward, the audience will probably ask her some questions."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🛹",
+      "x": 40.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 40.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🕳️",
+      "x": 60.0,
+      "y": 76.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🚶‍♀️",
+      "x": 80.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a young man is riding a skateboard down the sidewalk. Just in front of him, there's a hole or a big crack in the pavement, and it looks like he hasn't noticed it, because he's looking at something else. On the right side, there's a woman walking toward him. I think the skateboard's wheel will hit the hole, and the skateboard will stop suddenly. The young man will probably lose his balance and fall forward. Hopefully he'll put out his hands and won't be seriously hurt, maybe just a few scratches. The woman will probably rush over to help him and ask if he's okay. He might feel a bit embarrassed. After that, he'll probably pick up his skateboard and walk for a while. He might also report the hole to the city, so nobody else gets hurt."
+  },
+  "t5": {
+   "scenario": "Your company is planning a team-building activity. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Escape Room",
+    "desc": "Teams solve puzzles together to escape a themed room in one hour. $35 per person."
+   },
+   "b": {
+    "name": "Cooking Class",
+    "desc": "The whole team cooks a three-course meal together with a chef. $75 per person."
+   },
+   "persuade": "Your co-worker prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know the cooking class sounds fun, but I think an escape room would be better for our team-building. First, the main goal of team-building is to improve how we work together. In an escape room, we have to communicate, share ideas, divide tasks and solve problems under time pressure, which is exactly what we do at work every day. In a cooking class, each person usually follows the chef's instructions, so there's less real teamwork. Second, the escape room costs less than half the price of the cooking class. With the money we save, we could go out for dinner together afterward, so we'd still get a nice meal. Third, some of our co-workers have food allergies or follow special diets, which could make the cooking class difficult. The escape room is something everyone can enjoy equally, and it's really exciting when the team escapes together."
+  },
+  "t6": {
+   "situation": "You and your partner are planning a vacation. You want to go to a quiet beach resort, but your partner wants to go to a busy city to see museums and shops.",
+   "a": "Talk to your partner about finding a compromise.",
+   "b": "Talk to a travel agent about options that combine both.",
+   "sample": "Hi, honey. Can we talk about our vacation plans again? I know you're really excited about going to New York and seeing all the museums and shops, and I understand why. But I've been so stressed at work this year, and what I really need is to relax on a quiet beach. I've been thinking about how we could both get what we want. What if we split the trip? We could spend four days in a city, so you can visit the museums and go shopping, and then spend five days at a beach resort, where we can rest and swim. For example, we could go to Barcelona, which has amazing museums and shopping, and then take a short trip to a quieter beach town on the coast. That way, we'd both be happy. What do you think? I'd love to plan it together this weekend."
+  },
+  "t7": {
+   "q": "Some people think that tourists should be required to learn some words in the local language before visiting a foreign country. Others think this is not necessary. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, tourists shouldn't be required to learn the local language, but it's a very good idea to learn a few basic words. My first reason is respect. When tourists say \"hello,\" \"please\" and \"thank you\" in the local language, it shows that they respect the culture and the people. Local people usually appreciate the effort, and they're often friendlier and more helpful. Second, knowing a few words can be very practical. It can help you order food, ask for directions or handle simple situations, especially in places where people don't speak much English. Third, learning a bit of the language makes the trip more interesting and helps you connect with the culture. However, I don't think it should be required. Many people travel for short trips or business, and they may not have time to study. And today, translation apps can help a lot. So I think it should be encouraged, not required."
+  },
+  "t8": {
+   "text": "Your friend is planning to go camping and needs a good sleeping bag. You found the sleeping bag below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🛌",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "⛺",
+      "x": 78.0,
+      "y": 30.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the outdoor store, and I found a sleeping bag that would be perfect for your camping trip in the Rockies. It's a mummy-style sleeping bag, which means it's wider at the shoulders and narrower at the feet, so it keeps you warmer. It's bright orange on the outside and dark grey inside. It's rated for minus five degrees, so it's warm enough for cold mountain nights. It's filled with synthetic insulation, which still keeps you warm even if it gets a little wet. It has a hood that you can tighten around your head and a full-length zipper, so you can open it up on warmer nights. It's quite light, only about one point five kilograms, and it comes with a compression bag that makes it very small, so it fits easily in your backpack. It's one hundred and forty dollars. What do you think? Should I buy it for you?"
+  }
+ }
+}

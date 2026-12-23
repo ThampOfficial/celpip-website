@@ -1,0 +1,1264 @@
+{
+ "id": "t49",
+ "title": "Practice Test 49",
+ "speakers": {
+  "Narrator": "N",
+  "Officer": "F",
+  "Liam": "M",
+  "Rosa": "F",
+  "Dan": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Kyle": "M",
+  "Amara": "F",
+  "Ben": "M",
+  "Host": "F",
+  "Leila": "F",
+  "Martin": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and an officer at a passport office.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Officer",
+        "Next, please. Good morning. How can I help you?"
+       ],
+       [
+        "Liam",
+        "Hi. I need to renew my passport. It expires next month, and I'm travelling to Japan in five weeks."
+       ],
+       [
+        "Officer",
+        "Okay. Do you have your old passport, two passport photos, and the completed renewal form?"
+       ],
+       [
+        "Liam",
+        "Yes, here they are. I also brought my birth certificate, just in case."
+       ],
+       [
+        "Officer",
+        "Thank you. You won't need your birth certificate for a renewal, as long as your old passport isn't damaged. Let me check your photos."
+       ],
+       [
+        "Officer",
+        "Hmm, I'm sorry, but these photos won't be accepted. You're smiling with your teeth showing, and the background isn't plain white."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man need to renew his passport?",
+        "opts": [
+         "He changed his name.",
+         "He lost it.",
+         "It was damaged.",
+         "It expires next month."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When is he travelling to Japan?",
+        "opts": [
+         "In five months",
+         "Next month",
+         "In five weeks",
+         "Tomorrow"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why can't the officer accept his photos?",
+        "opts": [
+         "They are too old.",
+         "He is smiling with his teeth and the background isn't white.",
+         "They are in colour.",
+         "They are too small."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Liam",
+        "Oh no. Where can I get new photos?"
+       ],
+       [
+        "Officer",
+        "There's a pharmacy across the street that takes passport photos. It takes about fifteen minutes. When you come back, you won't have to wait in line again. Just give this ticket to the officer at the express counter."
+       ],
+       [
+        "Liam",
+        "Thank you. How long will it take to get my new passport?"
+       ],
+       [
+        "Officer",
+        "The standard processing time is ten business days. Since you're travelling in five weeks, that should be enough. If you want it faster, there's an express service for an extra fee."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where can he get new photos?",
+        "opts": [
+         "At the passport office",
+         "At a post office",
+         "At a pharmacy across the street",
+         "At home"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should he give to the express counter?",
+        "opts": [
+         "His birth certificate",
+         "A ticket",
+         "His plane ticket",
+         "His old photos"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the standard processing time?",
+        "opts": [
+         "Two weeks",
+         "Ten business days",
+         "One month",
+         "Five business days"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Liam",
+        "How much does the renewal cost?"
+       ],
+       [
+        "Officer",
+        "A ten-year passport is one hundred and sixty dollars, and a five-year passport is one hundred and twenty."
+       ],
+       [
+        "Liam",
+        "I'll get the ten-year one."
+       ],
+       [
+        "Officer",
+        "Good choice. You can pick it up here, or we can mail it to you."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is a ten-year passport?",
+        "opts": [
+         "Two hundred dollars",
+         "One hundred and twenty dollars",
+         "One hundred and sixty dollars",
+         "Eighty dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Which passport does the man choose?",
+        "opts": [
+         "The five-year passport",
+         "A temporary passport",
+         "The ten-year passport",
+         "An express passport"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rosa",
+        "Dan, I'm so stressed. My landlord just told me he's selling the house, and I have to move out in two months."
+       ],
+       [
+        "Dan",
+        "Oh no. That's terrible timing, with rents so high right now."
+       ],
+       [
+        "Rosa",
+        "I know. I've been looking online, and everything in my neighbourhood is at least four hundred dollars more than I'm paying now."
+       ],
+       [
+        "Dan",
+        "Have you thought about getting a roommate? You could rent a two-bedroom apartment and share the cost."
+       ],
+       [
+        "Rosa",
+        "Maybe. But I've lived alone for five years. I'm not sure I'd like sharing again."
+       ],
+       [
+        "Dan",
+        "I understand. What about looking in a different neighbourhood? Places farther from downtown are cheaper."
+       ],
+       [
+        "Rosa",
+        "That's true, but my job is downtown, and I don't have a car."
+       ],
+       [
+        "Dan",
+        "The new SkyTrain line opens next year. Some areas along that line are still affordable, and you'd be able to get downtown in twenty minutes."
+       ],
+       [
+        "Rosa",
+        "That's a good idea. I hadn't thought of that."
+       ],
+       [
+        "Dan",
+        "Also, check if your landlord has to pay you compensation. In some provinces, if a landlord sells and the new owner moves in, they have to pay the tenant one month's rent."
+       ],
+       [
+        "Rosa",
+        "Really? I'll look that up tonight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Rosa have to move out?",
+        "opts": [
+         "The building is being repaired.",
+         "Her rent increased.",
+         "She lost her job.",
+         "Her landlord is selling the house."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much more are apartments in her neighbourhood?",
+        "opts": [
+         "At least one thousand dollars more",
+         "About the same",
+         "At least four hundred dollars more",
+         "At least one hundred dollars more"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is Rosa unsure about having a roommate?",
+        "opts": [
+         "Her landlord doesn't allow it.",
+         "She has lived alone for five years.",
+         "Her apartment is too small.",
+         "She can't find anyone."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Dan suggest about the new SkyTrain line?",
+        "opts": [
+         "It is very expensive.",
+         "Areas along it are still affordable.",
+         "It will close next year.",
+         "It goes to the airport."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Rosa look up tonight?",
+        "opts": [
+         "New apartments",
+         "Moving companies",
+         "Car prices",
+         "Whether her landlord must pay compensation"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at a workshop for small business owners.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good afternoon, everyone, and thank you for joining today's workshop, \"Social Media for Small Businesses.\" My name is Jordan, and I've helped more than two hundred local businesses grow their online presence."
+       ],
+       [
+        "Speaker",
+        "First, you don't need to be on every platform. Choose one or two that your customers actually use. For example, if you own a restaurant or a clothing shop, Instagram is usually a good choice because it's very visual. If your customers are other businesses, LinkedIn might be better."
+       ],
+       [
+        "Speaker",
+        "Second, post regularly. You don't need to post every day, but try to post at least three times a week. Consistency helps people remember your business."
+       ],
+       [
+        "Speaker",
+        "Third, show the people behind your business. Customers love seeing photos of your staff and behind-the-scenes videos. These posts often get more engagement than product photos."
+       ],
+       [
+        "Speaker",
+        "Fourth, respond to comments and messages quickly, ideally within twenty-four hours. If someone leaves a negative review, reply politely and offer to solve the problem privately."
+       ],
+       [
+        "Speaker",
+        "Finally, don't spend money on ads until you've built a basic following. Once you do, even small budgets of twenty or thirty dollars can reach many people in your area."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the workshop about?",
+        "opts": [
+         "Starting a restaurant",
+         "Social media for small businesses",
+         "Accounting for small businesses",
+         "Hiring staff"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is Instagram good for restaurants and clothing shops?",
+        "opts": [
+         "It's good for job ads.",
+         "It is very visual.",
+         "It has the most users.",
+         "It is free for businesses."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How often should businesses post?",
+        "opts": [
+         "At least three times a week",
+         "Once a month",
+         "Every day",
+         "Once a week"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What kind of posts often get more engagement?",
+        "opts": [
+         "Ads",
+         "Product photos",
+         "Photos of staff and behind-the-scenes videos",
+         "Long text posts"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How quickly should businesses respond to messages?",
+        "opts": [
+         "Only on weekends",
+         "Within one week",
+         "Within one hour",
+         "Ideally within twenty-four hours"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When should businesses start spending money on ads?",
+        "opts": [
+         "Never",
+         "Immediately",
+         "After building a basic following",
+         "Only during holidays"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "Montreal's famous Mount Royal Park is getting a major makeover, the city announced on Tuesday."
+       ],
+       [
+        "Reporter",
+        "The project, which will cost about forty million dollars, includes repairing trails, planting more than ten thousand trees and shrubs, and building new accessible paths so that people using wheelchairs and strollers can reach the lookout at the top of the mountain."
+       ],
+       [
+        "Reporter",
+        "The city says the park receives about five million visitors every year, and many trails have been damaged by heavy use and erosion."
+       ],
+       [
+        "Reporter",
+        "Construction will be done in stages over the next four years, so that most of the park can stay open. Some trails will be closed temporarily, and signs will direct visitors to alternative routes."
+       ],
+       [
+        "Reporter",
+        "The city is also asking residents to share their ideas for the park through an online survey, which is open until the end of the month."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is happening to Mount Royal Park?",
+        "opts": [
+         "It is getting a new name.",
+         "It is closing permanently.",
+         "It is being sold.",
+         "It is getting a major makeover."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much will the project cost?",
+        "opts": [
+         "About ten million dollars",
+         "About forty million dollars",
+         "About four million dollars",
+         "About one hundred million dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who will benefit from the new accessible paths?",
+        "opts": [
+         "People using wheelchairs and strollers",
+         "Only tourists",
+         "Only cyclists",
+         "Only children"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many visitors does the park receive each year?",
+        "opts": [
+         "About fifty million",
+         "About five million",
+         "About ten thousand",
+         "About one million"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How can residents share their ideas?",
+        "opts": [
+         "At a public meeting",
+         "Through an online survey",
+         "By writing letters",
+         "By calling the mayor"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three colleagues discussing how to improve customer service at their store.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Kyle",
+        "So, our customer satisfaction scores dropped again this quarter. We need to figure out why."
+       ],
+       [
+        "Amara",
+        "I've been reading the comments in the survey. The biggest complaint is long lines at the checkout, especially on weekends."
+       ],
+       [
+        "Ben",
+        "That makes sense. We only have three cashiers on Saturdays, but it's our busiest day."
+       ],
+       [
+        "Kyle",
+        "Hiring more cashiers would be expensive. Are there other options?"
+       ],
+       [
+        "Amara",
+        "We could open the self-checkout machines that have been closed for repairs. They've been broken for two months."
+       ],
+       [
+        "Ben",
+        "Good point. I'll call the repair company again tomorrow. Another complaint was that staff are hard to find when customers need help."
+       ],
+       [
+        "Kyle",
+        "Maybe we could give staff walkie-talkies, so they can call for help from another department."
+       ],
+       [
+        "Amara",
+        "Or we could put a \"Need help?\" button in each aisle that sends a message to staff."
+       ],
+       [
+        "Ben",
+        "That sounds expensive. Let's try the walkie-talkies first and see if it helps."
+       ],
+       [
+        "Kyle",
+        "Agreed. Also, some customers said our staff weren't friendly. I think we should do a short customer service training for everyone."
+       ],
+       [
+        "Amara",
+        "I can organize that. I did a great training course at my last job."
+       ],
+       [
+        "Kyle",
+        "Perfect. Let's check the survey results again next quarter."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why are they discussing customer service?",
+        "opts": [
+         "They are opening a new store.",
+         "Customer satisfaction scores dropped.",
+         "They are hiring new staff.",
+         "A customer complained to the manager."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the biggest complaint?",
+        "opts": [
+         "Dirty floors",
+         "Lack of parking",
+         "Long lines at the checkout",
+         "High prices"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many cashiers work on Saturdays?",
+        "opts": [
+         "Five",
+         "Two",
+         "Three",
+         "Ten"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What has been closed for repairs?",
+        "opts": [
+         "The parking lot",
+         "The washrooms",
+         "The self-checkout machines",
+         "The front door"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Ben say he will do tomorrow?",
+        "opts": [
+         "Call the repair company",
+         "Buy walkie-talkies",
+         "Organize training",
+         "Hire new cashiers"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do they decide to try first for helping customers find staff?",
+        "opts": [
+         "Walkie-talkies",
+         "A phone app",
+         "Help buttons",
+         "More signs"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What else did some customers complain about?",
+        "opts": [
+         "Staff weren't friendly.",
+         "Staff were too busy.",
+         "Staff were too young.",
+         "Staff talked too much."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Amara organize?",
+        "opts": [
+         "A staff party",
+         "New uniforms",
+         "A survey",
+         "Customer service training"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether cities should ban gas-powered leaf blowers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Several cities in North America have banned gas-powered leaf blowers. Should Canadian cities do the same? I'm joined by Leila Hassan, a resident who has campaigned for a ban, and Martin Clarke, the owner of a landscaping company."
+       ],
+       [
+        "Leila",
+        "Gas-powered leaf blowers are extremely loud, often louder than a lawn mower. In my neighbourhood, they're used almost every day during the fall, sometimes early in the morning. Many people work from home now, and the noise is very disruptive."
+       ],
+       [
+        "Martin",
+        "I understand the noise is annoying. But for landscaping companies like mine, leaf blowers are essential tools. They allow us to clean large areas quickly. Without them, our work would take three or four times longer, and we'd have to charge customers more."
+       ],
+       [
+        "Leila",
+        "It's not just about noise. Gas leaf blowers also create a lot of pollution. Some studies show that using one for one hour can produce as much pollution as driving a car for hundreds of kilometres."
+       ],
+       [
+        "Martin",
+        "That's true for older models. But electric leaf blowers are becoming better and cheaper. My company has started switching to battery-powered models."
+       ],
+       [
+        "Leila",
+        "That's great. So why not support a ban on gas blowers, since electric ones are available?"
+       ],
+       [
+        "Martin",
+        "Because electric models are still more expensive, and the batteries don't last as long. For a small business, switching all our equipment at once would be very costly. If there's a ban, cities should give businesses a few years to switch, and maybe offer rebates."
+       ],
+       [
+        "Leila",
+        "I think that's a reasonable compromise."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Leila's main complaint about gas leaf blowers?",
+        "opts": [
+         "They are hard to use.",
+         "They are extremely loud.",
+         "They break easily.",
+         "They are expensive."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Martin say leaf blowers are essential?",
+        "opts": [
+         "They allow his company to clean large areas quickly.",
+         "They are cheap.",
+         "They are required by law.",
+         "Customers prefer them."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Leila say about pollution from gas leaf blowers?",
+        "opts": [
+         "They pollute less than cars.",
+         "They only pollute in winter.",
+         "They produce no pollution.",
+         "One hour can produce as much pollution as driving hundreds of kilometres."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What has Martin's company started doing?",
+        "opts": [
+         "Closing in the fall",
+         "Switching to battery-powered models",
+         "Buying more gas blowers",
+         "Using rakes only"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is one disadvantage of electric models?",
+        "opts": [
+         "Batteries don't last as long.",
+         "They are louder.",
+         "They are heavier.",
+         "They pollute more."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What compromise does Martin suggest?",
+        "opts": [
+         "Giving businesses a few years to switch and offering rebates",
+         "Banning only electric blowers",
+         "Raising prices for customers",
+         "Allowing blowers only on weekends"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Customer,",
+    "Thank you for choosing SkyWay Airlines. We are writing to inform you of a change to your upcoming flight.",
+    "Your flight SW 482 from Calgary to Halifax on Friday, June 20, originally scheduled to depart at 9:15 a.m., will now depart at 1:40 p.m. This change is due to an adjustment in our summer flight schedule. Your new arrival time in Halifax will be 9:55 p.m. local time.",
+    "We understand that this change may affect your travel plans. If the new time works for you, no action is needed. Your seat selection and any extra services you purchased, such as checked baggage or meals, will remain the same.",
+    "If the new time does not work for you, you have the following options:",
+    "– Change to another SkyWay flight on the same route within three days of your original date, at no extra cost.",
+    "– Request a full refund to your original form of payment.",
+    "To make a change or request a refund, please visit the \"Manage My Booking\" section of our website, or call our customer service team. Please make your request at least 24 hours before departure.",
+    "We apologize for any inconvenience and look forward to welcoming you on board.",
+    "Sincerely,",
+    "SkyWay Airlines Customer Care"
+   ],
+   "resp": [
+    "Dear SkyWay Customer Care,",
+    "Thank you for letting me know about the change to my flight. Unfortunately, the new [7] doesn't work for me.",
+    "I'm travelling to Halifax for my sister's wedding, and the rehearsal dinner is at 7:00 p.m. on Friday. With the new arrival time, I would [8] the dinner.",
+    "I would like to change to an earlier flight. Is there a flight on Thursday, June 19, that I could [9] to? I'd prefer a morning flight if possible.",
+    "Also, I paid extra for a window seat. Could you please make sure that I have a window seat on the [10] flight as well?",
+    "Thank you for your [11].",
+    "Sincerely,",
+    "Michelle Tran"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To advertise cheaper flights",
+      "To announce a cancelled route",
+      "To inform the customer about a flight time change",
+      "To confirm a new booking"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is the new departure time?",
+     "opts": [
+      "9:55 p.m.",
+      "9:15 a.m.",
+      "11:00 a.m.",
+      "1:40 p.m."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why was the flight time changed?",
+     "opts": [
+      "Due to a strike",
+      "Due to an adjustment in the summer schedule",
+      "Due to a mechanical problem",
+      "Due to bad weather"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What happens if the customer accepts the new time?",
+     "opts": [
+      "They must pay a fee.",
+      "They must call the airline.",
+      "No action is needed.",
+      "They lose their seat selection."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What option is available if the new time doesn't work?",
+     "opts": [
+      "Upgrade to first class for free",
+      "Change to another flight within three days",
+      "Receive a travel voucher",
+      "Get free hotel accommodation"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "When must customers make their request?",
+     "opts": [
+      "At the airport",
+      "At least 24 hours before departure",
+      "On the day of the flight",
+      "At least one week before"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "time",
+      "meal",
+      "seat",
+      "price"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "miss",
+      "cook",
+      "enjoy",
+      "attend"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "cancel",
+      "pay",
+      "return",
+      "switch"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "new",
+      "old",
+      "late",
+      "cancelled"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "flight",
+      "help",
+      "delay",
+      "complaint"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Lakeview Community Centre — Fall Programs for Seniors (55+)</h3>\n<table><tr><th>Program</th><th>Day &amp; time</th><th>Weeks</th><th>Fee</th></tr>\n<tr><td>Chair Yoga</td><td>Mon 10–11 a.m.</td><td>10</td><td>$40</td></tr>\n<tr><td>Watercolour Painting</td><td>Tue 1–3 p.m.</td><td>8</td><td>$75 (supplies included)</td></tr>\n<tr><td>Smartphone Basics</td><td>Wed 10 a.m.–noon</td><td>4</td><td>Free</td></tr>\n<tr><td>Ballroom Dance</td><td>Fri 2–3:30 p.m.</td><td>10</td><td>$60</td></tr>\n</table><p>Register in person or by phone starting September 2. Members save 20%.<br>Free coffee and tea before every program. Accessible parking at the front entrance.</p></div>",
+   "email": [
+    "Hi Martha,",
+    "I signed up for some fall programs at the community centre! On Mondays, I'll go to [1], which is gentle on my knees.",
+    "I'm also taking Smartphone Basics on Wednesdays, which is [2], so I can finally learn to video call my grandchildren.",
+    "I'd love it if you joined me for Ballroom Dance on [3] afternoons.",
+    "Since I'm a member, I save [4] on the fees.",
+    "Also, the painting class costs $75, but the [5] are included, so we don't have to buy anything.",
+    "Hope to see you there!",
+    "Jean"
+   ],
+   "qs": [
+    {
+     "q": "How many weeks does Watercolour Painting run?",
+     "opts": [
+      "8",
+      "12",
+      "4",
+      "10"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "When does registration start?",
+     "opts": [
+      "September 2",
+      "September 20",
+      "August 1",
+      "October 1"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is offered before every program?",
+     "opts": [
+      "Free books",
+      "Free lunch",
+      "Free coffee and tea",
+      "Free parking passes"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Chair Yoga",
+      "Ballroom Dance",
+      "Watercolour Painting",
+      "Smartphone Basics"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$60",
+      "$75",
+      "free",
+      "$40"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "Tuesday",
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "50%",
+      "10%",
+      "$20",
+      "20%"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "supplies",
+      "snacks",
+      "frames",
+      "lessons"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Rideau Canal in Ottawa is one of Canada's most famous landmarks. Built in the 1830s, it was originally designed as a military route to protect the area from possible attacks by the United States. Today, it is a UNESCO World Heritage Site.",
+    "B. In winter, a section of the canal freezes and becomes the Rideau Canal Skateway, one of the world's largest naturally frozen skating rinks. It stretches almost eight kilometres through the heart of the city, and on cold days, thousands of people skate on it.",
+    "C. The Skateway is not only for fun. Many residents actually skate to work or school along the canal. Along the way, there are rest areas with benches, washrooms, and food stands selling hot chocolate and BeaverTails, a famous Canadian pastry.",
+    "D. However, warmer winters caused by climate change have made the skating season shorter and less predictable. In some recent years, the Skateway has not opened at all. Scientists and city officials are studying new methods to keep the ice frozen longer."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "The canal was built as a military route.",
+     "ans": "A"
+    },
+    {
+     "s": "Some people skate to work along the canal.",
+     "ans": "C"
+    },
+    {
+     "s": "In some years, the Skateway has not opened at all.",
+     "ans": "D"
+    },
+    {
+     "s": "The Skateway is almost eight kilometres long.",
+     "ans": "B"
+    },
+    {
+     "s": "Food stands sell hot chocolate and pastries.",
+     "ans": "C"
+    },
+    {
+     "s": "It is a UNESCO World Heritage Site.",
+     "ans": "A"
+    },
+    {
+     "s": "Warmer winters have shortened the skating season.",
+     "ans": "D"
+    },
+    {
+     "s": "It is one of the world's largest naturally frozen rinks.",
+     "ans": "B"
+    },
+    {
+     "s": "The canal is used by large cargo ships in winter.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Hidden Cost of Free Apps",
+    "Most people have dozens of free apps on their phones, from games to weather and photo-editing tools. But many experts say that \"free\" apps are not really free. Instead of paying with money, users often pay with their personal information.",
+    "Many free apps collect data about users, such as their location, contacts, browsing habits, and even how they use other apps. This information is often shared with or sold to advertising companies, which use it to show targeted ads. In some cases, the data can be combined to create a detailed profile of a person's habits and interests.",
+    "Some users don't mind, especially if the ads are relevant to them. However, privacy experts warn that personal data can be misused. If a company is hacked, users' information could be stolen. Data can also be used to influence people's opinions or decisions.",
+    "There are ways to protect your privacy. Experts suggest checking app permissions and turning off access to things the app doesn't need. For example, a flashlight app doesn't need access to your contacts. Reading the privacy policy, or at least a summary of it, can also help you understand what information is being collected.",
+    "\"You don't have to delete all your apps,\" says digital privacy researcher Dr. Omar Khalid. \"But you should make informed choices, and think about whether the convenience is worth the information you're giving away.\""
+   ],
+   "comment": [
+    "After reading an article about app privacy, I [6] the permissions for all the apps on my phone. I was shocked! A simple game I played had access to my location, my microphone and my contacts. I immediately [7] that access. I also deleted several apps that I [8] used anymore. Now, before I download a new app, I check what information it [9]. I don't think I'll ever be completely private online, but at least I feel more in [10] of my information."
+   ],
+   "qs": [
+    {
+     "q": "According to experts, how do users often pay for free apps?",
+     "opts": [
+      "With their personal information",
+      "By watching videos",
+      "By sharing the app",
+      "With small monthly fees"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is collected data often used for?",
+     "opts": [
+      "Making apps faster",
+      "Showing targeted ads",
+      "Paying taxes",
+      "Improving phone batteries"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What risk do privacy experts mention?",
+     "opts": [
+      "Apps could become expensive.",
+      "Phones could break.",
+      "Users could lose their phones.",
+      "Information could be stolen if a company is hacked."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What example do experts give about app permissions?",
+     "opts": [
+      "A map app doesn't need location.",
+      "A game needs your camera.",
+      "A flashlight app doesn't need access to contacts.",
+      "A weather app needs your photos."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Dr. Khalid recommend?",
+     "opts": [
+      "Deleting all apps",
+      "Making informed choices",
+      "Only using paid apps",
+      "Never using free apps"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "ignored",
+      "bought",
+      "checked",
+      "forgot"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "shared",
+      "sold",
+      "turned on",
+      "turned off"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "always",
+      "often",
+      "rarely",
+      "happily"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "protects",
+      "deletes",
+      "collects",
+      "costs"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "danger",
+      "trouble",
+      "control",
+      "love"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain which event you attended.",
+    "Describe what you enjoyed.",
+    "Describe the problems and suggest improvements."
+   ],
+   "title": "Feedback on a Community Event",
+   "info": "You recently attended a summer festival organized by your city. You enjoyed many parts of it, but you noticed some problems.",
+   "task": "Write an email to the festival organizers in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Festival Organizers,\nI am writing to share my feedback about the Riverside Summer Festival, which I attended with my family on Saturday, July 12.\nOverall, we had a wonderful time. My children loved the free face painting and the science shows in the family zone. My husband and I really enjoyed the live music on the main stage, especially the local jazz band in the evening. The variety of food trucks was also impressive, and it was great to try food from so many different cultures.\nHowever, I noticed a few problems. First, there were not enough washrooms. The lines were very long, sometimes more than twenty minutes, which was difficult with young children. Second, there was very little shade, and it was over thirty degrees that day. Many people, including seniors, were sitting directly in the sun. Finally, the garbage bins were overflowing by the afternoon.\nFor next year, I would suggest adding more portable washrooms, setting up tents or umbrellas for shade, and emptying the bins more often. It would also be helpful to have free water refill stations.\nThank you for organizing such a fun event. We look forward to coming again next year.\nSincerely,\nRachel Kim"
+  },
+  "t2": {
+   "title": "The New School Uniform Policy",
+   "info": "Your local elementary school is considering a new policy about what students wear. Parents are being asked to choose between two options.",
+   "options": [
+    "Require all students to wear a school uniform.",
+    "Keep the current policy, which allows students to choose their own clothes with a basic dress code."
+   ],
+   "sample": "I would choose Option A, requiring school uniforms.\nMy main reason is that uniforms reduce pressure on children and families. At my daughter's school, many children compare their clothes and shoes, and some students feel left out if they can't afford expensive brands. With uniforms, everyone looks the same, so students can focus on learning and friendships instead of fashion. This can also help reduce bullying.\nSecond, uniforms make mornings easier and can save money. Parents and children don't have to argue about what to wear every day, and a few uniform pieces can be cheaper than buying many trendy outfits throughout the year. The school could also organize a second-hand uniform exchange to help families save even more.\nI understand that some parents believe children should be able to express themselves through their clothing, which is a fair point. However, students could still express their personality through things like backpacks, hairstyles and special theme days, such as \"dress-up Fridays.\" For these reasons, I believe school uniforms would be the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to learn to cook but has never cooked before. Give your friend some advice.",
+   "sample": "That's great! Cooking is a really useful skill, and it's easier than you think. First, start with simple recipes that use only a few ingredients, like scrambled eggs, pasta with tomato sauce or a stir-fry. You don't need to make complicated dishes at the beginning. Second, buy a few basic tools, like a good knife, a cutting board, a frying pan and a pot. You don't need expensive equipment. Third, watch cooking videos online. Seeing someone cook step by step is much easier than just reading a recipe. Fourth, read the whole recipe before you start, and prepare all your ingredients first, like chopping vegetables and measuring spices. That way, you won't panic while you're cooking. Fifth, don't be afraid to make mistakes. Everyone burns something at first! And finally, invite a friend to cook with you. It's more fun, and you can learn from each other."
+  },
+  "t2": {
+   "text": "Talk about a time when you tried a new sport or physical activity. Describe what happened and how you felt.",
+   "sample": "Last winter, I tried snowboarding for the first time. My co-workers organized a trip to Whistler, and they convinced me to join them, even though I'd never done any winter sports before. I took a two-hour beginner lesson in the morning. The instructor was very patient, but snowboarding was much harder than I expected. I couldn't keep my balance, and I fell down at least twenty times. My legs and arms were sore, and I felt a bit embarrassed because there were young children in my group who learned much faster than me. But in the afternoon, something clicked. I managed to go down the beginner slope without falling, and I felt so proud and happy. At the end of the day, I was exhausted, but I really enjoyed it. Since then, I've gone snowboarding four more times, and I'm getting better. Now I'm even planning to buy my own snowboard."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚒",
+      "x": 50.0,
+      "y": 54.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🔥",
+      "x": 20.0,
+      "y": 30.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍🚒",
+      "x": 30.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🤝‍🧑",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "💦",
+      "x": 34.0,
+      "y": 46.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows an emergency scene on a street. In the middle, there's a large red fire truck. In the top left corner, there's a fire, maybe in a building or a house. On the left side, there's a firefighter who's spraying water at the fire with a hose. On the right side, there's a group of people, probably neighbours or people who were evacuated from the building. They're watching from a safe distance and they look worried. Overall, it's a serious and stressful situation. I hope everyone got out of the building safely. The firefighters seem to be working hard to put out the fire, and I think they'll probably control it soon."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🍳",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🔥",
+      "x": 40.0,
+      "y": 40.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "📞",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 76.0,
+      "y": 50.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "💨",
+      "x": 40.0,
+      "y": 24.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is cooking in the kitchen. There's a frying pan on the stove, and it looks like the oil in the pan has started to burn, because there's smoke and a small flame coming from it. On the right side, the woman is talking on the phone and isn't watching the pan. I think the smoke will set off the smoke alarm, and the loud noise will surprise her. She'll quickly turn around and see that the pan is on fire. Hopefully, she'll stay calm, turn off the stove and cover the pan with a lid to put out the fire, instead of using water, which would make it worse. Then she'll open the windows to let the smoke out. She'll probably end her phone call and maybe order takeout instead, because her dinner is burnt."
+  },
+  "t5": {
+   "scenario": "Your family wants to reduce its environmental impact. Two ideas have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Solar Panels",
+    "desc": "Install solar panels on the roof. About $15,000 upfront, with lower electricity bills."
+   },
+   "b": {
+    "name": "Electric Car",
+    "desc": "Replace your gas car with a used electric car. About $25,000, with no gas costs."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know an electric car is exciting, but I think solar panels would be the better choice for us right now. First, they cost ten thousand dollars less, and there are government rebates that could reduce the cost even more. Once they're installed, our electricity bills will be much lower, and over twenty years, the panels will probably pay for themselves. Second, our current car is still in good condition, and we only drive about five thousand kilometres a year. Replacing it now wouldn't reduce our emissions as much as we might think. Third, solar panels would add value to our house if we ever decide to sell it. And here's the best part: if we install solar panels first, in a few years, when we do buy an electric car, we could charge it with our own clean energy. That way, we'd get both benefits."
+  },
+  "t6": {
+   "situation": "Your close friend has asked to borrow a large amount of money to start a business. You have the money, but you are worried that the business might not succeed.",
+   "a": "Talk to your friend about your concerns.",
+   "b": "Talk to your partner about whether to lend the money.",
+   "sample": "Hi, Lucas, thanks for meeting me. I've been thinking a lot about your request to borrow fifteen thousand dollars for your bakery. First, I want you to know that I really believe in you, and I'm so excited about your dream. But I want to be honest with you, because our friendship is very important to me. That money is a big part of my savings, and I'm a little worried about what would happen if the business had problems. I'd feel terrible if money caused problems between us. Could we look at your business plan together, so I can understand your budget and how long it might take to pay back? Maybe I could lend you a smaller amount, like five thousand dollars, with a written agreement and a repayment plan. I could also help you look into small business loans or grants from the government. I want to support you in a way that works for both of us."
+  },
+  "t7": {
+   "q": "Some people think that companies should allow employees to bring their pets to work. Others think pets should not be allowed in the workplace. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, companies can allow pets at work, but only with clear rules. My first reason is that pets can reduce stress. Studies show that spending time with animals can lower stress levels and improve mood. A friendly dog in the office could make the workplace feel more relaxed and happier. Second, allowing pets could help employees who have pets at home. They wouldn't have to pay for a dog walker or worry about their pet being alone all day, so they might be able to stay at work longer without feeling guilty. Third, pets can encourage social interaction, because co-workers often stop to talk about them. However, there are also problems. Some people are allergic to animals or afraid of dogs, and pets can be noisy or distracting. So I think companies should allow pets only in certain areas, require them to be well-behaved, and make sure everyone on the team agrees."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a gift for their mother, who loves tea. You found the gift below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🫖",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🍵",
+      "x": 78.0,
+      "y": 60.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the tea shop downtown, and I found a gift set that would be perfect for your mom. It's a Japanese-style tea set in a beautiful wooden box. Inside, there's a cast iron teapot, which is dark green with a pattern of small flowers on the side. It keeps the tea hot for a long time. There are also four small matching ceramic cups without handles, and they're white with a thin green line around the top. The teapot has a stainless steel filter inside, so she can use loose tea leaves. The set also comes with three small tins of loose-leaf tea: green tea, jasmine tea and a rooibos tea, which has no caffeine, so she could drink it in the evening. The whole set costs one hundred and twenty dollars, and they'll wrap it for free. If we split it, it would be sixty dollars each. What do you think?"
+  }
+ }
+}

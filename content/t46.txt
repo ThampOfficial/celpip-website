@@ -1,0 +1,293 @@
+@title Practice Test 46
+@speakers Narrator:N Receptionist:F Hugo:M Nina:F Pat:M Ranger:M Reporter:F Tess:F Max:M June:F Host:F Clara:F Victor:M
+
+== L1
+#ctx You will hear a conversation between a man and a receptionist at a dental clinic.
+#sec
+Receptionist: Bright Smile Dental, how can I help you?
+Hugo: Hi. I have a terrible toothache. It started two days ago, and now I can't sleep. Is there any chance I could see a dentist today?
+Receptionist: I'm sorry to hear that. Are you a patient with us?
+Hugo: No, I just moved to the area. This would be my first visit.
+Receptionist: That's okay. We keep a few emergency appointments open every day. Dr. Lam has one at three fifteen this afternoon. Can you make it?
+Hugo: Yes, absolutely. I'll leave work early.
+#q Why is the man calling? | He has a terrible toothache. | He wants a cleaning. | He needs to cancel an appointment. | He lost a filling last year.
+#q When did the pain start? | Two days ago | This morning | Last week | Last month
+#q! Why can the man be seen today? | The clinic keeps emergency appointments open. | Another patient cancelled. | He is a regular patient. | The dentist is working late.
+#sec
+Receptionist: Great. Since you're a new patient, please arrive fifteen minutes early to fill out a medical history form. Do you have dental insurance?
+Hugo: Yes, through my employer.
+Receptionist: Please bring your insurance card. We can send the claim directly to your insurance company, so you'll only pay the part that isn't covered.
+Hugo: How much is an emergency visit?
+Receptionist: The emergency exam and an X-ray are about one hundred and forty dollars. If you need treatment, like a filling, Dr. Lam will explain the cost before she starts.
+#q Why should the man arrive early? | To fill out a medical history form | To pay in advance | To take an X-ray | To meet the dentist
+#q What should he bring? | His insurance card | His old X-rays | His passport | Cash only
+#q How much is the emergency exam and X-ray? | About one hundred and forty dollars | About forty dollars | About four hundred dollars | It is free.
+#sec
+Hugo: Is there anything I can do for the pain until then?
+Receptionist: You can take an over-the-counter pain reliever, following the directions on the package. And avoid very hot or cold food and drinks.
+Hugo: Thanks. See you at three.
+Receptionist: That's three fifteen, so please be here by three o'clock.
+#q What does the receptionist suggest for the pain? | An over-the-counter pain reliever | Ice cream | A hot drink | Chewing gum
+#q What time should the man arrive? | By three o'clock | At three fifteen | At two thirty | At four o'clock
+
+== L2
+#ctx You will hear a conversation between two friends.
+Nina: Pat, I need your advice. My company offered me a job in Halifax. It's a promotion, with a fifteen percent raise.
+Pat: Wow, congratulations! But Halifax is far from Toronto. How do you feel about moving?
+Nina: That's the problem. I'm excited about the job, but all my friends and family are here. And my partner has a good job too.
+Pat: Has he said what he thinks?
+Nina: He said he's open to it. He works in IT, so he might be able to work remotely, but he has to ask his manager.
+Pat: That's a good start. What about the cost of living? Housing in Halifax is cheaper than in Toronto, right?
+Nina: Yes, a bit cheaper, but prices have gone up there too. Still, with my raise, we'd be able to save more.
+Pat: Could you ask the company for a trial period? Or ask them to pay for moving costs?
+Nina: They already offered to cover moving costs. But a trial period is a good idea. Maybe I could work there for three months before deciding.
+Pat: Exactly. And you could visit Halifax together first, to see if you like it.
+Nina: You're right. We'll plan a trip next month.
+#q What did Nina's company offer her? | A promotion in Halifax | A job in Toronto | A pay cut | Early retirement
+#q How big is the raise? | Fifteen percent | Five percent | Fifty percent | Ten percent
+#q What might Nina's partner be able to do? | Work remotely | Find a new job quickly | Retire | Start a business
+#q! What has the company already offered? | To cover moving costs | A trial period | A free apartment | A company car
+#q What will Nina and her partner do next month? | Visit Halifax | Move to Halifax | Sell their house | Quit their jobs
+
+== L3
+#ctx You will hear a park ranger speaking to campers.
+Ranger: Good evening, campers, and welcome to Wapiti Lake Provincial Park. I'm Ranger Matt. I just want to go over some important information for your stay.
+Ranger: First, this is bear country. Black bears are often seen in the park, especially in late summer when berries are ripe. Never leave food, garbage, or anything with a smell, such as toothpaste or sunscreen, in your tent or on your picnic table. Use the metal food lockers at each campsite.
+Ranger: If you see a bear, stay calm, don't run, and slowly back away. Make noise so the bear knows you're there. Report any bear sightings to the park office.
+Ranger: Campfires are allowed only in the metal fire rings, and they must be put out completely before you go to bed. Right now, there's no fire ban, but if the weather gets very dry, a ban could be announced. Check the board at the entrance each day.
+Ranger: Quiet hours are from eleven p.m. to seven a.m. Please keep music and voices down during this time.
+Ranger: Finally, there's a guided nature walk every morning at nine, starting at the visitor centre. It's free, and it's a great way to learn about the plants and animals in the park.
+#q When are bears most often seen in the park? | In late summer when berries are ripe | In winter | In early spring | At night only
+#q! Where should campers store food? | In the metal food lockers | In their tents | On the picnic table | In their backpacks
+#q What should campers do if they see a bear? | Stay calm and slowly back away | Run quickly | Climb a tree | Feed the bear
+#q Where can campfires be made? | Only in the metal fire rings | Anywhere on the campsite | On the beach | Near the lake
+#q When are quiet hours? | From eleven p.m. to seven a.m. | From ten p.m. to eight a.m. | All day | From midnight to six a.m.
+#q When does the guided nature walk start? | Every morning at nine | Every evening at seven | On weekends only | At noon
+
+== L4
+#ctx You will hear a news report.
+Reporter: A group of high school students in Regina has invented a device that could help firefighters find people trapped in smoke-filled buildings.
+Reporter: The device, which the students call "Smoke Seeker," is a small robot that uses heat sensors and sound detection to locate people. It can travel through narrow spaces and send a live video to firefighters outside.
+Reporter: The students, who are all in Grade 11, built the robot as part of a science competition. It took them eight months to design and build, and they used mostly recycled materials, with a total cost of about three hundred dollars.
+Reporter: Their invention won first place at the national youth science fair last week, along with a prize of ten thousand dollars.
+Reporter: The Regina Fire Department has expressed interest in testing the device. The students say they plan to use the prize money to improve the design and make the robot waterproof.
+#q What does the device do? | Helps firefighters find trapped people | Puts out fires | Detects gas leaks | Cleans up smoke
+#q How does the robot locate people? | Using heat sensors and sound detection | Using GPS | Using cameras only | Using dogs
+#q How long did it take to build? | Eight months | Eight weeks | One year | Three months
+#q! How much did the device cost to build? | About three hundred dollars | About ten thousand dollars | About three thousand dollars | About eight hundred dollars
+#q What do the students plan to do with the prize money? | Improve the design and make it waterproof | Start a company | Pay for university | Donate it
+
+== L5
+#ctx You will hear three co-workers planning a retirement party for their manager.
+Tess: So, Diane is retiring at the end of next month after thirty years with the company. We need to plan something special for her.
+Max: Definitely. She's been such a great manager. What do you think she'd like?
+June: She's not really a party person. I don't think she'd enjoy a big event with speeches and dancing.
+Tess: That's true. Maybe something smaller, like a lunch with our team?
+Max: But people from other departments will want to say goodbye too. She's worked with almost everyone in the building.
+June: What if we have an afternoon tea in the big meeting room? People can come and go, and it's relaxed.
+Tess: I like that. And we could collect money for a gift. Does anyone know what she's planning to do after she retires?
+Max: She told me she wants to travel and spend more time in her garden.
+June: How about a gift card for a garden centre, and a travel journal? We could ask everyone to write a short message in the journal.
+Tess: That's a lovely idea. It would be very personal.
+Max: I'll send an email to everyone to collect money and messages.
+June: And I'll book the meeting room and order some cakes and sandwiches.
+Tess: Perfect. I'll buy the gift and the journal.
+#q How long has Diane worked for the company? | Thirty years | Twenty years | Ten years | Forty years
+#q Why does June think a big party is not a good idea? | Diane is not really a party person. | It is too expensive. | There is no space. | Diane doesn't like her co-workers.
+#q! Why does Max think a team lunch is too small? | People from other departments will want to say goodbye. | The team is very large. | Lunch is too short. | Diane prefers dinner.
+#q What do they decide to have? | An afternoon tea in the meeting room | A dinner party | A lunch at a restaurant | A dance party
+#q What does Diane plan to do after retiring? | Travel and spend time in her garden | Start a new business | Move to another country | Write a book
+#q What will be written in the travel journal? | Messages from co-workers | Travel tips | Recipes | Garden plans
+#q What will Max do? | Send an email to collect money and messages | Book the room | Buy the gift | Order food
+#q What will Tess do? | Buy the gift and the journal | Book the room | Order cakes | Send the email
+
+== L6
+#ctx You will hear a discussion on a radio program about whether fast fashion should be taxed.
+Host: Fast fashion, meaning cheap clothing that is produced quickly and in large amounts, has become very popular. But some people say it's harming the environment and should be taxed. I'm joined by Clara Dubois, an environmental activist, and Victor Lee, the owner of a small clothing store.
+Clara: Fast fashion creates enormous waste. Many people buy clothes, wear them a few times, and throw them away. Millions of tonnes end up in landfills every year. A tax on fast fashion would encourage people to buy fewer, better-quality clothes.
+Victor: I agree that waste is a problem. But a tax would hurt low-income families the most. Not everyone can afford expensive, high-quality clothing.
+Clara: That's a fair concern. But the money from the tax could be used to support clothing repair programs and second-hand stores, which help low-income families.
+Victor: Maybe. But how would the government decide which clothes count as "fast fashion"? Even my store sells some affordable items.
+Clara: Some countries are looking at taxing companies based on how many items they produce, or how quickly they release new collections, rather than the price of the clothes.
+Victor: That would be fairer to small stores like mine. I think a better solution would be to require companies to take back old clothes and recycle them.
+Clara: I support that too. In France, there's already a law that stops companies from destroying unsold clothes.
+#q What is Clara's main argument? | Fast fashion creates enormous waste. | Fast fashion is too expensive. | Clothes are too small. | People should stop buying clothes.
+#q What is Victor's main concern about a tax? | It would hurt low-income families. | It would close his store. | It would be too low. | It would increase tourism.
+#q! How does Clara suggest using the tax money? | To support repair programs and second-hand stores | To build new factories | To lower income tax | To pay designers
+#q What question does Victor ask? | How the government would decide what counts as fast fashion | Who would pay the tax | When the tax would start | Why clothes are cheap
+#q What does Victor suggest as a better solution? | Requiring companies to take back and recycle old clothes | Banning online shopping | Lowering prices | Making clothes in Canada
+#q What law does Clara mention in France? | Companies can't destroy unsold clothes. | Clothes must be made locally. | Clothes must be expensive. | People must recycle shoes.
+
+== R1
+#passage
+Dear Residents,
+The City of Brookfield is pleased to announce the launch of our new curbside food waste collection program, starting Monday, April 7.
+Each household will receive a green bin and a small kitchen container by the end of March. Food scraps, such as fruit and vegetable peels, meat, bones, eggshells, coffee grounds, and tea bags, can be placed in the green bin. Soiled paper products, such as paper towels and pizza boxes, are also accepted.
+Please do not put plastic bags, including those labelled "biodegradable," in your green bin, as they do not break down properly at our composting facility. Instead, you can line your kitchen container with newspaper or certified compostable paper bags.
+Green bins will be collected every week on the same day as your garbage collection. Garbage collection will now take place every two weeks instead of every week, since food waste makes up about forty percent of household garbage.
+To reduce smells and pests, we recommend freezing meat and fish scraps until collection day and rinsing your bin regularly.
+The compost produced by this program will be available free to residents for their gardens every spring.
+For more information, please visit our website or call 311.
+City of Brookfield, Waste Management Services
+#q What is the main purpose of the notice? | To announce a new food waste collection program | To announce a new recycling fee | To ask residents to reduce garbage | To announce new garbage trucks
+#q Which item is accepted in the green bin? | Pizza boxes | Plastic bags | Glass bottles | Metal cans
+#q Why are biodegradable plastic bags not allowed? | They don't break down properly at the facility. | They are too expensive. | They smell bad. | They are too small.
+#q How often will garbage be collected now? | Every two weeks | Every week | Every month | Twice a week
+#q What does the city suggest doing with meat scraps? | Freezing them until collection day | Throwing them in the garbage | Burying them | Giving them to pets
+#q What will residents be able to get every spring? | Free compost | A new green bin | A discount on taxes | Free plants
+#resp
+Dear Waste Management Services,
+Thank you for the information about the new green bin program. I think it's a great [7] for the environment.
+I have a few questions. I live in a townhouse complex, and our garbage is [8] in a shared area. Will each unit receive its own green bin, or will we share a large one?
+Also, I'm worried about raccoons. They often [9] our garbage bins at night. Do the green bins have locking lids?
+Finally, I'd love to get some free compost for my garden. Where can residents [10] it, and do we need to bring our own [11]?
+Thank you,
+Gloria Mendes
+#b 7 | idea | problem | cost | rule
+#b 8 | collected | burned | sold | hidden
+#b 9 | open | clean | paint | fix
+#b 10 | pick up | throw | buy | build
+#b 11 | containers | trucks | money | seeds
+
+== R2
+#diagram
+<div class="dg"><h3>Harbour City Cooking School — Spring Classes</h3>
+<table><tr><th>Class</th><th>Day</th><th>Length</th><th>Price</th></tr>
+<tr><td>Knife Skills Basics</td><td>Monday</td><td>2 hours</td><td>$65</td></tr>
+<tr><td>Fresh Pasta from Scratch</td><td>Wednesday</td><td>3 hours</td><td>$95</td></tr>
+<tr><td>Thai Street Food</td><td>Friday</td><td>3 hours</td><td>$105</td></tr>
+<tr><td>Kids' Baking (ages 8–12)</td><td>Saturday</td><td>2 hours</td><td>$45</td></tr>
+</table><p>All classes start at 6:30 p.m. except Kids' Baking (10 a.m.). Ingredients and aprons provided.<br>Book 3 classes, get the 4th free. Cancellations with less than 48 hours' notice are not refunded.</p></div>
+#email
+Hi Ellen,
+I booked us into the Thai Street Food class on [1] evening. It costs $105 each and lasts 3 hours.
+It starts at [2], so we could have a quick snack before.
+We don't need to bring anything, because ingredients and [3] are provided.
+I'm also thinking of booking the Kids' Baking class for my daughter. She's 10, so she's old [4].
+Remember, if we cancel less than [5] before the class, we won't get our money back.
+See you soon,
+Rosa
+#b 1 | Friday | Monday | Wednesday | Saturday
+#b 2 | 6:30 p.m. | 10 a.m. | 7:30 p.m. | 5:00 p.m.
+#b 3 | aprons | knives | recipes | drinks
+#b 4 | enough | already | too | yet
+#b 5 | 48 hours | 24 hours | one week | 3 hours
+#q Which class is the shortest and cheapest for adults? | Knife Skills Basics | Fresh Pasta from Scratch | Thai Street Food | Kids' Baking
+#q When does Kids' Baking start? | 10 a.m. | 6:30 p.m. | Noon | 2 p.m.
+#q What do people get if they book 3 classes? | The 4th class free | A free apron | 10% off | A cookbook
+
+== R3
+#passage
+A. Indigenous languages in Canada are in danger. Of the more than seventy Indigenous languages spoken across the country, many have only a small number of fluent speakers, most of whom are elders. Without action, some of these languages could disappear within one or two generations.
+B. One major reason for the decline is the history of residential schools, where Indigenous children were forbidden to speak their languages for more than a century. As a result, many families stopped passing their languages on to their children.
+C. Today, many communities are working hard to bring their languages back. Language "nests" are programs where young children spend their days with fluent speakers, hearing and speaking only the Indigenous language, similar to an immersion school.
+D. Technology is also helping. Communities have created language apps, online dictionaries, and recordings of elders telling stories. Some radio stations and television programs also broadcast in Indigenous languages, helping young people hear them in everyday life.
+#s Young children spend days with fluent speakers in language nests. | C
+#s Residential schools forbade children to speak their languages. | B
+#s Some languages may disappear within one or two generations. | A
+#s Language apps and online dictionaries have been created. | D
+#s Many fluent speakers are elders. | A
+#s Families stopped passing languages to their children. | B
+#s Some radio and TV programs broadcast in Indigenous languages. | D
+#s Language nests are similar to immersion schools. | C
+#s Most Indigenous languages have millions of speakers. | E
+
+== R4
+#passage
+Why You Should Take Your Lunch Break
+In many workplaces, it has become common for employees to eat lunch at their desks while continuing to work, or to skip lunch entirely. A recent survey found that nearly forty percent of Canadian office workers rarely take a full lunch break. However, experts say that taking a real break is important for both health and productivity.
+Stepping away from work, even for thirty minutes, allows the brain to rest and recharge. Research shows that people who take regular breaks are more creative and make fewer mistakes in the afternoon. In contrast, working without breaks can lead to tiredness, stress, and burnout over time.
+Lunch breaks also have physical benefits. Sitting at a desk for long periods is linked to back pain and other health problems. Taking a short walk during lunch can improve circulation and mood, especially if it's outside in natural light.
+Some employers are encouraging staff to take breaks by creating comfortable lunch rooms or organizing group walks. "Managers need to set an example," says workplace consultant Rebecca Shaw. "If the boss eats at their desk every day, employees will feel they must do the same."
+Shaw also suggests turning off email notifications during lunch, so that the break is truly a break.
+#q What did the survey find? | Nearly forty percent of office workers rarely take a full lunch break. | Most workers take long lunch breaks. | Workers prefer eating out. | Workers want shorter days.
+#q What can happen when people take regular breaks? | They become more creative. | They work fewer hours. | They earn more money. | They feel more tired.
+#q What is a physical benefit of a lunch break? | A short walk can improve circulation. | It helps people lose weight quickly. | It prevents colds. | It improves eyesight.
+#q According to Rebecca Shaw, what should managers do? | Set an example by taking breaks | Make breaks mandatory | Pay employees for breaks | Remove lunch rooms
+#q What else does Shaw suggest? | Turning off email notifications during lunch | Eating lunch at the desk | Taking a nap | Working through lunch on busy days
+#comment
+For years, I [6] lunch at my desk while answering emails. I thought it made me more [7], but by three o'clock every afternoon, I felt exhausted and couldn't concentrate. A few months ago, my manager started [8] the whole team for a walk at lunchtime. At first, I was worried I wouldn't [9] my work, but actually, I get more done now. I feel more energetic in the afternoon, and I've even made new friends on the team. I'd recommend that everyone [10] a real break, even if it's just for twenty minutes.
+#b 6 | ate | cooked | skipped | sold
+#b 7 | productive | tired | relaxed | hungry
+#b 8 | inviting | stopping | paying | blaming
+#b 9 | finish | start | lose | hate
+#b 10 | take | skip | avoid | shorten
+
+== W1
+#title Requesting a Schedule Change
+#info You work full-time at a store. Next semester, you will start an evening college course on Tuesdays and Thursdays, which conflicts with your current work schedule.
+#task Write an email to your manager in about 150-200 words. Your email should do the following things:
+#point Explain your situation.
+#point Describe the change you would like.
+#point Suggest how the change could work for the store.
+#sample
+Dear Mr. Hughes,
+I am writing to ask if it would be possible to change my work schedule starting in September. As you may know, I have been working at Riverside Hardware for two years, mainly on the evening shift from 2:00 to 10:00 p.m.
+I have recently been accepted into a part-time Business Administration program at Fairview College. The classes are on Tuesday and Thursday evenings from 6:00 to 9:00 p.m., which conflicts with my current shifts on those days. This program is very important to me, as I hope to become an assistant manager in the future.
+I would like to request day shifts, from 8:00 a.m. to 4:00 p.m., on Tuesdays and Thursdays. I would still be happy to work evening shifts on the other days, including weekends.
+I believe this change could work well for the store. I know that Jasmine has said she prefers evening shifts, so we might be able to switch some shifts. I would also be available to cover extra weekend shifts during busy periods, like the holiday season.
+Thank you for considering my request. I would be happy to meet with you to discuss it.
+Best regards,
+Carlos Mendoza
+== W2
+#title Library Renovation
+#info Your public library is being renovated and has money for one new feature. Library members are asked to choose between two options.
+#optA A "makerspace" with 3D printers, sewing machines, and recording equipment.
+#optB A larger children's area with more books, toys, and space for story time.
+#sample
+I would choose Option B, a larger children's area.
+My main reason is that the current children's area is far too small. On Saturday mornings, story time is so popular that many families have to stand or sit on the floor in the hallway. Young children need a comfortable, welcoming space where they can explore books and develop a love of reading. A larger area would allow the library to offer more programs for babies, toddlers and preschoolers.
+Second, early childhood is the most important time for developing reading and language skills. Many families in our community, especially newcomers, depend on the library for children's books because they can't afford to buy many. A bigger children's area with more books would help these families and give every child a better start in school.
+I understand that a makerspace would be exciting and would attract teenagers and adults who want to learn new skills. However, these tools are also available at the local college and community centre. For these reasons, I believe a larger children's area is the best choice.
+
+== S1
+#text A friend of yours is starting a new job next week and feels nervous. Give your friend some advice.
+#sample
+Congratulations on the new job! It's normal to feel nervous, but here are some tips to help you feel more confident. First, prepare the night before. Choose your clothes, pack your bag and plan your route to work, so you won't feel rushed in the morning. Try to arrive about ten minutes early on your first day. Second, bring a notebook and write down important information, like people's names, passwords and procedures. You'll receive a lot of information in the first week, and it's easy to forget. Third, don't be afraid to ask questions. Your new co-workers know you're new, and they'll appreciate that you want to learn. Fourth, introduce yourself to your co-workers and try to have lunch with them. Building good relationships early will make you feel more comfortable. And finally, be patient with yourself. It usually takes a few months to feel completely settled in a new job.
+== S2
+#text Talk about a time when you helped someone in need. Describe what happened.
+#sample
+Last winter, I helped an elderly man who had fallen on an icy sidewalk. It was early in the morning, and I was walking to the bus stop when I saw him lying on the ground near the corner of my street. He looked about eighty years old, and he couldn't get up. I ran over to him and asked if he was okay. He said his hip hurt badly. I didn't want to move him, because I was worried he might be seriously injured, so I called 911. While we waited for the ambulance, I gave him my coat and stayed with him, talking to keep him calm. He told me his name was Walter and that he was walking to buy his newspaper. When the paramedics arrived, they took him to the hospital. A few weeks later, his daughter found me through a neighbour and thanked me. She said Walter had broken his hip but was recovering well. I was very happy that I could help.
+== S3
+#scene bg=kitchen
+🎉 50 20 50
+🎁 30 60 30
+🎂 50 60 34
+👴 70 56 40
+👨‍👩‍👧‍👦 28 40 46
+#sample
+This picture shows a birthday celebration in a kitchen or dining room. At the top, there are party decorations, so it's clearly a special occasion. In the middle of the table, there's a big birthday cake, and on the left, there's a wrapped gift. On the right side, there's an elderly man, maybe a grandfather, who's probably celebrating his birthday. On the left side, there's a family, a mother, a father and two children, who seem to be celebrating with him. They might be singing "Happy Birthday" or getting ready to give him the present. Everyone looks happy. I imagine the family has come to visit the grandfather to celebrate together, and after eating cake, he'll open his gift.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🌳 50 34 70
+🐈 50 22 30
+👧 44 70 40
+👨‍🚒 80 66 40
+🪜 72 50 40
+#sample
+In this picture, there's a cat stuck high up in a tree. Under the tree, there's a little girl, probably the cat's owner, who looks worried and is looking up at the cat. On the right side, there's a firefighter with a ladder. I think the firefighter will put the ladder against the tree and carefully climb up to reach the cat. The cat might be scared and try to climb higher, so the firefighter will have to be patient and speak gently to it. Finally, he'll grab the cat and bring it down safely. Then he'll give the cat back to the girl, who will be very happy and relieved. She'll probably hug the cat and thank the firefighter. Her parents might also take a photo of her with the firefighter.
+== S5
+#scenario Your apartment building wants to improve the shared rooftop space. Two options have been suggested. Choose the one you prefer.
+#a Rooftop Garden | Planters for residents to grow vegetables and flowers, plus benches.
+#b Rooftop Lounge | Outdoor sofas, a barbecue, and string lights for social events.
+#persuade A neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I know a lounge with a barbecue sounds fun, but I think a rooftop garden would benefit our building more. First, a garden gives residents something to do together regularly. People would meet while watering their plants and share tips and vegetables. That's a natural way to build a community, not just during occasional parties. Second, many of us live in small apartments without balconies, so this would be our only chance to grow fresh herbs and vegetables. That would save us money and help us eat healthier. Third, a garden is quieter. A lounge with a barbecue could become noisy in the evenings, especially for residents on the top floor, and there might be problems with smoke or people leaving a mess. A garden with benches would still be a relaxing place to sit and enjoy the view, and we could even have a harvest party at the end of the summer.
+== S6
+#situation You ordered a cake from a bakery for your daughter's birthday party, but when you picked it up, the name on the cake was spelled wrong, and the colour was different from what you asked for.
+#a Talk to the bakery manager about the problem.
+#b Talk to your partner about what to do.
+#sample
+Hi, excuse me, could I speak with the manager, please? Thank you. My name is Ana Silva, and I picked up a cake order about ten minutes ago for my daughter's sixth birthday party this afternoon. Unfortunately, there are two problems with it. First, her name is spelled wrong. It says "Sofie," but her name is "Sophie" with a P-H. I wrote it clearly on the order form, and I have a copy here. Second, I ordered a purple cake, because purple is her favourite colour, but this one is pink. The party starts in three hours, and I'm worried she'll be really disappointed. Would it be possible to fix the name and the colour before then? If you can't change the colour in time, could you at least fix the spelling and give me a partial refund? I'd really appreciate your help.
+== S7
+#q Some people believe that public transit should be free for everyone. Others believe that riders should pay a fare. What is your opinion? Explain your reasons.
+#sample
+In my opinion, public transit should be free, or at least much cheaper, especially for people with low incomes. My first reason is that free transit would encourage more people to leave their cars at home. This would reduce traffic, pollution and greenhouse gas emissions, which would benefit everyone in the city, even people who don't use transit. Second, transit is essential for many people to get to work, school and medical appointments. For low-income families, students and seniors, the cost of a monthly pass can be a real burden. Free transit would make the city fairer. Third, some cities, like Luxembourg, have made transit free, and the results have been positive. However, I understand that transit systems need money to operate and improve, so if fares are removed, the government must find other funding, such as higher parking fees or taxes. Overall, I think the benefits are worth it.
+== S8
+#text Your friend loves gardening and wants a tool to help with their balcony garden. You found the product below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🪴 46 50 80
+💧 78 30 26
+#sample
+Hi! I'm at the garden centre, and I found something perfect for your balcony garden. It's a self-watering planter box. It's about one metre long and forty centimetres wide, so it fits nicely along the railing of a small balcony. It's made of strong plastic that looks like grey stone. The clever part is that there's a water tank at the bottom, which holds about ten litres of water. The plants take up water from the tank when they need it, so you only have to fill it once a week, even in the summer. There's a small window on the side that shows how much water is left. It also comes with wheels, so you can move it easily into the sun or out of the wind. You could grow tomatoes, herbs or flowers in it. It's sixty-five dollars, but if we buy two, we get the second one half price. What do you think?

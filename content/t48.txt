@@ -1,0 +1,287 @@
+@title Practice Test 48
+@speakers Narrator:N Advisor:M Mei:F Owen:M Priya:F Captain:M Reporter:F Noah:M Gina:F Felix:M Host:M Diane:F Ahmed:M
+
+== L1
+#ctx You will hear a conversation between a student and an academic advisor.
+#sec
+Advisor: Hi, Mei. Come in. What would you like to talk about today?
+Mei: Hi. I'm in my second year of biology, but I'm thinking about switching to computer science. I took a programming course as an elective, and I really loved it.
+Advisor: That's great that you found something you enjoy. Can I ask why you chose biology in the first place?
+Mei: My parents wanted me to become a doctor. But I don't think medicine is right for me.
+Advisor: I see. Switching programs is possible, but there are a few things to consider. Computer science has a limited number of spaces, and you'll need a grade of at least seventy-five percent in first-year math and programming.
+Mei: I got eighty-two in programming, but I haven't taken calculus yet.
+#q Why does Mei want to switch programs? | She loved a programming course. | Her biology grades are low. | Her friends are in computer science. | Her parents told her to.
+#q Why did Mei choose biology? | Her parents wanted her to become a doctor. | She loves animals. | It was the easiest program. | Her friend recommended it.
+#q! What grade does Mei need in first-year math and programming? | At least seventy-five percent | At least sixty percent | At least ninety percent | At least eighty-two percent
+#sec
+Advisor: Then you'd need to take calculus this summer or next semester. Some of your biology courses may count as electives in computer science, so you won't lose all your credits.
+Mei: How long would it take to graduate?
+Advisor: Probably one extra year, unless you take summer courses.
+Mei: I'm a bit worried about telling my parents.
+Advisor: That's understandable. Our counselling centre offers free sessions if you'd like support. Many students go through similar situations.
+#q What does Mei need to take? | Calculus | Chemistry | Biology | English
+#q What will happen to some of her biology courses? | They may count as electives. | They will be removed. | She must repeat them. | They will count double.
+#q How much longer might it take her to graduate? | One extra year | Two extra years | No extra time | One extra semester
+#sec
+Advisor: The deadline to apply for a program change is March first. You can apply online through the student portal.
+Mei: Okay. I'll register for calculus in the summer and apply before the deadline.
+Advisor: Great plan. Come see me again if you have any questions.
+#q When is the deadline to apply for a program change? | March first | May first | September first | January first
+#q What does the advisor suggest for Mei's worries about her parents? | Free counselling sessions | Not telling them | Writing them a letter | Changing schools
+
+== L2
+#ctx You will hear a conversation between two neighbours.
+Owen: Priya, have you noticed that the streetlight in front of our building has been out for weeks?
+Priya: Yes! It's really dark at night now. I don't feel safe walking home from the bus stop.
+Owen: Me neither. Has anyone reported it to the city?
+Priya: I'm not sure. I assumed someone else had.
+Owen: Ha, that's probably what everyone thinks. I'll report it today. The city has an online form, and you can upload a photo.
+Priya: Good idea. You'll need the number on the pole. Each streetlight has a small number on it.
+Owen: Oh, I didn't know that. I'll check when I go out.
+Priya: While you're on the website, could you also report the big pothole near the corner? I almost hit it with my bike last week.
+Owen: Sure. Do you know how long it usually takes for the city to fix things?
+Priya: For streetlights, I heard it's usually about two weeks. Potholes can take longer, especially in spring when there are many of them.
+Owen: Okay. I'll report both, and I'll let you know if I hear back.
+#q What problem does Owen mention? | The streetlight has been out for weeks. | The bus stop has moved. | The building has no heat. | A tree has fallen.
+#q Why does Priya feel unsafe? | It's dark when she walks home. | Her neighbours are noisy. | The sidewalk is icy. | There's a lot of traffic.
+#q! What does Owen need to report the streetlight? | The number on the pole | A photo of himself | His building permit | A letter from neighbours
+#q What else does Priya ask Owen to report? | A pothole | Graffiti | A broken bench | A missing sign
+#q How long does it usually take to fix streetlights? | About two weeks | About two days | About two months | About one week
+
+== L3
+#ctx You will hear a ferry captain making announcements to passengers.
+Captain: Good morning, ladies and gentlemen. This is your captain speaking. Welcome aboard the Island Queen, sailing from Horseshoe Bay to Bowen Island. Our crossing will take about twenty minutes.
+Captain: For your safety, please take a moment to look at the safety cards located on the walls of the passenger lounge. Life jackets are stored under the seats and in the marked lockers on the outer deck. Children's life jackets are available from any crew member.
+Captain: In the unlikely event of an emergency, you will hear seven short whistle blasts followed by one long one. If this happens, please put on a life jacket and follow the crew's instructions to the muster stations.
+Captain: Passengers travelling in vehicles must leave the car deck during the crossing and come up to the passenger areas. Please turn off your car alarms, as they can be set off by the ship's movement.
+Captain: Our café is open on the upper deck and serves coffee, muffins, and sandwiches. Please note that we only accept card payments today.
+Captain: Weather conditions are calm this morning, so we're expecting a smooth crossing. Thank you for travelling with us.
+#q How long will the crossing take? | About twenty minutes | About one hour | About ten minutes | About two hours
+#q Where are life jackets stored? | Under the seats and in lockers on the deck | In the café | On the car deck | At the captain's office
+#q! What is the emergency signal? | Seven short whistle blasts and one long one | One long whistle blast | A bell ringing | Three short horns
+#q What must passengers in vehicles do? | Leave the car deck during the crossing | Stay in their cars | Pay an extra fee | Turn on their headlights
+#q Why should passengers turn off their car alarms? | The ship's movement can set them off. | They bother the crew. | They use too much power. | It's the law.
+#q What payment does the café accept today? | Only card payments | Only cash | Cash and cards | Gift cards only
+
+== L4
+#ctx You will hear a news report.
+Reporter: Canada's largest grocery chains have announced that they will stop selling fruits and vegetables in plastic packaging over the next five years.
+Reporter: The decision follows growing pressure from customers and governments to reduce plastic waste. Canadians throw away about three million tonnes of plastic every year, and only about nine percent of it is recycled.
+Reporter: The grocery chains say they'll replace plastic with paper bags, cardboard boxes, and reusable containers. Some stores are also testing a new edible coating that keeps produce fresh longer without packaging.
+Reporter: However, some food safety experts warn that removing plastic could lead to more food waste, since plastic helps protect some fruits and vegetables from damage and keeps them fresh.
+Reporter: The first changes are expected to appear in stores this fall, starting with apples, potatoes, and carrots.
+#q What will grocery chains stop doing? | Selling fruits and vegetables in plastic packaging | Selling imported fruit | Using paper bags | Offering home delivery
+#q! How much of Canada's plastic waste is recycled? | About nine percent | About thirty percent | About fifty percent | About three percent
+#q What is one replacement for plastic packaging? | Cardboard boxes | Glass jars | Metal cans | Styrofoam
+#q What concern do food safety experts raise? | Removing plastic could lead to more food waste. | Paper bags are dangerous. | Prices will fall. | Stores will close.
+#q Which products will change first? | Apples, potatoes, and carrots | Bananas and berries | Lettuce and tomatoes | Oranges and grapes
+
+== L5
+#ctx You will hear three family members discussing how to care for their aging grandmother.
+Noah: So, Grandma fell again last week. The doctor says she shouldn't live alone anymore.
+Gina: I know. It's really hard. She loves her house, and she's lived there for fifty years.
+Felix: What are the options? I've heard about assisted living homes, where seniors have their own apartment but there's staff available twenty-four hours.
+Noah: That's one option. But they can be expensive, around four to five thousand dollars a month.
+Gina: What if one of us moves in with her? Or she moves in with one of us?
+Felix: My apartment's too small. And I work long shifts at the hospital.
+Noah: My house has a spare bedroom on the ground floor. But I'm at work all day, so she'd be alone during the day anyway.
+Gina: We could hire a home care worker to visit her during the day. That way, she could stay in her own house a little longer.
+Felix: That's a good idea. There are government programs that pay for some home care hours. We should ask her doctor.
+Noah: We should also make her house safer. Things like grab bars in the bathroom and a medical alert button she can wear.
+Gina: Most importantly, we need to ask Grandma what she wants. It's her life.
+Felix: You're right. Let's all visit her on Sunday and talk to her together.
+#q Why is the family discussing their grandmother's care? | She fell again last week. | She wants to move abroad. | She is selling her house. | She is getting married.
+#q How long has Grandma lived in her house? | Fifty years | Twenty years | Thirty years | Ten years
+#q How much do assisted living homes cost? | Around four to five thousand dollars a month | Around one thousand dollars a month | Around ten thousand dollars a month | They are free.
+#q Why can't Felix take Grandma in? | His apartment is too small. | He lives too far away. | He has young children. | He doesn't get along with her.
+#q! What does Gina suggest? | Hiring a home care worker | Selling the house | Moving Grandma to a hospital | Asking neighbours for help
+#q What can government programs help pay for? | Some home care hours | Renovations | Groceries | Travel
+#q What safety changes does Noah suggest? | Grab bars and a medical alert button | New furniture | A new roof | Security cameras
+#q What will they do on Sunday? | Visit Grandma and talk to her together | Move Grandma to Noah's house | Visit an assisted living home | Hire a care worker
+
+== L6
+#ctx You will hear a discussion on a radio program about whether the voting age should be lowered to sixteen.
+Host: There has been a debate in Canada about lowering the voting age from eighteen to sixteen. Should sixteen-year-olds be allowed to vote? I'm joined by Diane Moreau, a political science professor, and Ahmed Sharif, a high school teacher.
+Ahmed: I strongly support lowering the voting age. Sixteen-year-olds can work, pay taxes, and drive in most provinces. Decisions made by governments, especially on issues like climate change and education, will affect them for the rest of their lives. They deserve a voice.
+Diane: I understand that argument. But there's a concern that many sixteen-year-olds don't yet have enough knowledge about politics to make informed decisions.
+Ahmed: In my experience, many of my students are very well informed, often more than adults. And if we teach civics in school, students will learn about how government works before they vote.
+Diane: That's true. Research from countries like Austria, where sixteen-year-olds can vote, shows that young voters are just as able to choose parties that match their views as older voters.
+Ahmed: Also, voting is a habit. Studies show that people who vote in their first election are more likely to keep voting throughout their lives. At sixteen, most young people still live at home and are in school, where teachers and parents can encourage them to vote.
+Diane: That's an interesting point. At eighteen, many young people are moving away for school or work, and they may not be registered at their new address.
+Ahmed: Exactly. Starting at sixteen could help build a lifelong habit of voting.
+#q What is Ahmed's opinion? | He supports lowering the voting age to sixteen. | He opposes lowering the voting age. | He wants the voting age to be twenty-one. | He thinks voting should be mandatory.
+#q What does Ahmed say sixteen-year-olds can already do? | Work, pay taxes, and drive | Buy alcohol | Join the army | Run for office
+#q! What concern does Diane mention? | They may not have enough knowledge about politics. | They are too busy with school. | They don't care about politics. | They would vote like their parents.
+#q What does research from Austria show? | Young voters choose parties that match their views as well as older voters. | Young voters don't vote. | Young voters always vote for the same party. | The voting age was raised.
+#q Why does Ahmed think voting at sixteen could build a habit? | Most sixteen-year-olds live at home and are in school. | They have more free time. | Voting is easier online. | They are paid to vote.
+#q What problem does Diane mention about eighteen-year-olds? | They may not be registered at their new address. | They are not interested in voting. | They don't pay taxes. | They are too young.
+
+== R1
+#passage
+Dear Employees,
+As part of our commitment to employee health and well-being, Northern Solutions Inc. is pleased to introduce a new Wellness Program, starting on January 15.
+Under this program, each full-time employee will receive an annual wellness allowance of $500. This money can be used for a wide range of activities and products that support your physical or mental health. Eligible expenses include gym memberships, fitness classes, sports equipment, yoga or meditation apps, massage therapy, and nutrition counselling. Part-time employees will receive $250.
+To be reimbursed, submit your receipts through the HR portal within sixty days of purchase. Payments will be added to your next paycheque. Please note that any unused allowance does not carry over to the following year.
+In addition, the company will offer free weekly lunchtime yoga sessions in the training room every Wednesday, as well as monthly workshops on topics such as stress management, healthy sleep, and financial wellness. Employees can attend these sessions in person or online.
+We also remind employees that our Employee Assistance Program provides free, confidential counselling for personal or work-related issues. You can contact the program twenty-four hours a day.
+We hope you enjoy these new benefits!
+Human Resources Department
+#q What is the main purpose of the message? | To introduce a new wellness program | To announce a salary increase | To advertise a gym | To change working hours
+#q How much will full-time employees receive each year? | $500 | $250 | $1,000 | $60
+#q Which expense is eligible? | Massage therapy | Groceries | Movie tickets | Car repairs
+#q How long do employees have to submit their receipts? | Sixty days | Thirty days | One year | Two weeks
+#q What happens to unused money at the end of the year? | It does not carry over. | It is added to next year. | It is paid as cash. | It is donated.
+#q When are the free yoga sessions? | Every Wednesday at lunchtime | Every Monday morning | Every Friday evening | Once a month
+#resp
+Dear Human Resources,
+Thank you for introducing the new Wellness Program. I think it's an excellent [7] for all of us.
+I have a question about [8] expenses. I recently bought a pair of running shoes and a fitness watch to help me train for a half marathon. Would these items be [9] for reimbursement?
+Also, I bought the running shoes on December 20, before the program officially started. Is it possible to [10] that receipt as well?
+Finally, I would love to join the yoga sessions, but I work at our downtown office on Wednesdays. Will the sessions be [11] online?
+Thank you,
+Tanya Reid
+#b 7 | benefit | problem | rule | cost
+#b 8 | eligible | expensive | private | travel
+#b 9 | eligible | returned | sold | cancelled
+#b 10 | submit | lose | cancel | change
+#b 11 | available | cancelled | expensive | finished
+
+== R2
+#diagram
+<div class="dg"><h3>Silver Lake Cottage Rentals — Summer Rates</h3>
+<table><tr><th>Cottage</th><th>Sleeps</th><th>Per night</th><th>Per week</th><th>Features</th></tr>
+<tr><td>Loon's Nest</td><td>4</td><td>$180</td><td>$1,100</td><td>Lake view, kayaks</td></tr>
+<tr><td>Pine Retreat</td><td>6</td><td>$240</td><td>$1,500</td><td>Hot tub, BBQ</td></tr>
+<tr><td>Bear Lodge</td><td>10</td><td>$400</td><td>$2,500</td><td>Private dock, fire pit, games room</td></tr>
+</table><p>Minimum stay: 2 nights. Pets allowed in Pine Retreat only ($20/night).<br>Check-in 4 p.m., check-out 11 a.m. Cleaning fee: $100 per stay.</p></div>
+#email
+Hi everyone,
+I found a great place for our family reunion. Since there are ten of us, I think we should rent [1], which has a private dock and a games room.
+It costs [2] for the whole week, plus a $100 cleaning fee.
+Unfortunately, we can't bring Max, because pets are only allowed in [3].
+Check-in isn't until [4], so let's plan to arrive after lunch.
+On the last day, we have to leave by [5].
+Love,
+Aunt Carol
+#b 1 | Bear Lodge | Loon's Nest | Pine Retreat | all three cottages
+#b 2 | $2,500 | $1,500 | $400 | $1,100
+#b 3 | Pine Retreat | Bear Lodge | Loon's Nest | the games room
+#b 4 | 4 p.m. | 11 a.m. | noon | 2 p.m.
+#b 5 | 11 a.m. | 4 p.m. | noon | 9 a.m.
+#q Which cottage has kayaks? | Loon's Nest | Pine Retreat | Bear Lodge | All of them
+#q What is the minimum stay? | 2 nights | 1 night | 1 week | 3 nights
+#q How much does it cost to bring a pet for 3 nights? | $60 | $20 | $100 | $40
+
+== R3
+#passage
+A. Many Canadians suffer from a type of depression called seasonal affective disorder, or SAD, during the winter months. It is believed to affect about two to three percent of Canadians, while a milder form, often called the "winter blues," affects many more.
+B. SAD is linked to the shorter days and reduced sunlight in winter. Lack of sunlight can disturb the body's internal clock and affect levels of chemicals in the brain, such as serotonin and melatonin, which influence mood and sleep.
+C. Common symptoms include low energy, sleeping too much, craving carbohydrates, weight gain, and losing interest in activities that people normally enjoy. Symptoms usually begin in the fall and improve in the spring.
+D. One effective treatment is light therapy, which involves sitting in front of a special bright light box for about thirty minutes each morning. Regular exercise, spending time outdoors during daylight, and talking to a doctor or counsellor can also help.
+#s Light therapy involves sitting in front of a bright light box. | D
+#s Symptoms usually improve in the spring. | C
+#s SAD is linked to reduced sunlight. | B
+#s About two to three percent of Canadians are affected. | A
+#s Craving carbohydrates is a common symptom. | C
+#s Lack of sunlight can disturb the body's internal clock. | B
+#s A milder form is called the winter blues. | A
+#s Exercise and time outdoors can help. | D
+#s SAD is caused by eating too much sugar. | E
+
+== R4
+#passage
+Should Restaurants Be Required to Show Calories on Menus?
+Since 2017, large restaurant chains in Ontario have been required to show calorie information on their menus. Other provinces are considering similar laws. Supporters say this information helps customers make healthier choices, while critics question whether it really changes behaviour.
+Supporters argue that many people underestimate the calories in restaurant meals. For example, a large coffee drink with whipped cream can contain more than five hundred calories, about the same as a full meal. Seeing the number on the menu may encourage people to choose a smaller size or a different option.
+Research on the effect of calorie labels has shown mixed results. Some studies have found that customers order slightly fewer calories, on average, after labels are introduced. Others have found little or no change. However, labels may encourage restaurants to create healthier options, since they don't want their menus to look unhealthy.
+Critics also point out that calories are only one part of healthy eating. A meal can be low in calories but high in salt or sugar. Some health experts also worry that calorie labels could be harmful for people with eating disorders.
+"Calorie labels are a useful tool, but they're not a complete solution," says dietitian Sarah Collins. "People also need education about nutrition and access to affordable, healthy food."
+#q What has been required in Ontario since 2017? | Large restaurant chains must show calories on menus. | All restaurants must close early. | Restaurants must serve smaller portions. | Restaurants must offer vegetarian food.
+#q What example do supporters give? | A large coffee drink can contain more than five hundred calories. | Salads are always unhealthy. | Fast food has no calories. | Water contains calories.
+#q What does research show about calorie labels? | The results are mixed. | They always reduce calories a lot. | They make people eat more. | There has been no research.
+#q How might labels affect restaurants? | They may create healthier options. | They may raise prices. | They may close. | They may remove menus.
+#q What does Sarah Collins say? | Calorie labels are useful but not a complete solution. | Calorie labels should be removed. | Calorie labels solve all problems. | People should stop eating out.
+#comment
+I didn't really [6] how many calories were in my usual lunch until the restaurant near my office started showing them on the menu. My favourite sandwich had almost nine hundred calories! Now I [7] the smaller version or a soup and salad instead. I've also noticed that the restaurant has [8] some new healthier options. But I agree that calories aren't [9]. I also try to pay attention to salt and sugar. Overall, I think the labels have helped me make better [10].
+#b 6 | realize | forget | care | eat
+#b 7 | choose | cook | sell | avoid
+#b 8 | added | removed | hidden | closed
+#b 9 | everything | important | healthy | expensive
+#b 10 | choices | mistakes | friends | meals
+
+== W1
+#title A Problem with Your Phone Bill
+#info Your latest phone bill is much higher than usual. You noticed charges for services that you did not request.
+#task Write an email to your phone company's customer service department in about 150-200 words. Your email should do the following things:
+#point Give details about your account and your usual bill.
+#point Describe the incorrect charges.
+#point Say what you want the company to do.
+#sample
+Dear Customer Service,
+I am writing about a problem with my latest phone bill. My name is Jasmine Lee, and my account number is 4401-8823. I have been a customer of Maple Mobile for six years, and I have a monthly plan that costs $65, which includes unlimited calls and 20 GB of data. My bill is usually around $73 with taxes.
+However, my bill for March was $148. When I looked at the details, I noticed two charges that I did not request. The first is a $25 charge for something called "Premium Music Streaming," and the second is a $40 charge for "International Roaming Package." I have never signed up for a music service, and I did not travel outside Canada in March. I also did not receive any message about these services being added to my account.
+I would like you to remove these charges from my bill and refund the extra $65. I would also like you to make sure that no new services are added to my account without my permission in the future.
+Please contact me at 416-555-0172 or reply to this email. Thank you for your help.
+Sincerely,
+Jasmine Lee
+== W2
+#title Using an Old Factory Building
+#info An old factory building in your town has been empty for many years. The town council wants to turn it into something useful. Residents are asked to choose between two options.
+#optA Turn it into affordable apartments for families and seniors.
+#optB Turn it into an arts centre with studios, a theatre, and a gallery.
+#sample
+I would choose Option A, turning the old factory into affordable apartments.
+My main reason is that our town is facing a serious housing shortage. Rents have increased a lot in the past few years, and many young families and seniors are struggling to find a place they can afford. Some people have even had to leave the town where they grew up. Turning the factory into apartments would provide homes for dozens of families and help keep our community together.
+Second, the factory is in a great location. It's close to the bus station, the grocery store and the elementary school, which would make it very convenient for families and seniors who may not have cars.
+I understand that an arts centre would bring culture and attract visitors, which would help local businesses. Art is important for a community. However, I believe a safe, affordable home is a basic need that must come first. Perhaps the ground floor of the building could include a small gallery or community room, so the project could support the arts as well. For these reasons, I believe affordable apartments are the better choice.
+
+== S1
+#text A friend of yours often feels stressed and cannot relax after work. Give your friend some advice.
+#sample
+I'm sorry you're feeling so stressed. Here are some things that might help you relax after work. First, try to create a clear end to your workday. If you work from home, close your laptop and put it away. If you go to an office, maybe listen to music or a podcast on your way home to switch your mind off work. Second, try to turn off work emails and notifications in the evening, so you're not checking them all the time. Third, exercise regularly. Even a thirty-minute walk after work can reduce stress and help you sleep better. Fourth, try relaxation techniques, like deep breathing or meditation. There are free apps that can guide you for just ten minutes a day. Fifth, make time for activities you enjoy, like cooking, reading or seeing friends. And finally, if the stress doesn't go away, it might help to talk to a counsellor or your doctor.
+== S2
+#text Talk about a time when you got lost. Describe what happened and how you found your way.
+#sample
+A few years ago, I got lost while hiking in a provincial park in Ontario. I went with my friend, and we decided to take a trail that we hadn't tried before. It was autumn, and the trail was covered with leaves, so it was hard to see the path. After about two hours, we realized we hadn't seen any trail markers for a long time. My phone had no signal, and it was starting to get dark. We were really scared. We tried to stay calm and remembered that we had crossed a small river earlier. So we decided to go back the way we came, following the river. After about an hour, we found a trail marker, and finally, we saw the parking lot. We were so relieved. That experience taught me to always bring a map, a flashlight and extra water, and to tell someone where I'm going before a hike.
+== S3
+#scene bg=kitchen
+👩‍🍳 30 50 50
+🍪 50 66 30
+🧒 66 54 36
+👦 80 60 36
+🥛 50 50 20
+#sample
+This picture shows a family in a kitchen. On the left side, there's a woman wearing an apron, probably a mother or grandmother, who has just finished baking. In the middle, there's a plate of cookies on the table, and next to it, there's a glass of milk. On the right side, there are two children, a girl and a boy, who look very excited to eat the cookies. The boy seems to be reaching for one. Overall, it's a warm, cozy family scene. I think the woman baked the cookies as a treat after school, and the children are going to enjoy them with milk. Maybe they also helped bake them.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+📱 40 50 24
+🚶 40 60 40
+🚦 70 30 30
+🚗 80 70 50
+#sample
+In this picture, a man is walking along the street while looking at his phone. He's about to cross the street at an intersection, but he isn't paying attention. On the right side, there's a traffic light, and there's a car coming toward the crosswalk. I think the man will step into the street without looking up from his phone, even though the light may be red for pedestrians. The driver will see him and slam on the brakes and honk the horn. Luckily, the car will stop just in time. The man will be shocked and jump back onto the sidewalk. He'll probably feel embarrassed and wave to the driver to apologize. After that, he'll put his phone in his pocket and wait for the green light before crossing safely.
+== S5
+#scenario Your school's parent council has money for one new program. Two options have been suggested. Choose the one you prefer.
+#a Breakfast Club | Free healthy breakfast for any student every morning before school.
+#b Homework Club | Free tutoring and homework help for students after school.
+#persuade Another parent prefers the other option. Persuade them that your choice is better.
+#sample
+I know the homework club would help students with their schoolwork, but I believe the breakfast club would make a bigger difference. First, students can't learn well if they're hungry. Research shows that children who eat breakfast have better concentration, behaviour and memory. Some families in our school struggle with the cost of food, and some parents leave for work very early, so many children come to school without eating. A breakfast club would give every child a healthy start. Second, the breakfast club would help all students, not just those who need homework help. And because it's open to everyone, nobody would feel embarrassed to attend. Third, the breakfast club could also help build community. Students from different grades could eat together, and parents could volunteer. And our school already has volunteer tutors at the library, so homework help is available elsewhere.
+== S6
+#situation Your elderly neighbour often asks you to help with errands, such as shopping and driving to appointments. You're happy to help, but recently it has become too much because you are very busy at work.
+#a Talk to your neighbour about the situation.
+#b Talk to your neighbour's son, who lives in another city.
+#sample
+Hi, Mrs. Patel. Do you have a few minutes to chat? First, I want you to know that I really enjoy helping you, and I'm always happy to see you. But I have to be honest with you. Recently, my job has become very busy, and I'm working longer hours, sometimes even on weekends. So it's been difficult for me to drive you to your appointments and do your grocery shopping every week. I still want to help, so I've been thinking about some solutions. I could still help you on Sunday afternoons, which are usually free for me. For your weekly groceries, we could set up online grocery delivery together, so they come straight to your door. And for medical appointments, the community centre has a volunteer driving program for seniors. I'd be happy to help you call them. What do you think?
+== S7
+#q Some people think that it is better to rent a home. Others think that it is better to buy a home. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's generally better to buy a home, if you can afford it and plan to stay in one place for a long time. My first reason is that buying a home is an investment. When you pay rent, the money goes to the landlord, but when you pay a mortgage, you're slowly building ownership. Over many years, homes usually increase in value, so it can become an important part of your savings for retirement. Second, owning a home gives you more stability. Landlords can increase the rent or sell the property, which could force you to move. Third, homeowners have more freedom to renovate, paint or have pets. However, I understand that buying a home isn't right for everyone. Housing prices are very high in many Canadian cities, and buying a home also comes with extra costs, like maintenance and property taxes. For young people or those who move often, renting can be a better choice.
+== S8
+#text Your friend wants to buy a coffee maker for their new apartment. You found the coffee maker below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+☕ 46 50 80
+⏰ 78 30 26
+#sample
+Hi, it's me. I'm at the kitchen store, and I found a coffee maker that would be perfect for your new apartment. It's a drip coffee maker, and it's quite compact, about thirty centimetres tall, so it won't take up much space on your counter. It's black with stainless steel details, so it'll match your new appliances. It makes up to twelve cups of coffee, which is great when you have guests. The best feature is the programmable timer. You can set it the night before, and your coffee will be ready when you wake up. It also has a thermal carafe, which keeps coffee hot for hours without a hot plate, so it won't taste burnt. There's a reusable filter, so you don't need to buy paper filters. It's easy to clean, and the water tank is removable. It's ninety-nine dollars, but they have a fifteen percent discount today. What do you think?
