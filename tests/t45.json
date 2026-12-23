@@ -1,0 +1,1263 @@
+{
+ "id": "t45",
+ "title": "Practice Test 45",
+ "speakers": {
+  "Narrator": "N",
+  "Planner": "F",
+  "Greg": "M",
+  "Wendy": "F",
+  "Carl": "M",
+  "Instructor": "F",
+  "Reporter": "M",
+  "Beth": "F",
+  "Ian": "M",
+  "Zara": "F",
+  "Host": "M",
+  "Monica": "F",
+  "Tariq": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a wedding planner.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Planner",
+        "Hi, Greg. Congratulations on your engagement! So, tell me about the wedding you and Julia are imagining."
+       ],
+       [
+        "Greg",
+        "Thanks! We'd like something small and relaxed, maybe sixty guests. We're thinking of next September."
+       ],
+       [
+        "Planner",
+        "September is lovely, but it's also very popular, so we'll need to book a venue soon. Do you prefer indoors or outdoors?"
+       ],
+       [
+        "Greg",
+        "Julia loves gardens, so outdoors if possible. But I'm worried about rain."
+       ],
+       [
+        "Planner",
+        "That's always a risk. I'd recommend a venue that has both a garden and an indoor hall, so we can move inside if the weather's bad. There's a lovely winery in the valley that has both."
+       ],
+       [
+        "Greg",
+        "That sounds perfect. What about the budget? We were hoping to spend around twenty thousand dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many guests are they planning to invite?",
+        "opts": [
+         "About twenty",
+         "About two hundred",
+         "About one hundred",
+         "About sixty"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does the planner say they should book soon?",
+        "opts": [
+         "September is a very popular month.",
+         "The planner is very busy.",
+         "The venue is closing.",
+         "Prices will increase next week."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does the planner recommend a venue with an indoor hall?",
+        "opts": [
+         "In case it rains",
+         "Because it's cheaper",
+         "Because Julia prefers it",
+         "For dancing"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Planner",
+        "Twenty thousand is realistic for sixty guests. Usually, the venue and food take about half the budget. Photography is around three thousand, and flowers and decorations about two thousand."
+       ],
+       [
+        "Greg",
+        "That leaves some money for music and the cake."
+       ],
+       [
+        "Planner",
+        "Exactly. For music, you could hire a DJ, which is usually cheaper than a live band."
+       ],
+       [
+        "Greg",
+        "Julia's cousin is a musician. Maybe she could play during the ceremony."
+       ],
+       [
+        "Planner",
+        "That would be a lovely personal touch, and it would save money too."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much of the budget usually goes to the venue and food?",
+        "opts": [
+         "Almost all",
+         "About ten percent",
+         "About a quarter",
+         "About half"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much does photography usually cost?",
+        "opts": [
+         "Around three thousand dollars",
+         "Around ten thousand dollars",
+         "Around one thousand dollars",
+         "Around five hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who might play music during the ceremony?",
+        "opts": [
+         "Julia's cousin",
+         "A professional band",
+         "A DJ",
+         "Greg"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Planner",
+        "Next step: I'll contact the winery to check if they have availability in September. Could you and Julia make a first draft of your guest list this week?"
+       ],
+       [
+        "Greg",
+        "Sure. We'll do it this weekend."
+       ],
+       [
+        "Planner",
+        "Great. Once we have a date, we can send save-the-date cards to your guests."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will the planner do next?",
+        "opts": [
+         "Contact the winery about availability",
+         "Send invitations",
+         "Book a photographer",
+         "Order flowers"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What should Greg and Julia prepare?",
+        "opts": [
+         "A first draft of their guest list",
+         "A budget spreadsheet",
+         "A menu",
+         "A music playlist"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Wendy",
+        "Carl, are you okay? You look exhausted."
+       ],
+       [
+        "Carl",
+        "I haven't been sleeping well. My new apartment is right next to a train line, and the trains go by every twenty minutes, even at night."
+       ],
+       [
+        "Wendy",
+        "Oh no. That sounds terrible. Did you know about the trains before you moved in?"
+       ],
+       [
+        "Carl",
+        "I visited during the day, and the noise didn't seem too bad. But at night, when everything else is quiet, it's really loud."
+       ],
+       [
+        "Wendy",
+        "Have you tried earplugs or a white noise machine?"
+       ],
+       [
+        "Carl",
+        "I tried earplugs, but they're uncomfortable. I haven't tried white noise."
+       ],
+       [
+        "Wendy",
+        "My sister uses a white noise machine because she lives downtown. She says it really helps cover up traffic sounds. You could also try heavy curtains. They can block some noise."
+       ],
+       [
+        "Carl",
+        "That's a good idea. My bedroom window faces the train line, so maybe I could move my bed to the other side of the room too."
+       ],
+       [
+        "Wendy",
+        "Or switch bedrooms with your roommate, if they're less bothered by noise."
+       ],
+       [
+        "Carl",
+        "Actually, my roommate sleeps like a rock. Nothing wakes him up. I'll ask him tonight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why hasn't Carl been sleeping well?",
+        "opts": [
+         "He is sick.",
+         "His neighbours are loud.",
+         "His apartment is next to a train line.",
+         "He works night shifts."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How often do the trains go by?",
+        "opts": [
+         "Every hour",
+         "Only in the morning",
+         "Every twenty minutes",
+         "Every five minutes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why didn't Carl notice the noise before moving in?",
+        "opts": [
+         "The trains weren't running.",
+         "He never visited.",
+         "He was wearing headphones.",
+         "He visited during the day."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Wendy's sister use to help her sleep?",
+        "opts": [
+         "Heavy curtains",
+         "A white noise machine",
+         "Sleeping pills",
+         "Earplugs"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Carl ask his roommate tonight?",
+        "opts": [
+         "To complain to the landlord",
+         "To switch bedrooms",
+         "To move out",
+         "To buy curtains"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an instructor speaking at the beginning of a first aid course.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Instructor",
+        "Good morning, everyone, and welcome to Standard First Aid and CPR. I'm Sophie, and I'll be your instructor for the next two days. By the end of this course, you'll receive a certificate that's valid for three years."
+       ],
+       [
+        "Instructor",
+        "Today, we'll cover CPR and how to use an AED, which is a machine that can restart a person's heart. AEDs are found in many public places, like shopping malls, airports, and community centres. Don't be afraid to use one. The machine gives clear voice instructions, step by step."
+       ],
+       [
+        "Instructor",
+        "Tomorrow, we'll learn how to treat injuries such as burns, broken bones, and severe bleeding, as well as how to help someone who is choking."
+       ],
+       [
+        "Instructor",
+        "This course is very hands-on. You'll practise on mannequins and with partners, so please wear comfortable clothes that let you kneel on the floor."
+       ],
+       [
+        "Instructor",
+        "To pass the course, you must attend both full days and pass a short practical test at the end. There's no written exam."
+       ],
+       [
+        "Instructor",
+        "Lunch is from twelve to twelve forty-five. There's a café downstairs, or you can bring your own lunch and eat in the lounge."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long is the course?",
+        "opts": [
+         "Two days",
+         "Three days",
+         "One day",
+         "One week"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long is the certificate valid?",
+        "opts": [
+         "Five years",
+         "One year",
+         "Three years",
+         "For life"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the instructor say about AEDs?",
+        "opts": [
+         "They are dangerous.",
+         "They are very rare.",
+         "Only doctors can use them.",
+         "They give clear voice instructions."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will be covered tomorrow?",
+        "opts": [
+         "A written exam",
+         "Using an AED",
+         "Treating injuries like burns and broken bones",
+         "CPR"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should participants wear comfortable clothes?",
+        "opts": [
+         "They will kneel on the floor.",
+         "They will go outside.",
+         "They will run.",
+         "The room is cold."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What must participants do to pass?",
+        "opts": [
+         "Attend both days and pass a practical test",
+         "Complete homework",
+         "Attend one day only",
+         "Pass a written exam"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A new program in Saskatchewan is helping farmers in remote areas get faster internet by using satellites."
+       ],
+       [
+        "Reporter",
+        "Many rural communities in the province still have very slow internet speeds, making it difficult for farmers to use modern technology, such as GPS-guided tractors and apps that monitor soil and weather conditions."
+       ],
+       [
+        "Reporter",
+        "Under the new program, the provincial government will cover half the cost of satellite internet equipment for farms and rural households. The equipment normally costs about six hundred dollars, plus a monthly service fee."
+       ],
+       [
+        "Reporter",
+        "So far, about three thousand households have signed up, and the government expects that number to triple by the end of the year."
+       ],
+       [
+        "Reporter",
+        "Farmers say faster internet has also improved life for their families, allowing children to attend online classes and making it easier to see a doctor by video."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the purpose of the new program?",
+        "opts": [
+         "To give rural areas faster internet",
+         "To build new roads",
+         "To buy new tractors",
+         "To train farmers"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is slow internet a problem for farmers?",
+        "opts": [
+         "It makes it difficult to use modern technology.",
+         "It makes them pay higher taxes.",
+         "It makes tractors break down.",
+         "It stops them from selling crops."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much of the equipment cost will the government cover?",
+        "opts": [
+         "Half",
+         "A quarter",
+         "None",
+         "All of it"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many households have signed up so far?",
+        "opts": [
+         "About six hundred",
+         "About nine thousand",
+         "About three hundred",
+         "About three thousand"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How has faster internet helped families?",
+        "opts": [
+         "They can watch more TV.",
+         "Children can attend online classes.",
+         "They pay less for phone bills.",
+         "They can travel more."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing which pet to adopt for a shared house.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Beth",
+        "So, we all agreed we want a pet for the house. But we haven't decided what kind."
+       ],
+       [
+        "Ian",
+        "I really want a dog. They're so friendly, and it would force us to go for walks every day."
+       ],
+       [
+        "Zara",
+        "I love dogs too, but we all work full-time. Who's going to take care of it during the day? Dogs shouldn't be alone for more than a few hours."
+       ],
+       [
+        "Ian",
+        "That's true. I work from home on Mondays and Fridays, but that's only two days."
+       ],
+       [
+        "Beth",
+        "We could hire a dog walker for the other days. But that's about twenty-five dollars a walk."
+       ],
+       [
+        "Zara",
+        "That would add up fast. What about a cat? Cats are more independent. They can stay alone during the day without any problem."
+       ],
+       [
+        "Ian",
+        "Cats are nice, but Beth is allergic, isn't she?"
+       ],
+       [
+        "Beth",
+        "Only a little. There are some breeds that cause fewer allergies. Or maybe we could consider something smaller, like a rabbit or guinea pigs."
+       ],
+       [
+        "Zara",
+        "Guinea pigs are really cute, and they're social. You have to get at least two, so they don't get lonely."
+       ],
+       [
+        "Ian",
+        "I'd still like a dog someday. But for now, maybe guinea pigs make the most sense."
+       ],
+       [
+        "Beth",
+        "Let's visit the animal shelter this weekend. They have small animals too."
+       ],
+       [
+        "Zara",
+        "Good idea. I'll call them tomorrow to ask what animals are available."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What kind of pet does Ian want?",
+        "opts": [
+         "A dog",
+         "A rabbit",
+         "A bird",
+         "A cat"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is Zara's concern about getting a dog?",
+        "opts": [
+         "The house is too small.",
+         "She is afraid of dogs.",
+         "Dogs are too expensive to feed.",
+         "They all work full-time."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many days a week does Ian work from home?",
+        "opts": [
+         "Five",
+         "Two",
+         "One",
+         "Three"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much does a dog walker cost?",
+        "opts": [
+         "About ten dollars a walk",
+         "About fifty dollars a walk",
+         "About twenty-five dollars a walk",
+         "About five dollars a walk"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why might a cat be a problem?",
+        "opts": [
+         "The landlord doesn't allow cats.",
+         "Cats are noisy.",
+         "Beth is a little allergic.",
+         "Zara doesn't like cats."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Zara say about guinea pigs?",
+        "opts": [
+         "They are very independent.",
+         "They are expensive.",
+         "You should get at least two.",
+         "They need daily walks."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do they decide to do this weekend?",
+        "opts": [
+         "Hire a dog walker",
+         "Buy a guinea pig",
+         "Build a cage",
+         "Visit the animal shelter"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Zara do tomorrow?",
+        "opts": [
+         "Call the shelter",
+         "Visit a pet store",
+         "Buy pet food",
+         "Talk to the landlord"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether homework should be banned in elementary schools.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some schools have stopped giving homework to elementary students. Is this a good idea? I'm joined by Monica Reyes, an elementary school teacher, and Tariq Hassan, a father of three."
+       ],
+       [
+        "Monica",
+        "At my school, we stopped giving regular homework to children under ten. Research shows that homework has very little effect on learning for young children. What really helps is reading for pleasure, playing, and spending time with family."
+       ],
+       [
+        "Tariq",
+        "I understand that, but I actually like it when my kids have some homework. It helps me see what they're learning in class and where they might need help."
+       ],
+       [
+        "Monica",
+        "That's a good point. We now send home a short weekly newsletter explaining what we're learning, so parents can stay informed without the stress of homework."
+       ],
+       [
+        "Tariq",
+        "Another concern I have is discipline. Homework teaches kids responsibility and good study habits, which they'll need in high school."
+       ],
+       [
+        "Monica",
+        "Studies suggest that young children can build those habits through other activities, like doing chores or practising a musical instrument. And many families tell me that homework creates conflict at home, with tears and arguments every evening."
+       ],
+       [
+        "Tariq",
+        "I've definitely seen that with my youngest. Maybe the answer is less homework, not none at all. Like fifteen minutes of reading or math practice a night."
+       ],
+       [
+        "Monica",
+        "That's actually close to what we do. We encourage twenty minutes of reading every night, but it's not graded."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did Monica's school stop doing?",
+        "opts": [
+         "Giving regular homework to children under ten",
+         "Teaching math",
+         "Holding parent meetings",
+         "Giving tests"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does research show, according to Monica?",
+        "opts": [
+         "Children need more homework.",
+         "Homework improves grades a lot.",
+         "Homework has little effect on young children's learning.",
+         "Homework is necessary for reading."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Tariq like homework?",
+        "opts": [
+         "It improves their grades.",
+         "The school requires it.",
+         "It keeps his kids busy.",
+         "It helps him see what his children are learning."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How does Monica's school keep parents informed?",
+        "opts": [
+         "Monthly meetings",
+         "Homework diaries",
+         "A weekly newsletter",
+         "Daily phone calls"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What problem does Monica say homework causes for some families?",
+        "opts": [
+         "Missed meals",
+         "Conflict at home",
+         "Late bedtimes",
+         "Expensive supplies"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Monica's school encourage every night?",
+        "opts": [
+         "Twenty minutes of reading",
+         "Watching educational videos",
+         "Writing a journal",
+         "One hour of math"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Volunteers,",
+    "Thank you for signing up to help at the Lakeside Marathon on Sunday, May 18. This year, more than five thousand runners will participate, and we could not do it without you!",
+    "All volunteers must attend a short orientation session on Thursday, May 15, at 7:00 p.m. at the Lakeside Community Centre. During this session, you will receive your volunteer T-shirt, your assigned role, and a map of the course. If you cannot attend, please let us know by May 12 so we can arrange an online session for you.",
+    "On race day, please arrive at your assigned location at least one hour before your shift begins. Most shifts start between 6:00 and 7:00 a.m. Free parking for volunteers is available at Westfield Mall, and a shuttle bus will take you to the start area.",
+    "Volunteer roles include handing out water at aid stations, directing runners, helping at the finish line, and cleaning up after the event. Please wear comfortable shoes and bring a rain jacket, as the event will take place rain or shine.",
+    "After the race, all volunteers are invited to a free lunch and celebration at the community centre from 1:00 to 3:00 p.m.",
+    "Thank you again for your support!",
+    "Lakeside Marathon Volunteer Team"
+   ],
+   "resp": [
+    "Dear Volunteer Team,",
+    "Thank you for organizing this great event. I'm looking forward to [7] at the marathon.",
+    "Unfortunately, I won't be able to attend the orientation on May 15, because I have a [8] class that evening. Could you please let me know when the online session will be [9]?",
+    "Also, I signed up together with my sixteen-year-old son. Is it possible for us to be [10] to the same aid station?",
+    "Finally, I have a car with seven seats. If any volunteers need a ride from the east side of the city, I'd be happy to [11] them.",
+    "Best regards,",
+    "Teresa Morales"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce a change of date",
+      "To invite people to run in the marathon",
+      "To ask for donations",
+      "To give information to marathon volunteers"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What will volunteers receive at the orientation session?",
+     "opts": [
+      "Free running shoes",
+      "A medal",
+      "A gift card",
+      "A T-shirt, their role, and a course map"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should volunteers do if they can't attend the orientation?",
+     "opts": [
+      "Find a replacement",
+      "Arrive early on race day",
+      "Let the organizers know by May 12",
+      "Nothing"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How early should volunteers arrive on race day?",
+     "opts": [
+      "At least one hour before their shift",
+      "At 7:00 a.m.",
+      "At noon",
+      "Thirty minutes before"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Where can volunteers park for free?",
+     "opts": [
+      "At the community centre",
+      "At Westfield Mall",
+      "Downtown",
+      "At the start line"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What happens after the race?",
+     "opts": [
+      "A clean-up only",
+      "A volunteer meeting",
+      "A free lunch and celebration",
+      "Another race"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "paying",
+      "complaining",
+      "volunteering",
+      "running"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "lunch",
+      "morning",
+      "night",
+      "weekend"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "sold",
+      "cancelled",
+      "written",
+      "held"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "assigned",
+      "invited",
+      "sent",
+      "paid"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "follow",
+      "drive",
+      "charge",
+      "call"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Greenline Internet Plans</h3>\n<table><tr><th>Plan</th><th>Download speed</th><th>Monthly price</th><th>Data</th></tr>\n<tr><td>Basic</td><td>75 Mbps</td><td>$55</td><td>Unlimited</td></tr>\n<tr><td>Plus</td><td>300 Mbps</td><td>$75</td><td>Unlimited</td></tr>\n<tr><td>Gigabit</td><td>1,000 Mbps</td><td>$100</td><td>Unlimited</td></tr>\n</table><p>New customers: first 3 months at half price. Installation: $50 (free with a 2-year contract).<br>Modem rental included. Seniors 65+ save $10/month on any plan.</p></div>",
+   "email": [
+    "Hi Mom,",
+    "I found a good internet plan for you. Since you only use the internet for email and video calls with us, the [1] plan should be fast enough.",
+    "It normally costs $55 a month, but because you're 68, you'll save [2] every month.",
+    "Also, for the first three months, new customers pay only [3] price.",
+    "If you sign a [4] contract, the installation is free.",
+    "You don't need to buy a modem, because the rental is [5].",
+    "Love,",
+    "Ben"
+   ],
+   "qs": [
+    {
+     "q": "How much is the Plus plan per month?",
+     "opts": [
+      "$50",
+      "$75",
+      "$100",
+      "$55"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is the download speed of the Gigabit plan?",
+     "opts": [
+      "1,000 Mbps",
+      "100 Mbps",
+      "300 Mbps",
+      "75 Mbps"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much is installation without a contract?",
+     "opts": [
+      "$100",
+      "Free",
+      "$50",
+      "$10"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Gigabit",
+      "Unlimited",
+      "Basic",
+      "Plus"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "$5",
+      "$10",
+      "$55",
+      "$20"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "half",
+      "double",
+      "no",
+      "full"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "3-month",
+      "monthly",
+      "1-year",
+      "2-year"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "extra",
+      "optional",
+      "expensive",
+      "included"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The polar bear is the world's largest land predator. Adult males can weigh more than six hundred kilograms. About two-thirds of the world's polar bears live in Canada, mainly along the coasts of Hudson Bay and in the Arctic islands.",
+    "B. Polar bears depend on sea ice to hunt their main food, seals. They wait beside holes in the ice where seals come up to breathe. In summer, when the ice melts, many bears go ashore and eat very little for several months, living off their stored fat.",
+    "C. Climate change is a serious threat to polar bears. As temperatures rise, sea ice forms later in the fall and melts earlier in the spring. This gives bears less time to hunt and build up fat, and some populations are getting smaller.",
+    "D. The town of Churchill, Manitoba, is known as the \"Polar Bear Capital of the World.\" Every October and November, tourists come to watch the bears from special vehicles called tundra buggies as the bears wait for Hudson Bay to freeze."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Bears wait beside breathing holes to catch seals.",
+     "ans": "B"
+    },
+    {
+     "s": "Tourists watch bears from tundra buggies.",
+     "ans": "D"
+    },
+    {
+     "s": "Some polar bear populations are getting smaller.",
+     "ans": "C"
+    },
+    {
+     "s": "Most polar bears live in Canada.",
+     "ans": "A"
+    },
+    {
+     "s": "Sea ice now melts earlier in spring.",
+     "ans": "C"
+    },
+    {
+     "s": "In summer, bears live off their stored fat.",
+     "ans": "B"
+    },
+    {
+     "s": "Adult males can weigh over six hundred kilograms.",
+     "ans": "A"
+    },
+    {
+     "s": "Churchill is known as the Polar Bear Capital.",
+     "ans": "D"
+    },
+    {
+     "s": "Polar bears mainly eat berries and plants.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Growing Popularity of Board Games",
+    "In an age of smartphones and video games, you might expect traditional board games to be disappearing. Instead, they are more popular than ever. Sales of board games have grown steadily over the past decade, and board game cafés have opened in cities across Canada.",
+    "At board game cafés, customers pay a small fee, usually around six to ten dollars per person, to play from a library of hundreds of games while enjoying food and drinks. Staff members, sometimes called \"game gurus,\" help customers choose a game and explain the rules.",
+    "One reason for this trend is that many people want to spend time with friends and family away from screens. Board games encourage face-to-face conversation, laughter, and teamwork. They are also a fun alternative to going to a bar or restaurant.",
+    "Modern board games are also very different from the classic games many people grew up with. Many new games involve strategy, storytelling, or cooperation, where players work together to win against the game itself rather than competing against each other.",
+    "\"Board games are a great way to build social skills,\" says psychologist Dr. Nadia Fischer. \"They teach patience, problem-solving, and how to win and lose gracefully, which is valuable for both children and adults.\""
+   ],
+   "comment": [
+    "My friends and I started going to a board game café last year, and now it's our favourite way to [6] on Friday nights. It's much cheaper than going to a restaurant, and we [7] so much. The staff are very helpful. They always [8] a new game for us to try and explain the rules clearly. My favourite is a cooperative game where we work together to stop diseases from spreading around the world. It's challenging, but when we [9], it feels amazing. I'd recommend board game cafés to anyone who wants to [10] their friends without looking at their phones all night."
+   ],
+   "qs": [
+    {
+     "q": "What has happened to board game sales over the past decade?",
+     "opts": [
+      "They have stopped completely.",
+      "They have dropped sharply.",
+      "They have grown steadily.",
+      "They have stayed the same."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do \"game gurus\" do?",
+     "opts": [
+      "Design new games",
+      "Clean the café",
+      "Sell games online",
+      "Help customers choose games and explain rules"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why are many people choosing board games?",
+     "opts": [
+      "To spend time with others away from screens",
+      "Because they are required at school",
+      "To win money",
+      "Because they are cheaper than phones"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is special about many modern board games?",
+     "opts": [
+      "They are very short.",
+      "They are only for children.",
+      "They need a computer.",
+      "Players may cooperate against the game."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "According to Dr. Fischer, what can board games teach?",
+     "opts": [
+      "How to read maps",
+      "How to type faster",
+      "How to cook",
+      "How to win and lose gracefully"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "study",
+      "relax",
+      "travel",
+      "work"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "laugh",
+      "argue",
+      "spend",
+      "cry"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "suggest",
+      "hide",
+      "break",
+      "sell"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "lose",
+      "leave",
+      "win",
+      "stop"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "text",
+      "call",
+      "avoid",
+      "connect with"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain who you and your child are.",
+    "Describe what the teacher has done.",
+    "Explain how it has helped your child."
+   ],
+   "title": "Thanking a Teacher",
+   "info": "Your child's teacher has done an excellent job this school year, and your child has improved a lot. You want to thank the teacher and let the school principal know about the teacher's good work.",
+   "task": "Write an email to the school principal in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Henderson,\nMy name is Sanjay Kapoor, and my son, Arjun, is in Grade 3 in Mr. Daniel Lopez's class. As the school year comes to an end, I wanted to share how grateful we are for Mr. Lopez's excellent work.\nAt the start of the year, Arjun was struggling with reading, and he was very shy. He often said he hated school. Mr. Lopez noticed this right away. He met with us in October to create a plan, and he gave Arjun books about dinosaurs and space, which are his favourite topics. He also invited Arjun to join a small reading group during lunch twice a week, and he sent us regular updates about his progress.\nBecause of Mr. Lopez's patience and creativity, Arjun's reading has improved enormously. He is now reading chapter books on his own, and his report card shows he is at grade level. Even more importantly, he has become more confident. He now raises his hand in class and talks excitedly about school every day.\nWe feel very lucky that Arjun had Mr. Lopez as his teacher this year. Please let him know how much we appreciate him.\nSincerely,\nSanjay Kapoor"
+  },
+  "t2": {
+   "title": "The Town Swimming Pool",
+   "info": "Your town's old outdoor swimming pool needs to be replaced. The town council is asking residents to choose between two options.",
+   "options": [
+    "Build a new outdoor pool that is open from June to September.",
+    "Build a smaller indoor pool that is open all year."
+   ],
+   "sample": "I would choose Option B, a smaller indoor pool that is open all year.\nMy main reason is that an indoor pool would be useful for twelve months a year, instead of only four. Our winters are long, and there are very few indoor activities for families, especially for children. An indoor pool would give everyone a place to exercise and have fun, no matter what the weather is like outside.\nSecond, an indoor pool would allow the town to offer swimming lessons all year. Learning to swim is an important safety skill, and many children in our town don't have the chance to take lessons because the outdoor pool is only open during the summer. An indoor pool could also offer programs for seniors, like water aerobics, which are gentle on the joints.\nI understand that an outdoor pool would be larger and more enjoyable on hot summer days. However, we have a beautiful lake nearby, where people can swim in the summer. For these reasons, I believe an indoor pool would serve our community better."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to save money for a big trip next year. Give your friend some advice.",
+   "sample": "That's a great goal! Here are some tips to help you save. First, decide how much money you need for the trip, including flights, hotels, food and activities. Then divide that by the number of months until you leave, so you know exactly how much you need to save each month. Second, open a separate savings account just for the trip, and set up an automatic transfer on payday. If the money goes out automatically, you won't be tempted to spend it. Third, look at your spending and find places to cut back. For example, make coffee at home instead of buying it every day, cook more and cancel subscriptions you don't use. Fourth, book your flights early and set up price alerts, because prices are usually lower months ahead. And finally, think about selling things you don't need anymore, like clothes or old electronics. Every little bit helps!"
+  },
+  "t2": {
+   "text": "Talk about a hobby you enjoyed when you were a child. Describe it and explain why you enjoyed it.",
+   "sample": "When I was a child, my favourite hobby was building model airplanes. It started when I was about nine years old, when my grandfather gave me a small wooden model kit for my birthday. He was a retired pilot, and he helped me build it at his kitchen table. We worked on it every weekend for about a month. We had to cut tiny wooden pieces, glue them together very carefully and then paint them. It required a lot of patience, which was hard for me at first. When we finished it, I was so proud that I hung it from my bedroom ceiling. After that, I built many more models, including some fighter jets and even a helicopter. I enjoyed it because it was relaxing and creative, and I loved seeing the final result. But most of all, I enjoyed spending time with my grandfather and listening to his stories about flying."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🏪",
+      "x": 30.0,
+      "y": 34.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🍦",
+      "x": 70.0,
+      "y": 50.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 60.0,
+      "y": 66.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🐶",
+      "x": 44.0,
+      "y": 74.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "☀️",
+      "x": 88.0,
+      "y": 8.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a street scene on a hot, sunny day. On the left side, there's a small shop, maybe a corner store. In the middle of the picture, there's an ice cream cone, so maybe there's an ice cream truck or stand nearby. On the right, there's a child and a woman, probably a mother and her son, who seem to be buying ice cream. The child looks very excited. At the bottom of the picture, there's a dog, and it's looking up at the ice cream, probably hoping to get a taste. In the top right corner, the sun is shining brightly. Overall, it's a happy summer scene. I imagine the family is enjoying a walk in their neighbourhood and decided to stop for a cool treat because it's so hot."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🧺",
+      "x": 40.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🐜",
+      "x": 50.0,
+      "y": 76.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👦",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "☁️",
+      "x": 70.0,
+      "y": 14.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌧️",
+      "x": 70.0,
+      "y": 26.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a family is having a picnic in the park. They have a picnic basket on a blanket on the grass, and there's food laid out. At the bottom, I can see some ants coming toward the food. In the top right corner, there are dark clouds, and it looks like it's about to rain. I think in a few minutes, it will start raining heavily. The family will quickly try to pack up their food and blanket, and they might notice the ants in their sandwiches at the same time. They'll probably run to find shelter, like under a big tree or to their car. The parents might be a little frustrated, but the child might think it's funny. Once they're in the car, they might decide to finish their picnic there, or go home and eat inside."
+  },
+  "t5": {
+   "scenario": "Your family wants to buy a new television. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Large Smart TV",
+    "desc": "A 75-inch smart TV with streaming apps. $1,400."
+   },
+   "b": {
+    "name": "Projector",
+    "desc": "A home projector with a screen. $900. Best in a dark room."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know the projector is cheaper, but I really think the seventy-five-inch smart TV is the better choice for our family. First, our living room has big windows, and it's very bright during the day. A projector only works well in a dark room, so we'd only be able to use it in the evening, or we'd have to buy blackout curtains, which would cost extra. The TV works perfectly in any light. Second, the smart TV is much easier to use. You just turn it on, and all the streaming apps are already there. With a projector, we'd need to set up the screen, connect speakers and maybe buy a separate streaming device. Third, the kids watch their shows in the afternoon, and you like watching the news in the morning. The TV would be useful all day. It costs five hundred dollars more, but we'll use it every day for many years, so I think it's worth it."
+  },
+  "t6": {
+   "situation": "You recently joined a recreational soccer team. The team captain keeps scheduling games at times when you cannot play, and you have barely played this season.",
+   "a": "Talk to the captain about the schedule.",
+   "b": "Talk to a teammate about switching teams.",
+   "sample": "Hi, Rob. Do you have a minute after practice? I just wanted to talk to you about the game schedule. I really enjoy being on this team, and everyone has been very welcoming. But I've only been able to play in two games this season, because most of them are on Sunday mornings, and I work every Sunday until noon. I mentioned this when I joined, but I understand that scheduling is hard with so many people. I was wondering if we could try to schedule some of our games on weekday evenings or Saturday afternoons. I know other teammates have said they prefer Saturdays too. Maybe we could do a quick poll in the group chat, so everyone can say which times work best for them. I'd really like to play more and contribute to the team. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think it is important to buy products made in their own country. Others think it doesn't matter where products are made. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's a good idea to buy products made in your own country when possible, but it isn't always necessary. My first reason is that buying local products supports the economy. It helps local businesses grow and creates jobs for people in our communities. During difficult times, such as the pandemic, we saw how important it is to have local producers. Second, local products often travel shorter distances, which is better for the environment because it reduces pollution from shipping. Third, products made in Canada usually follow strict safety and labour standards, so I know that workers were treated fairly. However, it's not always realistic to buy only local products. Some things, like electronics or tropical fruit, aren't made here, and local products are sometimes much more expensive. So I think we should try to buy local when we can, especially food, but we don't need to feel guilty about buying imported goods."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a new bike for commuting to work. You found the bike below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🚲",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "⛑️",
+      "x": 80.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the bike shop, and I found a bike that would be great for your commute to work. It's a hybrid bike, so it's comfortable for city streets but also good on gravel paths, like the one along the river. The frame is light aluminum, painted dark blue, and it comes in medium, which I think is your size. It has twenty-one gears, so going up that big hill near your office will be much easier. It also has disc brakes, which work much better in the rain. The best part is that it already comes with fenders, so you won't get mud on your clothes, and a rear rack where you can attach a bag for your laptop. There are front and back lights too. The bike costs six hundred and fifty dollars, and they're offering a free helmet and a free tune-up after one month. What do you think?"
+  }
+ }
+}

@@ -1,0 +1,291 @@
+@title Practice Test 44
+@speakers Narrator:N Optician:F Paul:M Kate:F Ravi:M Curator:M Reporter:F Fay:F Gus:M Ivy:F Host:F Ruth:F Alan:M
+
+== L1
+#ctx You will hear a conversation between a man and an optician at an eyewear store.
+#sec
+Optician: Hi there. How can I help you?
+Paul: Hi. I just had an eye exam, and my doctor said I need glasses for reading and computer work. Here's my prescription.
+Optician: Thanks. Let me take a look. Okay, this is a fairly mild prescription. Do you spend a lot of time on screens?
+Paul: Yes, about eight hours a day at work, and then I'm on my phone in the evening.
+Optician: In that case, I'd recommend lenses with a blue-light filter and an anti-glare coating. They can reduce eye strain from screens.
+Paul: How much extra does that cost?
+Optician: The filter and coating together are sixty dollars on top of the price of the frames.
+#q Why does the man need glasses? | For reading and computer work | For driving at night | For sports | For sunlight
+#q How much time does the man spend on screens at work? | About eight hours | About four hours | About two hours | About ten hours
+#q! What does the optician recommend? | A blue-light filter and anti-glare coating | Contact lenses | Sunglasses | Thicker lenses
+#sec
+Paul: Okay. What about frames? I'd like something light and comfortable.
+Optician: These titanium frames are very light and strong. They're one hundred and eighty dollars. Or these plastic ones are lighter on your wallet, at ninety dollars.
+Paul: I'll try on both.
+Optician: Sure. And if you have vision insurance through your work, it may cover part of the cost. Many plans cover up to two hundred dollars every two years.
+Paul: I think I have that. I'll check my benefits.
+#q What does the optician say about titanium frames? | They are light and strong. | They are the cheapest. | They are only for children. | They break easily.
+#q How much are the plastic frames? | Ninety dollars | One hundred and eighty dollars | Sixty dollars | Two hundred dollars
+#q How much do many insurance plans cover? | Up to two hundred dollars every two years | The full cost every year | Fifty dollars per year | Nothing
+#sec
+Paul: How long will it take to get my glasses?
+Optician: About seven to ten days. We'll call you when they're ready, and you'll come in so we can adjust them to fit your face properly.
+Paul: Great. I'll go with the titanium ones.
+#q How long will it take to get the glasses? | Seven to ten days | One day | One month | Two to three days
+#q Which frames does the man choose? | The titanium ones | The plastic ones | Both | Neither
+
+== L2
+#ctx You will hear a conversation between two friends.
+Kate: Ravi, I'm thinking about going back to school to become a nurse. But I'm thirty-eight, and I have two kids.
+Ravi: That's a big decision, but it's definitely possible. My cousin became a nurse at forty.
+Kate: Really? How did she manage with family and everything?
+Ravi: She did a part-time program in the evenings and on weekends. It took her four years instead of two and a half, but she could keep working during the day.
+Kate: That would be hard, but maybe it's the only way. I can't afford to stop working.
+Ravi: You should also check if you qualify for student grants. There are grants for adult students and for parents. They don't have to be paid back like loans.
+Kate: I didn't know that. Where can I find information?
+Ravi: Go to the college's financial aid office. They can explain everything. Also, ask about the prerequisites. You might need to take some biology or chemistry courses before you can apply.
+Kate: Oh, I haven't taken science classes since high school.
+Ravi: You can take those online at your own pace. My cousin did that too.
+Kate: Thanks, Ravi. I'll make an appointment at the college next week.
+#q What does Kate want to become? | A nurse | A teacher | A doctor | A pharmacist
+#q How old was Ravi's cousin when she became a nurse? | Forty | Thirty-eight | Thirty | Forty-five
+#q How did Ravi's cousin study? | In a part-time evening and weekend program | In a full-time day program | Entirely online | Abroad
+#q! What does Ravi say about grants? | They don't have to be paid back. | They are only for young students. | They are very hard to get. | They cover only books.
+#q What might Kate need before applying? | Biology or chemistry courses | A university degree | A nursing job | A driver's licence
+
+== L3
+#ctx You will hear a curator speaking at a museum exhibit opening.
+Curator: Good evening, everyone, and thank you for coming to the opening of our new exhibit, "Under the Ice: Canada's Arctic Shipwrecks." I'm Daniel Ross, the curator of this exhibit.
+Curator: This exhibit focuses on the Franklin Expedition, which left England in 1845 with two ships, HMS Erebus and HMS Terror, to search for a route through the Arctic. Both ships became trapped in ice, and all one hundred and twenty-nine men died. For more than one hundred and fifty years, nobody knew where the ships were.
+Curator: In 2014, the Erebus was finally found, and two years later, the Terror was discovered. Importantly, the Terror was found thanks to information from an Inuk man named Sammy Kogvik, who remembered seeing a mast sticking out of the ice years earlier. Inuit oral history has been extremely important in solving this mystery.
+Curator: In this exhibit, you'll see more than two hundred objects recovered from the ships, including dishes, buttons, and a ship's bell. In the next room, there's a virtual reality experience that lets you explore the shipwreck underwater.
+Curator: The VR experience is about ten minutes long. Because space is limited, please sign up for a time slot at the front desk.
+#q What is the exhibit about? | Arctic shipwrecks | Ancient Egypt | Canadian art | Space travel
+#q When did the Franklin Expedition leave England? | 1845 | 1945 | 2014 | 1745
+#q! What happened to the men of the expedition? | All of them died. | Half of them survived. | They returned to England. | They settled in the Arctic.
+#q How was the Terror found? | Thanks to information from an Inuk man | By satellite | By accident during fishing | By tourists
+#q How many objects are in the exhibit? | More than two hundred | About fifty | About one thousand | About twenty
+#q What must visitors do to try the VR experience? | Sign up for a time slot at the front desk | Pay an extra fee | Download an app | Book online
+
+== L4
+#ctx You will hear a news report.
+Reporter: Health officials in British Columbia are warning residents about poor air quality as smoke from wildfires spreads across the province.
+Reporter: An air quality advisory has been issued for Metro Vancouver and the Fraser Valley. Officials say the smoke is coming from several large fires in the interior of the province, which have burned more than fifty thousand hectares so far.
+Reporter: People with asthma or heart problems, as well as seniors, pregnant women, and young children, are most at risk. They're advised to stay indoors as much as possible and avoid strenuous outdoor activities.
+Reporter: Officials suggest using air purifiers with HEPA filters indoors. Some cities have opened cooling and clean-air centres in community centres and libraries for people who don't have air conditioning at home.
+Reporter: The advisory is expected to remain in effect until at least Thursday, when rain is expected to clear some of the smoke.
+#q Why is the air quality poor? | Smoke from wildfires | Factory pollution | Traffic | Volcanic ash
+#q How much land have the fires burned? | More than fifty thousand hectares | About five thousand hectares | About one million hectares | About five hundred hectares
+#q Who is most at risk? | People with asthma, seniors, and children | Athletes | Office workers | Tourists
+#q! What do officials suggest using indoors? | Air purifiers with HEPA filters | Fans | Candles | Humidifiers
+#q What is expected on Thursday? | Rain | More smoke | Strong winds | A heat wave
+
+== L5
+#ctx You will hear three neighbours discussing how to use an empty lot in their neighbourhood.
+Fay: So, the city said our neighbourhood association can use the empty lot on Cedar Street for one year. What should we do with it?
+Gus: I think a community garden would be great. Lots of people in the apartments around here don't have any yard space.
+Ivy: I like that, but a garden needs a lot of work. Who's going to water it every day?
+Gus: We'd assign plots to families. Each family takes care of their own plot. We'd just need a water connection.
+Fay: The city said they'd install a water tap for free if we use the lot for gardening.
+Ivy: Okay, that solves the water problem. What about the children? There's no playground nearby. Could we include a small play area too?
+Gus: The lot is pretty big, so maybe we could split it. Two-thirds garden and one-third play space.
+Fay: Good compromise. But play equipment is expensive and needs safety inspections.
+Ivy: What if we start simple, with a sandbox and some picnic tables? We could apply for a city grant for proper play equipment next year.
+Gus: Great idea. We could also have a monthly community potluck there in the summer.
+Fay: Okay, I'll write the grant application and send it to the city.
+Ivy: And I'll make a sign-up sheet for families who want a garden plot.
+#q How long can the association use the lot? | For one year | For five years | For one summer | Forever
+#q Why does Gus suggest a community garden? | Many people in apartments don't have yard space. | It would make money. | The city requires it. | There's already a playground.
+#q What concern does Ivy have about the garden? | Who will water it every day | The soil is poor | It is too expensive | Nobody likes gardening
+#q! What did the city offer to do? | Install a water tap for free | Give them money | Plant trees | Build a fence
+#q How do they plan to divide the lot? | Two-thirds garden and one-third play space | Half and half | All garden | All play space
+#q What will they include in the play area at first? | A sandbox and picnic tables | A full playground | A swimming pool | A basketball court
+#q What will Fay do? | Write the grant application | Make a sign-up sheet | Plant the garden | Buy play equipment
+#q What will Ivy do? | Make a sign-up sheet for garden plots | Write the grant application | Organize the potluck | Talk to the city
+
+== L6
+#ctx You will hear a discussion on a radio program about whether self-checkout machines are good for shoppers.
+Host: Self-checkout machines are now common in grocery stores and retail chains. But are they really better for shoppers? I'm joined by Ruth Bennett, a retail analyst, and Alan Grey, a consumer advocate.
+Ruth: Self-checkouts have several advantages. They can reduce wait times, especially for customers buying just a few items. And stores can operate more efficiently, which helps them keep prices lower.
+Alan: I'm not convinced prices are lower. What's really happening is that customers are doing the work that cashiers used to do, without being paid for it. And many cashier jobs have disappeared.
+Ruth: The jobs haven't disappeared completely. Many stores have moved staff to other tasks, like helping customers find products or preparing online orders.
+Alan: Some have, but not all. And self-checkouts can be very frustrating, especially for seniors or people who aren't comfortable with technology. How many times have you heard "unexpected item in the bagging area"?
+Ruth: That's a fair point. The technology isn't perfect. And stores have had problems with theft, which is higher at self-checkouts.
+Alan: Exactly. And to stop theft, some stores are now adding more cameras and security, which makes shopping feel less friendly.
+Ruth: I think the best approach is to give customers a choice. Stores should keep both self-checkouts and regular cashiers.
+Alan: I agree with that. As long as there are always enough cashiers available, so people aren't forced to use the machines.
+#q What advantage of self-checkouts does Ruth mention first? | They can reduce wait times. | They are fun to use. | They are cheaper to build. | They never break.
+#q What is Alan's main concern? | Customers do cashiers' work without pay. | The machines are too small. | Stores are too crowded. | Food is more expensive.
+#q What does Ruth say has happened to some staff? | They have moved to other tasks. | They all lost their jobs. | They became managers. | They got higher salaries.
+#q! Who does Alan say find self-checkouts frustrating? | Seniors and people uncomfortable with technology | Young people | Store managers | Cashiers
+#q What problem is higher at self-checkouts? | Theft | Wait times | Prices | Accidents
+#q What do both speakers agree on? | Stores should offer both options. | Self-checkouts should be removed. | All stores should use only machines. | Cashiers should be paid less.
+
+== R1
+#passage
+Dear Valued Customer,
+Thank you for your recent purchase of a Glacier 500 refrigerator from HomeStyle Appliances. We are writing to inform you of an important safety recall.
+The manufacturer has found that the ice maker in some Glacier 500 models may overheat, which can create a risk of fire. Although no injuries have been reported, we are taking this step to keep our customers safe.
+To check whether your refrigerator is affected, look for the serial number on the label inside the fridge, on the left wall. If the serial number begins with "GL5-22," your refrigerator is part of the recall.
+If your refrigerator is affected, please turn off the ice maker immediately using the switch on the front of the ice maker. You may continue to use the rest of the refrigerator safely.
+A certified technician will visit your home to replace the ice maker free of charge. To book an appointment, please call our recall line at 1-800-555-0144 or visit our website. Appointments are available Monday to Saturday, from 8:00 a.m. to 6:00 p.m.
+We sincerely apologize for any inconvenience. As a thank-you for your patience, all affected customers will receive a $50 HomeStyle gift card after the repair is completed.
+Sincerely,
+HomeStyle Appliances Customer Care
+#q What is the main purpose of the letter? | To inform the customer about a safety recall | To advertise a new refrigerator | To offer an extended warranty | To ask for a review
+#q What problem may some refrigerators have? | The ice maker may overheat. | The door may not close. | The fridge may leak water. | The lights may not work.
+#q Where is the serial number located? | On the label inside the fridge, on the left wall | On the back of the fridge | On the receipt only | Under the fridge
+#q What should customers do if their fridge is affected? | Turn off the ice maker | Unplug the entire fridge | Return the fridge to the store | Throw away all food
+#q Who will replace the ice maker? | A certified technician | The customer | The store manager | A delivery driver
+#q What will affected customers receive after the repair? | A $50 gift card | A full refund | A new refrigerator | A free ice maker
+#resp
+Dear HomeStyle Customer Care,
+Thank you for your letter about the recall. I checked the serial number in my refrigerator, and it begins with "GL5-22," so my fridge is [7]. I have already turned off the ice maker.
+I would like to book a technician [8]. However, I work from Monday to Friday, so a Saturday morning would be best for me. Is there a Saturday [9] available in the next two weeks?
+Also, I've noticed that the ice maker was making a strange noise for the past month. Do you think the [10] has damaged any other part of the fridge?
+Please let me know. I [11] your help.
+Sincerely,
+Henry Clarke
+#b 7 | affected | safe | new | broken
+#b 8 | appointment | refund | delivery | complaint
+#b 9 | slot | gift | price | fridge
+#b 10 | problem | technician | letter | label
+#b 11 | appreciate | refuse | expect | regret
+
+== R2
+#diagram
+<div class="dg"><h3>Maple Leaf Swim School — Lesson Levels</h3>
+<table><tr><th>Level</th><th>Ages</th><th>Skills</th><th>Price (8 lessons)</th></tr>
+<tr><td>Parent &amp; Tot</td><td>6 months–3 years</td><td>Water comfort with parent</td><td>$85</td></tr>
+<tr><td>Preschool</td><td>3–5 years</td><td>Floating, kicking</td><td>$95</td></tr>
+<tr><td>Swimmer 1–3</td><td>6–12 years</td><td>Front crawl, back crawl</td><td>$105</td></tr>
+<tr><td>Adult Beginner</td><td>13+</td><td>Basic strokes, water safety</td><td>$120</td></tr>
+</table><p>Lessons are 30 minutes (45 minutes for adults). Sibling discount: 15% off the second child.<br>Missed lessons cannot be made up. Registration opens March 1.</p></div>
+#email
+Hi Liz,
+I signed up my kids for swimming lessons. Ava is four, so she's in the [1] level, where she'll learn floating and kicking.
+Noah is eight, so he'll learn the front crawl in [2].
+Because I'm registering two children, I get [3] off the second child's lessons.
+I'm also thinking about taking the Adult Beginner class myself. Each lesson for adults is [4] long.
+Unfortunately, if we miss a lesson, we can't [5] it, so I need to make sure we go every week.
+Talk soon,
+Hannah
+#b 1 | Preschool | Parent & Tot | Swimmer 1–3 | Adult Beginner
+#b 2 | Swimmer 1–3 | Preschool | Adult Beginner | Parent & Tot
+#b 3 | 15% | 10% | 20% | 50%
+#b 4 | 45 minutes | 30 minutes | 60 minutes | 20 minutes
+#b 5 | make up | cancel | repeat | pay for
+#q How much do Adult Beginner lessons cost? | $120 | $105 | $95 | $85
+#q Which level is for children with a parent? | Parent & Tot | Preschool | Swimmer 1–3 | Adult Beginner
+#q When does registration open? | March 1 | January 1 | April 1 | February 1
+
+== R3
+#passage
+A. Electric scooters have become a common sight in many Canadian cities. People can rent them through an app, ride them to their destination, and leave them on the sidewalk or in special parking areas. Supporters say they offer a quick, cheap, and fun way to travel short distances.
+B. Many cities have created rules for e-scooters. Riders must usually be at least eighteen years old and must wear a helmet. In most cities, scooters are allowed in bike lanes and on some roads, but not on sidewalks, and there is a speed limit of about twenty kilometres per hour.
+C. However, e-scooters have caused safety concerns. Hospitals have reported an increase in injuries, especially head injuries from falls. Pedestrians, particularly people who are blind or use wheelchairs, have complained about scooters left blocking sidewalks.
+D. Some cities, like Toronto, have banned rental e-scooters completely, while others, such as Calgary and Edmonton, have allowed them under pilot programs. These cities are collecting data on safety and usage before deciding whether to make the programs permanent.
+#s Some cities are collecting data before making permanent decisions. | D
+#s Riders must usually wear a helmet. | B
+#s Scooters can be rented through an app. | A
+#s Hospitals have seen more head injuries. | C
+#s Toronto has banned rental e-scooters. | D
+#s Scooters are not allowed on most sidewalks. | B
+#s Scooters left on sidewalks cause problems for pedestrians. | C
+#s Supporters say scooters are fun and cheap. | A
+#s E-scooters are mainly used for long-distance travel. | E
+
+== R4
+#passage
+Why More Canadians Are Choosing to Live Without a Car
+For many years, owning a car was seen as a necessity in Canada, especially outside of big cities. But a growing number of Canadians, particularly young adults in urban areas, are choosing to live car-free.
+The biggest reason is cost. According to recent estimates, owning a car in Canada costs an average of more than twelve thousand dollars per year, including car payments, insurance, gas, maintenance, and parking. For many young people facing high rent, giving up a car can save a significant amount of money.
+Improved alternatives also make car-free living easier. Many cities have expanded public transit and bike lanes, and car-sharing services allow people to rent a car by the hour when they really need one, such as for moving furniture or a weekend trip.
+Living without a car also has health and environmental benefits. People who walk or cycle get more daily exercise, and fewer cars mean less pollution.
+However, car-free living is not realistic for everyone. "In rural areas and many suburbs, public transit is limited, and distances are long," says urban planner Dr. Linda Hoffman. "For families with young children or people with mobility challenges, a car can still be essential."
+#q Who is most likely to choose to live car-free? | Young adults in urban areas | Families in rural areas | Seniors in suburbs | Truck drivers
+#q What is the biggest reason people give up their cars? | Cost | Pollution | Traffic | Safety
+#q How much does owning a car cost on average per year? | More than twelve thousand dollars | About five thousand dollars | About twenty thousand dollars | About one thousand dollars
+#q What do car-sharing services allow people to do? | Rent a car by the hour | Buy a car cheaply | Share rides with strangers | Lease a car for a year
+#q According to Dr. Hoffman, who may still need a car? | Families with young children in suburbs or rural areas | Students in big cities | People who live downtown | People who work from home
+#comment
+I sold my car two years ago, when I moved to downtown Montreal, and I haven't [6] it at all. I take the metro to work, and I ride a bike in the summer. I've saved a lot of money, which I now [7] for travelling. When I need a car, for example to visit my parents in the countryside, I [8] one through a car-sharing app. The only time it's [9] is in the winter, when it's very cold and the buses are sometimes late. But overall, I feel healthier and less [10] than when I spent hours in traffic every day.
+#b 6 | missed | sold | driven | bought
+#b 7 | use | lose | owe | borrow
+#b 8 | rent | buy | sell | fix
+#b 9 | difficult | cheap | easy | fast
+#b 10 | stressed | happy | active | rich
+
+== W1
+#title A Problem with a Delivery
+#info You ordered a piece of furniture online. It was supposed to be delivered two weeks ago, but it still has not arrived, and the company has not responded to your messages.
+#task Write an email to the company's customer service manager in about 150-200 words. Your email should do the following things:
+#point Give details about your order.
+#point Explain what has happened so far.
+#point Say what you want the company to do.
+#sample
+Dear Customer Service Manager,
+I am writing to complain about an order that I placed on your website, Urban Living Furniture, on May 3. I ordered a grey three-seat sofa, model "Oslo," for $1,250, and I paid an extra $80 for home delivery. My order number is UL-77412. The delivery was scheduled for May 20.
+On May 20, I stayed home from work all day, but the sofa never arrived, and nobody called me. Since then, I have sent four emails to your customer service address and called your phone line twice. Each time, I received an automatic message saying someone would contact me within forty-eight hours, but nobody has replied. It has now been two weeks, and I still have no information about my order.
+I am very disappointed, because I recently moved into a new apartment, and I have no sofa for my family to sit on. I would like you to tell me immediately when my sofa will be delivered. If it cannot be delivered within one week, I would like a full refund, including the delivery fee.
+I look forward to your quick response.
+Sincerely,
+Michael Torres
+== W2
+#title Neighbourhood Safety
+#info Your neighbourhood association has received money to improve safety in the area. Residents are asked to choose between two options.
+#optA Installing more streetlights on dark streets and pathways.
+#optB Hiring a community safety officer to patrol the neighbourhood in the evenings.
+#sample
+I would choose Option A, installing more streetlights.
+My main reason is that streetlights provide permanent, twenty-four-hour protection, while a safety officer can only be in one place at a time. Many of our streets and the pathway through the park are very dark at night, and residents, especially women and seniors, feel unsafe walking there after work. Brighter streets would make everyone feel more comfortable and discourage crime, because people are less likely to commit crimes in well-lit areas.
+Second, streetlights are a one-time investment. Once they are installed, they last for many years and only need occasional maintenance. In contrast, hiring a safety officer would require money every year, and once the funding runs out, the program would end.
+I understand that a safety officer could respond quickly to problems and build relationships with residents, which is valuable. However, streetlights would also help prevent accidents, since drivers and cyclists could see pedestrians better at night. For these reasons, I believe more streetlights are the best choice for our neighbourhood.
+
+== S1
+#text A friend of yours is moving into their first apartment and has never lived alone. Give your friend some advice.
+#sample
+That's exciting! Here's some advice to help you get started. First, make a monthly budget. Write down your rent, utilities, internet, phone and groceries, so you know how much money you have left. Try to save a little each month for emergencies. Second, get tenant insurance. It's not expensive, about twenty dollars a month, and it protects your belongings if there's a fire, a flood or a break-in. Third, before you move in, take photos of the apartment, especially any damage, so you won't be charged for it when you move out. Fourth, learn a few simple recipes. Cooking at home is much cheaper than ordering takeout. Fifth, introduce yourself to your neighbours. It's nice to know someone nearby if you need help. And finally, don't feel bad if you feel lonely at first. Invite friends over and call your family. You'll get used to it soon.
+== S2
+#text Talk about a time when you received a gift that was very meaningful to you. Describe the gift and explain why it was special.
+#sample
+The most meaningful gift I've ever received was a handmade photo album from my younger sister. It was for my thirtieth birthday, just a few months after I had moved to Canada. I was feeling very lonely and homesick at the time, because I missed my family a lot. When I opened the package, I found a beautiful album with a blue fabric cover. Inside, there were photos of me with my family and friends from childhood until the day I left. Under each photo, my sister had written a short memory or a funny comment. On the last page, there were messages from my parents, my grandparents and my best friends. I cried while I read it. It must have taken her weeks to make. It was special because it reminded me that even though I was far away, I was still loved. I keep it next to my bed, and I look at it whenever I miss home.
+== S3
+#scene bg=beach
+🏖️ 50 70 60
+⛱️ 30 50 40
+🏐 60 40 24
+👫 66 60 40
+🍉 20 76 24
+🌅 50 12 40
+#sample
+This picture shows a beach on a sunny day. At the top of the picture, the sun is shining over the water, so maybe it's a warm summer afternoon. On the left side, there's a big beach umbrella, and under it, there's a slice of watermelon, so people are probably having a picnic. On the right side, there's a couple playing beach volleyball. One of them has just hit the ball, and it's in the air. They look like they're having fun and enjoying the warm weather. The sand looks clean, and the water looks calm. Overall, it's a relaxing and happy scene. I imagine the people will stay at the beach all afternoon, swim in the ocean, and maybe watch the sunset in the evening.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+☕ 40 54 30
+💻 56 50 40
+🧑‍💼 76 54 46
+📄 30 70 26
+#sample
+In this picture, a man is working at his desk in an office. In front of him, there's a laptop, and next to it, there's a cup of coffee that's very close to the edge of the desk, right beside the laptop. There are also some important papers on the desk. I think the man is going to reach for something without looking and knock over the coffee. The coffee will spill all over his laptop keyboard and his papers. He'll probably jump up in surprise and try to grab some tissues to clean it up quickly. His laptop might stop working, so he'll have to call the IT department for help. He might also have to print the documents again. After that, he'll probably decide to keep his coffee on the other side of his desk, far from his computer.
+== S5
+#scenario Your book club wants to change how it meets. Two options have been suggested. Choose the one you prefer.
+#a Online Meetings | Meet every two weeks by video call. Members can join from anywhere.
+#b Café Meetings | Meet once a month at a local café. Members buy their own drinks.
+#persuade A club member prefers the other option. Persuade them that your choice is better.
+#sample
+I understand online meetings are convenient, but I really think we should meet at a café once a month. First, the main reason we joined the book club is to connect with people. Talking face to face is much more natural and enjoyable than on a video call, where people often talk at the same time or have internet problems. At the café, we can have real conversations and get to know each other better. Second, meeting once a month gives everyone enough time to finish the book. Every two weeks is too often for most of us, and some members haven't been finishing the books. Third, the café is a nice break from our screens. Most of us spend all day on computers for work. And the drinks aren't expensive, just a few dollars. If someone can't make it, they could still join by phone.
+== S6
+#situation Your co-worker often takes credit for your ideas in team meetings. You have noticed it several times, and you are frustrated.
+#a Talk to your co-worker about the problem.
+#b Talk to your manager about the problem.
+#sample
+Hi, Kevin, do you have a few minutes? There's something I'd like to talk to you about. In the last few team meetings, I noticed that some of the ideas you presented were ideas I had shared with you earlier, like the new customer feedback form and the idea of moving our meetings to Tuesdays. When you presented them, you didn't mention that they came from me. I'm sure it wasn't on purpose, but it made me feel like my contributions weren't being recognized. I really enjoy working with you, and I'm happy to share ideas, because we're a team. But in the future, could you please mention when an idea comes from me? Or maybe we could present our ideas together. I think that would be fair, and it would help both of us. I hope you understand. I wanted to talk to you directly before it became a bigger problem.
+== S7
+#q Some people think that people should retire at a fixed age, such as 65. Others think people should work as long as they want. What is your opinion? Explain your reasons.
+#sample
+In my opinion, people should be able to choose when they retire, as long as they're able to do their job well. My first reason is that everyone is different. Some people are healthy and full of energy at seventy, while others may have health problems at sixty. A fixed retirement age doesn't consider these differences. Second, many older workers have valuable experience and knowledge. They can mentor younger employees and help companies avoid mistakes. Forcing them to retire means losing that experience. Third, some people need to keep working because they don't have enough savings, especially with the high cost of living. On the other hand, I understand that some jobs, like firefighting or airline piloting, are physically demanding or affect public safety, so there may need to be health checks. But in general, I think the choice should belong to each person.
+== S8
+#text Your friend's apartment is very small, and they need a bed that also saves space. You found the bed below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🛏️ 46 50 80
+📦 78 70 26
+#sample
+Hey, I'm at the furniture store, and I found a bed that I think would be perfect for your small apartment. It's a queen-size bed with a light wooden frame, and the best part is that there's a lot of hidden storage. When you lift the mattress, the whole bed frame opens up with a gas lift, so it's very easy, and underneath, there's a huge storage space for things like winter clothes, blankets or suitcases. It's like having a whole closet under your bed. The headboard also has two small shelves, so you can put your phone and books there instead of needing bedside tables. It also has built-in USB charging ports. The frame comes in white or natural wood, and I think the natural wood would match your floors. It costs eight hundred and fifty dollars, without the mattress, and they offer free delivery and assembly. What do you think?

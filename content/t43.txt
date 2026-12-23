@@ -1,0 +1,290 @@
+@title Practice Test 43
+@speakers Narrator:N Teller:M Amy:F Josh:M Rita:F Coach:M Reporter:F Dev:M Ella:F Sam:M Host:M Paula:F Ken:M
+
+== L1
+#ctx You will hear a conversation between a woman and a bank teller.
+#sec
+Teller: Good morning. How can I help you today?
+Amy: Hi. I noticed some charges on my credit card statement that I didn't make. There are three purchases from an online electronics store, totalling about nine hundred dollars.
+Teller: I'm sorry to hear that. Do you still have your card with you?
+Amy: Yes, it's right here. I never lost it.
+Teller: Then it's likely that someone got your card number online. This can happen when a website you shopped on has a data breach. The first thing we'll do is cancel this card so no more charges can be made.
+Amy: Okay. Will I have to pay for those purchases?
+Teller: No. Since you didn't make them, you're protected. We'll open a fraud investigation and remove the charges from your account.
+#q Why did the woman come to the bank? | She found charges she didn't make. | She lost her card. | She wants a new credit card. | She wants to open an account.
+#q How much were the unknown purchases? | About nine hundred dollars | About ninety dollars | About three hundred dollars | About nine thousand dollars
+#q! How did someone probably get her card information? | Through a website data breach | They stole her wallet | From her mail | From a phone call
+#sec
+Teller: The charges will be removed within five to ten business days while we investigate. We'll send you a new card by mail, which should arrive in about a week.
+Amy: A week? I need my card for my trip next Wednesday.
+Teller: I understand. In that case, we can print a temporary card for you right now. It works for in-store purchases. And you can add your new card number to your phone's digital wallet as soon as you receive it.
+Amy: That's great. Thank you.
+Teller: Also, I recommend turning on purchase alerts in our app. You'll get a message every time your card is used, so you can spot fraud quickly.
+#q How long will it take to remove the charges? | Five to ten business days | One day | One month | Two hours
+#q Why is the woman worried about waiting a week? | She has a trip next Wednesday. | She needs to pay rent. | Her card is expired. | She is moving.
+#q What can the teller do right now? | Print a temporary card | Give her cash | Change her password | Close her account
+#sec
+Amy: Should I change my online passwords too?
+Teller: Yes, that's a good idea, especially for shopping websites. Use a different password for each one.
+Amy: I'll do that tonight.
+#q What does the teller recommend turning on? | Purchase alerts | Automatic payments | Paperless statements | Travel notices
+#q What will the woman do tonight? | Change her online passwords | Go shopping | Call the store | Check her mail
+
+== L2
+#ctx You will hear a conversation between two friends.
+Josh: Rita, I've decided to sell my car. I barely drive it since I started working from home.
+Rita: Oh really? Are you going to sell it yourself or trade it in at a dealership?
+Josh: I'm not sure. The dealership offered me eight thousand dollars, but I've seen similar cars online selling for about eleven thousand.
+Rita: That's a big difference. Selling it yourself takes more work, though. You have to take photos, write an ad, answer messages and meet strangers for test drives.
+Josh: I know. That's what worries me a bit.
+Rita: My brother sold his car privately last year. He said the most important thing is to get it professionally cleaned and to have all the maintenance records ready. Buyers trust you more.
+Josh: Good idea. I have all my service receipts in a folder.
+Rita: Also, for safety, meet buyers in a public place, like a mall parking lot. And never let them take the car without you in it.
+Josh: Right. How did your brother get paid?
+Rita: The buyer paid with a bank draft, and they went to the bank together to make sure it was real.
+Josh: Okay. I think I'll try selling it myself for a month. If it doesn't sell, I'll go back to the dealership.
+#q Why is Josh selling his car? | He barely drives it now. | It keeps breaking down. | He's moving abroad. | He bought a new car.
+#q How much did the dealership offer? | Eight thousand dollars | Eleven thousand dollars | Nine thousand dollars | Six thousand dollars
+#q What did Rita's brother say is most important? | Getting it cleaned and having maintenance records | Advertising on TV | Lowering the price | Getting new tires
+#q! Where does Rita suggest meeting buyers? | In a public place | At Josh's home | At the dealership | At a police station
+#q What will Josh do if the car doesn't sell in a month? | Go back to the dealership | Keep the car | Lower the price by half | Give it to Rita
+
+== L3
+#ctx You will hear a coach speaking to parents at the start of a youth hockey season.
+Coach: Good evening, everyone, and welcome to the Northside Minor Hockey Association. I'm Coach Ben, and I'll be coaching the under-eleven team this season.
+Coach: Our practices are on Tuesday evenings from six to seven, and games are usually on Saturday mornings. Please have your child at the rink twenty minutes before practice and thirty minutes before games, so they have time to put on their equipment.
+Coach: Every player must wear full protective equipment, including a helmet with a face cage, a neck guard, and a mouthguard. If your child shows up without their helmet or neck guard, they won't be allowed on the ice.
+Coach: Our main goal this season is for the kids to have fun and improve their skills. Every player will get equal ice time in games, no matter how skilled they are.
+Coach: We'll also need parent volunteers to help with things like running the clock at games, organizing snacks, and driving to away games. There's a sign-up sheet at the door.
+Coach: Finally, we expect parents to show respect in the stands. Please don't yell at the referees or at other players. If there's a problem, talk to me privately after the game.
+#q When are practices? | Tuesday evenings | Saturday mornings | Sunday afternoons | Every weekday
+#q How early should children arrive for games? | Thirty minutes before | Twenty minutes before | One hour before | Ten minutes before
+#q! What happens if a child doesn't have a helmet or neck guard? | They can't go on the ice. | They pay a fee. | They borrow one from the coach. | They play as goalie.
+#q What is the main goal of the season? | For kids to have fun and improve | To win the championship | To find the best players | To raise money
+#q How will ice time be shared? | Equally among all players | Based on skill | Based on age | By parent donations
+#q What should parents do if there's a problem? | Talk to the coach privately after the game | Yell at the referee | Write a complaint online | Leave the game
+
+== L4
+#ctx You will hear a news report.
+Reporter: A small town in Nova Scotia is getting international attention after a local bakery's cinnamon buns went viral on social media.
+Reporter: The Little Oven Bakery in Lunenburg posted a short video of its baker pulling a tray of giant cinnamon buns from the oven. The video has been viewed more than twelve million times.
+Reporter: Since then, the bakery has seen long lines every morning, with some customers driving several hours to try the buns. The bakery, which has only four employees, now sells about one thousand buns a day, compared to about two hundred before the video.
+Reporter: The owner says she has hired three new staff and extended her opening hours. She has also started limiting customers to six buns each, so that more people can try them.
+Reporter: Local tourism officials say the attention has brought more visitors to other businesses in town, including restaurants and gift shops.
+#q What went viral on social media? | A bakery's cinnamon buns | A fishing boat | A local festival | A coffee shop
+#q How many times has the video been viewed? | More than twelve million | About one million | About twelve thousand | About two hundred thousand
+#q! How many buns does the bakery sell per day now? | About one thousand | About two hundred | About six hundred | About twelve thousand
+#q Why is the bakery limiting customers to six buns each? | So more people can try them | Because of a flour shortage | To increase prices | Because of a health rule
+#q How has the attention affected other businesses? | More visitors have come to them too. | They have closed. | They have lost customers. | They have raised their prices.
+
+== L5
+#ctx You will hear three colleagues discussing a new volunteer program at their company.
+Dev: So, our company is giving every employee two paid days a year to volunteer. We need to decide what our team will do together.
+Ella: That's great! What kinds of places can we volunteer at?
+Sam: HR sent a list. There's the food bank, a tree-planting project, a reading program at an elementary school, and an animal shelter.
+Ella: I love the animal shelter idea. But I've heard they usually only take small groups, like two or three people.
+Dev: True. We have ten people on our team, so we'd need something bigger.
+Sam: The tree-planting project can take large groups. It's in a park along the river, and they're trying to restore the area after a flood.
+Ella: That sounds good, but it depends on the weather. What if it rains?
+Dev: They said they plant rain or shine, unless there's a storm. We'd just need rain jackets and boots.
+Sam: What about the food bank? They need help sorting donations, and it's indoors.
+Ella: Why don't we do both? We have two days. We could plant trees in the spring and help at the food bank before the holidays, when they're busiest.
+Dev: Perfect. I'll book the tree-planting for May and email the food bank about December.
+Sam: And I'll let everyone know to bring outdoor clothes for the planting day.
+#q How many paid volunteer days does each employee get per year? | Two | One | Five | Ten
+#q Why might the animal shelter not work? | It usually only takes small groups. | It is too far away. | It is closed. | Some people have allergies.
+#q How many people are on their team? | Ten | Three | Five | Twenty
+#q! What is the tree-planting project trying to do? | Restore an area after a flood | Build a new park | Plant a fruit garden | Clean up a beach
+#q What do they say about rain at the tree-planting project? | They plant rain or shine unless there's a storm. | It is cancelled if it rains. | They move indoors. | They plant only in summer.
+#q When is the food bank busiest? | Before the holidays | In the spring | In the summer | In September
+#q When will they do the tree-planting? | In May | In December | In March | In July
+#q What will Sam do? | Tell everyone to bring outdoor clothes | Book the food bank | Buy rain jackets | Contact HR
+
+== L6
+#ctx You will hear a discussion on a radio program about whether museums should return artifacts to their countries of origin.
+Host: Many museums around the world hold artifacts that were taken from other countries during colonial times. Should they give them back? I'm joined by Paula Martin, a museum curator, and Ken Adeyemi, a cultural heritage lawyer.
+Ken: I believe that, in many cases, these objects should be returned. Many artifacts were taken without permission, sometimes during wars or by force. They are part of the history and identity of the communities they came from, and those communities have a right to them.
+Paula: I agree that objects taken by force or theft should be returned, and many museums are now doing that. But each case is different. Some artifacts were bought legally, or given as gifts.
+Ken: Even when an object was bought, we have to ask whether the seller had the right to sell it. Under colonial rule, local people often had no real power to say no.
+Paula: That's fair. Another issue is preservation. Some museums say they can protect artifacts better, with special climate control and security.
+Ken: That argument is becoming weaker. Many countries now have excellent museums of their own. Also, it's a bit disrespectful to suggest that other countries can't take care of their own heritage.
+Paula: I think the best solution is cooperation. At our museum, we've worked with Indigenous communities in Canada to return sacred objects, and in some cases, we now share them through long-term loans or joint exhibitions.
+Ken: Cooperation is good, as long as the communities have the final say about what happens to their objects.
+#q What is Ken's main opinion? | Many artifacts should be returned. | Artifacts should stay in museums. | Artifacts should be sold. | Artifacts should be destroyed.
+#q What does Paula say about objects taken by force? | They should be returned. | They should stay where they are. | They are rare. | They are fake.
+#q! What question does Ken raise about artifacts that were bought? | Whether the seller had the right to sell them | How much they cost | Who bought them | When they were bought
+#q What argument do some museums make? | They can protect artifacts better. | Artifacts are worth too much. | Visitors prefer them. | Laws do not allow returns.
+#q What has Paula's museum done? | Worked with Indigenous communities to return sacred objects | Bought more artifacts | Closed some exhibits | Refused all requests
+#q What does Ken say about cooperation? | Communities should have the final say. | It never works. | It is too expensive. | Museums should decide.
+
+== R1
+#passage
+Dear Tenant,
+This letter is to remind you that your lease for Unit 304 at Cedar Grove Apartments will end on August 31. We would like to know whether you plan to renew your lease or move out.
+If you would like to stay, you can sign a new one-year lease. The new monthly rent will be $1,890, an increase of 2.5 percent, which is within the provincial limit. Alternatively, you can choose to continue renting on a month-to-month basis, which does not require a new lease.
+If you plan to move out, you must give us written notice at least one full calendar month before your move-out date. For example, to move out on August 31, we must receive your notice by July 31.
+Before you leave, we will schedule a move-out inspection with you. Your $900 security deposit will be returned within fifteen days, minus the cost of any damage beyond normal wear and tear. Normal wear and tear includes things like small marks on the walls or worn carpet, which you will not be charged for.
+Please complete the attached form and return it to the building office by July 15. If we do not hear from you, your lease will automatically continue on a month-to-month basis.
+Sincerely,
+Cedar Grove Property Management
+#q What is the main purpose of the letter? | To ask whether the tenant will renew or move out | To announce building repairs | To request late rent | To welcome a new tenant
+#q What will the new monthly rent be? | $1,890 | $1,844 | $900 | $1,950
+#q By when must notice be received to move out on August 31? | July 31 | August 31 | July 15 | August 15
+#q When will the security deposit be returned? | Within fifteen days | Within one month | Immediately | Within one week
+#q What is an example of normal wear and tear? | Small marks on the walls | A broken window | A hole in the door | A missing appliance
+#q What happens if the tenant doesn't reply by July 15? | The lease continues month-to-month. | The tenant must move out. | The rent will increase more. | The tenant pays a fee.
+#resp
+Dear Cedar Grove Property Management,
+Thank you for your letter. I would like to [7] my lease for another year. I've been very happy living here.
+However, I wanted to ask about something. There is a [8] in the bathroom ceiling that started during the heavy rain last spring. I reported it at the time, but it hasn't been [9] yet. Could someone come and look at it before I sign the new lease?
+Also, my partner will be moving in with me in September. Can I [10] his name to the new lease?
+I will [11] the completed form to the office by July 15.
+Thank you,
+Elise Fontaine, Unit 304
+#b 7 | renew | end | cancel | sell
+#b 8 | leak | window | light | fan
+#b 9 | repaired | painted | moved | reported
+#b 10 | add | remove | change | sign
+#b 11 | return | throw | copy | sell
+
+== R2
+#diagram
+<div class="dg"><h3>Riverbend Golf Club — Green Fees</h3>
+<table><tr><th>Time</th><th>9 holes</th><th>18 holes</th><th>Cart rental</th></tr>
+<tr><td>Weekday before 2 p.m.</td><td>$32</td><td>$55</td><td>$20</td></tr>
+<tr><td>Weekday after 2 p.m.</td><td>$25</td><td>$42</td><td>$15</td></tr>
+<tr><td>Weekend</td><td>$40</td><td>$68</td><td>$25</td></tr>
+</table><p>Juniors (under 18) pay half price. Club rental: $30.<br>Book tee times online up to 7 days in advance. Proper golf shoes required.</p></div>
+#email
+Hi Michael,
+Would you like to play golf at Riverbend next Wednesday afternoon? If we start after 2 p.m., it's only [1] for 18 holes.
+My son Jake wants to come too. He's 15, so he only pays [2] price.
+I don't have my own clubs anymore, so I'll have to rent a set for [3].
+I can book our tee time [4], but only up to 7 days ahead, so I'll book it this Thursday.
+Don't forget to wear proper golf [5], because they're required.
+Cheers,
+Tony
+#b 1 | $42 | $55 | $68 | $25
+#b 2 | half | full | double | no
+#b 3 | $30 | $20 | $15 | $25
+#b 4 | online | by phone | in person | by email
+#b 5 | shoes | gloves | hats | shirts
+#q How much is 18 holes on the weekend? | $68 | $55 | $40 | $42
+#q How much is a cart rental on a weekday morning? | $20 | $15 | $25 | $30
+#q How far in advance can tee times be booked? | Up to 7 days | Up to 14 days | Up to 1 day | Up to 30 days
+
+== R3
+#passage
+A. Maple syrup is one of Canada's most famous products, and Canada produces about seventy percent of the world's supply. Most of it comes from Quebec, where thousands of family farms, called sugar shacks, collect sap from maple trees every spring.
+B. The process begins in late winter, when nights are below freezing and days are above freezing. These temperature changes cause sap to flow inside the trees. Farmers drill small holes in the trunks and collect the sap through tubes or buckets.
+C. The sap is mostly water, so it must be boiled for hours to remove the water and make syrup. It takes about forty litres of sap to make just one litre of maple syrup. This is one reason why real maple syrup is expensive.
+D. Visiting a sugar shack has become a popular tradition. Families enjoy big meals with pancakes, ham, and beans covered in syrup. A favourite treat is "maple taffy," made by pouring hot syrup onto fresh snow and rolling it onto a stick.
+#s Most Canadian maple syrup comes from Quebec. | A
+#s Hot syrup poured on snow makes a treat. | D
+#s About forty litres of sap make one litre of syrup. | C
+#s Sap flows when nights freeze and days warm up. | B
+#s Canada produces about seventy percent of the world's supply. | A
+#s Farmers drill small holes in tree trunks. | B
+#s The sap must be boiled for hours. | C
+#s Families enjoy big meals at sugar shacks. | D
+#s Maple trees produce sap all year round. | E
+
+== R4
+#passage
+The Benefits of Learning a Musical Instrument as an Adult
+Many adults believe that it's too late to learn a musical instrument if they didn't start as children. However, research suggests that learning music as an adult has many benefits, and it's never too late to start.
+Studies show that playing an instrument exercises many areas of the brain at once. Reading music, coordinating your hands, and listening carefully all work together, which can improve memory and concentration. Some research even suggests that it may help slow the decline in mental abilities that comes with aging.
+Playing music can also reduce stress. Many adult learners say that practising helps them forget about work worries and focus on something enjoyable. Joining a band, choir, or group class can also provide a sense of community and help people make new friends.
+Of course, adults face some challenges. They often have less free time than children, and they may feel frustrated when progress is slow. "Adults expect to be good quickly," says music teacher Marco Bellini. "But it's important to enjoy the process and practise a little each day, even just fifteen minutes."
+Bellini suggests starting with an instrument that is relatively easy for beginners, such as the ukulele or keyboard, and choosing music that you really love.
+#q What do many adults believe about learning an instrument? | It's too late if they didn't start as children. | It's very easy. | It's only for professionals. | It's too expensive.
+#q Why can playing an instrument improve memory? | It exercises many areas of the brain at once. | It requires sleeping more. | It uses only one hand. | It's done in groups.
+#q What social benefit is mentioned? | Joining a group can help people make friends. | It helps people find jobs. | It makes people famous. | It helps people travel.
+#q What challenge do adults face? | They have less free time. | They can't read music. | Their hands are too big. | They can't hear well.
+#q What does Marco Bellini recommend? | Practising a little each day | Practising for hours on weekends | Only learning difficult music | Learning several instruments at once
+#comment
+I started learning the ukulele at the age of fifty-two, and it's been one of the best [6] I've ever made. At first, my fingers hurt and I felt [7] because I couldn't play even simple songs. But my teacher told me to practise for just fifteen minutes a day, and slowly, I [8]. Now I play in a ukulele group at the community centre every Thursday. We perform at seniors' homes, and the residents love it. Music has helped me [9] after stressful days at work. If you've always wanted to learn an instrument, don't [10]. Just start!
+#b 6 | decisions | mistakes | trips | purchases
+#b 7 | frustrated | proud | relaxed | excited
+#b 8 | improved | stopped | failed | forgot
+#b 9 | relax | worry | work | complain
+#b 10 | wait | practise | start | listen
+
+== W1
+#title Lost Item on a Flight
+#info You recently travelled by plane and left an important item on board. You have not been able to find it through the airport's lost and found.
+#task Write an email to the airline's customer service department in about 150-200 words. Your email should do the following things:
+#point Give details about your flight.
+#point Describe the item you lost.
+#point Explain why it is important and what you would like them to do.
+#sample
+Dear Customer Service,
+I am writing to ask for your help in finding an item that I left on one of your flights. I travelled on flight AC 215 from Toronto to Vancouver on Sunday, June 9. The flight departed at 2:15 p.m., and I was sitting in seat 22C, an aisle seat near the middle of the plane.
+During the flight, I placed my tablet in the seat pocket in front of me, and I forgot to take it when I left the plane. It is a silver Samsung tablet in a dark blue leather case with my initials, "J.R.," printed in gold on the front.
+This tablet is very important to me because it contains all of my research notes for my university thesis, which I have not yet backed up. It also has many family photos from my recent trip to see my grandmother, who is very ill.
+I have already contacted the airport's lost and found, but they told me they had not received it. Could you please check with the cleaning crew and the aircraft's staff? You can reach me at 604-555-0193 or by replying to this email.
+Thank you very much for your help.
+Sincerely,
+Jordan Reyes
+== W2
+#title After-School Activities
+#info Your local school board has extra funding for one after-school program for students aged 10 to 14. Parents are being asked to choose between two options.
+#optA A coding and robotics club, where students learn to build and program robots.
+#optB A sports program offering basketball, soccer, and swimming.
+#sample
+I would choose Option A, a coding and robotics club.
+My main reason is that coding and technology skills are becoming more important in almost every career. Many jobs in the future will involve working with computers, artificial intelligence and robots. A coding and robotics club would give students an early start and could help them discover an interest they might want to study later.
+Second, robotics teaches more than just technology. Students would have to work in teams, solve problems, and keep trying when their robot doesn't work the first time. These are valuable life skills, and they also make learning fun, because students can see their ideas come to life.
+I understand that a sports program would help children stay active and healthy, which is also very important. However, students already have physical education classes at school, and there are many community sports leagues in our area. In contrast, there are very few affordable coding programs for children. For these reasons, I believe a coding and robotics club is the best choice.
+
+== S1
+#text Your friend has just adopted a cat for the first time. Give your friend some advice.
+#sample
+Congratulations on your new cat! Here's some advice to help you both get started. First, give your cat a quiet space for the first few days, like a bedroom, with food, water, a litter box and a bed. Moving to a new home can be stressful, so let the cat explore slowly. Second, take your cat to a vet for a check-up within the first week. The vet can check its health, give any vaccines it needs, and talk to you about spaying or neutering if that hasn't been done. Third, keep the litter box clean. Scoop it every day, because cats don't like dirty boxes. Fourth, buy a scratching post, so your cat doesn't scratch your furniture. And finally, play with your cat every day. Toys like feather wands are great exercise, and playing helps you build a strong bond. With some patience, your cat will soon feel at home.
+== S2
+#text Talk about a time when you tried a new food for the first time. Describe what it was and how you felt about it.
+#sample
+When I first moved to Canada, my co-worker invited me to try poutine, which is a famous dish from Quebec. I had heard about it but had never tried it. We went to a small restaurant near our office, and when the waiter brought it, I was a little surprised. It was a big bowl of French fries covered with cheese curds and hot brown gravy. Honestly, it didn't look very attractive to me. But when I tasted it, I was amazed. The fries were crispy, the gravy was rich and salty, and the cheese curds were soft and made a funny squeaky sound when I chewed them. My co-worker laughed and said that's how you know the cheese is fresh. It was very heavy, and I couldn't finish it all, but I really enjoyed it. Now it's one of my favourite comfort foods in winter, and I always take visitors from my country to try it.
+== S3
+#scene bg=office
+💻 30 50 40
+👩‍💼 30 66 40
+👨‍💼 66 60 40
+📊 66 30 40
+☕ 46 76 20
+🪴 88 70 30
+#sample
+This picture shows an office where two people seem to be working on a project together. On the left side, there's a woman sitting at a desk with a laptop in front of her. On the right side, there's a man standing next to a chart or graph on the wall. He might be explaining some data or presenting results. In the middle of the desk, there's a cup of coffee, so maybe they've been working for a while. In the bottom right corner, there's a plant, which makes the office look nice. Overall, it looks like a professional meeting. I think they might be preparing for a presentation or reviewing their company's sales. They seem focused, and it looks like they're working well together as a team.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🚗 30 60 50
+🅿️ 50 40 30
+🚙 70 60 50
+👮 86 46 40
+#sample
+In this picture, there are two cars on the street near a parking spot. On the left, there's a red car, and on the right, there's a blue car. Both cars seem to be trying to get into the same empty parking spot in the middle. On the right side, there's a police officer who is watching. I think both drivers will try to park at the same time, and they'll stop close to each other. Then one of the drivers might get out of the car to argue with the other driver. The police officer will probably walk over to calm them down and decide who arrived first. Maybe the officer will tell the driver of the blue car to move on because the red car was waiting first. The other driver will probably be annoyed but will drive away to look for another spot.
+== S5
+#scenario Your sports team needs new uniforms. Two options have been suggested. Choose the one you prefer.
+#a Custom Design | Uniforms with a unique design and each player's name. $90 each, ready in 8 weeks.
+#b Standard Uniforms | Basic uniforms with only the team logo. $40 each, ready in 1 week.
+#persuade Your teammate prefers the other option. Persuade them that your choice is better.
+#sample
+I know the standard uniforms are cheaper and faster, but I think we should get the custom design. First, these uniforms will last for several seasons, so we're making a long-term choice. If we divide the extra fifty dollars over three years, it's less than twenty dollars a year, which is very reasonable. Second, a unique design with our names would really boost team spirit. When we look like a real team, we feel more confident and proud, and it helps us play better. Fans and sponsors would also recognize us more easily. Third, our first game isn't until the end of the season break, which is about ten weeks away, so the eight-week wait isn't a problem. We'd still have the uniforms in time. If some players can't afford the extra cost, we could do a fundraiser, like a car wash, to help pay for them.
+== S6
+#situation You have been invited to two important events on the same evening: your best friend's engagement party and an important dinner with your company's biggest client.
+#a Talk to your best friend about missing part of the party.
+#b Talk to your manager about missing the client dinner.
+#sample
+Hi, Mia. Do you have a minute? First, I want to say again how happy I am for you and Jake. I'm so excited about your engagement. But I have a problem I need to tell you about. My manager just told me that our company's biggest client is coming from Montreal, and there's a dinner that same Saturday night. I'm the main contact for this client, so it's really important that I'm there. I feel terrible, because your party means so much to me. I was thinking I could come to the beginning of the party, from six to seven thirty, help you set up and celebrate with you, and then go to the dinner. If it ends early enough, I could even come back for dessert. I'll also take you out for a special lunch next week to celebrate properly. I hope you understand. Is that okay with you?
+== S7
+#q Some people think that it is better to live in a small town. Others think that it is better to live in a big city. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to live in a big city, especially for young people and families with children. My first reason is opportunities. Big cities have many more jobs, in many different industries, and salaries are often higher. It's also easier to change careers or find a better position. Second, cities offer better services, such as hospitals with specialists, universities and public transit. If you need medical care, you don't have to drive for hours. Third, cities are more diverse. You can meet people from different cultures, try food from around the world and attend concerts, festivals and museums. Of course, small towns also have advantages. They're quieter, safer and more affordable, and people often know their neighbours. But for me, the opportunities and services in a big city are more important, and I can always visit small towns on weekends.
+== S8
+#text Your friend is looking for a new pair of winter boots. You found the boots below in a store. Call your friend and describe them in detail. Your friend cannot see them.
+#scene bg=plain
+🥾 46 50 80
+❄️ 78 30 26
+#sample
+Hi, I'm at the shoe store, and I found some winter boots that I think would be perfect for you. They're mid-calf height, so they'll keep the snow out when you walk your dog in the park. They're dark brown leather on top, with a waterproof rubber bottom. Inside, there's a warm, removable wool lining, and the tag says they're rated for minus forty degrees. The sole is thick, with deep grooves, so they have great grip on ice. They have laces in the front, plus a zipper on the side, so they're easy to put on and take off. There's also a soft fur collar around the top. They come in your size, eight and a half, and they're quite light for winter boots. The price is one hundred and ninety dollars, but they're twenty-five percent off right now. What do you think?

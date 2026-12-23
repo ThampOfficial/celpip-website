@@ -1,0 +1,289 @@
+@title Practice Test 41
+@speakers Narrator:N Agent:F Raj:M Nora:F Tom:M Guide:M Reporter:F Jade:F Omar:M Lucy:F Host:M Hana:F Derek:M
+
+== L1
+#ctx You will hear a conversation between a man and an agent at a car rental counter.
+#sec
+Agent: Good afternoon. Do you have a reservation?
+Raj: Yes, under Raj Mehta. I booked a compact car for five days.
+Agent: Thank you. I see it here. Unfortunately, we don't have any compact cars available right now because several were returned late. I can give you a mid-size car for the same price.
+Raj: That's fine, as long as the price doesn't change.
+Agent: It won't. Would you like to add our insurance? It's twenty-two dollars a day and covers any damage to the car.
+Raj: I think my credit card already covers rental cars. Let me check my card's app quickly.
+#q What type of car did the man reserve? | A compact car | A mid-size car | A minivan | A truck
+#q Why are there no compact cars available? | Several were returned late. | They were all damaged. | The office is closing. | They were sold.
+#q! Why does the man check his card's app? | To see if his card covers rental cars | To pay for the car | To find his reservation | To call his bank
+#sec
+Raj: Yes, my card covers damage, so I'll skip the insurance.
+Agent: No problem. The car comes with a full tank. Please return it full, or we'll charge eight dollars per litre to refill it.
+Raj: Eight dollars? That's a lot. I'll make sure to fill it up.
+Agent: There's a gas station just two blocks from here. Also, there's a hundred-kilometre daily limit. After that, it's twenty cents per kilometre.
+Raj: I'm driving to Whistler and back, so that should be fine.
+#q What does the man decide about insurance? | He doesn't buy it. | He buys full insurance. | He buys half the insurance. | He asks for a discount.
+#q What happens if he returns the car without a full tank? | He pays eight dollars per litre. | He pays a fixed twenty-dollar fee. | Nothing happens. | He loses his deposit.
+#q What is the daily kilometre limit? | One hundred kilometres | Two hundred kilometres | No limit | Fifty kilometres
+#sec
+Agent: Here are the keys. The car is in spot forty-two in the parking garage. Before you leave, please walk around it and take photos of any scratches.
+Raj: Good idea. And if I'm late returning it?
+Agent: We give you a thirty-minute grace period. After that, you're charged for an extra day.
+#q What does the agent suggest before leaving? | Taking photos of any scratches | Washing the car | Checking the oil | Reading the manual
+#q How long is the grace period for late returns? | Thirty minutes | One hour | Two hours | Ten minutes
+
+== L2
+#ctx You will hear a conversation between two neighbours.
+Nora: Tom, I heard you had a break-in last week. Are you okay?
+Tom: Yes, thanks. Someone broke into my garage at night and stole two bikes and some tools. Nobody was hurt, but it was upsetting.
+Nora: That's awful. Did you report it to the police?
+Tom: Yes, I filed a report online. They said there have been several garage break-ins in our area this month.
+Nora: Really? That's worrying. What are you doing to prevent it from happening again?
+Tom: I bought a motion-sensor light for the driveway and a stronger lock for the garage door. I'm also thinking about installing a camera.
+Nora: Maybe we could start a neighbourhood group chat, so we can warn each other if we see anything suspicious.
+Tom: That's a great idea. Mrs. Lee across the street is home most of the day. She notices everything.
+Nora: I'll make a flyer and put it in everyone's mailbox this weekend.
+Tom: Thanks, Nora. Also, the police said to write down the serial numbers of your bikes. It helps if they're found.
+#q What was stolen from Tom's garage? | Two bikes and some tools | A car | A lawnmower | His wallet
+#q How did Tom report the break-in? | He filed a report online. | He went to the police station. | He called 911. | He didn't report it.
+#q! What has Tom already done to improve security? | Bought a motion-sensor light and a stronger lock | Installed a camera | Moved to a new house | Hired a security guard
+#q What does Nora suggest? | Starting a neighbourhood group chat | Hiring security | Moving away | Selling their bikes
+#q What did the police recommend? | Writing down bike serial numbers | Keeping bikes inside | Buying insurance | Installing alarms
+
+== L3
+#ctx You will hear a guide speaking at the start of a whale-watching tour.
+Guide: Welcome aboard the Orca Explorer! I'm Liam, and I'll be your naturalist guide today. Our tour will last about three hours, and we'll be travelling through the Salish Sea.
+Guide: The animals we're most likely to see are orcas, humpback whales, harbour seals, and sea lions. Of course, these are wild animals, so we can't guarantee sightings. But if we don't see any whales today, you can come back on another tour for free.
+Guide: By law, boats must stay at least four hundred metres away from orcas. So please bring out your binoculars. We have extra pairs at the back of the boat if you need them.
+Guide: It can get windy and cold out on the water, even in summer. Blankets are available in the cabin. If you feel seasick, try to look at the horizon and stay outside in the fresh air.
+Guide: Our snack bar sells hot drinks and sandwiches. Please don't throw anything into the water, including food.
+Guide: Finally, the best viewing spots are on the upper deck. Please hold the handrails when you go up the stairs.
+#q How long will the tour last? | About three hours | About one hour | About five hours | All day
+#q What happens if no whales are seen? | Passengers can return on another tour for free. | Passengers get a full refund. | The tour is extended. | Passengers get a gift.
+#q! How far must boats stay from orcas? | At least four hundred metres | At least one hundred metres | At least one kilometre | At least fifty metres
+#q What does the guide suggest for seasickness? | Look at the horizon and stay outside | Lie down in the cabin | Eat a big meal | Drink coffee
+#q What is not allowed? | Throwing anything into the water | Taking photos | Going to the upper deck | Using binoculars
+#q Where are the best viewing spots? | On the upper deck | In the cabin | At the front of the boat | At the snack bar
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new study from the University of Waterloo has found that Canadians are spending less time reading books for pleasure than they did ten years ago.
+Reporter: The study surveyed more than four thousand adults across the country. It found that the average Canadian now reads for pleasure about two and a half hours per week, down from almost four hours a decade ago.
+Reporter: Researchers say the main reason is competition from smartphones, streaming services, and social media. However, the study also found that audiobook listening has nearly doubled, especially among people who commute by car.
+Reporter: Young adults aged eighteen to twenty-four were the only group whose reading time increased, which researchers link to online book communities that recommend titles and share reviews.
+Reporter: Libraries say they're responding by offering more e-books and audiobooks, which can be borrowed for free with a library card.
+#q How many adults were surveyed? | More than four thousand | About one thousand | About ten thousand | About four hundred
+#q How much do Canadians now read for pleasure each week? | About two and a half hours | About four hours | About one hour | About six hours
+#q! What has nearly doubled? | Audiobook listening | E-book prices | Library visits | Bookstore sales
+#q Which group's reading time increased? | Young adults aged 18 to 24 | Seniors | Parents | Teenagers
+#q How are libraries responding? | Offering more e-books and audiobooks | Closing branches | Charging fees | Selling books
+
+== L5
+#ctx You will hear three friends planning a surprise anniversary party for their friends' parents.
+Jade: So, Maya's parents' fortieth wedding anniversary is next month. She asked us to help plan a surprise party.
+Omar: Forty years! That's amazing. Where should we have it?
+Lucy: Maya's house is too small. What about the community hall near their church? It holds about eighty people.
+Jade: Good idea. Maya said they'd invite around sixty guests, mostly family and old friends.
+Omar: How do we keep it a surprise? Her parents will know something's going on if they see cars at the hall.
+Lucy: Maya could tell them she's taking them out for a family dinner. Then she drives them to the hall instead.
+Jade: Perfect. What about food? A full dinner for sixty people would be expensive.
+Omar: What if we ask guests to bring a dish, potluck style? Then we only need to order a cake.
+Lucy: I think for a fortieth anniversary, it should feel a bit more special. Maybe we order trays of Indian food from their favourite restaurant, and guests bring desserts.
+Jade: That's a nice compromise. I can also make a slideshow of old photos from their wedding and their life together.
+Omar: I'll ask Maya to secretly collect the photos from her relatives.
+Lucy: And I'll book the hall and call the restaurant tomorrow.
+#q What anniversary is being celebrated? | The fortieth | The twenty-fifth | The fiftieth | The thirtieth
+#q Why won't they have the party at Maya's house? | It is too small. | It is too far away. | It's being renovated. | Her parents live there.
+#q How many guests are expected? | About sixty | About eighty | About forty | About twenty
+#q! How will they keep the party a surprise? | Maya will say she's taking them to dinner. | They will hold it on a weekday. | Guests will park far away. | They'll tell the parents it's a church event.
+#q What does Omar suggest for food? | A potluck | A professional caterer | Pizza | A restaurant dinner
+#q What do they finally agree on for food? | Indian food trays plus desserts from guests | A full catered dinner | Only cake | Pizza and salads
+#q What will Jade prepare? | A slideshow of old photos | The cake | The decorations | The invitations
+#q What will Lucy do tomorrow? | Book the hall and call the restaurant | Collect photos | Send invitations | Buy a gift
+
+== L6
+#ctx You will hear a discussion on a radio program about banning phones in schools.
+Host: Several provinces have recently banned cellphones in classrooms. Today, we're discussing whether this is the right approach. I'm joined by Hana Kim, a high school principal, and Derek Price, a parent and technology consultant.
+Hana: At my school, we introduced a phone ban two years ago. Students must keep their phones in their lockers during class. The results have been very positive. Teachers say students are more focused, and there's less cyberbullying during the school day.
+Derek: I can see the benefits for younger students. But for high school students, I think a total ban goes too far. Phones can be useful learning tools. Students can look up information, use educational apps, or take photos of notes on the board.
+Hana: The school provides laptops for that. The problem with phones is the constant notifications from social media and games. Even when students aren't using them, just having the phone nearby distracts them.
+Derek: That's true. But another concern for parents is safety. If there's an emergency, I want to be able to reach my child immediately.
+Hana: I understand, and that's a common concern. Parents can always call the school office, and in a real emergency, staff will make sure students can contact their families.
+Derek: I think a better approach is to teach students how to manage their phones responsibly, rather than simply taking them away. They'll need that skill as adults.
+Hana: I agree we should teach that. But school is a place to learn, and we've found that students actually feel relieved to have a break from their phones.
+#q What rule did Hana's school introduce? | Phones must be kept in lockers during class. | Phones are allowed only at lunch. | Phones are banned from school entirely. | Phones must be turned off on buses.
+#q What results does Hana report? | Students are more focused, with less cyberbullying. | Grades dropped. | Students complained a lot. | Attendance fell.
+#q What does Derek say phones can be used for? | Learning, like looking up information | Only for games | Contacting friends | Watching movies
+#q Why does Hana think phones are distracting? | Constant notifications from social media and games | They are too expensive | They break easily | Students lose them
+#q What safety concern does Derek raise? | Parents want to reach their children in emergencies. | Phones can catch fire. | Phones can be stolen. | Students may get lost.
+#q What does Derek suggest instead of a ban? | Teaching students to manage phones responsibly | Allowing phones all the time | Banning phones at home | Giving students tablets
+
+== R1
+#passage
+Dear Member,
+Thank you for joining the Harbourview Community Fitness Centre. Your membership is now active, and you can start using the centre immediately.
+Your membership includes access to the gym, the swimming pool, and all drop-in group classes such as yoga, spin, and Zumba. Specialty classes, such as rock climbing and personal training sessions, are not included and must be paid for separately.
+To enter the centre, please scan your membership card or the barcode in our mobile app at the front desk. Membership cards are not transferable. If a staff member finds that someone else is using your card, your membership may be suspended.
+Group classes are popular, so we recommend booking a spot through the app up to three days in advance. If you cannot attend a class you've booked, please cancel at least two hours before it starts. Members who miss three booked classes without cancelling in one month will not be able to book classes for two weeks.
+Lockers are available for use during your visit, but you must bring your own lock. Items left in lockers overnight will be removed.
+If you need to pause your membership for medical reasons or travel, you can freeze it for up to three months per year at no cost.
+Welcome to Harbourview!
+Member Services
+#q What is the main purpose of the letter? | To welcome a new member and explain the rules | To advertise a new class | To announce a price increase | To cancel a membership
+#q Which activity is not included in the membership? | Rock climbing | Yoga | Swimming | Spin
+#q What may happen if someone else uses your card? | Your membership may be suspended. | You will pay a fee. | You will receive a warning letter. | Nothing.
+#q How far in advance can members book group classes? | Up to three days | Up to one week | Up to two hours | Only on the same day
+#q What happens to members who miss three booked classes without cancelling? | They can't book classes for two weeks. | They pay a fine. | Their membership is cancelled. | They lose their locker.
+#q How long can members freeze their membership each year? | Up to three months | Up to one month | Up to six months | Up to two weeks
+#resp
+Dear Member Services,
+Thank you for the welcome letter. I'm very [7] to start using the pool and the yoga classes.
+I have a question about freezing my membership. I'm going to have knee surgery in two months, and my doctor says I won't be able to [8] for about ten weeks. Can I freeze my membership during that [9]? Do I need to provide a doctor's note?
+Also, I'd like to try personal training once I [10]. Could you tell me how much a session [11]?
+Thank you,
+Sofia Ramos
+#b 7 | excited | worried | sorry | bored
+#b 8 | exercise | sleep | travel | work
+#b 9 | time | place | class | price
+#b 10 | recover | leave | join | pay
+#b 11 | costs | takes | lasts | needs
+
+== R2
+#diagram
+<div class="dg"><h3>City Transit — Monthly Pass Prices</h3>
+<table><tr><th>Pass</th><th>Who</th><th>Price</th><th>Zones</th></tr>
+<tr><td>Adult 1-Zone</td><td>Ages 19–64</td><td>$105</td><td>1</td></tr>
+<tr><td>Adult 3-Zone</td><td>Ages 19–64</td><td>$190</td><td>1–3</td></tr>
+<tr><td>Concession</td><td>Seniors 65+, youth 13–18</td><td>$62</td><td>All zones</td></tr>
+<tr><td>U-Pass</td><td>College students</td><td>$45</td><td>All zones</td></tr>
+</table><p>Children 12 and under ride free. Passes are loaded onto a Compass card ($6 card deposit).<br>Passes start on the 1st of the month. Lost cards can be replaced if registered online.</p></div>
+#email
+Hi Grandpa,
+You asked about bus passes. Since you're 67, you can buy a [1] pass, which costs only $62 a month.
+The best part is that it works in [2], so you can visit us in Surrey without paying extra.
+You'll need a Compass card, which needs a [3] deposit.
+Please [4] your card online, so it can be replaced if you lose it.
+Also, when you bring Emma with you, she rides for free because she's [5] years old.
+Love,
+Priya
+#b 1 | Concession | Adult 1-Zone | Adult 3-Zone | U-Pass
+#b 2 | all zones | one zone | two zones | the city centre only
+#b 3 | $6 | $62 | $45 | $10
+#b 4 | register | cancel | lend | share
+#b 5 | 8 | 14 | 19 | 15
+#q How much does an Adult 3-Zone pass cost? | $190 | $105 | $62 | $45
+#q Who can buy a U-Pass? | College students | Seniors | Children | All adults
+#q When do monthly passes start? | On the 1st of the month | On the day you buy them | Every Monday | On the 15th
+
+== R3
+#passage
+A. Every winter, thousands of Canadians travel to see the northern lights, or aurora borealis. These shimmering curtains of green, pink, and purple light appear in the night sky, mostly in northern regions such as Yukon, the Northwest Territories, and northern Manitoba.
+B. The northern lights are caused by particles from the sun. These particles travel through space and collide with gases in Earth's atmosphere near the North Pole. The collisions release energy in the form of light. Oxygen produces green light, while nitrogen creates purple and pink.
+C. For the best chance to see the aurora, experts recommend going between December and March, when nights are long and dark. Viewers should go far from city lights, check the aurora forecast online, and be patient, as the lights may appear for only a few minutes.
+D. Aurora tourism has become an important part of the economy in northern communities. Many Indigenous-owned businesses offer tours that combine aurora viewing with traditional stories, food, and dog sledding, sharing their culture with visitors from around the world.
+#s The aurora is caused by particles from the sun. | B
+#s Indigenous businesses offer aurora tours. | D
+#s The lights can be green, pink, and purple. | A
+#s Viewers should check an online forecast. | C
+#s Oxygen produces green light. | B
+#s Tourism supports northern communities. | D
+#s The best months are December to March. | C
+#s The lights are mostly seen in northern regions. | A
+#s The lights are brightest during summer days. | E
+
+== R4
+#passage
+The Rise of the Four-Day School Week
+In some rural communities in the United States and Canada, schools have switched to a four-day school week. Students attend classes for longer hours from Monday to Thursday and have Fridays off.
+The main reason is money. Rural school districts often have small budgets and must pay for long bus routes. By closing one day per week, schools can save on transportation, heating, and cleaning costs. Some districts also say the schedule helps them attract teachers, who appreciate the three-day weekend.
+Supporters say students benefit too. Attendance often improves, because families can schedule medical appointments and other activities on Fridays instead of during school days. Some schools offer optional Friday programs, such as tutoring or sports.
+However, research on student learning is mixed. Some studies have found that students in four-day schools fall slightly behind in math and reading, especially when the school days are not long enough to make up for the lost day.
+There are also concerns for working parents, who must find childcare on Fridays. "For families with young children, an extra day of childcare can be a real burden," says education researcher Dr. Alan Brooks.
+#q What is the main reason schools switch to a four-day week? | To save money | To improve test scores | Because students asked for it | To reduce homework
+#q How does the schedule help schools attract teachers? | Teachers like the three-day weekend. | Teachers are paid more. | Teachers work fewer hours. | Teachers get free housing.
+#q Why might attendance improve? | Families can schedule appointments on Fridays. | Students are given rewards. | Classes are shorter. | Parents are fined for absences.
+#q What does research show about learning? | The results are mixed. | Students always do better. | Students always do worse. | There is no research.
+#q What concern does Dr. Brooks raise? | Working parents need childcare on Fridays. | Teachers will quit. | Buses will be too crowded. | Schools will close.
+#comment
+Our town's school switched to a four-day week last year, and I have mixed [6]. My son loves having Fridays off, and he's more [7] on Monday mornings. But I work full-time, so I have to pay for a babysitter every Friday, which is [8]. The school offers a Friday program, but it only runs until noon. I think the schedule would work better if the school [9] the Friday program to a full day. Then working parents like me wouldn't [10] so much.
+#b 6 | feelings | plans | results | rules
+#b 7 | energetic | bored | tired | angry
+#b 8 | expensive | cheap | free | easy
+#b 9 | extended | cancelled | shortened | moved
+#b 10 | struggle | relax | earn | travel
+
+== W1
+#title A Noisy Construction Site
+#info A construction company has been building a new apartment building next to your home. Work often starts very early in the morning and continues on weekends.
+#task Write an email to your city's bylaw office in about 150-200 words. Your email should do the following things:
+#point Describe the situation.
+#point Explain how it is affecting you.
+#point Say what you would like the city to do.
+#sample
+Dear Bylaw Office,
+I am writing to report a problem with the construction site at 1450 Elm Street, next to my home at 1446 Elm Street. A company called Northline Builders has been constructing a six-storey apartment building there since March.
+For the past three weeks, the workers have been starting heavy machinery, such as drills and cement trucks, as early as 6:00 a.m. on weekdays. They have also been working on Saturdays and even on Sundays. As far as I know, the city's noise bylaw does not allow construction noise before 7:00 a.m. on weekdays or at all on Sundays.
+This noise is having a serious effect on my family. My husband works night shifts at the hospital and cannot sleep during the day. Our baby is also being woken up early every morning, and we are all very tired.
+I understand that construction is necessary, and I am not asking for the work to stop. However, I would like the city to inspect the site and remind the company to follow the permitted hours. I would also appreciate it if you could let me know the result of your inspection.
+Thank you for your attention.
+Sincerely,
+Laura Nguyen
+== W2
+#title A Gift for the City's Birthday
+#info Your city is celebrating its 150th anniversary and will spend money on one lasting project. Residents are asked to choose between two options.
+#optA A large public art sculpture in the city's main square.
+#optB Planting 5,000 new trees across the city's neighbourhoods.
+#sample
+I would choose Option B, planting five thousand new trees.
+My main reason is that trees would benefit every neighbourhood, not just the downtown area. A sculpture in the main square would only be seen by people who go downtown, but trees would be planted on streets and in parks all across the city, so every resident would enjoy them every day.
+Second, trees bring many practical benefits. They provide shade in summer, which helps cool the city during heat waves. They also clean the air, absorb rainwater, and provide homes for birds. As trees grow, their benefits grow too, so this would truly be a gift for future generations.
+I understand that a sculpture could become a famous landmark and attract tourists. Art is important, and it can create a sense of pride. However, a city full of healthy trees can also be a source of pride. We could even put small signs near some trees to mark the city's anniversary. For these reasons, I believe planting trees is the best way to celebrate our city's birthday.
+
+== S1
+#text Your friend wants to start running but has never exercised regularly before. Give your friend some advice.
+#sample
+That's a great goal! Here's my advice to start safely. First, get a good pair of running shoes. Go to a running store, where they can look at how you walk and recommend the right shoes. This helps prevent injuries. Second, start slowly. Don't try to run for thirty minutes on the first day. Try a walk-run program, for example, run for one minute and walk for two minutes, and repeat that for about twenty minutes. Each week, you can run a little longer. Third, run three times a week, not every day, so your body has time to recover. Fourth, always warm up with a five-minute walk and stretch after you run. Also, it's normal to feel a bit sore at first, but if something really hurts, take a break. Finally, find a running buddy or join a beginner running group. It's more fun, and you're less likely to skip a run.
+== S2
+#text Talk about a time when you learned an important lesson from a mistake. Describe what happened.
+#sample
+A few years ago, I made a mistake at work that taught me an important lesson. I was working at a marketing company, and I was responsible for sending an email newsletter to about five thousand customers. I was in a hurry because it was Friday afternoon, so I didn't check it carefully. After I sent it, I realized that the discount code was wrong, and it gave customers seventy percent off instead of seven percent. Within an hour, dozens of people had used the code. I felt terrible and went straight to my manager to explain. She was calm and helped me send a correction email. The company decided to honour the orders that had already been placed, which cost them some money. My manager told me that everyone makes mistakes, but what matters is taking responsibility. Since then, I always ask a co-worker to review important emails before I send them, and I never rush important tasks.
+== S3
+#scene bg=kitchen
+🧑‍🍳 30 50 50
+🍝 50 60 34
+👧 66 54 40
+🥕 46 80 24
+🍳 20 76 30
+📖 82 70 26
+#sample
+This picture shows a cooking scene in a kitchen. On the left side, there's a person wearing a chef's hat, probably a parent, who is cooking. In front of them, there's a frying pan on the stove. In the middle of the picture, there's a plate of spaghetti, so maybe they're making a pasta dinner. On the right side, there's a young girl who seems to be helping. She looks excited and is probably learning how to cook. At the bottom of the picture, there are some carrots on the counter, and on the right, there's a recipe book open. Overall, it looks like a happy family moment. I think the parent is teaching the girl how to make a meal, and they're probably going to eat it together for dinner.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🚌 70 50 70
+🧍 30 54 40
+🏃 14 60 40
+🚏 40 40 30
+#sample
+In this picture, a bus has just stopped at a bus stop on the right side of the street. There's a man waiting at the stop, and on the left side, another man is running toward the bus. I think the man who's running is late and really wants to catch this bus. He'll probably wave his arms and shout to get the driver's attention. The man at the stop might notice and step onto the bus slowly to hold it, or ask the driver to wait. I think the driver will see him in the mirror and wait for a few seconds. The running man will jump on the bus, out of breath, and thank the driver and the other man. He'll probably sit down, relieved, and maybe a little embarrassed. If the driver doesn't wait, he'll have to wait for the next bus and might be late for work.
+== S5
+#scenario Your office is choosing a new coffee setup for the staff kitchen. Two options have been suggested. Choose the one you prefer.
+#a Espresso Machine | A professional espresso machine that makes lattes and cappuccinos. $2,000.
+#b Pod Machine | A simple coffee pod machine. $200 plus about $1 per cup.
+#persuade Your manager prefers the other option. Persuade your manager that your choice is better.
+#sample
+I know the pod machine is much cheaper at the start, but I think the espresso machine is the better choice for our office. First, let's think about the long-term cost. We have about twenty staff, and most of us drink at least one coffee a day. At one dollar per pod, that's about twenty dollars a day, or more than four thousand dollars a year. The espresso machine uses coffee beans, which cost only about twenty cents per cup. So in less than a year, the espresso machine would actually save money. Second, the pods create a lot of plastic waste, and our company wants to be more environmentally friendly. Third, good coffee improves morale. Many of us currently go to the café down the street, which wastes time. With lattes in the office, people would stay, and it would be a nice place to chat. I'd be happy to organize a short training so everyone knows how to use and clean it.
+== S6
+#situation You and your sister share the cost of caring for your elderly father. Lately, your sister has stopped helping with appointments, and you are doing most of the work.
+#a Talk to your sister about sharing responsibilities.
+#b Talk to your father about hiring a caregiver.
+#sample
+Hi, Anna. Thanks for coming over. I wanted to talk about Dad's care. I know you've been really busy with your new job and the kids, and I understand that. But for the past two months, I've been taking Dad to all of his medical appointments, doing his groceries, and organizing his pills. I'm starting to feel exhausted, and it's affecting my work too. I really want us to share this more equally, because he's our father, and I know you care about him as much as I do. Maybe we could make a schedule. For example, you could take him to his physiotherapy on Saturdays, since that's easier for you, and I'll keep doing the weekday appointments. We could also share a calendar online, so we both know what's happening. If even that's too much right now, we could discuss hiring someone for a few hours a week and split the cost. What do you think?
+== S7
+#q Some people believe that cities should have fewer parking spaces to encourage people to use public transit. Others believe that more parking is needed. What is your opinion? Explain your reasons.
+#sample
+In my opinion, cities should gradually reduce parking in busy downtown areas, but only if public transit is improved at the same time. My first reason is that too many cars create traffic jams and pollution. When parking is easy and cheap, more people drive, even for short trips. Reducing parking encourages people to take the bus, train or bike instead. Second, parking takes up a lot of valuable space. A large parking lot could be used for housing, parks or shops, which would make the city more pleasant. Third, cities like Amsterdam and Copenhagen have reduced parking and become more liveable. However, I don't think cities should remove parking without providing alternatives. Many people, such as seniors, people with disabilities or families in suburbs, depend on cars. So the city must make transit frequent, reliable and affordable first. Only then will reducing parking be fair for everyone.
+== S8
+#text Your friend wants a good backpack for travelling. You found the backpack below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🎒 46 50 80
+🧳 78 40 26
+#sample
+Hi! I'm at the outdoor store, and I found a backpack that would be perfect for your trip to Europe. It's a forty-litre travel backpack, which is the maximum size for carry-on luggage on most airlines, so you won't have to check a bag. It's dark green with black zippers, and it looks simple and stylish, not too sporty. The best feature is that it opens fully like a suitcase, so you can pack and find your clothes easily. Inside, there are several mesh pockets for organizing, and there's a padded laptop sleeve at the back. The shoulder straps are thick and comfortable, and there's a hip belt that you can hide when you don't need it. It also has a lockable zipper and a hidden pocket for your passport. It's water-resistant too. It normally costs one hundred and eighty dollars, but it's twenty percent off this week. Do you want me to buy it for you?

@@ -1,0 +1,291 @@
+@title Practice Test 42
+@speakers Narrator:N Vet:F Mark:M Elena:F Kofi:M Librarian:F Reporter:M Sara:F Leo:M Mina:F Host:F Grace:F Henry:M
+
+== L1
+#ctx You will hear a conversation between a man and a veterinarian.
+#sec
+Vet: Hi, Mark. So this is Biscuit. What seems to be the problem?
+Mark: She's been scratching her ears a lot for about a week, and she shakes her head all the time. Last night I noticed a bad smell coming from her left ear.
+Vet: Let me have a look. Hmm, yes, her left ear is quite red inside, and there's some brown discharge. This looks like an ear infection.
+Mark: Is it serious?
+Vet: It's very common in dogs with floppy ears, like spaniels. It's not serious if we treat it now. But if we leave it, it can become painful and spread deeper into the ear.
+Mark: What causes it?
+Vet: Often it's moisture. Does Biscuit swim a lot?
+Mark: Yes, every weekend at the lake.
+#q Why did Mark bring his dog to the vet? | She was scratching her ears and shaking her head. | She wasn't eating. | She had a cut on her leg. | She needed vaccines.
+#q What does the vet find? | An ear infection | A broken bone | A skin allergy | A tooth problem
+#q! Why are dogs like Biscuit more likely to get ear infections? | They have floppy ears. | They are very old. | They eat too much. | They have short hair.
+#sec
+Vet: That's likely the cause. Water gets trapped in her ears. I'll clean her ear today and give you some ear drops. Put five drops in her left ear twice a day for ten days.
+Mark: Okay. Should I stop taking her swimming?
+Vet: Not completely. But after she swims, dry her ears gently with a towel. I can also give you a drying solution to use after swimming.
+Mark: That sounds easy.
+Vet: Come back in two weeks so I can check that the infection is gone. If she seems to be in more pain before then, call us right away.
+#q How often should Mark use the ear drops? | Twice a day for ten days | Once a day for a week | Three times a day | Only when she scratches
+#q What does the vet say about swimming? | Mark should dry her ears after swimming. | Biscuit must stop swimming. | Swimming is good for the infection. | Biscuit should wear a hat.
+#q When should Mark bring Biscuit back? | In two weeks | In one week | In one month | Only if there's a problem
+#sec
+Mark: How much will today's visit cost?
+Vet: The exam is seventy-five dollars, the cleaning is forty, and the drops are thirty-five. So it's one hundred and fifty dollars in total. The follow-up visit is free.
+Mark: Great, thanks. Do you accept pet insurance?
+Vet: Yes, we'll send the bill directly to your insurance company.
+#q How much is the visit in total? | One hundred and fifty dollars | Seventy-five dollars | Forty dollars | One hundred dollars
+#q How much is the follow-up visit? | It is free. | Seventy-five dollars | Forty dollars | Thirty-five dollars
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Elena: Kofi, have you heard that our company is offering free English and French classes for employees?
+Kofi: No, I haven't. When are they?
+Elena: Tuesdays and Thursdays during lunch, from noon to one. There are different levels, from beginner to advanced.
+Kofi: That's great. My English is okay, but I'd love to improve my French. Our office works with many clients in Quebec.
+Elena: Exactly. That's why the company is offering it. If you complete the course and pass the final test, you even get a bonus of five hundred dollars.
+Kofi: Wow. How do I sign up?
+Elena: There's a form on the HR website. But you have to take a short placement test first, so they can put you in the right level.
+Kofi: Okay. Is it online or in person?
+Elena: Both. You can join in the boardroom or by video from home on your remote days.
+Kofi: Perfect. When's the deadline?
+Elena: This Friday. Classes start on the first Tuesday of next month.
+#q When are the language classes? | Tuesdays and Thursdays at lunch | Every evening | On weekends | Monday mornings
+#q Why does Kofi want to improve his French? | His office works with clients in Quebec. | He is moving to France. | His wife is French. | He failed a test.
+#q! What do employees get if they pass the final test? | A five-hundred-dollar bonus | A promotion | A free trip | Extra vacation days
+#q What must Kofi do before joining a class? | Take a placement test | Talk to his manager | Pay a fee | Buy a book
+#q When is the deadline to sign up? | This Friday | Next Tuesday | Next month | Today
+
+== L3
+#ctx You will hear a librarian speaking to new library members.
+Librarian: Good evening, and welcome to the Westbrook Public Library orientation. I'm Grace, and I'll give you a quick tour of our services.
+Librarian: With your library card, you can borrow up to fifty items at a time, including books, DVDs, and even board games. Books can be borrowed for three weeks, and DVDs for one week. There are no late fees for children's items, but adult items are twenty-five cents per day.
+Librarian: You can also borrow things you might not expect. We have a "library of things," where you can borrow tools like drills, sewing machines, and even telescopes. These must be returned within one week.
+Librarian: On the second floor, we have quiet study rooms. You can book them online for up to two hours per day.
+Librarian: Our digital library lets you borrow e-books, audiobooks, and online newspapers for free. You can even take online courses in subjects like computer programming and photography.
+Librarian: Finally, we offer free help with resumes and job applications every Wednesday afternoon. You don't need an appointment.
+#q How many items can members borrow at a time? | Up to fifty | Up to ten | Up to twenty | Unlimited
+#q How long can books be borrowed? | Three weeks | One week | Two weeks | One month
+#q! What is the late fee for adult items? | Twenty-five cents per day | One dollar per day | Fifty cents per day | There are no late fees.
+#q What can members borrow from the "library of things"? | Tools like drills and telescopes | Furniture | Bicycles | Cars
+#q How long can study rooms be booked? | Up to two hours per day | Up to four hours | All day | One hour per week
+#q When is resume help available? | Wednesday afternoons | Every evening | Saturday mornings | By appointment only
+
+== L4
+#ctx You will hear a news report.
+Reporter: Ferry service between Vancouver Island and the mainland was disrupted on Monday after one of BC Ferries' largest vessels developed a mechanical problem.
+Reporter: The Spirit of British Columbia was taken out of service early in the morning after crew members found a problem with one of its engines. More than twenty sailings were cancelled, affecting about eight thousand passengers.
+Reporter: The company added extra sailings on other ferries and asked travellers who didn't need to travel to postpone their trips. Passengers with cancelled reservations were offered full refunds.
+Reporter: Some travellers waited for more than five hours at the terminal. Several people said they had missed medical appointments in Vancouver.
+Reporter: BC Ferries says engineers are working on the repair and hope to have the ferry back in service by Thursday.
+#q What caused the disruption? | A mechanical problem with a ferry | A storm | A strike | An accident
+#q How many passengers were affected? | About eight thousand | About two thousand | About twenty thousand | About five hundred
+#q What did the company offer passengers with cancelled reservations? | Full refunds | Free meals | Hotel rooms | Free future trips
+#q! How long did some travellers wait? | More than five hours | About one hour | About two days | About thirty minutes
+#q When does BC Ferries hope the ferry will return to service? | By Thursday | By Tuesday | Next month | By the weekend
+
+== L5
+#ctx You will hear three roommates discussing how to reduce their grocery spending.
+Sara: Guys, I just looked at our grocery receipts. We spent almost nine hundred dollars last month. That's way too much for three people.
+Leo: Wow. I didn't realize it was that much. Where's all the money going?
+Mina: Honestly, a lot of it is snacks and drinks. And we throw away a lot of food because it goes bad before we eat it.
+Sara: Right. Last week I threw out a whole bag of spinach and some chicken.
+Leo: What if we plan our meals for the week before we go shopping? Then we only buy what we need.
+Mina: Good idea. We could take turns cooking dinner. Each person cooks two nights a week, and we eat leftovers on the seventh night.
+Sara: I like that. It'd also save time. What about buying store brands instead of name brands? They're usually much cheaper and taste the same.
+Leo: True. And we should stop buying bottled water. We can get a water filter for the tap.
+Mina: Let's also check the store flyers for weekly deals before we make our list.
+Sara: Okay, let's try a budget of six hundred dollars this month and see how it goes.
+Leo: I'll make a shared shopping list on my phone, so we don't buy the same thing twice.
+Mina: And I'll buy the water filter this weekend.
+#q How much did they spend on groceries last month? | Almost nine hundred dollars | About six hundred dollars | About three hundred dollars | About twelve hundred dollars
+#q According to Mina, where is a lot of money going? | Snacks and drinks | Meat | Restaurant meals | Cleaning supplies
+#q What did Sara throw away last week? | Spinach and chicken | Milk and bread | Fruit | Cheese
+#q! What does Leo suggest first? | Planning meals before shopping | Eating out less | Shopping once a month | Growing vegetables
+#q How will they share cooking? | Each person cooks two nights a week. | Leo will cook every night. | They will cook together on weekends. | They will order takeout.
+#q What does Sara suggest buying? | Store brands | Organic food | Frozen meals | Name brands on sale
+#q What budget do they set for this month? | Six hundred dollars | Nine hundred dollars | Five hundred dollars | Seven hundred dollars
+#q What will Mina buy this weekend? | A water filter | Groceries | A new fridge | Bottled water
+
+== L6
+#ctx You will hear a discussion on a radio program about whether tipping should be replaced by higher wages.
+Host: Tipping is a big part of restaurant culture in Canada, but some people think it's time for a change. With me are Grace Liu, a restaurant owner who has eliminated tipping, and Henry Walsh, a long-time server.
+Grace: Two years ago, we stopped accepting tips at our restaurant. Instead, we raised our menu prices by about eighteen percent and pay all our staff a higher hourly wage, including the cooks and dishwashers.
+Henry: I understand the idea, but as a server, I earn most of my income from tips. On a busy Friday night, I can make more in tips than I would in a whole week of wages.
+Grace: That's true for some servers. But tips are unpredictable. A server might earn a lot one night and very little the next. Our staff now have a stable income, which makes it easier to pay rent and get loans.
+Henry: Another concern is service quality. Tips motivate servers to work hard and be friendly.
+Grace: I don't agree. Research shows that tip amounts are influenced more by things like the customer's mood or the weather than by the quality of service. And our customer reviews have actually improved.
+Henry: What about customers? Did they complain about higher menu prices?
+Grace: Some did at first. But most customers say they like seeing the real price, with no need to calculate a tip at the end.
+Henry: Well, I think it might work for some restaurants, but I'd want to see the wages first before I'd agree to work somewhere without tips.
+#q What did Grace's restaurant do two years ago? | Stopped accepting tips | Raised wages for servers only | Closed for renovations | Added a service charge
+#q How much did Grace raise menu prices? | About eighteen percent | About five percent | About thirty percent | About ten percent
+#q Why does Henry prefer tips? | He earns most of his income from them. | His boss requires them. | Customers prefer them. | They are tax-free.
+#q! What does Grace say about tips? | They are unpredictable. | They are always too low. | They are illegal. | They are shared fairly.
+#q According to research, what influences tip amounts? | The customer's mood or the weather | Only service quality | The size of the restaurant | The type of food
+#q What would Henry need before working somewhere without tips? | To see the wages first | A longer vacation | A promotion | A contract for five years
+
+== R1
+#passage
+Dear Parents and Guardians,
+We are excited to announce that Hillcrest Elementary School will be holding its annual Science Fair on Thursday, March 14, in the school gym. All students in Grades 4 to 7 are encouraged to participate. Students in Grades 1 to 3 can enter a project if they wish, but it is optional for them.
+Students may work alone or with one partner. Projects can be experiments, models, or research presentations. All projects must be displayed on a three-panel poster board, which students can buy from the school office for $5.
+Students must submit a short project proposal to their teacher by February 9. Teachers will review the proposals to make sure the projects are safe and appropriate. Projects involving fire, dangerous chemicals, or live animals are not permitted.
+Students will set up their projects in the gym between 8:00 and 8:45 a.m. on the day of the fair. Judges will visit each project in the morning and ask students questions about their work. Parents are welcome to visit the fair between 1:00 and 3:00 p.m.
+Ribbons will be given for first, second, and third place in each grade, and the top three projects in the school will go on to the regional science fair in April.
+Sincerely,
+Ms. Rebecca Owens, Science Fair Coordinator
+#q What is the main purpose of the letter? | To give information about the school science fair | To ask for volunteers | To announce a field trip | To request donations
+#q Who must participate? | Students in Grades 4 to 7 | All students | Only students in Grade 7 | Only students who volunteer
+#q How much does a poster board cost? | $5 | $10 | It is free. | $3
+#q What is the deadline for project proposals? | February 9 | March 14 | April 1 | February 14
+#q Which type of project is not allowed? | One using live animals | A research presentation | A model | An experiment with water
+#q When can parents visit the fair? | Between 1:00 and 3:00 p.m. | Between 8:00 and 8:45 a.m. | All day | In the evening
+#resp
+Dear Ms. Owens,
+Thank you for the information about the Science Fair. My daughter Lily is in Grade 5, and she's very [7] to take part.
+She would like to work with her friend Amira, who is in Grade 3. Is it possible for students in [8] grades to work together? If so, which grade would their project be [9] in?
+Also, Lily wants to grow plants under different coloured lights. The plants will need to stay in our house for about four weeks. Is it okay if she [10] photos of the plants instead of bringing the real plants to school?
+Finally, I would be happy to [11] on the day of the fair if you need help.
+Best regards,
+Daniel Kowalski
+#b 7 | excited | nervous | sorry | tired
+#b 8 | different | the same | older | higher
+#b 9 | judged | sold | built | written
+#b 10 | brings | deletes | sells | hides
+#b 11 | volunteer | complain | leave | compete
+
+== R2
+#diagram
+<div class="dg"><h3>Sunrise Moving Company — Price Guide</h3>
+<table><tr><th>Home size</th><th>Movers</th><th>Hourly rate</th><th>Estimated time</th></tr>
+<tr><td>Studio / 1 bedroom</td><td>2 movers + truck</td><td>$130/hr</td><td>3–4 hours</td></tr>
+<tr><td>2 bedrooms</td><td>3 movers + truck</td><td>$170/hr</td><td>4–6 hours</td></tr>
+<tr><td>3+ bedrooms</td><td>4 movers + truck</td><td>$210/hr</td><td>6–9 hours</td></tr>
+</table><p>Minimum charge: 3 hours. Packing service: $40 per hour per packer.<br>Moving boxes: $3 each. Weekend moves: add 10%. Free cancellation up to 72 hours before.</p></div>
+#email
+Hi Chris,
+We're finally moving to our new apartment! Since we have two bedrooms, Sunrise will send [1] movers and a truck.
+The rate is [2] per hour, and they think it will take four to six hours.
+We're moving on a Saturday, so we have to add [3] to the price.
+I won't pay for the packing service, because I'll [4] everything myself to save money.
+If our plans change, we can cancel for free as long as we do it at least [5] in advance.
+Talk soon,
+Jen
+#b 1 | 3 | 2 | 4 | 5
+#b 2 | $170 | $130 | $210 | $40
+#b 3 | 10% | 20% | 5% | $40
+#b 4 | pack | sell | move | lift
+#b 5 | 72 hours | 24 hours | one week | 3 hours
+#q What is the minimum charge? | 3 hours | 1 hour | 4 hours | 6 hours
+#q How much would 20 moving boxes cost? | $60 | $40 | $30 | $20
+#q How many movers come for a 3-bedroom home? | 4 | 3 | 2 | 5
+
+== R3
+#passage
+A. Many people experience a mid-afternoon "slump," when they suddenly feel tired and find it hard to concentrate, usually between 1:00 and 3:00 p.m. While a heavy lunch can make it worse, the slump is mainly caused by the body's natural daily rhythm, known as the circadian rhythm.
+B. In some cultures, people take a short afternoon nap, or siesta, to deal with the slump. Scientists say that a nap of ten to twenty minutes can improve alertness, mood, and memory. However, naps longer than thirty minutes can lead to grogginess and make it harder to sleep at night.
+C. For people who can't nap at work, there are other strategies. Taking a short walk outside, especially in sunlight, can help the body feel more awake. Drinking water is also important, since even mild dehydration can cause tiredness.
+D. Some companies have started to accept that the afternoon slump is normal. They have created quiet rooms where employees can rest, or they schedule fewer meetings in the early afternoon. These companies say that employees are more productive as a result.
+#s The slump is mainly caused by the body's daily rhythm. | A
+#s Some companies have quiet rooms for resting. | D
+#s Walking in sunlight can help. | C
+#s Long naps can make it harder to sleep at night. | B
+#s The slump usually happens between 1 and 3 p.m. | A
+#s Mild dehydration can cause tiredness. | C
+#s A short nap can improve memory. | B
+#s Some companies schedule fewer afternoon meetings. | D
+#s Drinking coffee is the best way to stop the slump. | E
+
+== R4
+#passage
+Should You Rent or Buy Your Furniture?
+When people move to a new city, furnishing an apartment can be very expensive. A sofa, bed, table, and chairs can easily cost several thousand dollars. A growing number of companies now offer another option: renting furniture by the month.
+Furniture rental companies offer packages for a living room, bedroom, or even a whole apartment. Customers pay a monthly fee, often between one hundred and three hundred dollars, and the company delivers and sets up the furniture. When customers move again, the company picks it up.
+Rental can be a good option for people who move often, such as students, international workers, or people on temporary job contracts. It allows them to avoid a large upfront cost and the stress of moving heavy furniture.
+However, over a longer period, renting usually costs more than buying. After about one to two years, many customers end up paying more than the furniture is worth. Some companies also charge fees for damage, such as stains or scratches.
+"For anyone planning to stay more than a year, buying second-hand furniture is usually the best value," says personal finance expert Karen Doyle. "Websites and thrift stores have lots of good-quality furniture at low prices."
+#q Why is furnishing an apartment a problem for people who move? | It can be very expensive. | Stores are far away. | Furniture is hard to find. | Apartments are too small.
+#q What do furniture rental companies do when customers move? | Pick up the furniture | Sell it to them | Move it to the new apartment | Charge a cancellation fee
+#q Who is furniture rental most suitable for? | People who move often | Families staying for many years | Homeowners | Retired people
+#q What is one disadvantage of renting furniture? | It usually costs more over time. | The furniture is always old. | Delivery takes months. | It is only available in big cities.
+#q What does Karen Doyle recommend for people staying more than a year? | Buying second-hand furniture | Renting furniture | Buying new furniture | Living without furniture
+#comment
+When I moved to Toronto for a one-year work contract, I [6] furniture for my apartment. It was really convenient, because everything was delivered and set up on the same day. However, I had to pay a fee at the end because my cat [7] the sofa. If I had known I would stay longer, I would have [8] second-hand furniture instead. My contract was extended for two more years, so in the end I paid much more than the furniture was [9]. My advice is to think carefully about how long you will [10] before deciding.
+#b 6 | rented | bought | sold | built
+#b 7 | scratched | cleaned | moved | ignored
+#b 8 | bought | rented | thrown | given
+#b 9 | worth | heavy | new | large
+#b 10 | stay | pay | work | travel
+
+== W1
+#title Recommending a Colleague
+#info A colleague of yours has applied for a promotion to team leader. Your manager has asked you to share your opinion about whether your colleague would be a good fit.
+#task Write an email to your manager in about 150-200 words. Your email should do the following things:
+#point Explain how you know your colleague.
+#point Describe your colleague's strengths.
+#point Explain why they would be a good team leader.
+#sample
+Dear Ms. Grant,
+Thank you for asking for my opinion about Sunil Patel's application for the team leader position. I have worked closely with Sunil for the past three years on the customer support team. We have shared many projects, including the launch of our new help centre last year.
+In my experience, Sunil has many strengths. First, he is extremely organized. He always keeps track of deadlines and makes sure that nothing is forgotten. Second, he is an excellent communicator. He explains complex issues clearly to both customers and co-workers, and he listens carefully to other people's ideas. Third, he stays calm under pressure. During last year's system outage, when we received hundreds of complaints in one day, he quickly created a plan and helped everyone stay focused.
+I believe Sunil would be an excellent team leader because he already acts as a mentor to new staff. He often helps them learn our systems and encourages them when they feel overwhelmed. Many team members, including me, already go to him for advice. I am confident he would lead our team with fairness and patience.
+Please let me know if you need any more information.
+Best regards,
+Olivia Martin
+== W2
+#title The Company Holiday Event
+#info Your company is planning its end-of-year holiday event. Employees have been asked to choose between two options.
+#optA A formal dinner party at a hotel for employees only.
+#optB A family day at a local amusement park, where employees can bring their families.
+#sample
+I would choose Option B, a family day at an amusement park.
+My main reason is that many of our employees have families, and the end of the year is a time when people want to spend time with their loved ones. A family day would allow employees to enjoy the event without needing to find a babysitter or leave their children at home. It would also show that the company values our families and appreciates their support.
+Second, a family day would be more relaxed and fun than a formal dinner. At a dinner, people often sit with the same co-workers all evening. At an amusement park, people could mix naturally, play games together, and get to know each other's families. This could help build stronger relationships across teams.
+I understand that some employees, especially those without children, might prefer a formal adults-only dinner, which can feel more special. However, an amusement park has activities for all ages, so everyone can have a good time. For these reasons, I believe a family day is the better choice.
+
+== S1
+#text A friend of yours is nervous about giving a presentation at work next week. Give your friend some advice.
+#sample
+I understand. A lot of people feel nervous before a presentation, but here are a few tips that really help. First, prepare well. Know your topic and organize your presentation into three main points, so it's easy to follow. Second, practise out loud several times, not just in your head. You could practise in front of a mirror, or ask your partner or a friend to listen. You could even record yourself to see how you sound. Third, don't put too much text on your slides. Use pictures and a few key words, and talk to your audience instead of reading. Fourth, on the day of the presentation, arrive early to test the equipment. Before you start, take a few deep breaths to calm down. Remember, the audience wants you to succeed. And if you make a small mistake, just smile and keep going. Most people won't even notice.
+== S2
+#text Talk about a person who helped you when you first moved to a new place. Describe what they did.
+#sample
+When I first moved to Calgary, I didn't know anyone, and a woman named Mrs. Thompson really helped me. She was my neighbour in my first apartment building, and she was about seventy years old. On my second day, she knocked on my door with a plate of cookies to welcome me. When she learned that I had just arrived from another country, she offered to show me around. She took me on the bus to the grocery store and showed me which stores had the best prices. She also helped me open a bank account and explained how the recycling system worked. In winter, she lent me a warm coat until I could buy my own, and she taught me how to drive safely on icy roads. She even invited me for Thanksgiving dinner with her family. Thanks to her, I felt less lonely and adapted much faster. We're still friends, and I visit her every month.
+== S3
+#scene bg=park
+🎪 50 34 70
+🎡 82 30 50
+🍿 22 70 26
+👨‍👩‍👧 40 66 46
+🎈 64 54 30
+#sample
+This picture shows a busy outdoor fair or carnival. In the middle, there's a big striped tent, and on the right, there's a tall Ferris wheel. At the bottom of the picture, there's a family, a father, a mother and a little girl, walking together. They look happy and excited. On the left side, there's a box of popcorn, so maybe there's a snack stand nearby. In the middle, there are some colourful balloons, which the girl might want to buy. Overall, the picture shows a fun family day out. I imagine the family is planning to go on some rides, and later they might watch a show in the big tent. It looks like a sunny weekend, and the fair seems to be popular.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=kitchen
+🎂 50 54 40
+🕯️ 50 40 20
+🐈 76 50 40
+🧑 20 50 40
+#sample
+In this picture, there's a birthday cake on the kitchen counter with candles on top. On the left side, there's a person who seems to be preparing for a birthday celebration, maybe looking for matches or a lighter. On the right side, there's a cat that's climbing up onto the counter and getting very close to the cake. I think the cat will jump onto the counter and start eating the frosting, or it might knock the cake onto the floor. The person will probably shout and run to stop the cat, but it might be too late. Hopefully the cake won't be completely ruined. If it's only a little damaged, they could fix it by moving the candles or adding more frosting. If it's ruined, they might have to rush to the bakery to buy a new cake before the guests arrive.
+== S5
+#scenario Your community centre has funding for one new evening program for adults. Two options have been suggested. Choose the one you prefer.
+#a Cooking Classes | Weekly classes teaching healthy, budget-friendly meals from different cultures.
+#b Computer Skills | Weekly classes teaching email, online banking, and how to avoid online scams.
+#persuade A committee member prefers the other option. Persuade them that your choice is better.
+#sample
+I know computer skills are important, but I believe cooking classes would be the best program for our community. First, cooking classes would bring people together. Our neighbourhood has families from many different countries, and each class could focus on a different culture's food. People would learn new recipes and also learn about each other's cultures, which would help newcomers feel welcome. Second, the classes would teach healthy, budget-friendly meals, which helps people save money and eat better. Many families are struggling with high grocery prices, so this would be very practical. Third, computer classes are already offered for free at the public library, but there are no affordable cooking classes in our area. So the cooking program would fill a real gap. Also, cooking classes are fun and social, and I think more people would attend regularly.
+== S6
+#situation You recently bought an expensive laptop online. When it arrived, the screen had a large crack, and the box looked damaged.
+#a Call the online store to request a replacement.
+#b Call the delivery company to report the damage.
+#sample
+Hello, my name is Alex Chen, and I'm calling about an order I received yesterday. My order number is 58321. I bought a laptop from your website for about fourteen hundred dollars. Unfortunately, when I opened the box, I found that the screen has a large crack across the middle. The outside box was also badly damaged, with a big dent on one side, so I think it was damaged during shipping. I took photos of the box and the laptop before I touched anything, and I can email them to you. I haven't used the laptop at all. I would like a replacement as soon as possible, because I need it for school. Could you please send me a new one and arrange for the damaged one to be picked up? Also, could you tell me how long it will take for the new laptop to arrive?
+== S7
+#q Some people think that children should be paid an allowance for doing chores at home. Others think children should help without being paid. What is your opinion? Explain your reasons.
+#sample
+In my opinion, children should do basic chores without being paid, but they could earn extra money for bigger jobs. My first reason is that family members should help each other. Everyone lives in the house, so everyone should share basic tasks like making their bed, setting the table or cleaning their room. If children are always paid, they might think they should only help when there's money involved. Second, doing chores without payment teaches responsibility and teamwork, which are important life skills. However, I also think it's valuable for children to learn about money. So parents could pay them for extra jobs, like washing the car or raking leaves. This teaches them that hard work can be rewarded, and they can learn how to save and budget. So I think the best approach is a balance, with basic chores done for free and extra jobs paid.
+== S8
+#text Your friend is looking for a comfortable chair for working from home. You found the chair below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🪑 46 50 80
+💻 78 40 26
+#sample
+Hey, I'm at the furniture store, and I think I found the perfect desk chair for your home office. It's an ergonomic office chair with a black mesh back, which keeps you cool, so you won't get sweaty like with leather chairs. The seat has a thick cushion covered with grey fabric. What I like most is that you can adjust almost everything. You can change the height of the seat, the armrests and the headrest. It also has adjustable lower-back support, which is great for your back problems. The chair can lean back and lock in different positions, and it has five wheels, so it moves easily. It holds up to one hundred and fifty kilograms, and it comes with a ten-year warranty. It's three hundred and twenty dollars, which isn't cheap, but you sit for eight hours a day, so I think it's worth it. Should I buy it for you?
