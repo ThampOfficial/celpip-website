@@ -1,0 +1,48 @@
+name: Make Listening audio
+
+# Turns every Listening script into natural-sounding mp3 files with Google Cloud
+# Text-to-Speech (Chirp 3 HD). Needs the repository secret GOOGLE_TTS_KEY.
+# Runs by hand (Actions > Make Listening audio > Run workflow) and whenever tests change.
+on:
+  workflow_dispatch:
+    inputs:
+      tests:
+        description: 'Only these tests, e.g. "t01 t02" (leave empty for all)'
+        required: false
+        default: ''
+  push:
+    branches: [main]
+    paths: ['tests/t*.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: listening-audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Make audio, saving after each test
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          ONLY: ${{ github.event.inputs.tests }}
+        run: |
+          git config user.name "audio-bot"
+          git config user.email "audio-bot@users.noreply.github.com"
+          list="$ONLY"
+          if [ -z "$list" ]; then list=$(ls tests | grep -E '^t[0-9]+\.json$' | sed 's/\.json$//'); fi
+          for t in $list; do
+            python3 scripts/gen_audio.py "$t"
+            git add audio
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Listening audio for $t"
+              git pull -q --rebase && git push -q
+            fi
+          done

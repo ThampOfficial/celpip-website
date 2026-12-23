@@ -165,6 +165,7 @@
     const player = (label) => `<div class="lis-player"><span class="pl">🔊</span><div class="pb"><i id="lbar"></i></div><span class="tm" id="ltm">${esc(label || '')}</span></div>`;
     function play(lines, src, onEnd) {
       const bar = () => $('#lbar'), tm = () => $('#ltm');
+      src = src || (window.Recorded && window.Recorded.url(lines));
       if (src) {
         audio = audio || new Audio(); audio.src = src;
         audio.ontimeupdate = () => { if (bar() && audio.duration) bar().style.width = (audio.currentTime / audio.duration) * 100 + '%'; };
@@ -185,13 +186,20 @@
         <li>The Listening Test has 6 parts and 38 questions. It takes about 47–55 minutes.</li>
         <li>You will hear each recording <b>only once</b>. The audio plays automatically and cannot be paused or replayed.</li>
         <li>In Parts 1–3 you will hear each question, then choose the best answer. In Parts 4–6 you answer all the questions after the recording.</li>
-        <li>Audio is read aloud by your device's built-in voices. Put on headphones and set your volume before you begin.</li></ul>
+        <li id="vsrc">Put on headphones and set your volume before you begin.</li></ul>
         <p><button class="btn ghost" id="vtest">🔊 Test sound</button> <span class="muted" id="vmsg"></span></p><p class="muted">Click NEXT to begin.</p></div></div>`);
       setNext('Next', () => show(0));
-      await window.Speech.ready(); castMap = window.Speech.cast(T.speakers || {});
+      await Promise.all([window.Speech.ready(), window.Recorded ? window.Recorded.load() : null]); castMap = window.Speech.cast(T.speakers || {});
       if (!$('#vtest')) return; // the test already moved on
-      if (!window.Speech.tts) $('#vmsg').textContent = 'This browser cannot read audio aloud. Please use Chrome, Edge or Safari.';
-      $('#vtest').onclick = () => { const c = window.Speech.speakLines([['Narrator', 'This is a sound check. If you can hear this clearly, you are ready to begin.']], castMap, {}); cleanup.push(() => c.cancel()); };
+      const check = [['Narrator', 'This is a sound check. If you can hear this clearly, you are ready to begin.']];
+      const recorded = (L.parts || []).some((P) => P.sections.some((S) => S.audio || (window.Recorded && window.Recorded.url(S.lines))));
+      if (!recorded) $('#vsrc').textContent = "This test is read aloud by your device's built-in voices. Put on headphones and set your volume before you begin.";
+      if (!recorded && !window.Speech.tts) $('#vmsg').textContent = 'This browser cannot read audio aloud. Please use Chrome, Edge or Safari.';
+      $('#vtest').onclick = () => {
+        const u = window.Recorded && window.Recorded.url(check);
+        if (u) { const a = new Audio(u); a.play().catch(() => {}); cleanup.push(() => a.pause()); return; }
+        const c = window.Speech.speakLines(check, castMap, {}); cleanup.push(() => c.cancel());
+      };
     }
     function show(k) {
       stopTimer(); ctrl && ctrl.cancel && ctrl.cancel(); window.Speech.cancel();
