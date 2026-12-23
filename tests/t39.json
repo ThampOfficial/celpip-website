@@ -1,0 +1,1270 @@
+{
+ "id": "t39",
+ "title": "Practice Test 39",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "M",
+  "Ingrid": "F",
+  "Zoe": "F",
+  "Ari": "M",
+  "Organizer": "F",
+  "Reporter": "M",
+  "Lily": "F",
+  "Sean": "M",
+  "Kim": "F",
+  "Host": "F",
+  "Pedro": "M",
+  "Aiko": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a clerk at a hotel front desk.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Good morning. How can I help you?"
+       ],
+       [
+        "Ingrid",
+        "Good morning. I'm in room 712. I'm afraid I didn't sleep well last night. The people in the next room were very loud until almost two in the morning."
+       ],
+       [
+        "Clerk",
+        "I'm very sorry to hear that. Did you call the front desk during the night?"
+       ],
+       [
+        "Ingrid",
+        "No, I didn't want to cause trouble. But I have an important meeting today, and I'm staying two more nights."
+       ],
+       [
+        "Clerk",
+        "I understand. In the future, please call us right away. Our night manager can ask guests to be quiet. For tonight, I can move you to a quieter room on the tenth floor, away from the elevators."
+       ],
+       [
+        "Ingrid",
+        "That would be great."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why didn't the woman sleep well?",
+        "opts": [
+         "She had too much work.",
+         "Her neighbours were noisy.",
+         "The bed was uncomfortable.",
+         "Her room was too hot."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why didn't she call the front desk during the night?",
+        "opts": [
+         "She was too tired.",
+         "She didn't want to cause trouble.",
+         "The phone didn't work.",
+         "Nobody answered."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the clerk offer?",
+        "opts": [
+         "A refund for the whole stay",
+         "A room upgrade to a suite",
+         "A quieter room on the tenth floor",
+         "A free breakfast"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "The new room is the same type, with a king bed and a desk. It will be ready by one o'clock. Would you like us to move your luggage while you're at your meeting?"
+       ],
+       [
+        "Ingrid",
+        "Yes, please. Everything is packed except my toiletries in the bathroom."
+       ],
+       [
+        "Clerk",
+        "No problem. Our staff will move everything carefully. I'll also remove last night's room charge from your bill, as an apology."
+       ],
+       [
+        "Ingrid",
+        "That's very kind of you. Thank you."
+       ],
+       [
+        "Clerk",
+        "You're welcome. Your new room is 1018. We'll have your key ready at the desk."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will hotel staff do while the woman is at her meeting?",
+        "opts": [
+         "Move her luggage",
+         "Clean her old room",
+         "Book her a taxi",
+         "Prepare breakfast"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What else does the clerk do as an apology?",
+        "opts": [
+         "Upgrades her to a suite",
+         "Gives her a gift card",
+         "Removes one night's charge",
+         "Offers free parking"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is her new room number?",
+        "opts": [
+         "1012",
+         "712",
+         "1018",
+         "718"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Ingrid",
+        "One more thing. Is there somewhere quiet in the hotel where I can prepare for my meeting this morning?"
+       ],
+       [
+        "Clerk",
+        "Yes. Our business centre on the second floor has private work booths. It's free for guests, and there's coffee and a printer."
+       ],
+       [
+        "Ingrid",
+        "Perfect. I need to print some documents."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where can the woman prepare for her meeting?",
+        "opts": [
+         "In the business centre",
+         "In her new room",
+         "In the restaurant",
+         "In the lobby"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the business centre offer?",
+        "opts": [
+         "Free lunch",
+         "A gym",
+         "Private booths, coffee, and a printer",
+         "A meeting room for groups"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Zoe",
+        "Ari, are you coming to the holiday potluck on Friday?"
+       ],
+       [
+        "Ari",
+        "I think so. What should I bring? I'm not much of a cook."
+       ],
+       [
+        "Zoe",
+        "Don't worry. There's a sign-up sheet in the kitchen. So far, we have lots of desserts and three salads, but not many main dishes."
+       ],
+       [
+        "Ari",
+        "Main dishes sound hard. What about drinks or bread?"
+       ],
+       [
+        "Zoe",
+        "Someone already signed up for drinks. Bread would be great, though. Or you could buy a roasted chicken from the grocery store. That counts as a main dish."
+       ],
+       [
+        "Ari",
+        "Oh, that's easy. I'll do that."
+       ],
+       [
+        "Zoe",
+        "Also, please write the ingredients on a small card next to your food. A few people have allergies, and one person is vegetarian."
+       ],
+       [
+        "Ari",
+        "Good idea. Will it be in the meeting room?"
+       ],
+       [
+        "Zoe",
+        "Yes, from noon to two. And bring your own plate and cutlery if you can. We're trying to reduce waste this year."
+       ],
+       [
+        "Ari",
+        "Okay, I'll bring a plate from home."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is happening on Friday?",
+        "opts": [
+         "A team meeting",
+         "A cooking contest",
+         "A holiday potluck",
+         "A retirement party"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is the potluck missing?",
+        "opts": [
+         "Desserts",
+         "Salads",
+         "Main dishes",
+         "Drinks"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Ari bring?",
+        "opts": [
+         "Bread",
+         "A salad",
+         "Drinks",
+         "A roasted chicken"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should people write ingredients on a card?",
+        "opts": [
+         "To win a prize.",
+         "Because it is a company rule.",
+         "Some people have allergies or diet restrictions.",
+         "So people can copy the recipe."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should people bring their own plates?",
+        "opts": [
+         "Because the kitchen is closed",
+         "Because it's more elegant",
+         "Because there are no plates",
+         "To reduce waste"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an organizer speaking at a community health fair.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Organizer",
+        "Welcome to the Eastview Community Health Fair! I'm Aiko, one of the organizers. We have more than thirty booths today, and all services are free."
+       ],
+       [
+        "Organizer",
+        "In the main hall, nurses are offering blood pressure checks and diabetes screening. The screening is a quick finger test, and you'll get your results in a few minutes. If your results are high, the nurse will give you information about seeing a doctor."
+       ],
+       [
+        "Organizer",
+        "In Room B, pharmacists can review your medications. Bring a list or the actual bottles of all the medicine you take, including vitamins. They'll check for any medicines that shouldn't be taken together."
+       ],
+       [
+        "Organizer",
+        "For families, the dental hygiene students from the college are offering free check-ups for children under twelve. They'll also give out toothbrushes."
+       ],
+       [
+        "Organizer",
+        "At noon, there's a healthy cooking demonstration in the kitchen, and you can taste the food afterward."
+       ],
+       [
+        "Organizer",
+        "Many of our volunteers speak other languages, including Punjabi, Mandarin, Tagalog, and Arabic. Look for the coloured badges if you'd like help in your language."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much do the services cost?",
+        "opts": [
+         "Five dollars each",
+         "Ten dollars for all",
+         "They are free.",
+         "It depends on the service."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How quickly do people get diabetes screening results?",
+        "opts": [
+         "In one hour",
+         "The next day",
+         "In one week",
+         "In a few minutes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should people bring to the pharmacists?",
+        "opts": [
+         "Their insurance information",
+         "Their health card only",
+         "A doctor's note",
+         "A list or the bottles of their medications"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who can get free dental check-ups?",
+        "opts": [
+         "Children under twelve",
+         "Seniors",
+         "Students",
+         "Everyone"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens at noon?",
+        "opts": [
+         "A fitness class",
+         "A prize draw",
+         "A healthy cooking demonstration",
+         "A lecture by a doctor"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How can people find volunteers who speak other languages?",
+        "opts": [
+         "Call ahead",
+         "Look for coloured badges",
+         "Ask at the main desk",
+         "Check the website"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "The City of Ottawa has launched a rebate program to encourage residents to buy electric bicycles, as part of its plan to reduce car trips and greenhouse gas emissions."
+       ],
+       [
+        "Reporter",
+        "Residents can receive up to five hundred dollars back when they buy a new e-bike from a local store. Low-income residents can receive up to one thousand dollars."
+       ],
+       [
+        "Reporter",
+        "The program has a budget of two million dollars, which should be enough for about three thousand rebates. Applications opened on Monday, and more than eight hundred people applied on the first day."
+       ],
+       [
+        "Reporter",
+        "To qualify, the bike must cost at least one thousand dollars and be bought from a store within the city. Bikes bought online from outside the city are not eligible."
+       ],
+       [
+        "Reporter",
+        "Local bike shops say they are already seeing more customers, and some have hired extra staff to handle the demand."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the purpose of the rebate program?",
+        "opts": [
+         "To support car dealers",
+         "To build bike lanes",
+         "To reduce car trips and emissions",
+         "To repair roads"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much can low-income residents receive?",
+        "opts": [
+         "Up to three hundred dollars",
+         "Up to one thousand dollars",
+         "Up to five hundred dollars",
+         "Up to two thousand dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many people applied on the first day?",
+        "opts": [
+         "About fifty",
+         "About three thousand",
+         "About two hundred",
+         "More than eight hundred"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Which bikes are not eligible?",
+        "opts": [
+         "Bikes from local stores",
+         "Bikes over one thousand dollars",
+         "Bikes bought online from outside the city",
+         "Used bikes from local stores"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How have local bike shops responded?",
+        "opts": [
+         "Some have hired extra staff.",
+         "They stopped selling e-bikes.",
+         "Some have closed.",
+         "They raised prices."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a group fitness challenge.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Lily",
+        "So, we all said we wanted to get fitter this year. What if we do a group challenge together?"
+       ],
+       [
+        "Sean",
+        "I'm in. What kind of challenge?"
+       ],
+       [
+        "Kim",
+        "How about a step challenge? We each try to walk ten thousand steps a day for a month, and we track it on our phones."
+       ],
+       [
+        "Lily",
+        "I like that, but ten thousand might be hard for me. I have a desk job and a long commute."
+       ],
+       [
+        "Sean",
+        "Maybe we each set our own goal, based on what we usually walk now, and try to increase it by twenty percent."
+       ],
+       [
+        "Kim",
+        "That's fairer. Then everyone is challenging themselves, not competing against each other."
+       ],
+       [
+        "Lily",
+        "What if we also do one group activity each weekend? Like a hike or a bike ride."
+       ],
+       [
+        "Sean",
+        "Good idea. It's more fun together. I can plan the first hike to Lynn Canyon."
+       ],
+       [
+        "Kim",
+        "Should there be a prize?"
+       ],
+       [
+        "Lily",
+        "Let's each put twenty dollars in. At the end of the month, whoever reaches their goal the most days chooses a restaurant, and we use the money for a group dinner."
+       ],
+       [
+        "Kim",
+        "Love it. I'll create a group chat where we can post our steps every evening."
+       ],
+       [
+        "Sean",
+        "And I'll send everyone the details about the hike."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What kind of challenge does Kim suggest?",
+        "opts": [
+         "A running race",
+         "A diet challenge",
+         "A weight-lifting contest",
+         "A step challenge"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is ten thousand steps hard for Lily?",
+        "opts": [
+         "She doesn't have a phone.",
+         "She has an injury.",
+         "She lives far from parks.",
+         "She has a desk job and a long commute."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Sean suggest about goals?",
+        "opts": [
+         "Everyone walks ten thousand steps.",
+         "Goals change every week.",
+         "Only one person sets the goal.",
+         "Each person increases their usual steps by twenty percent."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will they do each weekend?",
+        "opts": [
+         "A group activity",
+         "A cooking class",
+         "A team meeting",
+         "A competition"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where will the first hike be?",
+        "opts": [
+         "Lynn Canyon",
+         "Grouse Mountain",
+         "The beach",
+         "Stanley Park"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much will each person contribute?",
+        "opts": [
+         "Fifty dollars",
+         "Twenty dollars",
+         "Ten dollars",
+         "Nothing"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will the money be used for?",
+        "opts": [
+         "New running shoes",
+         "A donation",
+         "A group dinner",
+         "A gym membership"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Kim create?",
+        "opts": [
+         "A poster",
+         "A website",
+         "A spreadsheet",
+         "A group chat"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about charging tourists more than locals.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some museums and parks around the world charge tourists higher prices than local residents. Should Canadian attractions do the same? I'm joined by Pedro Alves, who manages a museum, and Aiko Tanaka, a tourism researcher."
+       ],
+       [
+        "Pedro",
+        "I think there's a strong argument for it. Local residents already support museums and parks through their taxes. Offering them a lower price is a way to say thank you and to encourage them to visit more often."
+       ],
+       [
+        "Aiko",
+        "I understand that, but it can create a bad impression for tourists. Visitors might feel they're being treated unfairly, and tourism is very important for many Canadian communities. If people feel they're being overcharged, they may choose other destinations."
+       ],
+       [
+        "Pedro",
+        "Most tourists understand. Many other countries do this, and the difference is usually small."
+       ],
+       [
+        "Aiko",
+        "That may be true for some, but it also raises practical questions. How do you check who is a local? Do people have to show ID? What about people who just moved here, or students from other provinces?"
+       ],
+       [
+        "Pedro",
+        "At our museum, residents simply show a driver's licence or a utility bill with a local address. It's quick."
+       ],
+       [
+        "Aiko",
+        "That works for some places. But I think a better approach is to offer free or discounted days for everyone, or annual passes, which locals naturally benefit from because they can visit often."
+       ],
+       [
+        "Pedro",
+        "Annual passes are a good idea. We actually sell many of them, and most buyers are local families."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Pedro's main argument?",
+        "opts": [
+         "Prices are too low.",
+         "Tourists have more money.",
+         "Residents already support attractions through taxes.",
+         "Museums need more visitors."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What concern does Aiko raise?",
+        "opts": [
+         "Museums will lose money.",
+         "Tourists may feel treated unfairly.",
+         "It is illegal.",
+         "Locals won't visit."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What practical question does Aiko ask?",
+        "opts": [
+         "Where to advertise",
+         "When to open",
+         "How to check who is a local",
+         "How much to charge"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How do residents prove they are local at Pedro's museum?",
+        "opts": [
+         "By answering questions",
+         "By showing a licence or utility bill",
+         "By booking online",
+         "By signing a form"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Aiko suggest as a better approach?",
+        "opts": [
+         "Charging only locals",
+         "Higher prices for everyone",
+         "Closing to tourists",
+         "Free days or annual passes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Pedro say about annual passes?",
+        "opts": [
+         "Nobody buys them.",
+         "They are too expensive.",
+         "Most buyers are local families.",
+         "Tourists buy most of them."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Student,",
+    "Your application for a parking permit at Riverside University has been approved. This permit allows you to park in Lot C, located behind the Science Building, from September 2 to April 30.",
+    "The cost of the permit is $420 for the academic year. Payment must be made through the student portal by August 25. If payment is not received by this date, your permit will be cancelled and offered to another student on the waiting list.",
+    "Once payment is received, a digital permit will be linked to your licence plate number. You do not need to display a paper permit in your car. Parking officers use cameras to check licence plates. If you change or rent a vehicle, you must update your plate number in the portal before parking, or you may receive a ticket.",
+    "Please note that Lot C is often full between 9:00 a.m. and noon. Having a permit does not guarantee a space. If Lot C is full, you may park in Lot E, near the stadium, which has more space. A free shuttle runs between Lot E and the main campus every fifteen minutes.",
+    "Students with disabilities who need accessible parking should contact the Accessibility Office.",
+    "Sincerely,",
+    "Parking Services",
+    "Riverside University"
+   ],
+   "resp": [
+    "Dear Parking Services,",
+    "Thank you for approving my parking permit. I will [7] the payment through the student portal this week.",
+    "I have a question. My car is currently being [8] at a garage after an accident, and it might not be ready until mid-September. In the meantime, I will be driving my mother's car. Should I [9] her licence plate to my account?",
+    "Also, I have classes at 9:30 a.m. every morning, so I'm worried that Lot C will often be [10]. How long does the shuttle from Lot E usually [11]?",
+    "Thank you,",
+    "Daniel Cho"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To offer a job",
+      "To confirm a parking permit and explain the rules",
+      "To cancel a permit",
+      "To announce new parking lots"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What happens if payment is not made by August 25?",
+     "opts": [
+      "The permit will be cancelled.",
+      "Nothing happens.",
+      "The student will get a ticket.",
+      "The price will increase."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How do parking officers check permits?",
+     "opts": [
+      "By using cameras to check licence plates",
+      "By asking drivers",
+      "By looking for a paper permit",
+      "By scanning student cards"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What must students do if they change vehicles?",
+     "opts": [
+      "Call parking services",
+      "Buy a new permit",
+      "Display a paper permit",
+      "Update their plate number in the portal"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should students do if Lot C is full?",
+     "opts": [
+      "Wait for a space",
+      "Go home",
+      "Park in Lot E",
+      "Park on the street"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What runs between Lot E and the main campus?",
+     "opts": [
+      "A bike share",
+      "A free shuttle",
+      "A paid bus",
+      "A train"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "lose",
+      "cancel",
+      "make",
+      "return"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "repaired",
+      "sold",
+      "built",
+      "washed"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "hide",
+      "sell",
+      "add",
+      "remove"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "free",
+      "closed",
+      "empty",
+      "full"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "take",
+      "cost",
+      "wait",
+      "run"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Happy Tails Dog Training — Classes</h3>\n<table><tr><th>Class</th><th>Age of dog</th><th>Length</th><th>Price</th><th>Day</th></tr>\n<tr><td>Puppy Basics</td><td>8–16 weeks</td><td>6 weeks</td><td>$180</td><td>Saturday 10 a.m.</td></tr>\n<tr><td>Basic Obedience</td><td>4 months+</td><td>8 weeks</td><td>$220</td><td>Tuesday 7 p.m.</td></tr>\n<tr><td>Leash Manners</td><td>6 months+</td><td>4 weeks</td><td>$120</td><td>Thursday 6 p.m.</td></tr>\n<tr><td>Private session</td><td>Any age</td><td>1 hour</td><td>$90</td><td>By appointment</td></tr>\n</table><p>All dogs must have up-to-date vaccines. Maximum 8 dogs per group class.<br>Bring treats and a 2-metre leash (no retractable leashes). Missed classes cannot be refunded.</p></div>",
+   "email": [
+    "Hi Nina,",
+    "We finally adopted a puppy! Max is ten weeks old, so he can join [1] on Saturday mornings.",
+    "The course lasts [2] and costs $180.",
+    "I need to bring treats and a regular leash, because [3] leashes are not allowed.",
+    "Since Max pulls a lot on walks, I might sign him up for Leash Manners later, but he has to be at least [4] old.",
+    "If he has any special problems, I could also book a [5] session.",
+    "Talk soon,",
+    "Carlos"
+   ],
+   "qs": [
+    {
+     "q": "Which class is held on Tuesday evenings?",
+     "opts": [
+      "Leash Manners",
+      "Private session",
+      "Basic Obedience",
+      "Puppy Basics"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is the maximum number of dogs in a group class?",
+     "opts": [
+      "4",
+      "8",
+      "10",
+      "6"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How much would two private sessions cost?",
+     "opts": [
+      "$180",
+      "$120",
+      "$220",
+      "$90"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Private",
+      "Puppy Basics",
+      "Leash Manners",
+      "Basic Obedience"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "4 weeks",
+      "10 weeks",
+      "6 weeks",
+      "8 weeks"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "leather",
+      "retractable",
+      "red",
+      "short"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "8 weeks",
+      "4 months",
+      "6 months",
+      "1 year"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "weekend",
+      "private",
+      "group",
+      "free"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. In Canada's far north, fresh fruit and vegetables are extremely expensive. Most food must be flown in from the south, and a head of lettuce can cost more than ten dollars in some communities. As a result, many families have difficulty eating a healthy diet.",
+    "B. To address this problem, several northern communities have started growing their own food in greenhouses. In Inuvik, in the Northwest Territories, an old hockey arena was turned into a community greenhouse, where residents rent garden plots and grow vegetables in summer.",
+    "C. Some projects use new technology. Shipping containers have been converted into high-tech farms, using LED lights and controlled temperatures to grow lettuce, herbs, and kale all year round, even during the dark winter months. These systems use much less water than traditional farming.",
+    "D. These projects face challenges, including the high cost of electricity and the need for trained workers. However, they also create jobs, teach young people new skills, and help communities become less dependent on expensive imported food."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Food in the north is expensive because it is flown in.",
+     "ans": "A"
+    },
+    {
+     "s": "An old arena became a greenhouse.",
+     "ans": "B"
+    },
+    {
+     "s": "Some farms are built inside shipping containers.",
+     "ans": "C"
+    },
+    {
+     "s": "Electricity costs are a challenge.",
+     "ans": "D"
+    },
+    {
+     "s": "Some systems grow food even in winter.",
+     "ans": "C"
+    },
+    {
+     "s": "Residents can rent plots to grow vegetables.",
+     "ans": "B"
+    },
+    {
+     "s": "The projects create jobs and teach skills.",
+     "ans": "D"
+    },
+    {
+     "s": "Some families struggle to eat healthy food.",
+     "ans": "A"
+    },
+    {
+     "s": "Northern greenhouses mostly grow tropical fruit.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Return of Mending",
+    "For years, when clothes got a hole or lost a button, many people simply threw them away and bought something new. Cheap \"fast fashion\" made replacing clothes easier than fixing them. But a growing number of Canadians are rediscovering the old skill of mending.",
+    "Part of the reason is environmental. The fashion industry produces huge amounts of waste, and millions of tonnes of clothing end up in landfills every year. Repairing clothes helps them last longer and reduces the need to buy new ones.",
+    "Mending has also become a creative trend. \"Visible mending\" uses bright thread or colourful patches to repair clothes in a way that stands out, rather than hiding the repair. Many people share photos of their mended jeans and sweaters on social media, turning repairs into a kind of art.",
+    "Workshops on sewing and mending are popular at libraries and community centres, and some repair cafés offer free help. Many participants say they find mending relaxing, like a form of meditation.",
+    "However, some experts say that mending alone won't solve the problem. \"We also need to buy fewer, better-quality clothes,\" says sustainability researcher Dr. Emma Clarke. \"Clothes that are made well are much easier to repair.\""
+   ],
+   "comment": [
+    "I took a mending workshop at my local library last month, and I [6] it. I had a pile of clothes with small holes that I was going to [7] away. Now I've fixed most of them. I even repaired my favourite jeans with a bright yellow patch, and my friends think it looks [8]. I agree with Dr. Clarke, though. Some of my cheap shirts were too thin to [9]. From now on, I'm going to buy fewer clothes but [10] quality."
+   ],
+   "qs": [
+    {
+     "q": "Why did many people stop mending clothes?",
+     "opts": [
+      "Sewing machines became expensive.",
+      "Cheap fashion made replacing clothes easy.",
+      "Clothes became stronger.",
+      "Schools stopped teaching it."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one environmental reason for mending?",
+     "opts": [
+      "It reduces water pollution from washing.",
+      "It supports farmers.",
+      "It reduces clothing waste in landfills.",
+      "It saves electricity."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is \"visible mending\"?",
+     "opts": [
+      "Using a sewing machine",
+      "Hiding repairs completely",
+      "Repairing clothes in a way that stands out",
+      "Buying new clothes"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Where are mending workshops offered?",
+     "opts": [
+      "In universities",
+      "Only in clothing stores",
+      "At libraries and community centres",
+      "Only online"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Dr. Clarke recommend?",
+     "opts": [
+      "Never buying new clothes",
+      "Buying fewer, better-quality clothes",
+      "Mending all clothes",
+      "Wearing only second-hand clothing"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "missed",
+      "hated",
+      "loved",
+      "forgot"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "give",
+      "put",
+      "sell",
+      "throw"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "ugly",
+      "cool",
+      "strange",
+      "old"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "buy",
+      "repair",
+      "wear",
+      "wash"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "faster",
+      "better",
+      "lower",
+      "cheaper"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your purchase.",
+    "Describe the problems with the car.",
+    "Say what you want the dealership to do."
+   ],
+   "title": "A Problem with a Used Car",
+   "info": "You bought a used car from a dealership three weeks ago. Since then, a warning light has come on, and the car is making a strange noise.",
+   "task": "Write an email to the dealership manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Petrov,\nI am writing about the 2019 Mazda 3 that I purchased from your dealership, Valley Auto Sales, on March 2. I paid $17,500 for the car, and I was told that it had passed a full safety inspection and was in excellent condition. The salesperson, Kevin, also said it came with a 90-day limited warranty.\nUnfortunately, about two weeks after I bought the car, the \"check engine\" light came on. A few days later, the car started making a loud knocking noise when I accelerate, especially on the highway. I am worried that there may be a serious engine problem, and I no longer feel safe driving the car, especially with my children.\nSince the car is still under your 90-day warranty, I would like you to inspect it and repair the problem at no cost to me. I would also appreciate it if you could provide a loaner car while mine is being repaired, as I need a vehicle to get to work every day. If the problem cannot be fixed, I would like to discuss returning the car for a full refund.\nPlease contact me at 403-555-0128 to arrange a time.\nSincerely,\nMaria Fernandez"
+  },
+  "t2": {
+   "title": "Weekend Street Use",
+   "info": "Your neighbourhood association wants to use the main street in new ways on weekends. Residents are asked to choose between two options.",
+   "options": [
+    "A weekly Saturday street market with local vendors and food.",
+    "\"Car-free Sundays,\" when the main street is closed to cars for walking, cycling, and play."
+   ],
+   "sample": "I would choose Option B, car-free Sundays.\nMy main reason is that it would give everyone a safe and free space to enjoy the street. Families could let their children ride bikes and scooters without worrying about traffic, seniors could walk comfortably, and people could simply meet their neighbours outside. Unlike a market, which is mainly about shopping, car-free Sundays would welcome everyone, whether they have money to spend or not.\nSecond, car-free Sundays would encourage people to be more active and help the environment. Fewer cars would mean less noise and pollution, even if only for one day a week. Many cities, such as Bogotá and Montreal, have similar programs that have become very popular.\nI understand that a street market would support local businesses and bring visitors to the area, which is also important. However, local shops could also benefit from car-free Sundays, since more people would be walking past their stores. Shops could even set up tables outside. For these reasons, I believe car-free Sundays are the best choice for our neighbourhood."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours always feels disorganized at work and often misses deadlines. Give your friend some advice.",
+   "sample": "I understand, it's easy to feel overwhelmed. Here are a few things that really help me. First, write everything down. Don't try to remember all your tasks. Use one place, like a notebook or an app, and add every task and deadline as soon as you hear about it. Second, plan your day the evening before or first thing in the morning. Choose the three most important tasks and do those first, before checking emails. Third, break big projects into smaller steps with mini-deadlines, so they don't feel so scary. Fourth, set reminders in your calendar a few days before each deadline, not just on the day. And try to reduce distractions. Turn off notifications when you need to focus, and maybe use headphones. Finally, if you have too much work, talk to your manager. It's better to ask for help early than to miss a deadline later."
+  },
+  "t2": {
+   "text": "Talk about the most beautiful place you have ever visited. Describe it and explain why it was special.",
+   "sample": "The most beautiful place I've ever visited is Moraine Lake in Banff National Park. I went there three summers ago with my best friend. We woke up at four in the morning to arrive before sunrise, because we'd heard it gets very crowded. When we got there, it was still dark and cold, and only a few people were there. Slowly, the sun started rising over the mountains, and the light hit the water. The lake was an incredible turquoise colour, almost unreal, and the ten mountain peaks around it were reflected perfectly in the water. Everything was completely silent. We sat on the rocks with hot coffee and just watched for an hour. It felt peaceful and magical. What made it special was not only the view but also sharing it with my friend after a difficult year. I still have the photo on my desk, and it reminds me how beautiful Canada is."
+  },
+  "t3": {
+   "scene": {
+    "bg": "beach",
+    "items": [
+     {
+      "e": "⛴️",
+      "x": 50.0,
+      "y": 34.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🌊",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🤝‍🧑",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 66.0,
+      "y": 50.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🦅",
+      "x": 80.0,
+      "y": 10.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🏝️",
+      "x": 88.0,
+      "y": 40.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "☀️",
+      "x": 12.0,
+      "y": 8.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a ferry crossing the water on a sunny day. In the middle of the picture, there's a large ferry, and on the deck, you can see some passengers. On the left side, there's a couple standing together, probably enjoying the view and the fresh air. On the right side, there's a child looking out over the water, maybe excited to see the island in the distance. In the top right corner, there's an eagle flying in the sky, and further right, there's a small island with trees. The sun is shining in the top left corner, and the water looks calm. Overall, it looks like a relaxing trip. The passengers seem to be enjoying the beautiful scenery, and I imagine they might be travelling to the island for a holiday or a day trip."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "☂️",
+      "x": 40.0,
+      "y": 34.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧍‍♀️",
+      "x": 40.0,
+      "y": 52.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "💨",
+      "x": 70.0,
+      "y": 36.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌧️",
+      "x": 50.0,
+      "y": 8.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🏢",
+      "x": 86.0,
+      "y": 30.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is walking down the street in the rain, holding an umbrella. On the right side, I can see strong wind blowing toward her, and it's raining heavily. I think a strong gust of wind will hit her umbrella and turn it inside out, or maybe even pull it out of her hands. The umbrella might fly down the street, and she'll have to chase after it. Without the umbrella, she'll get completely wet in a few seconds. She'll probably feel frustrated, but she might also laugh at the situation. Then she'll probably run to the building on the right to stand under the entrance and wait for the rain and wind to calm down. She might decide to buy a stronger umbrella, or wear a raincoat next time."
+  },
+  "t5": {
+   "scenario": "Your family wants to go camping for a week this summer. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Buy a Tent",
+    "desc": "Buy a large family tent and camping gear for about $600. You can use it for many years."
+   },
+   "b": {
+    "name": "Rent a Cabin",
+    "desc": "Rent a basic cabin at the campground for $700 for the week. No gear needed."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know renting a cabin sounds comfortable, but I think we should buy a tent and gear this year. First, it's a long-term investment. The tent and gear cost about six hundred dollars, but we can use them for many years. The cabin is seven hundred dollars for just one week, and next year we'd have to pay again. After two summers, the tent will have saved us a lot of money. Second, a tent gives us more freedom. We could camp at many different parks, not just the ones with cabins, and we could go for a weekend whenever we want. Third, the kids would love sleeping in a tent. It's more of an adventure, and it's a real camping experience. I know you're worried about rain, but the tent I found is fully waterproof and has a big covered area. And if the weather's terrible, we can always drive into town for a few hours."
+  },
+  "t6": {
+   "situation": "Your landlord has told you that your rent will increase by twenty percent next month. You think this is too much, and it would be very difficult for you to pay.",
+   "a": "Talk to your landlord about the rent increase.",
+   "b": "Talk to a tenant advice centre about your rights.",
+   "sample": "Hi, Mr. Lawson, thanks for meeting with me. I wanted to talk to you about the rent increase you mentioned. I've really enjoyed living here for the past four years, and I think I've been a good tenant. I always pay on time, and I take good care of the apartment. But a twenty percent increase would be very difficult for me. That's over three hundred dollars more a month, and my salary hasn't increased that much. I also checked, and I believe the provincial rules limit how much rent can go up each year for existing tenants, and it's much lower than twenty percent. I'd really like to stay here, so I was hoping we could agree on an increase within the legal limit. I'd also be willing to sign a longer lease if that helps you. Could we discuss this and find a solution that works for both of us?"
+  },
+  "t7": {
+   "q": "Some people think restaurants should serve smaller portions to help people eat more healthily. Others think customers should decide how much to eat. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, restaurants should offer smaller portion options, but customers should still be able to choose. My first reason is health. Restaurant portions in North America have become very large, often two or three times what a person needs. Many people feel they should finish their plate, so they eat too much, which can lead to weight gain and other health problems. Second, smaller portions would reduce food waste. A lot of food is thrown away every day because portions are too big. Third, offering different sizes could help customers save money, because they could pay less for a smaller meal. However, I don't think restaurants should force everyone to eat smaller portions. Some people are very active or very hungry, and they should be able to order a bigger meal. So I think the best solution is to offer both regular and smaller sizes, so customers can decide."
+  },
+  "t8": {
+   "text": "Your friend's toaster is broken, and they want something that can also bake small meals. You found the appliance below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🔲",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🍞",
+      "x": 76.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the appliance store, and I found something better than a regular toaster for you. It's a toaster oven, about the size of a large microwave, so it would fit on your counter. It's black and stainless steel with a glass door in the front, so you can see the food cooking. Inside, there's room for six slices of bread or even a small pizza or a whole chicken. It has several functions: toast, bake, broil, and air fry, so you can make crispy fries without much oil. On the front, there are three knobs to set the temperature, the timer and the cooking mode. It comes with a baking tray, a wire rack and an air-fry basket. There's also a tray at the bottom that slides out, so it's easy to clean the crumbs. It costs one hundred and fifty-nine dollars, but it's on sale this week for one twenty-nine. What do you think?"
+  }
+ }
+}

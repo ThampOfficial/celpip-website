@@ -1,0 +1,1292 @@
+{
+ "id": "t37",
+ "title": "Practice Test 37",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "M",
+  "Hana": "F",
+  "Ryan": "M",
+  "Leila": "F",
+  "Guide": "M",
+  "Reporter": "F",
+  "Mo": "M",
+  "Tess": "F",
+  "Kai": "M",
+  "Host": "M",
+  "Erin": "F",
+  "Sam": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a clerk at a print shop.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Hi there. How can I help you?"
+       ],
+       [
+        "Hana",
+        "Hi. I'm getting married in August, and I'd like to order wedding invitations."
+       ],
+       [
+        "Clerk",
+        "Congratulations! Do you have a design already, or would you like to choose one of ours?"
+       ],
+       [
+        "Hana",
+        "My sister designed one on her computer. I have the file on a USB key."
+       ],
+       [
+        "Clerk",
+        "Perfect. Let me open it. It looks lovely. How many invitations do you need?"
+       ],
+       [
+        "Hana",
+        "About one hundred and twenty."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman at the print shop?",
+        "opts": [
+         "To print a poster",
+         "To make business cards",
+         "To order wedding invitations",
+         "To print photos"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who designed the invitation?",
+        "opts": [
+         "Her fiancé",
+         "A designer",
+         "The clerk",
+         "Her sister"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many invitations does she need?",
+        "opts": [
+         "About twelve",
+         "About one hundred and twenty",
+         "About two hundred",
+         "About fifty"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "We have two types of paper. Standard card stock is one dollar fifty per invitation. Premium paper, which is thicker and has a soft texture, is two fifty each."
+       ],
+       [
+        "Hana",
+        "The premium paper feels much nicer. I'll take that."
+       ],
+       [
+        "Clerk",
+        "Great. Would you like matching envelopes? They're thirty cents each."
+       ],
+       [
+        "Hana",
+        "Yes, please. And could you also print small cards for people to reply?"
+       ],
+       [
+        "Clerk",
+        "Sure. Reply cards are fifty cents each. If you'd like, we can also print the guests' addresses on the envelopes for an extra twenty dollars. It saves a lot of time."
+       ],
+       [
+        "Hana",
+        "That would be amazing. I have the addresses in a spreadsheet."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Which paper does the woman choose?",
+        "opts": [
+         "Glossy paper",
+         "Recycled paper",
+         "Premium paper",
+         "Standard card stock"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the clerk offer to print on envelopes?",
+        "opts": [
+         "The wedding date",
+         "Guests' addresses",
+         "A photo",
+         "A map"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How does the woman have the guests' addresses?",
+        "opts": [
+         "In a spreadsheet",
+         "In an email",
+         "In her phone",
+         "On paper"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Hana",
+        "How long will it take?"
+       ],
+       [
+        "Clerk",
+        "We'll send you a printed sample first, within two days. Once you approve it, the full order takes about one week."
+       ],
+       [
+        "Hana",
+        "That's perfect. I want to mail them by the end of the month."
+       ],
+       [
+        "Clerk",
+        "Then you have plenty of time. We'll need a fifty percent deposit today."
+       ],
+       [
+        "Hana",
+        "No problem."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will the shop send first?",
+        "opts": [
+         "A printed sample",
+         "A design proposal",
+         "The full order",
+         "A bill"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long will the full order take after approval?",
+        "opts": [
+         "About one week",
+         "Three weeks",
+         "Two days",
+         "One month"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Leila",
+        "Hi, Ryan! Wow, your house looks amazing. You've really gone all out for Halloween this year."
+       ],
+       [
+        "Ryan",
+        "Thanks! The kids helped me set up the skeletons and the lights last weekend. We're going to have a fog machine too."
+       ],
+       [
+        "Leila",
+        "That's fantastic. Are you expecting a lot of trick-or-treaters?"
+       ],
+       [
+        "Ryan",
+        "Last year, we had over two hundred. I ran out of candy by seven-thirty."
+       ],
+       [
+        "Leila",
+        "Two hundred? Wow. I only had about fifty, but I live on the side street."
+       ],
+       [
+        "Ryan",
+        "This year, I bought double. I'm also going to have a bowl of non-food treats, like stickers and glow sticks, for kids with allergies."
+       ],
+       [
+        "Leila",
+        "That's thoughtful. I've heard that some families put a teal pumpkin outside to show they have allergy-friendly treats."
+       ],
+       [
+        "Ryan",
+        "Oh, I didn't know that. I'll paint one tonight."
+       ],
+       [
+        "Leila",
+        "Do you need help on the night? My kids are teenagers now and don't go trick-or-treating anymore."
+       ],
+       [
+        "Ryan",
+        "Actually, yes. Could you give out candy while I take my youngest around the block?"
+       ],
+       [
+        "Leila",
+        "Of course. I'll come over at six."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Ryan doing for Halloween?",
+        "opts": [
+         "Decorating his house",
+         "Taking a trip",
+         "Working late",
+         "Hosting a party"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many trick-or-treaters did Ryan have last year?",
+        "opts": [
+         "About thirty",
+         "About one hundred",
+         "About fifty",
+         "Over two hundred"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why will Ryan offer stickers and glow sticks?",
+        "opts": [
+         "For children with allergies",
+         "Because he ran out of candy",
+         "Because candy is expensive",
+         "Because children prefer them"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does a teal pumpkin show?",
+        "opts": [
+         "That candy is free",
+         "That allergy-friendly treats are available",
+         "That a party is happening",
+         "That the house is closed"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Leila do on Halloween night?",
+        "opts": [
+         "Take her children trick-or-treating",
+         "Decorate her house",
+         "Stay home",
+         "Give out candy at Ryan's house"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking at a railway museum.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Guide",
+        "Good afternoon, and welcome to the Prairie Railway Museum. I'm Sam, and I worked on the railway for thirty-five years before I retired and started volunteering here."
+       ],
+       [
+        "Guide",
+        "The railway played a huge role in Canadian history. When the Canadian Pacific Railway was completed in 1885, it connected the country from coast to coast. Thousands of workers, including many Chinese labourers, built it, often in extremely dangerous conditions."
+       ],
+       [
+        "Guide",
+        "Our museum has twelve restored trains. The highlight is the steam locomotive outside, built in 1912. Visitors can climb into the engineer's cabin, but please hold the railings, because the steps are steep."
+       ],
+       [
+        "Guide",
+        "Inside the station building, you'll find old tickets, uniforms, and photographs. There's also a model railway that children can operate with a button."
+       ],
+       [
+        "Guide",
+        "On Saturdays in summer, we run a short train ride on a two-kilometre track. Tickets are five dollars, and the ride lasts about twenty minutes."
+       ],
+       [
+        "Guide",
+        "The station café serves lunch, and our gift shop has books about railway history. Please don't walk on the tracks outside the marked paths, as some trains are moved for maintenance during the day."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did the guide do before volunteering?",
+        "opts": [
+         "He was a teacher.",
+         "He built model trains.",
+         "He worked on the railway.",
+         "He was a historian."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When was the Canadian Pacific Railway completed?",
+        "opts": [
+         "In 1885",
+         "In 1912",
+         "In 1935",
+         "In 1867"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can visitors do on the steam locomotive?",
+        "opts": [
+         "Take photos only from outside",
+         "Drive it",
+         "Climb into the engineer's cabin",
+         "Ride it to another town"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What can children operate?",
+        "opts": [
+         "A model railway",
+         "A real train",
+         "A steam whistle",
+         "A ticket machine"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When is the short train ride available?",
+        "opts": [
+         "Only on holidays",
+         "Every day",
+         "In winter",
+         "On Saturdays in summer"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why shouldn't visitors walk on the tracks?",
+        "opts": [
+         "Photos are not allowed.",
+         "The tracks are hot.",
+         "It damages the tracks.",
+         "Some trains are moved during the day."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "The federal government has announced the creation of a new national park in the Northwest Territories, protecting about fourteen thousand square kilometres of forest, lakes, and rivers."
+       ],
+       [
+        "Reporter",
+        "The park was created in partnership with local First Nations communities, who will share in managing the land. Indigenous guardians will monitor wildlife and teach visitors about the land's history and culture."
+       ],
+       [
+        "Reporter",
+        "The area is home to caribou, wolves, moose, and many species of birds. Scientists say it is an important habitat for animals that are affected by climate change."
+       ],
+       [
+        "Reporter",
+        "Unlike many national parks, there will be few roads. Most visitors will arrive by small plane or canoe, which will limit the number of tourists and protect the environment."
+       ],
+       [
+        "Reporter",
+        "Local leaders say the park will also create jobs in tourism and conservation for nearby communities."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has the government announced?",
+        "opts": [
+         "A new city",
+         "A new highway",
+         "A new airport",
+         "A new national park"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who will help manage the park?",
+        "opts": [
+         "The army",
+         "A private company",
+         "Tourists",
+         "Local First Nations communities"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Indigenous guardians do?",
+        "opts": [
+         "Build roads",
+         "Monitor wildlife and teach visitors",
+         "Sell tickets",
+         "Fish commercially"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How will most visitors arrive?",
+        "opts": [
+         "By train",
+         "By car",
+         "By bus",
+         "By small plane or canoe"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is one benefit for local communities?",
+        "opts": [
+         "Free housing",
+         "A new hospital",
+         "Lower taxes",
+         "Jobs in tourism and conservation"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a group gift for a friend's new baby.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Tess",
+        "So Nadia had her baby on Sunday! A little girl. We should get her something from the group."
+       ],
+       [
+        "Mo",
+        "Definitely. What do new parents actually need? I don't want to buy another stuffed animal she'll never use."
+       ],
+       [
+        "Kai",
+        "My sister just had a baby, and she said the most useful thing was meals. They were too tired to cook for the first few weeks."
+       ],
+       [
+        "Tess",
+        "That's a great idea. We could organize a meal train, where each of us brings dinner on a different night."
+       ],
+       [
+        "Mo",
+        "I'd love that, but I'm a terrible cook."
+       ],
+       [
+        "Kai",
+        "You could order takeout and have it delivered. That counts!"
+       ],
+       [
+        "Tess",
+        "And we could also buy a gift card for a food delivery app, so they can order whenever they want."
+       ],
+       [
+        "Mo",
+        "Okay, I'll contribute to the gift card. How much should we each put in?"
+       ],
+       [
+        "Kai",
+        "Maybe forty dollars each? With six of us, that's two hundred and forty dollars."
+       ],
+       [
+        "Tess",
+        "Good. And let's not all visit right away. New parents need rest. We should ask Nadia when she's ready for visitors."
+       ],
+       [
+        "Mo",
+        "Good point. I'll set up an online calendar for the meal train so we don't bring food on the same day."
+       ],
+       [
+        "Kai",
+        "And I'll buy the gift card and send Nadia a card from all of us."
+       ],
+       [
+        "Tess",
+        "Perfect. I'll message her husband to check if they have any food allergies."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why doesn't Mo want to buy a stuffed animal?",
+        "opts": [
+         "The baby is too young.",
+         "Nadia doesn't like them.",
+         "They are too expensive.",
+         "She thinks it won't be used."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What did Kai's sister find most useful?",
+        "opts": [
+         "Toys",
+         "Help with cleaning",
+         "Meals",
+         "Baby clothes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is a meal train?",
+        "opts": [
+         "A food delivery company",
+         "A cooking class",
+         "Each friend brings dinner on a different night",
+         "A restaurant on a train"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How will Mo help with meals?",
+        "opts": [
+         "By hiring a chef",
+         "By cooking dinner",
+         "By ordering takeout",
+         "By shopping for groceries"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much will they spend on the gift card altogether?",
+        "opts": [
+         "One hundred dollars",
+         "Forty dollars",
+         "Six hundred dollars",
+         "Two hundred and forty dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should the friends not visit right away?",
+        "opts": [
+         "New parents need rest.",
+         "The baby is in hospital.",
+         "Nadia is travelling.",
+         "They are busy."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Mo set up?",
+        "opts": [
+         "A party",
+         "An online calendar",
+         "A group chat",
+         "A fundraiser"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Tess check?",
+        "opts": [
+         "Their address",
+         "Whether they have food allergies",
+         "The baby's name",
+         "When they are home"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about self-driving cars.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Self-driving cars are being tested in several cities around the world. Will they make our roads safer? I'm joined by Erin Shaw, a transportation engineer, and Sam Patel, a professional driving instructor."
+       ],
+       [
+        "Erin",
+        "In the long term, I believe self-driving cars could prevent many accidents. Most crashes are caused by human error, like distracted driving, speeding, or driving while tired. A computer doesn't get tired or check its phone."
+       ],
+       [
+        "Sam",
+        "That's true in theory. But I've seen how complicated real driving is. Snowy roads, construction zones, and a child running after a ball are hard for any system to handle. Computers can make mistakes too, and when they do, who is responsible?"
+       ],
+       [
+        "Erin",
+        "That's an important legal question that governments still need to answer. As for difficult conditions, you're right that winter driving is a big challenge. Most testing so far has been in places with mild weather."
+       ],
+       [
+        "Sam",
+        "Another concern is jobs. Millions of people drive for a living: truck drivers, taxi drivers, delivery workers."
+       ],
+       [
+        "Erin",
+        "That will be a real change, and governments need to plan for it, maybe with retraining programs. But it will happen gradually, over many years."
+       ],
+       [
+        "Sam",
+        "I think there's also a middle ground. Many new cars already have safety features like automatic braking and lane assist. Those help drivers without replacing them."
+       ],
+       [
+        "Erin",
+        "I agree. Those features have already reduced accidents, and they'll keep improving."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Erin think self-driving cars could prevent accidents?",
+        "opts": [
+         "They drive faster.",
+         "Most crashes are caused by human error.",
+         "They are cheaper.",
+         "They are smaller."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern does Sam raise about real driving?",
+        "opts": [
+         "It includes many complicated situations.",
+         "It is boring for computers.",
+         "It is too slow.",
+         "It is too expensive."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What legal question is mentioned?",
+        "opts": [
+         "How fast they can go",
+         "Who is responsible when a computer makes a mistake",
+         "Who can buy self-driving cars",
+         "Where they can park"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where has most testing taken place, according to Erin?",
+        "opts": [
+         "In snowy regions",
+         "In places with mild weather",
+         "Only in Canada",
+         "In rural areas"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What other concern does Sam mention?",
+        "opts": [
+         "Higher fuel use",
+         "Job losses for drivers",
+         "More traffic",
+         "Noise pollution"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What middle ground do they agree on?",
+        "opts": [
+         "Requiring new licences",
+         "Banning self-driving cars",
+         "Allowing only self-driving trucks",
+         "Safety features that help drivers"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Valued Customer,",
+    "Westside Pharmacy is pleased to introduce our new automatic refill service. If you take medication regularly, we can now prepare your refills automatically before you run out.",
+    "Here's how it works. Once you sign up, our pharmacists will track when your prescriptions are due. About five days before you need a refill, we'll prepare your medication and send you a text message when it's ready to pick up. If you prefer, we can also deliver it to your home for free within the city.",
+    "If your prescription has no refills left, we will contact your doctor's office to request a renewal. Please note that some doctors may require an appointment before renewing certain medications.",
+    "You can stop or pause the service at any time, for example if you are travelling or if your doctor changes your medication. Simply call us or update your preferences on our website.",
+    "This service is free. You will only pay for your medication, as usual. If you have insurance, we will continue to bill your insurance company directly.",
+    "To sign up, please speak with any pharmacist or call us at 604-555-0167.",
+    "Sincerely,",
+    "The Westside Pharmacy Team"
+   ],
+   "resp": [
+    "Dear Westside Pharmacy,",
+    "I'm interested in your automatic refill service. I take two medications every day, and I often [7] to order my refills until I'm almost out.",
+    "I'd especially like to use the home delivery service, because I don't [8] a car, and the bus trip to the pharmacy takes almost forty minutes.",
+    "However, I'll be [9] my daughter in Ontario for three weeks in July. Could you please make sure my July refill is ready before I leave on June 28? I'd like to take enough medication with me.",
+    "Also, could you send the text messages to my daughter's phone as well? She helps me [10] my appointments.",
+    "Thank you for this [11] service.",
+    "Sincerely,",
+    "Harold Grant"
+   ],
+   "qs": [
+    {
+     "q": "What new service does the pharmacy offer?",
+     "opts": [
+      "Free medical exams",
+      "Vaccinations",
+      "Online doctor appointments",
+      "Automatic prescription refills"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When will customers receive a text message?",
+     "opts": [
+      "Every week",
+      "When their medication is ready",
+      "When their insurance changes",
+      "When they need a doctor"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What will the pharmacy do if a prescription has no refills left?",
+     "opts": [
+      "Contact the doctor's office",
+      "Give a smaller amount",
+      "Cancel the service",
+      "Ask the customer to pay more"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "When might customers want to pause the service?",
+     "opts": [
+      "When travelling",
+      "Every month",
+      "When the price changes",
+      "When the pharmacy is busy"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much does the service cost?",
+     "opts": [
+      "Ten dollars per refill",
+      "It depends on the medication.",
+      "It is free.",
+      "Five dollars per month"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is offered within the city?",
+     "opts": [
+      "Discounts for seniors",
+      "Free parking",
+      "Free medication",
+      "Free home delivery"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "need",
+      "refuse",
+      "remember",
+      "forget"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "drive",
+      "sell",
+      "have",
+      "rent"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "leaving",
+      "visiting",
+      "calling",
+      "helping"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "pay",
+      "miss",
+      "cancel",
+      "organize"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "helpful",
+      "difficult",
+      "expensive",
+      "new"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Greater Valley Zoo — Annual Memberships</h3>\n<table><tr><th>Membership</th><th>Price</th><th>Includes</th></tr>\n<tr><td>Individual</td><td>$75</td><td>1 adult</td></tr>\n<tr><td>Couple</td><td>$130</td><td>2 adults at the same address</td></tr>\n<tr><td>Family</td><td>$165</td><td>2 adults + up to 4 children under 18</td></tr>\n<tr><td>Grandparent</td><td>$150</td><td>2 adults + up to 4 grandchildren</td></tr>\n<tr><td>Family Plus</td><td>$210</td><td>Family membership + 2 guest passes per visit</td></tr>\n</table><p>All members: free parking, 10% off at the gift shop and cafés, early entry on weekends (9 a.m.).<br>Single-day admission: adult $28, child (3–17) $18, under 3 free.</p></div>",
+   "email": [
+    "Hi Grandpa,",
+    "Thanks for offering to take the kids to the zoo this summer! I looked at the memberships, and I think the [1] membership would be perfect for you and Grandma. It costs $150 and includes up to four grandchildren.",
+    "If you go just three times, it will be cheaper than paying [2] for each adult every time.",
+    "Members can also enter early on weekends, at [3], before it gets crowded.",
+    "And parking is [4], so you won't have to pay every visit.",
+    "If you want to bring a friend, you could get the [5] membership instead, which includes two guest passes.",
+    "Love,",
+    "Megan"
+   ],
+   "qs": [
+    {
+     "q": "How much would a single-day visit cost for one adult and two children aged 5 and 2?",
+     "opts": [
+      "$46",
+      "$64",
+      "$36",
+      "$28"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What discount do members receive at the gift shop?",
+     "opts": [
+      "10%",
+      "20%",
+      "5%",
+      "15%"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who is included in a Couple membership?",
+     "opts": [
+      "Two adults at the same address",
+      "Two adults and one child",
+      "Any two adults",
+      "One adult and one child"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Grandparent",
+      "Family",
+      "Individual",
+      "Couple"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$75",
+      "$18",
+      "$150",
+      "$28"
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "10 a.m.",
+      "8 a.m.",
+      "9 a.m.",
+      "noon"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "discounted",
+      "$10",
+      "free",
+      "not available"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "Grandparent",
+      "Couple",
+      "Family",
+      "Family Plus"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every winter, Quebec City hosts the Carnaval de Québec, one of the largest winter festivals in the world. It began in 1894 and became an annual event in 1955. For about two weeks in late January and early February, the city celebrates the cold with parades, ice sculptures, and outdoor activities.",
+    "B. The festival's mascot is Bonhomme, a large snowman wearing a red hat and a traditional colourful belt called a ceinture fléchée. He lives in an ice palace built each year in front of the provincial parliament building, and he greets visitors at many events.",
+    "C. Visitors can enjoy many activities, such as snow slides, ice skating, dog sled rides, and snow baths, where brave participants roll in the snow wearing only swimsuits. One of the most famous events is the canoe race across the partly frozen St. Lawrence River, where teams push and paddle their canoes across ice and water.",
+    "D. To attend most events, visitors buy an \"effigy,\" a small plastic figure of Bonhomme that works as a ticket for the whole festival. The money raised helps pay for the festival. Many people collect the effigies from different years."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some participants roll in the snow in swimsuits.",
+     "ans": "C"
+    },
+    {
+     "s": "An ice palace is built every year.",
+     "ans": "B"
+    },
+    {
+     "s": "The festival first took place in the 1890s.",
+     "ans": "A"
+    },
+    {
+     "s": "A small figure is used as a festival ticket.",
+     "ans": "D"
+    },
+    {
+     "s": "Teams race canoes across a river with ice.",
+     "ans": "C"
+    },
+    {
+     "s": "The mascot wears a traditional belt.",
+     "ans": "B"
+    },
+    {
+     "s": "The festival lasts about two weeks.",
+     "ans": "A"
+    },
+    {
+     "s": "Some people collect the tickets from past years.",
+     "ans": "D"
+    },
+    {
+     "s": "The festival is held every summer.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Children Walk to School Alone?",
+    "A generation ago, most Canadian children walked or biked to school, often without an adult. Today, the situation is very different. Studies show that only about a quarter of Canadian children regularly walk to school, and many parents drive their children even when the school is close to home.",
+    "Parents give several reasons. Traffic has increased around schools, and many parents worry about dangerous drivers. Others are afraid of strangers, even though crimes against children by strangers are very rare. Busy schedules also play a role, as parents often drop children off on their way to work.",
+    "Experts say walking to school has important benefits. It helps children be physically active, which improves health and concentration in class. It also teaches independence and helps children learn about their neighbourhood and road safety.",
+    "Some communities are trying to make walking easier and safer. \"Walking school buses,\" where a group of children walks together with an adult volunteer, are growing in popularity. Some cities have also added crossing guards, lower speed limits near schools, and better sidewalks.",
+    "Child safety expert Dr. Karen Fitzgerald suggests a gradual approach. \"Start by walking with your child and teaching them the route,\" she says. \"As they show they can follow safety rules, give them more independence. Most children are ready to walk short distances alone by around age nine or ten.\""
+   ],
+   "comment": [
+    "I walked to school alone from the age of seven, but I drive my own children every day. After reading this article, I [6] that I'm probably more worried than I need to be. Our school is only a ten-minute [7] away. Starting next week, I'll walk with my nine-year-old daughter and teach her the [8]. Our neighbourhood also has a walking school bus, so she could [9] that group in the mornings. I think it would make her more [10]."
+   ],
+   "qs": [
+    {
+     "q": "How many Canadian children regularly walk to school, according to studies?",
+     "opts": [
+      "Most children",
+      "Almost none",
+      "About half",
+      "About a quarter"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is one reason parents drive their children?",
+     "opts": [
+      "Children prefer cars",
+      "Concern about traffic",
+      "Schools are very far away",
+      "Schools require it"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What benefit of walking is mentioned?",
+     "opts": [
+      "It saves money on gas.",
+      "It helps children make new friends online.",
+      "It improves concentration in class.",
+      "It makes children sleep less."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is a \"walking school bus\"?",
+     "opts": [
+      "A bicycle group",
+      "A bus that drives slowly",
+      "A school bus for older students",
+      "A group of children walking with an adult"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Dr. Fitzgerald suggest?",
+     "opts": [
+      "Never letting children walk alone",
+      "Always driving children",
+      "Gradually giving children more independence",
+      "Letting young children walk alone immediately"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "denied",
+      "forgot",
+      "complained",
+      "realized"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "walk",
+      "drive",
+      "flight",
+      "ride"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "homework",
+      "rules of math",
+      "names",
+      "route"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "avoid",
+      "join",
+      "stop",
+      "lead"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "independent",
+      "tired",
+      "nervous",
+      "lonely"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your account and the bill.",
+    "Explain why you think there is a mistake.",
+    "Say what you want the company to do."
+   ],
+   "title": "A High Electricity Bill",
+   "info": "You recently received your electricity bill, and the amount is much higher than usual. You don't think your electricity use has changed.",
+   "task": "Write an email to your electricity company in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service,\nI am writing about my electricity bill for the period from January 1 to February 28. My account number is BH-7718203, and the bill is for my apartment at 22 Willow Street, Unit 5. The total amount is $412, which is almost three times higher than my usual bill of about $140 for the same period.\nI believe there may be a mistake. My electricity use has not changed. I live alone, I work outside the home during the day, and I have not bought any new appliances. In fact, I was away on vacation for two weeks in February, so I actually used less electricity than usual. I also noticed that the bill says the meter reading was \"estimated,\" not actual.\nI would like you to check my meter and send someone to take an actual reading. If the bill was based on an incorrect estimate, please correct it and send me a new bill. I would also appreciate it if you could delay the payment due date until the problem is resolved, so I do not have to pay a late fee.\nThank you for your attention. I look forward to your response.\nSincerely,\nSofia Romano"
+  },
+  "t2": {
+   "title": "Neighbourhood Safety Funds",
+   "info": "Your neighbourhood association has collected money to improve safety in the area. Residents are asked to choose between two options.",
+   "options": [
+    "Hire a private security company to patrol the neighbourhood at night.",
+    "Install more street lights and motion-sensor lights in parks and pathways."
+   ],
+   "sample": "I would choose Option B, installing more street lights and motion-sensor lights.\nMy first reason is that better lighting is a long-term solution. Once the lights are installed, they will work every night for many years with low costs. A security patrol, on the other hand, would require paying the company every month, and the money we have collected would only last a short time.\nSecond, lighting makes everyone feel safer at all times, not just when a patrol happens to pass by. Many residents walk home from the bus stop after dark, especially in winter, and some of our paths and parks are completely dark. Good lighting would help people see where they are going and discourage crime, since people are less likely to commit crimes in well-lit areas.\nI understand that a security patrol could respond quickly to problems and might make some residents feel more protected. However, the police already patrol our area, and residents can report concerns to them. For these reasons, I believe more lighting is the most effective and affordable choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is spending too much money on groceries. Give your friend some advice.",
+   "sample": "Grocery prices are really high these days, so here are some tips that help me. First, plan your meals for the week before you go shopping, and make a list. Then only buy what's on the list. It stops you from buying things on impulse. Second, never shop when you're hungry, because you'll buy more snacks and treats. Third, compare prices per kilogram or per unit, not just the total price. Sometimes the bigger package is cheaper, and sometimes it isn't. Store brands are often just as good as name brands and much cheaper. Fourth, check the weekly flyers or apps for sales, and plan some meals around what's on special. Buying fruit and vegetables that are in season also saves money. And finally, try to waste less. Use leftovers for lunches, freeze bread before it goes stale, and cook big batches of soup or chili that you can freeze. You'll notice the difference quickly."
+  },
+  "t2": {
+   "text": "Talk about a time when you taught someone how to do something. Describe what happened.",
+   "sample": "Last year, I taught my seventy-year-old father how to use video calls on his tablet. My parents live in Mexico, and my father always said technology was \"too complicated\" for him. During the pandemic, I really wanted to see them more often, so when I visited, I decided to spend a few days teaching him. I started very simply. I showed him how to turn on the tablet, open the app and answer a call. I wrote the steps on a card in big letters and stuck it next to his chair. We practised every day. He got frustrated sometimes, especially when he pressed the wrong button, but I stayed patient and encouraged him. By the end of the week, he could call me by himself. Now we have a video call every Sunday, and he even calls his sisters. He's very proud of himself, and I'm proud of him too."
+  },
+  "t3": {
+   "scene": {
+    "bg": "indoor",
+    "items": [
+     {
+      "e": "🐩",
+      "x": 40.0,
+      "y": 46.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🛁",
+      "x": 40.0,
+      "y": 58.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🦱",
+      "x": 60.0,
+      "y": 44.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "✂️",
+      "x": 54.0,
+      "y": 40.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 82.0,
+      "y": 70.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🦴",
+      "x": 90.0,
+      "y": 80.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "🪧",
+      "x": 14.0,
+      "y": 16.0,
+      "s": 30.0,
+      "label": "Pet Spa"
+     }
+    ]
+   },
+   "sample": "This picture shows a pet grooming salon. In the top left corner, there's a sign that says \"Pet Spa.\" In the middle of the picture, there's a fluffy poodle standing in a bathtub, so it's probably getting a bath. Next to it, there's a groomer holding scissors, maybe about to trim the poodle's fur. On the right side, near the bottom, there's another dog waiting for its turn, and there's a bone next to it, maybe a treat to keep it calm. Overall, it looks like a busy but friendly place. The groomer seems experienced, and the dogs look relaxed. I think the owners will be happy to pick up their clean, well-groomed pets later in the day."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🧒",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👧",
+      "x": 44.0,
+      "y": 54.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "💧",
+      "x": 60.0,
+      "y": 72.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 84.0,
+      "y": 50.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "👗",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, two children are running happily through the park. They're wearing nice clothes, maybe because they're going to a party or a family event. Just in front of them, there's a big muddy puddle, and they're running straight toward it. On the right side, there's a woman, probably their mother, and she looks like she's calling to them. I think the children will jump right into the puddle, splashing mud all over their clean clothes. They'll probably laugh and think it's really fun. The mother will be upset, because they'll have to go home and change before the event. She might give them a lecture, but she might also laugh a little because they're having so much fun. Next time, she'll probably keep a closer eye on them until they arrive at the event."
+  },
+  "t5": {
+   "scenario": "Your teenage child wants a summer job. Two options have been offered. Choose the one you prefer for your child.",
+   "a": {
+    "name": "Grocery Store Cashier",
+    "desc": "$16 per hour, 25 hours per week. Indoor work, some evening shifts."
+   },
+   "b": {
+    "name": "Day Camp Counsellor",
+    "desc": "$15 per hour, 30 hours per week. Outdoor work with children, weekdays only."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know the grocery store pays a dollar more per hour, but I really think the camp counsellor job is better for Sam this summer. First, he'd actually earn more in total, because he'd work thirty hours instead of twenty-five. That's four hundred and fifty dollars a week compared to four hundred. Second, the schedule is much better. The camp is only on weekdays, so he'd have evenings and weekends free to see his friends and rest. The grocery store has evening shifts, and he'd probably have to work weekends too. Third, he loves working with kids, and he's talking about becoming a teacher one day. This experience would be great for his future applications, and he'd learn leadership and responsibility. And he'd be outside all summer, being active instead of standing behind a cash register. I think he'd be much happier at the camp."
+  },
+  "t6": {
+   "situation": "Your neighbour has asked you to sign a petition against a new community garden that is planned for your street. You actually support the garden.",
+   "a": "Talk to your neighbour and explain why you won't sign the petition.",
+   "b": "Talk to the city's community garden coordinator and express your support.",
+   "sample": "Hi, Mrs. Davis, thanks for bringing the petition over. I can see you care a lot about our street, and I respect that. But I'm not going to sign it, and I wanted to explain why. I actually think the community garden would be a good thing for our neighbourhood. A lot of people on our street live in apartments without yards, and this would give them a place to grow vegetables and meet neighbours. I've also heard it'll replace that empty lot that's always full of garbage. I understand your concerns about parking and noise, though. Maybe we could both go to the community meeting next week and ask the city about those issues. They might be able to add rules, like limited hours or bike racks instead of parking. I'd be happy to go with you. I hope we can still find a solution that works for everyone."
+  },
+  "t7": {
+   "q": "Some people think it is better to learn from books and teachers, while others believe experience is the best teacher. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, both are important, but experience is often the best teacher. My first reason is that some skills can only be learned by doing. You can read many books about swimming or driving, but you won't really learn until you get in the water or behind the wheel. The same is true for many jobs, like cooking or nursing. Second, we remember our experiences, especially our mistakes, much better than what we read. When I made a mistake at my first job, I learned a lesson I'll never forget. Third, experience teaches things that books can't, like how to deal with people, solve unexpected problems and stay calm under pressure. However, books and teachers give us an important foundation. They help us avoid dangerous mistakes and learn from other people's experiences. So the best approach is to learn the basics from books and teachers, and then build real skills through experience."
+  },
+  "t8": {
+   "text": "Your friend is going on a beach vacation and wants a portable speaker. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🔊",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🏖️",
+      "x": 78.0,
+      "y": 30.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, I'm at the electronics store, and I found a portable speaker that would be perfect for your beach trip. It's shaped like a small cylinder, about the size of a water bottle, so it's easy to fit in your beach bag. It comes in a few colours, and the one I'm looking at is bright orange, which would be easy to find in the sand. The outside is covered in rubber, so it's protected if you drop it. The best part is that it's completely waterproof. The box says it can even float in a pool. It connects to your phone by Bluetooth, and the sound is surprisingly loud and clear for its size. The battery lasts about twelve hours, and it charges with a regular USB cable. It also has a strap on one end, so you can hang it from your backpack or an umbrella. It costs seventy-nine dollars. Should I get it?"
+  }
+ }
+}

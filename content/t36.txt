@@ -1,0 +1,294 @@
+@title Practice Test 36
+@speakers Narrator:N Advisor:M Mei:F Jonas:M Kiera:F Host:F Reporter:M Dana:F Phil:M Rosa:F Presenter:F Doug:M Linda:F
+
+== L1
+#ctx You will hear a conversation between a woman and an advisor at a college admissions office.
+#sec
+Advisor: Good morning. How can I help you?
+Mei: Hi. I'm interested in the Early Childhood Education program, and I'd like to know about the admission requirements.
+Advisor: Sure. For that program, you need a high school diploma or equivalent, with English 12. Have you completed high school in Canada?
+Mei: No, I finished high school and university in China. I have a degree in psychology.
+Advisor: That's great experience. Since your education is from outside Canada, you'll need to have your documents assessed by a credential evaluation service. It usually takes four to six weeks.
+Mei: Okay. What about English? I've been in Canada for two years.
+#q What program is the woman interested in? | Early Childhood Education | Psychology | Nursing | Business
+#q Where did the woman complete her education? | In China | In Canada | In the United States | In Australia
+#q! How long does a credential evaluation usually take? | Four to six weeks | Two weeks | Six months | One week
+#sec
+Advisor: Applicants whose first language isn't English need to show their English level. You can submit a recent CELPIP or IELTS score. For this program, we require a CELPIP score of at least seven in each skill.
+Mei: I have a CELPIP score of eight from last year, but I'm not sure if it's still valid.
+Advisor: Scores are accepted for two years from the test date, so if you took it last year, it's still fine.
+Mei: Great. Is there anything else I need?
+Advisor: Because you'll be working with young children, you'll need a criminal record check before you start your practicum placements. Also, a first-aid certificate with infant CPR is required by the end of your first term.
+#q What CELPIP score is required for the program? | At least seven in each skill | At least eight overall | At least six in each skill | At least nine in speaking
+#q How long are test scores accepted? | Two years from the test date | One year | Five years | Forever
+#q What is required by the end of the first term? | A first-aid certificate with infant CPR | A criminal record check | A driver's licence | A university degree
+#sec
+Mei: When is the application deadline?
+Advisor: For the September intake, applications are due by February first. The program is very popular, so I'd recommend applying early. You can apply before your credential evaluation is finished, but it must be completed before we make a final decision.
+Mei: Thank you. That's really helpful.
+Advisor: You're welcome. Here's a checklist of everything you need.
+#q When is the application deadline for September? | February first | September first | January first | March first
+#q What can the woman do before her evaluation is finished? | Apply to the program | Start classes | Do her practicum | Take the final exam
+
+== L2
+#ctx You will hear a conversation between two friends.
+Kiera: Jonas, I've decided to try being vegetarian for a month.
+Jonas: Really? What made you decide that?
+Kiera: A few things. I watched a documentary about the environmental impact of meat, and my doctor said my cholesterol is a bit high.
+Jonas: That makes sense. But won't you miss meat?
+Kiera: Probably. That's why I'm starting with just one month. If it goes well, I'll continue.
+Jonas: How are you going to make sure you get enough protein?
+Kiera: I'm going to eat more beans, lentils, tofu, and eggs. I also bought a vegetarian cookbook.
+Jonas: My sister is vegetarian. She says the hardest part isn't cooking at home. It's eating out with friends, because some restaurants have only one or two options.
+Kiera: That's true. I'll check menus online before I go anywhere.
+Jonas: You know what? I'll try Meatless Mondays with you. I can't commit to a whole month, but one day a week is a start.
+Kiera: Great! We can try new recipes together.
+#q What is Kiera planning to do? | Be vegetarian for a month | Start a new diet with no sugar | Cook for her friends | Write a cookbook
+#q Why did Kiera make this decision? | Because of the environment and her health | Because her friend asked her | Because meat is too expensive | Because she doesn't like meat
+#q How will Kiera get enough protein? | By eating beans, lentils, tofu, and eggs | By taking supplements | By drinking protein shakes | By eating fish
+#q! What does Jonas's sister find hardest about being vegetarian? | Eating out with friends | Cooking at home | Finding recipes | Buying vegetables
+#q What will Jonas do? | Try Meatless Mondays | Become vegetarian for a month | Buy a cookbook | Visit his sister
+
+== L3
+#ctx You will hear a presenter at a science centre before a planetarium show.
+Presenter: Good afternoon, everyone, and welcome to the Starlight Planetarium! My name is Rosa, and I'll be your guide to the night sky today. Our show lasts about forty minutes.
+Presenter: Once the show begins, the room will become completely dark, like a clear night in the countryside. If you need to leave, please use the exit lights on the floor to guide you, and a staff member will help you.
+Presenter: Today, we'll explore the planets in our solar system and learn how to find some famous constellations, like the Big Dipper and Orion. You'll also see a simulation of what the sky looked like hundreds of years ago, before cities had electric lights.
+Presenter: Please don't use your phones during the show. Even a small screen is very bright in a dark room and can bother others.
+Presenter: The seats lean back, so you can look up comfortably at the dome. Children under six may find the dark room a little scary, so feel free to sit near the exit.
+Presenter: After the show, join us on the rooftop observation deck, where, if the sky is clear, we'll look through our telescopes at the moon and maybe Jupiter.
+#q How long does the show last? | About forty minutes | About an hour | About twenty minutes | Two hours
+#q How should people leave during the show? | By following lights on the floor | By using their phones | By asking a neighbour | By turning on the lights
+#q What will the show include? | A simulation of the sky hundreds of years ago | A visit to a real observatory | A movie about astronauts | A talk by a scientist
+#q Why should people not use their phones? | Screens are bright and bother others. | Phones don't work there. | It is a museum rule. | Photos damage the equipment.
+#q Why might young children want to sit near the exit? | They may find the dark room scary. | They might need the washroom. | The seats are smaller. | The exit is quieter.
+#q! What happens after the show if the sky is clear? | Visitors can look through telescopes. | Visitors can meet an astronaut. | A second show begins. | Visitors get a star map.
+
+== L4
+#ctx You will hear a news report.
+Reporter: The popular farmers' market in Saskatoon will stay open all winter this year, after moving into a renovated warehouse near the river.
+Reporter: For years, the outdoor market closed at the end of October, leaving local farmers without a place to sell their products during the cold months. The new building has space for about seventy vendors, heating, and a large seating area.
+Reporter: Vendors will sell winter vegetables like squash, potatoes, and carrots, as well as meat, cheese, baked goods, and crafts. There will also be live music on Saturday mornings.
+Reporter: The city provided a loan to help renovate the building, which the market will pay back over fifteen years.
+Reporter: Farmer Linda Novak, who sells eggs and honey, says the year-round market will make a big difference to her income. "In the past, I had to sell to grocery stores at much lower prices in winter," she said.
+#q What is new about the farmers' market? | It will stay open all winter. | It will close permanently. | It will move outdoors. | It will open only on weekends.
+#q Why did the market close in the past? | It was outdoors and the weather got cold. | There were not enough customers. | Farmers had nothing to sell. | The city ended the lease.
+#q! How many vendors can the new building hold? | About seventy | About fifteen | About seven | About seven hundred
+#q How did the city help? | It provided a loan for renovations. | It gave the building for free. | It hired the vendors. | It paid for the music.
+#q How will the market help Linda Novak? | She will earn more in winter. | She can stop working. | She will sell to grocery stores. | She can raise more chickens.
+
+== L5
+#ctx You will hear three teachers planning a school play.
+Dana: So, the grade six play is in March. We need to choose a story and start rehearsals soon.
+Phil: Last year, we did a very long play, and the kids got bored during rehearsals. Let's choose something shorter this year, maybe forty-five minutes.
+Rosa: Agreed. What if the students write the play themselves? They could work in groups and combine their ideas.
+Dana: That's a lovely idea, but it might take a long time. We only have eight weeks.
+Phil: We could give them a starting point, like a fairy tale, and they could change the ending or make it modern.
+Rosa: Yes! Like "Little Red Riding Hood," but set in a big city today.
+Dana: The kids would love that. How do we make sure everyone gets a part? Some students are very shy.
+Phil: Not everyone has to act. Some students can be in charge of costumes, sets, lights, or music.
+Rosa: Exactly. And we could have a narrator role for shy students who don't want to memorize lots of lines.
+Dana: Great. When should we rehearse?
+Phil: Lunchtime is hard because the kids want to play outside. What about Wednesday afternoons, during the art period?
+Rosa: That works. I'll talk to the art teacher.
+Dana: And I'll prepare a short story outline the students can start from.
+Phil: I'll ask the parent council for money for costumes.
+#q Why does Phil want a shorter play? | Students got bored with last year's long play. | The theatre is booked. | Parents asked for it. | There are fewer students.
+#q What does Rosa suggest? | Students write the play themselves | Hiring a director | Doing a musical | Using last year's play
+#q What concern does Dana have about Rosa's idea? | It might take too long. | Students won't be interested. | It is too expensive. | Parents won't like it.
+#q What starting point does Phil suggest? | A fairy tale | A movie | A history lesson | A song
+#q How can shy students take part? | By working on costumes, sets, or narrating | By staying home | By selling tickets only | By watching
+#q Why is lunchtime not good for rehearsals? | Students want to play outside. | Teachers eat lunch then. | The gym is used. | It is too short.
+#q What will Rosa do? | Talk to the art teacher | Write the outline | Ask for money | Make costumes
+#q What will Phil ask the parent council for? | Money for costumes | Volunteers for lights | A new stage | Snacks
+
+== L6
+#ctx You will hear a discussion on a radio program about testing older drivers.
+Host: In some provinces, drivers over a certain age must take regular tests to keep their licences. Should all provinces do this? I'm joined by Doug Hart, who represents a seniors' organization, and Dr. Linda Lin, a geriatric doctor.
+Doug: I understand the goal, but age alone is not a good reason to test someone. Many people in their eighties are excellent drivers, and many younger drivers are not. In fact, statistics show that young drivers between sixteen and twenty-four cause far more accidents than seniors.
+Linda: That's true. Most older drivers are safe, and they often limit their own driving, avoiding night driving or highways. But some health conditions that are more common with age, like dementia or vision problems, can affect driving without the person noticing.
+Doug: Then the solution should be based on health, not age. Doctors could report concerns, and those drivers could be tested.
+Linda: Doctors already do that in most provinces. But many people don't see their doctor regularly, and it can be very difficult for doctors to tell patients they shouldn't drive. It can damage the relationship.
+Doug: I also worry about what happens when seniors lose their licences. Especially in rural areas, there's often no public transit. People can become isolated very quickly.
+Linda: I completely agree. Any testing program should come with better transportation options, like community shuttles or volunteer drivers.
+Doug: If that support were in place, I'd be more open to some form of testing.
+#q What is Doug's main argument? | Age alone is not a good reason for testing. | Seniors should not drive. | Young drivers are safer. | Testing is too expensive.
+#q According to Doug, which group causes more accidents? | Young drivers | Seniors | Middle-aged drivers | Truck drivers
+#q What concern does Dr. Lin raise? | Some health conditions affect driving without people noticing. | Seniors drive too fast. | Older cars are unsafe. | Seniors refuse to drive at night.
+#q Why is it hard for doctors to report patients? | It can damage the doctor-patient relationship. | It is illegal. | It takes too much time. | Patients refuse tests.
+#q What worries Doug about seniors losing licences? | They may become isolated. | They will drive anyway. | Their insurance will rise. | They will move to cities.
+#q What does Dr. Lin say testing programs should include? | Better transportation options | Higher fees | Shorter tests | Fewer doctors
+
+== R1
+#passage
+Dear Families,
+Because of the heavy rain this week, the city has closed all grass fields at Westview Park until further notice. The fields are flooded in several places, and playing on them now would cause serious damage that could take months to repair.
+As a result, all games scheduled for this Saturday, October 12, have been cancelled. These games will be rescheduled at the end of the season, and the new schedule will be posted on our website by Wednesday.
+Practices for the under-ten and under-twelve teams will move indoors to the Glenwood School gym this week, from 6:00 to 7:30 p.m. on Tuesday and Thursday. Players should bring indoor running shoes with clean soles. Cleats are not allowed in the gym.
+Older teams, under-fourteen and above, will continue practising on the artificial turf field at Hillside Secondary, which is not affected by the rain.
+We understand that this is disappointing, especially for teams that were close to the playoffs. However, protecting the fields now means they will be in better condition for the rest of the season and next spring.
+Thank you for your patience.
+Westview Youth Soccer Association
+#q Why have the fields been closed? | They are flooded. | They are being renovated. | There was a storm warning. | They are used for an event.
+#q What will happen to Saturday's games? | They will be rescheduled at the end of the season. | They will be played indoors. | They are cancelled permanently. | They will be played next week.
+#q Where will under-ten teams practise this week? | In a school gym | At Hillside Secondary | At Westview Park | They will not practise.
+#q What should players bring to the gym? | Indoor running shoes | Cleats | Shin guards only | Water shoes
+#q Why can older teams keep practising? | Their field is artificial turf. | They play indoors. | Their games are not cancelled. | They play in another city.
+#q Why are the fields being protected now? | To keep them in good condition later | To save money | To reduce noise | To prepare for winter sports
+#resp
+Dear Soccer Association,
+Thank you for letting us know about the field closures. I [7] that protecting the fields is important.
+My son plays on the under-twelve team. He's [8] about practising indoors, but he only has soccer cleats and outdoor running shoes. Would it be okay if he [9] his outdoor shoes, as long as I clean them first?
+Also, I noticed that the new schedule will be posted by Wednesday. Our family is going [10] on November 2. Could you please let us know as soon as possible if any games are [11] that weekend?
+Thank you,
+Rania Haddad
+#b 7 | understand | doubt | forget | deny
+#b 8 | excited | worried | angry | sorry
+#b 9 | wears | buys | loses | returns
+#b 10 | away | home | inside | back
+#b 11 | scheduled | cancelled | played | watched
+
+== R2
+#diagram
+<div class="dg"><h3>FreshFold Laundry Services</h3>
+<table><tr><th>Service</th><th>Price</th><th>Ready in</th></tr>
+<tr><td>Self-service wash</td><td>$4.50 per load</td><td>—</td></tr>
+<tr><td>Self-service dry</td><td>$0.25 per 5 min</td><td>—</td></tr>
+<tr><td>Wash &amp; fold</td><td>$2.20 per kg (min. 5 kg)</td><td>Next day</td></tr>
+<tr><td>Same-day wash &amp; fold</td><td>$3.00 per kg (min. 5 kg)</td><td>Same day if dropped off before 10 a.m.</td></tr>
+<tr><td>Duvet cleaning</td><td>$28 each</td><td>2 days</td></tr>
+</table><p>Free pickup and delivery for orders over $40 within 5 km.<br>Open 7 a.m.–10 p.m. daily. Last wash at 9 p.m.</p></div>
+#email
+Hi Tom,
+Since our washing machine broke, I've been using FreshFold. Last week, I used the [1] service, because I didn't have time to do it myself. I dropped off 10 kg of clothes, and it cost $22. They were ready the [2] day.
+This week, I also need to clean our duvet, which costs [3] and takes two days.
+If our order is over [4], they'll pick it up and deliver it for free, since we live within 5 km.
+Remember, if you go to do laundry yourself in the evening, the last wash is at [5].
+Love,
+Ana
+#b 1 | wash and fold | self-service | same-day | duvet
+#b 2 | next | same | following week's | third
+#b 3 | $28 | $22 | $40 | $4.50
+#b 4 | $40 | $28 | $22 | $50
+#b 5 | 9 p.m. | 10 p.m. | 7 a.m. | 8 p.m.
+#q How much would a 3 kg bag cost for wash and fold? | $11 | $6.60 | $9 | $15
+#q When must customers drop off laundry for same-day service? | Before 10 a.m. | Before noon | Before 9 p.m. | Any time
+#q How much would 20 minutes of drying cost? | $1.00 | $0.25 | $4.50 | $2.00
+
+== R3
+#passage
+A. The Calgary Stampede, held every July, is one of the largest outdoor events in Canada, attracting more than one million visitors over ten days. It began in 1912 as a rodeo and agricultural fair and is now known as "The Greatest Outdoor Show on Earth."
+B. The heart of the Stampede is the rodeo, where cowboys and cowgirls compete in events like bull riding, barrel racing, and roping. The chuckwagon races, in which teams of horses pull wagons around a track at high speed, are among the most popular events.
+C. The Stampede also includes a large midway with rides and games, concerts, agricultural shows, and a parade through downtown Calgary. Across the city, businesses and community groups host free pancake breakfasts, and many residents wear cowboy hats and boots during the festival.
+D. The event has faced criticism from animal rights groups, especially about the safety of animals in the chuckwagon races and some rodeo events. In response, organizers have introduced new safety rules and veterinary checks. The Indigenous community also plays an important role, with the Elbow River Camp sharing First Nations culture with visitors.
+#s Free breakfasts are offered around the city. | C
+#s The event started more than a century ago. | A
+#s Animal safety has been a concern. | D
+#s Wagon races are very popular. | B
+#s The Stampede lasts ten days. | A
+#s Indigenous culture is part of the event. | D
+#s Many residents dress in western clothing. | C
+#s Riders compete in events like barrel racing. | B
+#s The Stampede is held every winter. | E
+
+== R4
+#passage
+Can You Trust Online Reviews?
+Before choosing a restaurant, hotel, or plumber, most Canadians check online reviews. Surveys show that about nine out of ten consumers read reviews before making a purchase, and many trust them as much as personal recommendations. But how reliable are they?
+Experts warn that not all reviews are real. Some businesses pay for fake positive reviews, while others post negative reviews about competitors. Some websites estimate that a significant percentage of reviews on popular platforms may be fake or misleading.
+There are signs that can help consumers spot fake reviews. These include many reviews posted on the same day, very short reviews with no details, overly emotional language, and reviewers who have only ever written one review. Real reviews usually mention specific details, both good and bad.
+Platforms are trying to fight the problem. Many now use software to detect suspicious patterns and remove fake reviews. In some countries, posting fake reviews is now illegal, and companies can face large fines.
+Consumer expert Daniel Wong suggests reading reviews carefully rather than focusing on the star rating. "Look at the middle reviews, the three-star ones," he says. "They're often the most honest and give a balanced picture."
+#q How many consumers read reviews before buying, according to surveys? | About nine out of ten | About half | About one in ten | Almost none
+#q What is one way businesses create misleading reviews? | Paying for fake positive reviews | Asking customers to write reviews | Responding to reviews | Removing all reviews
+#q What is a sign of a fake review? | Many reviews posted on the same day | Specific details | Both positive and negative points | A long review
+#q What are platforms doing to fight fake reviews? | Using software to detect suspicious patterns | Closing their websites | Banning all negative reviews | Paying customers to review
+#q What does Daniel Wong recommend? | Reading three-star reviews | Only reading five-star reviews | Ignoring reviews completely | Focusing on the star rating
+#comment
+Last summer, I booked a hotel because it had almost perfect reviews. When we arrived, the room was [6], and the air conditioning didn't work. Later, I noticed that many of the reviews were posted in the same [7] and sounded very similar. I felt [8]. Now I always read the three-star reviews, as Daniel Wong suggests. They're usually more [9]. I also write detailed reviews myself to [10] other travellers.
+#b 6 | dirty | perfect | large | modern
+#b 7 | week | language | city | hotel
+#b 8 | tricked | lucky | proud | relaxed
+#b 9 | balanced | positive | short | expensive
+#b 10 | help | confuse | trick | ignore
+
+== W1
+#title Books in Your Language
+#info Your local public library has very few books in your first language. You think many people in your community would use them.
+#task Write an email to the library's collections manager in about 150-200 words. Your email should do the following things:
+#point Introduce yourself and how you use the library.
+#point Explain why more books in your language are needed.
+#point Suggest how the library could add them.
+#sample
+Dear Collections Manager,
+My name is Thu Nguyen, and I have been a member of the Eastgate branch of the public library for five years. I visit almost every week with my two children, and we borrow English picture books, novels, and DVDs. I also attend the English conversation group on Thursday evenings.
+I am writing to ask whether the library could add more books in Vietnamese. At the moment, there are only about twenty Vietnamese books, and most of them are old. There is a large Vietnamese community in our neighbourhood, including many seniors who do not read English well. My mother, for example, would love to read novels and magazines in her own language, but she cannot find any. Parents like me also want our children to keep their first language, and reading children's books in Vietnamese would really help.
+I would like to suggest that the library buy a small collection of new Vietnamese books for adults and children. You could also ask the community to donate books in good condition, or partner with the Vietnamese cultural association, which might help choose popular titles. I would be happy to volunteer to help.
+Thank you for considering my request.
+Sincerely,
+Thu Nguyen
+== W2
+#title High School Project
+#info A high school has received a donation and must decide how to use it. Students and parents are asked to choose between two options.
+#optA Create a school garden where students grow vegetables for the cafeteria.
+#optB Buy new sports equipment for the gym and teams.
+#sample
+I would choose Option A, creating a school garden.
+My main reason is that a garden would teach students valuable lessons that they cannot learn in a classroom. They would learn about biology, the environment and nutrition while working with their hands. Students who struggle in traditional classes might discover that they enjoy gardening and feel proud of what they grow.
+Second, the garden would benefit the whole school. The vegetables could be used in the cafeteria, giving students fresh, healthy food. Science, cooking and art classes could all use the garden, and students could even sell extra produce at a school market to raise money.
+Third, a garden would help students' mental health. Spending time outdoors and caring for plants has been shown to reduce stress, which is important for teenagers under pressure.
+I understand that sports equipment is important, and many students love sports. However, sports teams already receive money from the school budget and fundraising each year. A garden is something new that would benefit students in many different ways. For these reasons, I believe a school garden is the best choice.
+
+== S1
+#text A friend of yours never learned to swim as a child and wants to learn now as an adult. Give your friend some advice.
+#sample
+It's great that you want to learn, and lots of adults do it. First, sign up for adult beginner lessons at a community pool. Many people feel embarrassed to learn with children, but adult classes are full of beginners just like you, and the instructors are very patient. Second, start by getting comfortable in the water before trying to swim. Practise putting your face in the water, blowing bubbles and floating with a noodle or a board. Feeling relaxed in the water is the most important step. Third, get good goggles. Being able to see underwater makes a big difference and helps you feel less scared. Fourth, practise regularly, even outside of your lessons. Going to the pool twice a week will help you improve much faster. And finally, be patient with yourself. It might take a few months, but one day you'll swim your first full length, and you'll feel amazing.
+== S2
+#text Talk about a holiday or special day that you celebrated in a new or different way. Describe what happened.
+#sample
+My first Christmas in Canada was very different from what I was used to in the Philippines. Back home, we celebrate with huge family gatherings, a midnight feast called Noche Buena, and lots of music. That year, I was alone in Toronto, and it was my first winter. I was feeling homesick, so I decided to do something different. I volunteered at a community kitchen that served a Christmas dinner to people who were alone or in need. I helped cook, serve food and clean up. I met so many interesting people, including other newcomers and seniors who had no family nearby. We sang Christmas songs together, and someone even played the guitar. It wasn't the Christmas I grew up with, but it was one of the most meaningful days I've had. It made me realize that the holiday is really about connection and kindness, not just traditions.
+== S3
+#scene bg=indoor
+📚 16 30 50
+📚 84 30 50
+👩‍🏫 50 34 40 Help desk
+🧑‍💻 30 64 40
+👧 60 70 36
+📖 66 64 22
+👴 86 66 40
+#sample
+This picture shows a public library. On both sides, there are tall bookshelves full of books. In the middle at the back, there's a help desk with a librarian who's probably answering questions or helping someone find a book. On the left, there's a person using a computer, maybe doing research or looking for a job. In the middle, there's a young girl reading a book. She looks really focused. On the right side, there's an older man, maybe reading a newspaper or a book quietly. Overall, it looks like a calm and peaceful place where people of all ages come to read, study and use computers. Libraries like this are important for communities, because they're free and welcoming for everyone.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🌙 80 8 30
+🗑️ 60 62 36
+🦝 64 56 28
+🐕 34 64 36
+🧍 24 54 44
+#sample
+In this picture, it's nighttime, and a man is walking his dog down the street. On the right side, there's a garbage bin, and a raccoon is sitting on top of it, probably looking for food. The dog has just noticed the raccoon and is staring at it. I think the dog will start barking loudly and pull hard on its leash to chase the raccoon. The raccoon might get scared and knock over the garbage bin, spilling garbage all over the sidewalk, and then run away into the bushes. The man will have to hold the leash tightly to stop his dog from running after it. The barking might wake up some neighbours. Afterward, the man will probably feel bad about the mess and pick up some of the garbage, or he might tell the owner of the bin in the morning.
+== S5
+#scenario You want to watch a new movie with friends this weekend. Two options have been suggested. Choose the one you prefer.
+#a Movie Theatre | Watch the movie on a big screen downtown. $18 per ticket, plus snacks.
+#b Home Movie Night | Rent the movie online for $20 total and watch it at your apartment with homemade snacks.
+#persuade Your friend prefers the other option. Persuade your friend that your choice is better.
+#sample
+I know the theatre is exciting, with the big screen and the sound, but I really think a movie night at my place would be better. First, it's so much cheaper. If six of us go to the theatre, that's over a hundred dollars just for tickets, plus another fifty or sixty dollars for popcorn and drinks. Renting the movie is only twenty dollars total, and I can make my famous nachos. Second, it's more comfortable and relaxed. We can sit on the sofa with blankets, pause the movie if someone needs a break, and talk without bothering other people. Third, we can spend the whole evening together. After the movie, we can play games or just chat, instead of everyone going home right away. And finally, it's easier for Jen and Tom, who live near me and don't have cars. We can save the theatre for a really big action movie next month.
+== S6
+#situation A former co-worker has asked you to be a job reference. However, you didn't work closely with them, and you don't feel you know their work well enough.
+#a Talk to your former co-worker and explain your concerns.
+#b Talk to another former co-worker who knew this person better and ask for advice.
+#sample
+Hi, Jordan, thanks for thinking of me as a reference. I'm really glad you're applying for the manager position, and I'm happy to support you. But I want to be honest with you. We were on different teams, and we only worked together on one project for a few weeks, so I don't feel I know your daily work well enough to answer detailed questions about it. If the employer asks about your leadership or how you handle problems, I might not be able to give them strong examples, and I don't want that to hurt your chances. I think Lisa, who was your direct supervisor for three years, would be a much stronger reference. But if you'd still like me to be one of your references, I'd be happy to talk about the project we did together and how well you communicated. Would that be helpful?
+== S7
+#q Some companies allow employees to work from anywhere in the world, as long as they get their work done. Do you think this is a good idea? Explain your reasons.
+#sample
+In my opinion, allowing employees to work from anywhere can be a good idea, but it depends on the type of job. On the positive side, it gives employees great freedom. People could live closer to their families, move to cheaper areas or even travel while working. This flexibility can make employees happier and more loyal to the company. Second, companies benefit too. They can hire the best people from anywhere, not just from one city, and they save money on office space. However, there are some challenges. Working in different time zones can make meetings difficult, and it's harder to build team relationships when people never meet in person. Some employees also feel isolated working alone. So I think it can work well for independent jobs, like writing or programming, as long as the company has clear rules and the team meets in person at least once or twice a year.
+== S8
+#text Your friend's dentist recommended an electric toothbrush. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🪥 46 50 90
+🔌 78 70 30
+#sample
+Hi, I'm at the pharmacy, and I found an electric toothbrush that might be good for you. It's white with a light blue stripe and quite slim, so it's comfortable to hold. The head is small and round, and it rotates and vibrates to clean your teeth. There are three modes: clean, sensitive and whitening. The sensitive mode would be good since you said your gums sometimes hurt. It has a built-in two-minute timer that buzzes every thirty seconds to tell you to move to another part of your mouth. There's also a pressure sensor. A little light turns red if you're brushing too hard. It comes with a charging stand, and the battery lasts about two weeks, so you could take it travelling without the charger. It also comes with two extra brush heads. It costs eighty-nine dollars, but there's a twenty-dollar rebate this month. What do you think?

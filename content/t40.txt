@@ -1,0 +1,296 @@
+@title Practice Test 40
+@speakers Narrator:N Salesperson:M Laura:F Ben:M Chloe:F Ranger:F Reporter:M Nate:M Ola:F Vic:M Host:F Iris:F Malik:M
+
+== L1
+#ctx You will hear a conversation between a woman and a salesperson at a flooring store.
+#sec
+Salesperson: Hi there. Are you looking for anything in particular?
+Laura: Yes. I want to replace the carpet in my living room. It's old, and my dog has damaged it.
+Salesperson: Okay. For homes with pets, many people choose vinyl plank flooring. It looks like real wood, but it's waterproof and very resistant to scratches.
+Laura: That sounds good. How does it compare to real hardwood?
+Salesperson: Hardwood is beautiful, but dogs' nails can scratch it, and it doesn't like water. Vinyl is also about half the price.
+Laura: How much would vinyl cost for a room about twenty square metres?
+#q Why does the woman want new flooring? | Her carpet is old and damaged by her dog. | She is selling her house. | Her floor flooded. | She wants a lighter colour.
+#q What does the salesperson recommend for homes with pets? | Vinyl plank flooring | Hardwood | New carpet | Ceramic tile
+#q! What is one disadvantage of hardwood? | Dogs can scratch it. | It looks fake. | It is very cheap. | It is hard to clean.
+#sec
+Salesperson: Our mid-range vinyl is forty dollars per square metre, so about eight hundred dollars for materials. Installation is twenty-five dollars per square metre, so another five hundred. Removing the old carpet is an extra one hundred and fifty.
+Laura: So about fourteen fifty in total?
+Salesperson: Yes. We also recommend buying about ten percent extra, in case some pieces need to be cut. You can return unopened boxes.
+Laura: Okay. Can I take some samples home? I want to see how the colours look with my furniture.
+Salesperson: Of course. You can borrow up to five samples for one week.
+#q How much is installation per square metre? | Twenty-five dollars | Forty dollars | One hundred and fifty dollars | Ten dollars
+#q Why should the woman buy ten percent extra? | Some pieces may need to be cut. | Prices may rise. | Her room is larger than she thinks. | It is required by the store.
+#q What can the woman do with samples? | Borrow up to five for one week | Keep them for free | Buy them for ten dollars | Only look at them in the store
+#sec
+Laura: When could you install it?
+Salesperson: Our installers are booked for about three weeks. The work itself takes one day for a room this size.
+Laura: That works. My dog will have to stay at my sister's that day.
+Salesperson: Good idea. And you'll need to move your furniture out of the room before the installers arrive, unless you'd like us to do it for fifty dollars.
+#q How long will the installation take? | One day | Three weeks | Two days | One week
+#q What can the store do for fifty dollars? | Move the furniture | Look after the dog | Clean the room | Deliver samples
+
+== L2
+#ctx You will hear a conversation between two friends.
+Chloe: Ben, I'm thinking about getting a membership at that big warehouse store. But it's a hundred and twenty dollars a year, and I live alone.
+Ben: I have one. It's great for some things, but the packages are huge. If you buy a giant bag of spinach, it'll go bad before you finish it.
+Chloe: That's what I'm worried about. What do you buy there?
+Ben: Things that last a long time, like toilet paper, laundry soap, rice, and coffee. And gas. Their gas is usually a lot cheaper.
+Chloe: Hmm. I don't drive much, though.
+Ben: What if we share a membership? They let you add a second person at the same address, but you don't live with me.
+Chloe: Right. Hmm.
+Ben: Here's another idea. I could add you to my shopping trips. You come with me, and I pay at the checkout, and you pay me back.
+Chloe: That's a great idea. And we could split some of the big packages, like the fruit and vegetables.
+Ben: Perfect. I usually go every second Saturday morning.
+Chloe: Count me in.
+#q Why is Chloe unsure about getting a membership? | She lives alone and packages are large. | She doesn't like shopping. | The store is far away. | She already has one.
+#q What does Ben say about buying spinach there? | It may go bad before she finishes it. | It is the best deal. | It is not available. | It is too expensive.
+#q What does Ben usually buy at the store? | Items that last a long time | Fresh fish | Clothing | Furniture
+#q! What do they decide to do? | Shop together and split some packages | Share a membership | Stop shopping there | Buy two memberships
+#q How often does Ben go to the store? | Every second Saturday | Every day | Once a month | Every Sunday
+
+== L3
+#ctx You will hear a park ranger speaking to visitors before a cave tour.
+Ranger: Good morning, and welcome to the Horne Lake Caves. I'm Iris, and I'll be your guide today. These caves were formed over thousands of years by water slowly dissolving limestone rock.
+Ranger: Our tour will last about ninety minutes. Inside, the temperature stays around eight degrees all year, even in summer, so I hope you brought a warm jacket.
+Ranger: Everyone must wear a helmet with a headlamp. You'll find them in the bins by the entrance. Please make sure your helmet is tight. The ceiling is low in some places, and you'll need to crouch.
+Ranger: Some parts of the cave are wet and slippery, so walk slowly and use the handrails. If you have any knee or back problems, let me know now, because there's one section where we'll crawl through a narrow passage for a few metres.
+Ranger: Please don't touch the rock formations. The oils from our skin can stop them from growing, and some of them took thousands of years to form.
+Ranger: Finally, we'll stop in the largest chamber and turn off all our lights for one minute, so you can experience complete darkness. It's an amazing feeling.
+#q How were the caves formed? | By water dissolving limestone | By an earthquake | By people digging | By a volcano
+#q! What is the temperature inside the caves? | About eight degrees | About eighteen degrees | Below zero | About twenty-five degrees
+#q What must everyone wear? | A helmet with a headlamp | Rubber boots | Gloves | A life jacket
+#q Why should visitors with knee or back problems tell the ranger? | There is a section where they will crawl. | The tour is very long. | There are many stairs. | They will need to swim.
+#q Why shouldn't visitors touch the rock formations? | Oils from skin can stop them from growing. | They are sharp. | They are very hot. | They may fall.
+#q What will happen in the largest chamber? | Everyone will turn off their lights for one minute. | Visitors will have lunch. | A video will be shown. | Visitors will take photos.
+
+== L4
+#ctx You will hear a news report.
+Reporter: The annual Snow Sculpture Competition in Winnipeg wrapped up on Sunday, with a team from Finland taking first place for a giant sculpture of an owl carrying a sleeping child.
+Reporter: Twelve teams from seven countries competed this year. Each team received a block of packed snow about three metres tall and had four days to create their sculpture, using only hand tools like shovels, saws, and scrapers.
+Reporter: The weather was a challenge. A warm day on Friday made the snow soft, and two teams had parts of their sculptures collapse. Organizers allowed them an extra three hours to repair the damage.
+Reporter: More than forty thousand visitors came to see the sculptures over the weekend, which was a record for the event.
+Reporter: The sculptures will remain on display at The Forks until they melt, which is expected in early March.
+#q Which team won first place? | A team from Finland | A team from Winnipeg | A team from Japan | A team from Quebec
+#q How long did each team have to create a sculpture? | Four days | Two days | One week | Three hours
+#q What tools were allowed? | Only hand tools | Power saws | Heat guns | Any tools
+#q What problem did the warm weather cause? | Some sculptures collapsed. | The event was cancelled. | Visitors stayed home. | The snow froze too hard.
+#q! How many visitors came over the weekend? | More than forty thousand | About twelve thousand | About seven thousand | About four thousand
+
+== L5
+#ctx You will hear three co-workers discussing how to make meetings more efficient.
+Nate: I've been tracking my calendar, and I spend almost twenty hours a week in meetings. I barely have time to do my actual work.
+Ola: Same here. And half of those meetings could have been an email.
+Vic: So what can we change? Our team has a lot of meetings because we have many projects.
+Ola: First, every meeting should have a clear agenda sent at least a day before. If there's no agenda, people can decline.
+Nate: Good idea. And maybe we should make meetings shorter by default. Most calendar apps automatically schedule an hour. We could change our default to thirty minutes.
+Vic: I like that. Also, not everyone needs to attend every meeting. Sometimes there are ten people, but only three are really involved.
+Ola: True. The others could just read the notes afterward.
+Nate: Speaking of notes, let's always have someone write a short summary with decisions and action items, and send it out after the meeting.
+Vic: What about our weekly status meeting? It takes an hour, and people just report what they're doing.
+Ola: We could replace it with a short written update in our team chat, and only meet if there's a problem.
+Nate: Let's try all of this for a month and see if it helps.
+Vic: I'll present the ideas to our manager tomorrow.
+Ola: And I'll make an agenda template we can all use.
+#q! How many hours a week does Nate spend in meetings? | Almost twenty | About ten | About five | About forty
+#q What does Ola suggest about agendas? | They should be sent at least a day before. | They are unnecessary. | The manager should write them. | They should be shared after the meeting.
+#q Why does Nate want to change the default meeting length? | Calendar apps automatically choose an hour. | Meetings are too short. | The manager asked for it. | People arrive late.
+#q What does Vic say about attendance? | Not everyone needs to attend every meeting. | Everyone must attend. | Only managers should attend. | Meetings should be online.
+#q What should be sent after each meeting? | A summary with decisions and action items | A full recording | A survey | A list of attendees
+#q What could replace the weekly status meeting? | A short written update in the team chat | A longer monthly meeting | A phone call | Individual emails to the manager
+#q What will Vic do tomorrow? | Present the ideas to the manager | Write the agenda template | Cancel all meetings | Track his calendar
+#q What will Ola create? | An agenda template | A new calendar | A meeting room booking system | A survey
+
+== L6
+#ctx You will hear a discussion on a radio program about unlimited vacation policies.
+Host: Some companies now offer unlimited vacation, where employees can take as much time off as they want, as long as their work gets done. Is this a good idea? I'm joined by Malik Ahmed, a human resources consultant, and Iris Wong, an employee at a company that has this policy.
+Malik: In theory, unlimited vacation shows that a company trusts its employees and focuses on results, not hours. It can attract talented people and reduce the stress of tracking vacation days.
+Iris: That's what I expected when I joined. But in reality, I take less vacation now than at my old job. There's no clear number, so I feel guilty taking time off, and I worry that my manager will think I'm not committed.
+Malik: That's a common problem. Studies show that employees with unlimited vacation often take fewer days than those with a fixed amount. Some companies also benefit financially, because they don't have to pay employees for unused vacation days when they leave.
+Iris: Exactly. When I left my last job, I was paid for two weeks of unused vacation. With unlimited vacation, there's no such payment.
+Malik: To make it work, companies need to set a minimum, for example, at least fifteen days per year, and managers need to set an example by taking vacations themselves.
+Iris: That would help a lot. My manager hasn't taken a full week off in two years, so nobody else feels comfortable doing it either.
+#q What is one benefit of unlimited vacation, according to Malik? | It shows trust in employees. | It saves employees money. | It increases salaries. | It reduces work hours.
+#q How has unlimited vacation affected Iris? | She takes less vacation than before. | She takes much more vacation. | She has more time with family. | She works fewer hours.
+#q Why does Iris feel guilty taking time off? | There is no clear number of days. | Her co-workers complain. | It is not allowed. | Her salary is reduced.
+#q What do studies show, according to Malik? | Employees with unlimited vacation often take fewer days. | Employees take many more days. | Productivity falls. | Most companies have this policy.
+#q How can companies benefit financially from this policy? | They don't pay for unused vacation days. | They pay lower salaries. | They hire fewer people. | They pay less tax.
+#q What does Malik suggest to make the policy work? | Setting a minimum number of days | Removing the policy | Paying employees more | Only allowing vacation in summer
+
+== R1
+#passage
+Dear Residents,
+As part of our building improvement plan, all windows in Maplewood Apartments will be replaced with new energy-efficient windows. The new windows will reduce drafts, lower heating costs, and block more outside noise.
+The work will take place between September 8 and October 31. Each apartment will need one day for the replacement. You will receive a letter at least one week before your scheduled date.
+On your scheduled day, workers will arrive at 8:00 a.m. and finish by 5:00 p.m. You do not need to be home, but if you will be away, please leave a key with the building office. During the work, your apartment may become cold and dusty, so you may prefer to spend the day elsewhere.
+Before your scheduled day, please:
+– Remove all curtains, blinds, and items from window sills.
+– Move furniture at least one metre away from the windows.
+– Keep pets in a carrier or another location, as windows will be open for several hours.
+The new windows will come with a twenty-year warranty. After installation, workers will clean up any dust or debris.
+If you have any questions or need help moving furniture, please contact the building office.
+Maplewood Property Management
+#q What is the main purpose of the notice? | To inform residents about window replacements | To announce a rent increase | To ask residents to move out | To announce new heating systems
+#q What is one benefit of the new windows? | They will reduce drafts. | They will be larger. | They will be easier to clean. | They will open automatically.
+#q How will residents learn their scheduled day? | By letter at least one week before | By phone call | On the building website | By email the day before
+#q Why might residents prefer to spend the day elsewhere? | The apartment may be cold and dusty. | The workers may be noisy at night. | Electricity will be turned off. | Water will be turned off.
+#q What should residents do before their scheduled day? | Remove curtains and move furniture | Paint the walls | Buy new curtains | Clean the windows
+#q What should residents do with pets? | Keep them in a carrier or another place | Leave them in the apartment | Give them to the office | Keep them near the windows
+#resp
+Dear Maplewood Property Management,
+Thank you for the information about the new windows. I'm [7] about the change, because my apartment gets very cold in winter.
+I have a few questions. I'm a senior, and I live alone. I won't be [8] to move my heavy bookshelf away from the window by myself. Could someone help me?
+Also, I have two cats. I don't have anywhere else to [9] them, so I'll keep them in my bedroom with the door closed. Is that [10]?
+Finally, could you tell me which day my apartment is scheduled for as soon as possible? I have a doctor's appointment on September 15, and I'd like to [11] it if necessary.
+Thank you,
+Margaret Lewis, Apartment 405
+#b 7 | pleased | worried | sorry | bored
+#b 8 | able | allowed | happy | ready
+#b 9 | take | sell | feed | wash
+#b 10 | acceptable | dangerous | required | expensive
+#b 11 | reschedule | cancel | forget | attend
+
+== R2
+#diagram
+<div class="dg"><h3>Northgate College — Student Housing Options</h3>
+<table><tr><th>Option</th><th>Monthly cost</th><th>Includes</th><th>Notes</th></tr>
+<tr><td>Single room, shared bathroom</td><td>$850</td><td>Furniture, Wi-Fi, utilities</td><td>Meal plan required</td></tr>
+<tr><td>Single room, private bathroom</td><td>$1,050</td><td>Furniture, Wi-Fi, utilities</td><td>Meal plan required</td></tr>
+<tr><td>4-bedroom apartment (per person)</td><td>$950</td><td>Furniture, Wi-Fi, utilities, kitchen</td><td>Meal plan optional</td></tr>
+<tr><td>Meal plan</td><td>$450</td><td>19 meals per week</td><td>—</td></tr>
+</table><p>Contracts run September to April. Deposit: $500 (refunded if no damage).<br>Apply by June 1. First-year students have priority for single rooms.</p></div>
+#email
+Hi Mom,
+I've been looking at student housing. I'm thinking about the [1], because it has a kitchen and I can cook for myself.
+It costs [2] per month, and I won't have to buy a meal plan, since it's optional.
+If I chose a single room instead, I'd also have to pay [3] a month for the meal plan.
+Everything includes furniture, Wi-Fi and [4], so I won't have extra bills.
+There's a $500 deposit, but I'll get it back if I don't [5] anything.
+Love,
+Jamie
+#b 1 | 4-bedroom apartment | single room with private bathroom | single room with shared bathroom | meal plan
+#b 2 | $950 | $850 | $1,050 | $450
+#b 3 | $450 | $500 | $850 | $950
+#b 4 | utilities | parking | laundry | phone service
+#b 5 | damage | lose | forget | return
+#q What is the total monthly cost of a single room with a private bathroom and the meal plan? | $1,500 | $1,050 | $1,300 | $1,400
+#q Who has priority for single rooms? | First-year students | International students | Students who apply early | Senior students
+#q When is the application deadline? | June 1 | September 1 | April 30 | May 1
+
+== R3
+#passage
+A. The beaver is one of Canada's national symbols and appears on the back of the five-cent coin. Beavers are the largest rodents in North America, weighing up to thirty kilograms, and they are famous for building dams across streams and rivers.
+B. Beavers build dams with branches, mud, and stones to create ponds. The ponds protect them from predators, as beavers can escape into the water. In the middle of the pond, they build a lodge, a home with underwater entrances, where they live and raise their young.
+C. Scientists call beavers "ecosystem engineers." The ponds they create provide habitat for fish, frogs, birds, and insects. Beaver ponds also store water, which can help prevent floods and keep land wet during droughts.
+D. However, beavers can also cause problems for people. Their dams can flood roads, farms, and backyards, and they sometimes cut down valuable trees. Some communities now install special pipes, called "beaver deceivers," that allow water to flow through dams without destroying them, so people and beavers can live together.
+#s Beavers appear on a Canadian coin. | A
+#s Beaver ponds help other animals. | C
+#s Some communities use pipes to control water levels. | D
+#s Beavers' homes have underwater entrances. | B
+#s Beavers can weigh up to thirty kilograms. | A
+#s Ponds can help prevent flooding. | C
+#s Beaver dams sometimes flood roads. | D
+#s Ponds protect beavers from predators. | B
+#s Beavers mainly eat fish. | E
+
+== R4
+#passage
+Why Is Your Coffee Getting More Expensive?
+If you've noticed that your morning coffee costs more than it did a few years ago, you're not imagining it. The global price of coffee beans has risen sharply, and many cafés and grocery stores have raised their prices.
+One major reason is climate change. Coffee plants, especially the popular arabica variety, need stable temperatures and regular rainfall. In recent years, droughts, floods, and unusual frosts in major coffee-growing countries like Brazil and Vietnam have damaged crops and reduced supply.
+Higher costs also affect the whole supply chain. Transportation, packaging, and labour have become more expensive. Many coffee farmers, who are often small family businesses, struggle to earn enough to continue, even when prices rise, because their own costs have increased too.
+Scientists are working on solutions, such as developing coffee plants that can survive heat and drought. Some farmers are also planting trees to provide shade for their coffee plants, which can protect them from extreme temperatures.
+For consumers, experts suggest a few ways to save money: brewing coffee at home, buying beans in larger bags, or choosing fair trade coffee, which helps ensure that farmers receive a fair price. "Paying a little more for fair trade coffee," says economist Dr. Paula Reyes, "helps make sure there will still be coffee farms in the future."
+#q What is one main reason coffee prices have increased? | Climate change has damaged crops. | Fewer people drink coffee. | Cafés want more profit. | Coffee is now grown in Canada.
+#q What do arabica coffee plants need? | Stable temperatures and regular rain | Very hot weather | Cold winters | Lots of fertilizer
+#q Why do many coffee farmers struggle even when prices rise? | Their own costs have increased. | They sell less coffee. | They pay high taxes. | They don't know the market price.
+#q How are some farmers protecting their plants? | By planting shade trees | By using greenhouses | By moving north | By watering more
+#q What does Dr. Reyes suggest? | Buying fair trade coffee | Drinking less coffee | Buying only instant coffee | Growing coffee at home
+#comment
+I used to buy a latte on my way to work every day. When the price went up to six dollars, I [6] that I was spending over a hundred dollars a month on coffee! Now I [7] coffee at home and bring it in a travel mug. I bought a bag of fair trade beans, which costs a bit more, but I like knowing the farmers are [8] fairly. I still buy a coffee from the café as a [9] on Fridays. I've saved a lot of money, and honestly, my homemade coffee tastes just as [10].
+#b 6 | realized | denied | forgot | complained
+#b 7 | make | sell | buy | drink
+#b 8 | paid | treated | hired | named
+#b 9 | treat | habit | job | rule
+#b 10 | good | bad | strong | bitter
+
+== W1
+#title Requesting a Refund for a Race
+#info You registered for a half marathon that will take place in two months. However, you have recently injured your knee, and your doctor says you should not run for at least three months.
+#task Write an email to the race organizers in about 150-200 words. Your email should do the following things:
+#point Give details about your registration.
+#point Explain why you can no longer participate.
+#point Ask what options are available.
+#sample
+Dear Race Organizers,
+I am writing about my registration for the Lakeshore Half Marathon, which will take place on October 5. I registered on your website in March and paid a fee of $95. My registration number is LHM-3349.
+Unfortunately, I will not be able to take part in the race this year. Two weeks ago, I injured my knee while hiking, and after an X-ray, my doctor told me that I have a torn ligament. She has advised me not to run for at least three months, and I will need physiotherapy during that time. I can provide a note from my doctor if necessary.
+I am very disappointed, because I had been training for this race for months, and it was going to be my first half marathon. I understand that your website says registration fees are not refundable. However, given that this is a medical situation, I would like to ask whether you could offer a partial refund, or allow me to transfer my registration to next year's race. Another option might be to transfer my place to a friend who would like to run.
+Thank you for considering my request. I look forward to your reply.
+Sincerely,
+Kenji Mori
+== W2
+#title Library Opening Hours
+#info Your local library is considering changes to its hours. Residents are being asked to choose between two options.
+#optA Allow members to use the library 24 hours a day with a card scanner, but with no staff after 6 p.m.
+#optB Keep regular hours but add more staff during the day for programs and help.
+#sample
+I would choose Option B, keeping regular hours and adding more staff during the day.
+My main reason is that library staff are one of the library's most valuable resources. Librarians help people find information, use computers, apply for jobs, fill out government forms and learn new skills. Many newcomers, seniors and people without internet at home depend on this help. With more staff during the day, the library could offer more programs, such as children's story times, English conversation groups and tech help for seniors.
+Second, a library without staff at night could create safety and maintenance problems. If something goes wrong, such as a medical emergency or damage to equipment, there would be no one to help. Some people might also feel unsafe using the library late at night without staff.
+I understand that 24-hour access would be convenient for students and people who work during the day. However, the library could extend its hours a little, for example until 9 p.m. a few nights a week. For these reasons, I believe more staff is the better choice.
+
+== S1
+#text A friend of yours is travelling to another country for the first time. Give your friend some advice.
+#sample
+That's so exciting! Here are some tips to make your first trip go smoothly. First, check your passport. Make sure it's valid for at least six months after your return date, because some countries require that. Also, find out if you need a visa. Second, buy travel insurance. Medical care can be extremely expensive in other countries, and insurance also helps if your flight is cancelled or your luggage is lost. Third, make copies of your important documents, like your passport and tickets, and save them on your phone or email. Fourth, tell your bank that you're travelling, so they don't block your card. It's also a good idea to bring a little local currency. Fifth, learn a few basic phrases in the local language, like "hello," "thank you" and "where is the washroom?" People really appreciate it. And finally, don't over-pack. You'll probably buy things there, so leave some space in your suitcase.
+== S2
+#text Talk about a time when there was a misunderstanding between you and someone else. Describe what happened.
+#sample
+A few years ago, when I had just moved to Canada, I had a funny misunderstanding with my new neighbour. One day, she said to me, "We should get together for coffee sometime." I was really happy, because I wanted to make friends, so I asked, "When? Tomorrow?" She looked a little surprised but agreed. The next day, I waited for her at the café for almost an hour, but she never came. I felt hurt and confused. Later, she knocked on my door to apologize. She explained that in Canada, people often say "we should get together sometime" just to be friendly, and she hadn't realized I'd taken it as a real plan. She had thought my "tomorrow" was a joke. We both laughed about it, and the following week, we actually had coffee. Now we're good friends, and that misunderstanding taught me a lot about cultural differences in communication.
+== S3
+#scene bg=street
+🚚 60 50 70
+📦 30 66 30
+📦 38 72 26
+🛋️ 50 76 40
+👨 24 56 40
+👩 76 70 40
+🏠 12 26 50
+#sample
+This picture shows a family moving house. In the middle, there's a large moving truck parked in front of a house. On the left, there are several cardboard boxes on the ground, and next to them, there's a sofa, probably waiting to be loaded into the truck. On the left side, there's a man carrying something, maybe another box. On the right, there's a woman who seems to be helping or giving directions about where to put things. The house is in the top left corner, so they're either moving out of it or into it. Overall, it looks like a busy and tiring day. I imagine they've been packing for weeks, and now they're trying to load everything carefully so nothing gets broken.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🛝 40 44 50
+🧒 40 50 30
+🐕 60 72 30
+🎾 66 76 14
+🧑 82 60 40
+#sample
+In this picture, a child is swinging high on a swing in the park. In front of the swing, there's a dog playing with a tennis ball on the grass. On the right side, there's an adult, maybe the dog's owner, who has just thrown the ball. I think the dog will run to get the ball, and it will run directly in front of the swing just as the child is swinging forward. The child might kick the dog by accident, or the dog might scare the child, causing them to jump off the swing suddenly. Hopefully nobody will get hurt. The dog's owner will probably run over to grab the dog and apologize to the child. The child's parent might also come over to check that the child is okay. After that, the owner will probably take the dog to a different part of the park, away from the playground.
+== S5
+#scenario You are graduating from college, and your family wants to celebrate. Two ideas have been suggested. Choose the one you prefer.
+#a Family Dinner | A dinner at a nice restaurant with your parents and siblings. About $400.
+#b Backyard Party | A barbecue party at home with 30 friends and relatives. About $500.
+#persuade Your parent prefers the other option. Persuade them that your choice is better.
+#sample
+I know a family dinner would be nice and simple, but I'd really love to have a backyard party for my graduation. First, so many people have supported me during these four years. My aunts, my cousins, my friends from school and even my neighbours helped me in different ways, like driving me to class or helping me study. I'd love to thank them all and celebrate with them. Second, the cost is only about a hundred dollars more, and the party would include thirty people instead of five. That's much better value. Third, a party at home is more relaxed and fun. We can play music, play games in the backyard, and people can come and go when they want. At a restaurant, we'd have to be quiet and leave after two hours. And I promise I'll help with all the planning and cleaning up afterward.
+== S6
+#situation Your close friend has cancelled plans with you at the last minute several times in the past two months. You are starting to feel hurt.
+#a Talk to your friend about how you feel.
+#b Talk to another friend and ask for advice.
+#sample
+Hey, Priya, do you have a few minutes to talk? There's something I've been wanting to tell you. Over the last couple of months, we've made plans several times, like the movie, the hike and dinner last Friday, and each time, you cancelled at the last minute. I know you've been really busy with your new job, and I'm not angry. But I have to be honest. It's starting to hurt my feelings a little, because I really look forward to seeing you, and sometimes I've already turned down other plans. Is everything okay? If you're feeling overwhelmed, I completely understand, and I'd rather you tell me. Maybe we could plan things that are easier for you, like a short coffee near your office, or a phone call in the evening. I really value our friendship, and I just want to make sure we stay close.
+== S7
+#q Some people think it is better to have a job they love even if it pays less. Others think a higher salary is more important. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to have a job you love, as long as the pay is enough to live comfortably. My first reason is that we spend so much of our lives at work, about forty hours a week for many years. If you hate your job, it can make you stressed and unhappy, and that affects your health and your relationships. Second, when you love your work, you're usually more motivated and creative, and you're more likely to do well and get promoted over time. So the lower salary at the beginning might increase later. Third, money can't buy satisfaction. Many people with high salaries still feel empty if their work has no meaning for them. However, I do think money matters. If a job doesn't pay enough to cover rent, food and savings, it will cause stress too. So the ideal is a job that you enjoy and that pays a reasonable salary.
+== S8
+#text Your friend loves watching birds and has a garden. You found the gift below in a store. Call another friend and describe it so you can decide together whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🏠 46 44 70
+🐦 74 30 30
+🌻 76 70 26
+#sample
+Hi, it's me. I'm at the garden centre, and I think I found the perfect birthday gift for Ellen. It's a bird feeder shaped like a little wooden house. It's about forty centimetres tall, made of cedar, which is natural and resistant to rain. It has a sloped green metal roof that lifts up, so you can fill it with seeds easily. On two sides, there are clear plastic windows, so you can see how much seed is left. At the bottom, there's a small tray where the birds can stand while they eat, and it holds about two kilograms of seed. It comes with a metal hook and chain, so she could hang it from a tree, or it can be put on a pole. The store also sells a bag of mixed sunflower seeds for ten dollars. The feeder costs forty-five dollars. If we split it, it's only about twenty-eight dollars each, including the seeds. What do you think?

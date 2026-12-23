@@ -1,0 +1,295 @@
+@title Practice Test 38
+@speakers Narrator:N Estimator:F Karim:M Wendy:F Luis:M Coordinator:M Reporter:F Amy:F Josh:M Nia:F Host:M Fiona:F Marcus:M
+
+== L1
+#ctx You will hear a conversation between a man and an estimator at an auto body shop.
+#sec
+Estimator: Hi. What can I do for you today?
+Karim: Hi. Someone hit my car in a parking lot last night and didn't leave a note. There's a dent in the back door, and the paint is scratched.
+Estimator: Oh, I'm sorry. Let me have a look. It's not too deep, but because the paint is damaged, we'll need to repair the dent, then repaint the door and blend the colour with the panel next to it.
+Karim: How much would that cost?
+Estimator: About eight hundred and fifty dollars, including parts and labour.
+Karim: Hmm, that's more than I expected.
+#q What happened to the man's car? | It was hit in a parking lot. | It was in a highway accident. | It was stolen. | It was damaged by hail.
+#q What is wrong with the car? | A dent and scratched paint | A broken window | A flat tire | A damaged engine
+#q! How much will the repair cost? | About eight hundred and fifty dollars | About eighty-five dollars | About fifteen hundred dollars | About five hundred dollars
+#sec
+Estimator: Do you have collision coverage on your insurance?
+Karim: I think so. But my deductible is five hundred dollars.
+Estimator: Then your insurance would pay three hundred and fifty, and you'd pay five hundred. Some people decide to pay for small repairs themselves, so their insurance rates don't go up.
+Karim: That's a good point. Will my rates go up if it wasn't my fault?
+Estimator: You'd need to ask your insurance company. Since the other driver left, it may be treated as a "hit and run." You should also report it to the police, because some insurance companies require a police report.
+Karim: I'll call the police today.
+#q What would the man pay if he used his insurance? | Five hundred dollars | Three hundred and fifty dollars | Nothing | Eight hundred and fifty dollars
+#q Why do some people pay for small repairs themselves? | To avoid higher insurance rates | Because insurance doesn't cover dents | Because it is faster | Because it is cheaper
+#q What should the man do today? | Report it to the police | Buy a new car | Pay the full amount | Find the other driver
+#sec
+Karim: How long would the repair take?
+Estimator: About three days. We'd need the car from Monday to Wednesday. We can arrange a rental car through your insurance, or there's a bus stop right outside.
+Karim: I'll take the bus. I don't need a car for a few days.
+Estimator: Okay. Let me know once you've talked to your insurance, and we'll book you in.
+#q! How long will the repair take? | About three days | About one week | One day | Two weeks
+#q How will the man get around during the repair? | By bus | By rental car | By bike | By taxi
+
+== L2
+#ctx You will hear a conversation between two neighbours.
+Wendy: Luis, I heard you're selling your house. Is that true?
+Luis: Yes. We're moving to Calgary in the spring for my wife's job. It's a big change.
+Wendy: Wow. Have you found a real estate agent yet?
+Luis: We've talked to two. One charges a lower commission, but the other has sold three houses on our street in the past year.
+Wendy: I'd go with the one who knows the street. She'll know what buyers are looking for and what prices houses here sell for.
+Luis: That's what I was thinking. She also suggested we paint the living room and fix the back fence before we list it.
+Wendy: That's smart. Small repairs make a big difference. When my sister sold her house, she had a professional photographer take the pictures, and she had lots of interest online.
+Luis: Our agent includes professional photos in her fee.
+Wendy: Great. When are you listing it?
+Luis: Probably in March. Spring is usually the busiest time for buyers.
+Wendy: We'll really miss you as neighbours.
+#q Why is Luis selling his house? | His family is moving for his wife's job. | He wants a bigger house. | He is retiring. | The neighbourhood is too noisy.
+#q What is the advantage of the second agent? | She has sold houses on their street. | She charges a lower commission. | She lives nearby. | She is his friend.
+#q What did the agent suggest doing before listing? | Painting and fixing the fence | Building a garage | Lowering the price | Removing furniture
+#q What did Wendy's sister do when she sold her house? | Hired a professional photographer | Sold it without an agent | Lowered the price twice | Held a party
+#q! Why will Luis list the house in March? | Spring is busy for buyers. | His wife starts work then. | Prices are lower then. | The agent is free then.
+
+== L3
+#ctx You will hear a coordinator speaking to new hospital volunteers.
+Coordinator: Good morning, everyone, and welcome to the volunteer program at St. Paul's Hospital. I'm Marcus, the volunteer coordinator. Thank you for giving your time. Last year, our volunteers contributed more than forty thousand hours.
+Coordinator: Volunteers help in many areas. Some greet visitors at the main entrance and help them find their way. Others deliver books and magazines to patients, or sit with patients who don't have visitors. We also have volunteers who play music in the waiting areas.
+Coordinator: Before you start, you must complete three things: a criminal record check, a tuberculosis test, and our online infection control training. The training takes about an hour.
+Coordinator: Please always wear your volunteer vest and ID badge. And remember, volunteers cannot give patients food or drinks, even water, without checking with a nurse first, because some patients are on special diets.
+Coordinator: Privacy is very important. Never share information about patients with anyone, including on social media.
+Coordinator: We ask volunteers to commit to at least one three-hour shift per week for six months. In return, you'll get free parking during your shifts and a meal voucher for the cafeteria.
+#q! How many hours did volunteers contribute last year? | More than forty thousand | About four thousand | About four hundred | More than one hundred thousand
+#q What do some volunteers do? | Sit with patients who have no visitors | Give medication | Clean the operating rooms | Work at the pharmacy
+#q What must volunteers complete before starting? | A record check, a TB test, and online training | A first-aid course | A university degree | An interview with a doctor
+#q Why can't volunteers give patients food or drinks without asking? | Some patients are on special diets. | Food is too expensive. | It is against hospital rules for all staff. | Patients don't like hospital food.
+#q What is the minimum commitment? | One three-hour shift per week for six months | Two shifts per month | One full day per week | Any time
+#q What do volunteers receive? | Free parking and a meal voucher | A salary | A free uniform | A gift card
+
+== L4
+#ctx You will hear a news report.
+Reporter: The last bank branch in the town of Vulcan, Alberta, closed its doors on Friday, leaving the community of about two thousand people without an in-person bank.
+Reporter: The bank says that most customers now do their banking online and that the branch had very few visitors. It has installed an ATM at the local grocery store.
+Reporter: However, many residents, especially seniors, are upset. Some say they don't feel comfortable banking online, and the nearest branch is now in a town forty-five minutes away.
+Reporter: Local business owners are also worried. Many need to deposit cash every day, and the long drive will take time away from their shops.
+Reporter: The town council is now talking with a credit union about opening a small branch in the community centre, two days a week.
+#q What happened in Vulcan? | The last bank branch closed. | A new bank opened. | A credit union closed. | The grocery store closed.
+#q Why did the bank close the branch? | Most customers bank online. | The building was unsafe. | The town was too small. | The manager retired.
+#q What has the bank provided? | An ATM at a grocery store | A free shuttle | Online banking classes | Home visits
+#q Why are local business owners worried? | They need to deposit cash often. | They can't pay their staff. | They will lose customers. | Their rent will rise.
+#q What is the town council doing? | Talking with a credit union about a small branch | Suing the bank | Building a new bank | Closing the community centre
+
+== L5
+#ctx You will hear three co-workers discussing a new hybrid work schedule.
+Amy: So, management wants everyone in the office three days a week starting next month. They've asked our team to choose which days.
+Josh: I'd prefer Tuesday, Wednesday, and Thursday. Mondays and Fridays at home would give us a nice long weekend feeling.
+Nia: I like that too, but I have a problem with Thursdays. My son has an early pickup from school on Thursdays, so I need to leave by two-thirty.
+Amy: Could you work from home on Thursday afternoons, then?
+Nia: That would be perfect, if management agrees.
+Josh: I think they'll be okay with it. They said they want flexibility as long as our team meetings happen in person.
+Amy: Then let's hold our team meeting on Wednesday mornings. That's the day we'll definitely all be here.
+Nia: Good. Another thing: if we're all in the office on the same days, will there be enough desks? I heard they removed some desks.
+Josh: Yes, they're using a booking system now. We have to reserve a desk through the app.
+Amy: Let's ask if our team can have the same area every day we're in. It's easier for working together.
+Nia: I'll email the facilities manager about that.
+Josh: And I'll let management know our chosen days.
+Amy: Great. I'll update the meeting calendar.
+#q How many days a week must employees be in the office? | Three | Two | Four | Five
+#q Which days does Josh prefer? | Tuesday, Wednesday, and Thursday | Monday, Wednesday, and Friday | Monday to Wednesday | Wednesday to Friday
+#q Why does Nia have a problem with Thursdays? | She has to pick up her son early. | She has a class. | She works at another job. | She has a doctor's appointment.
+#q What solution do they suggest for Nia? | Working from home on Thursday afternoons | Changing her office days | Bringing her son to work | Leaving early every day
+#q When will the team meeting be held? | Wednesday mornings | Monday mornings | Thursday afternoons | Friday mornings
+#q How do employees get a desk? | By reserving through an app | By arriving early | By asking the manager | By sharing with others
+#q What will Nia email the facilities manager about? | Having the same area for the team | More parking | A bigger meeting room | New chairs
+#q What will Amy do? | Update the meeting calendar | Email management | Book desks | Talk to facilities
+
+== L6
+#ctx You will hear a discussion on a radio program about mandatory community service for young people.
+Host: Some countries require young people to do a period of community service after high school, such as working in hospitals, schools, or environmental projects. Should Canada do the same? I'm joined by Fiona Grant, a youth program director, and Marcus Bell, a university student.
+Fiona: I think it could be very valuable. Young people would gain real work experience, learn new skills, and meet people from different backgrounds. It could also help communities with important work, like supporting seniors or protecting the environment.
+Marcus: I like the idea of service, but making it mandatory worries me. Many young people need to start working right away to support themselves or save for tuition. A year of unpaid service could be a real financial burden.
+Fiona: That's a fair point. Any program would need to pay participants at least a basic living allowance. Some countries do that.
+Marcus: That would help. But I also think forcing people to volunteer goes against the spirit of volunteering. People who don't want to be there might not do good work.
+Fiona: Maybe. But in my experience, many young people discover they enjoy it once they start. Some even find their career path that way.
+Marcus: I'd prefer a voluntary program with strong benefits, like tuition credits or student loan reductions. That would encourage people without forcing them.
+Fiona: I could support that as a first step. If enough young people join, it could have many of the same benefits.
+#q What benefit of community service does Fiona mention? | Young people gain real work experience. | It replaces university. | It reduces taxes. | It shortens high school.
+#q What is Marcus's main concern? | It could be a financial burden for young people. | Young people don't like working. | It would be too short. | Communities don't need help.
+#q What does Fiona suggest to address Marcus's concern? | Paying a basic living allowance | Making it shorter | Only for wealthy students | Doing it after university
+#q Why does Marcus think forcing people to volunteer is a problem? | People who don't want to be there may not do good work. | It is too expensive for governments. | It is illegal. | Parents would complain.
+#q What does Fiona say happens to many young people? | They discover they enjoy service. | They quit after a week. | They become lazy. | They move to other countries.
+#q What does Marcus prefer? | A voluntary program with strong benefits | No program at all | A mandatory two-year program | A program only for students
+
+== R1
+#passage
+Dear Clients,
+I'm excited to share some news. After eight wonderful years at Main Street Salon, I'm opening my own hair studio! Starting on June 1, you'll find me at Studio Bella, 214 Elm Avenue, Suite 2, just five minutes from my current location.
+The new studio is small and quiet, with only two chairs, so you'll get a more relaxed and private experience. There is free parking behind the building, and the studio is wheelchair accessible.
+My prices will stay the same for all existing clients until the end of the year. I'll also continue offering my most popular services, including cuts, colouring, and highlights. In addition, I'll be adding a new scalp treatment service that many of you have asked about.
+Online booking will open on May 15 through my new website. If you have an appointment already booked at Main Street Salon after June 1, I'll contact you personally to move it to the new studio.
+To celebrate the opening, the first fifty clients who book will receive a free deep-conditioning treatment with their appointment.
+Thank you so much for your loyalty over the years. I can't wait to welcome you to my new space!
+Warm regards,
+Isabella Moreau
+#q What is the main purpose of the letter? | To announce a new hair studio | To raise prices | To close her business | To hire new stylists
+#q How long has Isabella worked at Main Street Salon? | Eight years | Five years | One year | Two years
+#q What is one feature of the new studio? | Free parking | A café | Ten chairs | Late hours
+#q What will happen to prices for existing clients? | They will stay the same until the end of the year. | They will increase. | They will decrease. | They will change on June 1.
+#q What will Isabella do about appointments already booked after June 1? | Contact clients personally to move them | Cancel them | Ask clients to call the salon | Keep them at the old salon
+#q What will the first fifty clients receive? | A free deep-conditioning treatment | A free haircut | A discount on colouring | A gift card
+#resp
+Dear Isabella,
+Congratulations on opening your own studio! You've been doing my hair for six years, and I'll [7] follow you to your new location.
+I'm especially happy about the free parking. Finding a spot on Main Street was always so [8].
+I have an appointment booked for June 10. Please let me know if the [9] will stay the same at the new studio.
+I'm also curious about the new scalp treatment. My scalp gets very [10] in winter, so it might help.
+I'll book online as soon as it [11].
+Best wishes,
+Grace Kim
+#b 7 | definitely | rarely | never | hardly
+#b 8 | difficult | easy | cheap | quick
+#b 9 | time | price | location | colour
+#b 10 | dry | wet | long | warm
+#b 11 | opens | closes | changes | ends
+
+== R2
+#diagram
+<div class="dg"><h3>Lakeside Recreation Centre — Drop-in Fees</h3>
+<table><tr><th>Activity</th><th>Adult</th><th>Youth (13–18)</th><th>Senior (65+)</th><th>Child (3–12)</th></tr>
+<tr><td>Swimming</td><td>$7.50</td><td>$5.00</td><td>$5.00</td><td>$4.00</td></tr>
+<tr><td>Fitness room</td><td>$9.00</td><td>$6.00</td><td>$6.00</td><td>Not allowed</td></tr>
+<tr><td>Skating</td><td>$6.00</td><td>$4.50</td><td>$4.50</td><td>$3.50</td></tr>
+<tr><td>Drop-in basketball</td><td>$5.00</td><td>$3.00</td><td>$3.00</td><td>$3.00</td></tr>
+</table><p>Family drop-in (2 adults + up to 3 children): swimming $20, skating $16.<br>10-visit passes: pay for 8 visits, get 10. Skate rental: $4.</p></div>
+#email
+Hi Kofi,
+Let's take the kids swimming on Saturday! With two adults and three children, the [1] price is the best deal. It's only $20 for all of us.
+After swimming, I'd like to try the fitness room, but it will cost me [2] because I'm an adult.
+Our son is fourteen, so he'll pay the youth price, which is only [3] for the fitness room. Unfortunately, our younger kids aren't [4] in the fitness room.
+If we start going every week, we should buy a 10-visit pass, because we'll only pay for [5].
+See you later,
+Ama
+#b 1 | family drop-in | adult | youth | child
+#b 2 | $9.00 | $7.50 | $6.00 | $20
+#b 3 | $6.00 | $5.00 | $3.00 | $9.00
+#b 4 | allowed | interested | old enough | tall enough
+#b 5 | 8 visits | 10 visits | 5 visits | 2 visits
+#q How much would a senior pay for skating with skate rental? | $8.50 | $4.50 | $6.00 | $10.00
+#q How much does a child pay for drop-in basketball? | $3.00 | $5.00 | $4.00 | Free
+#q How much would a family of two adults and two children pay for skating? | $16 | $20 | $19 | $12
+
+== R3
+#passage
+A. Every spring and fall, billions of birds migrate across North America, travelling between their summer breeding grounds in Canada and their winter homes in the southern United States, Central America, and South America. Some small songbirds fly thousands of kilometres each way.
+B. Many birds migrate at night. Flying in the dark helps them avoid predators and stay cool, and many use the stars to find their way. Scientists believe birds also use the Earth's magnetic field, the position of the sun, and landmarks such as rivers and mountains.
+C. City lights can be a serious danger. Bright lights from tall buildings can confuse birds flying at night, causing them to fly in circles until they are exhausted or crash into windows. In Canada, millions of birds die every year from collisions with buildings.
+D. Several cities, including Toronto, have started "Lights Out" programs that ask building owners to turn off unnecessary lights during migration seasons. Homeowners can also help by putting decals or screens on large windows so that birds can see them.
+#s Birds may use the stars to navigate. | B
+#s Some cities ask buildings to turn off lights. | D
+#s Bright lights can confuse birds at night. | C
+#s Some small birds travel thousands of kilometres. | A
+#s Window decals can help birds see glass. | D
+#s Flying at night helps birds stay cool. | B
+#s Many birds die by hitting buildings. | C
+#s Birds migrate in both spring and fall. | A
+#s Most birds migrate during the hottest part of the day. | E
+
+== R4
+#passage
+Living Close to Everything: The 15-Minute City
+Imagine being able to walk or cycle to everything you need, such as groceries, school, a doctor, a park, and even work, in just fifteen minutes. This is the idea behind the "15-minute city," a planning concept that has been adopted by cities such as Paris and is being studied in several Canadian cities.
+Supporters say the approach has many benefits. People would spend less time commuting and more time with family and friends. Fewer car trips would reduce traffic, pollution, and greenhouse gas emissions. Neighbourhoods with local shops and services would also be more lively and safer, since more people would be out walking.
+To make it work, cities need to allow a mix of homes, shops, offices, and services in the same area. In many Canadian suburbs, zoning rules separate homes from businesses, which means residents must drive for almost everything.
+Critics argue that the concept doesn't fit every place. In rural areas or spread-out suburbs, it would be very difficult to bring all services within fifteen minutes. Some also worry that improving neighbourhoods could raise housing prices, pushing out lower-income residents.
+Urban planner Dr. Nadia Rahman says the goal isn't to restrict anyone. "People can still drive wherever they want," she says. "The idea is simply to give people more choices close to home."
+#q What is the main idea of a 15-minute city? | People can reach daily needs within fifteen minutes by walking or cycling | Every trip must take fifteen minutes | Cars are banned | Buses come every fifteen minutes
+#q What is one benefit mentioned by supporters? | Less time commuting | Lower taxes | More parking | Bigger houses
+#q What is needed to make it work? | A mix of homes, shops, and services in the same area | More highways | Larger suburbs | Fewer parks
+#q What concern do critics raise? | It could raise housing prices. | It would increase traffic. | It would close schools. | It would reduce tourism.
+#q What does Dr. Rahman say about the concept? | It gives people more choices close to home. | It will ban cars. | It only works in Europe. | It is too expensive.
+#comment
+I live in an older neighbourhood where I can walk to a grocery store, a pharmacy, a library and two parks. I didn't [6] it, but I guess I already live in a 15-minute city! I sold my car two years ago and [7] saved thousands of dollars. My sister lives in a new suburb where there's not even a coffee shop within walking [8]. She has to drive for everything, even to buy milk. I think new suburbs should be [9] differently, with shops and services mixed in. It would make life much more [10].
+#b 6 | realize | enjoy | plan | build
+#b 7 | have | never | almost | hardly
+#b 8 | distance | time | speed | price
+#b 9 | designed | sold | closed | painted
+#b 10 | convenient | expensive | difficult | crowded
+
+== W1
+#title Problems at Your Gym
+#info You have been a member of a gym for two years. Recently, several pieces of equipment have been broken, and the locker room has not been cleaned properly.
+#task Write an email to the gym manager in about 150-200 words. Your email should do the following things:
+#point Explain your membership and how you use the gym.
+#point Describe the problems.
+#point Say what you would like the manager to do.
+#sample
+Dear Mr. Fraser,
+I have been a member of Pinnacle Fitness on Oak Street for two years, with a monthly premium membership of $59. I usually go to the gym four mornings a week before work, and I mostly use the treadmills, the rowing machines, and the free weights area.
+Over the past month, I have noticed several problems. Two of the five treadmills have had "out of order" signs on them for more than three weeks, and one of the rowing machines makes a loud grinding noise. As a result, there are often long waits in the morning, and I have been late for work twice. In addition, the women's locker room has not been cleaned properly. The showers often have hair and soap on the floor, and the garbage bins are overflowing by the end of the day.
+I would like the broken machines to be repaired as soon as possible, and I would appreciate it if the locker room could be cleaned more often, especially in the mornings. Considering these problems, I also think it would be fair to offer members a partial discount for this month.
+Thank you for your attention. I look forward to your reply.
+Sincerely,
+Anna Kowalski
+== W2
+#title Use of a Vacant Lot
+#info Your city owns a large vacant lot in your neighbourhood. The city is asking residents to choose how the land should be used.
+#optA Build affordable housing for low-income families and seniors.
+#optB Create a new public park with trees, a playground, and walking paths.
+#sample
+I would choose Option A, building affordable housing.
+My main reason is that our city is facing a serious housing crisis. Rents have increased dramatically over the past five years, and many families, seniors and young workers can no longer afford to live in our neighbourhood. Some people have been forced to move far away from their jobs, schools and families, while others are living in overcrowded or unsafe conditions. Affordable housing would give these residents a stable and secure home.
+Second, affordable housing benefits the whole community. When teachers, nurses, store workers and other essential workers can live close to where they work, the neighbourhood becomes stronger and more diverse. Local businesses also benefit from having more customers nearby.
+I understand that parks are important for health and well-being, and green space is valuable in a city. However, our neighbourhood already has two parks within a ten-minute walk. In addition, the housing could be designed with small green spaces and a playground for residents. For these reasons, I believe affordable housing is the best use of the land.
+
+== S1
+#text A friend of yours is going to a job fair for the first time. Give your friend some advice.
+#sample
+Job fairs are a great opportunity, so it's good to prepare. First, research the companies that will be there. Most job fairs publish a list of employers online. Choose five or six that interest you most, and learn a little about what they do and what jobs they have. Second, bring several copies of your résumé, printed on good paper, and keep them in a folder so they don't get wrinkled. Third, dress professionally, the same way you would for an interview. First impressions matter. Fourth, prepare a short introduction about yourself, about thirty seconds: your name, your field and what kind of job you're looking for. Practise it a few times so it sounds natural. Fifth, ask questions and collect business cards. And finally, send a short thank-you email to the people you spoke with within a day or two. It helps them remember you.
+== S2
+#text Talk about a time when you were extremely busy. Describe what happened and how you managed.
+#sample
+The busiest time of my life was the month I finished my master's degree while also starting a new job. My thesis was due at the end of April, and my new job as a research assistant started on April first. On top of that, my parents were visiting from India for three weeks. Every day, I worked from nine to five, then came home, had dinner with my parents and wrote my thesis until midnight. On weekends, I took my parents sightseeing in the mornings and worked on my thesis in the afternoons. To manage, I made a very detailed schedule and stuck to it. I also asked for help. My parents cooked dinner every night, which saved me a lot of time, and a friend proofread my thesis. It was exhausting, but I submitted my thesis on time and enjoyed my parents' visit. I learned that good planning and accepting help can make a huge difference.
+== S3
+#scene bg=street
+🚗 50 56 60
+🫧 40 40 40
+🧽 34 62 26
+🧑‍🔧 30 56 40
+💦 60 40 30
+🪧 84 20 30 Car Wash $10
+🧑 82 60 40
+#sample
+This picture shows a car wash, probably a fundraiser or a small business. On the right side, there's a sign that says "Car Wash $10." In the middle of the picture, there's a car covered in soap bubbles, and water is spraying onto it. On the left, there's a person holding a sponge, scrubbing the car. They look like they're working hard. On the right side, there's another person standing next to the sign, maybe the car's owner waiting for the wash to finish, or another worker calling customers over. Overall, it looks like a fun, busy day. It might be a sunny weekend, and maybe a school team or club is raising money. I imagine there's a line of cars waiting to be washed.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🛒 54 54 40
+⛰️ 70 70 40
+🧑 30 52 44
+📱 36 46 18
+🚗 88 80 40
+#sample
+In this picture, a man is standing in a parking lot, looking at his phone. Next to him, there's a shopping cart full of groceries, but he isn't holding it. The parking lot looks like it's on a slope, going down toward the right. At the bottom of the slope, there's a parked car. I think the shopping cart will start rolling down the hill while the man is distracted by his phone. It will probably roll faster and faster and crash into the parked car, maybe scratching or denting it. The man will notice too late and run after the cart. When he reaches the car, he'll probably feel embarrassed and worried. If the owner comes back, he'll need to apologize and maybe give them his contact information to pay for the damage. Next time, he'll probably keep one hand on the cart.
+== S5
+#scenario You and your family are choosing a vacation rental for a week at the lake. Two options are available. Choose the one you prefer.
+#a Lakefront Cabin | Right on the water, with a dock and canoe. Small, two bedrooms. $1,800 per week.
+#b Modern House | Ten-minute walk to the lake. Four bedrooms, hot tub, and large kitchen. $1,600 per week.
+#persuade Your family member prefers the other option. Persuade them that your choice is better.
+#sample
+I know the modern house is bigger and has a hot tub, but I really think the lakefront cabin is the better choice. First, the whole point of this vacation is to enjoy the lake. With the cabin, we can wake up and see the water from the window, jump off the dock whenever we want and take the canoe out at sunrise. With the house, we'd have to pack up our things and walk ten minutes every time, and the kids would probably complain. Second, the cabin includes a canoe, which would cost us about fifty dollars a day to rent if we stayed at the house. Over a week, that's more than the two hundred dollar difference. Third, I know the cabin is smaller, but we'll be outside most of the time anyway. And the kids would love sharing a room. It'll feel more like a real cottage holiday.
+== S6
+#situation A co-worker has asked you to cover their shift this Saturday, which is your day off. You already have plans with your family.
+#a Talk to your co-worker and explain why you can't cover the shift.
+#b Talk to your manager and suggest another solution.
+#sample
+Hey, Alex, I got your message about Saturday. I'm sorry, but I won't be able to cover your shift. I've already made plans with my family. My parents are visiting for the weekend, and we're taking them to the mountains for the day. They only come a few times a year, so it's important to me. I know you wouldn't ask unless you really needed it. Have you asked Lina or Mike? I know Mike was looking for extra hours last week. You could also post it in the team group chat, and maybe someone will take it. And if no one can cover it, maybe our manager could help find someone. If you need a shift covered another time, just let me know in advance, and I'll be happy to help if I'm free. I hope you find someone.
+== S7
+#q Some people think students should not have homework on weekends, while others think weekend homework is necessary. What is your opinion? Explain your reasons.
+#sample
+In my opinion, students should not have homework on weekends, or at least very little. My first reason is that students need time to rest. They spend at least six hours at school every day, plus homework in the evenings. Weekends are a chance to relax, sleep and recharge, which is important for their mental health and helps them learn better on Monday. Second, weekends are important for family time and other activities. Students can play sports, practise music, volunteer, spend time with their families or just play outside. These activities teach skills that are just as valuable as schoolwork. Third, research shows that too much homework can cause stress without improving results much, especially for younger students. That said, older students preparing for important exams might need to study on weekends sometimes. But in general, I believe weekends should be a break from schoolwork.
+== S8
+#text Your friend's child is starting school and needs a lunch box. You found the one below in a store. Call your friend and describe it in detail so they can decide whether to buy it. Your friend cannot see it.
+#scene bg=plain
+🍱 46 50 80
+🥕 78 66 30
+#sample
+Hi, I'm at the kitchen store, and I found a lunch box that would be great for Leo. It's a bento-style lunch box, rectangular, about the size of a large book. It's bright green with a picture of a dinosaur on the lid, which I know he'll love. Inside, there are four different compartments of different sizes, so you can pack a sandwich, some fruit, crackers and vegetables without them touching each other. The lid has a silicone seal, so it's leak-proof, even if you put yogurt or dip in it. It's easy for kids to open, with two clips on the side. It's made of plastic without BPA, and it's dishwasher-safe. It also comes with a small matching insulated bag and an ice pack to keep food cold. It costs thirty-two dollars. What do you think?

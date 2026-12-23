@@ -1,0 +1,290 @@
+@title Practice Test 39
+@speakers Narrator:N Clerk:M Ingrid:F Zoe:F Ari:M Organizer:F Reporter:M Lily:F Sean:M Kim:F Host:F Pedro:M Aiko:F
+
+== L1
+#ctx You will hear a conversation between a woman and a clerk at a hotel front desk.
+#sec
+Clerk: Good morning. How can I help you?
+Ingrid: Good morning. I'm in room 712. I'm afraid I didn't sleep well last night. The people in the next room were very loud until almost two in the morning.
+Clerk: I'm very sorry to hear that. Did you call the front desk during the night?
+Ingrid: No, I didn't want to cause trouble. But I have an important meeting today, and I'm staying two more nights.
+Clerk: I understand. In the future, please call us right away. Our night manager can ask guests to be quiet. For tonight, I can move you to a quieter room on the tenth floor, away from the elevators.
+Ingrid: That would be great.
+#q Why didn't the woman sleep well? | Her neighbours were noisy. | Her room was too hot. | The bed was uncomfortable. | She had too much work.
+#q Why didn't she call the front desk during the night? | She didn't want to cause trouble. | The phone didn't work. | She was too tired. | Nobody answered.
+#q! What does the clerk offer? | A quieter room on the tenth floor | A free breakfast | A refund for the whole stay | A room upgrade to a suite
+#sec
+Clerk: The new room is the same type, with a king bed and a desk. It will be ready by one o'clock. Would you like us to move your luggage while you're at your meeting?
+Ingrid: Yes, please. Everything is packed except my toiletries in the bathroom.
+Clerk: No problem. Our staff will move everything carefully. I'll also remove last night's room charge from your bill, as an apology.
+Ingrid: That's very kind of you. Thank you.
+Clerk: You're welcome. Your new room is 1018. We'll have your key ready at the desk.
+#q What will hotel staff do while the woman is at her meeting? | Move her luggage | Clean her old room | Prepare breakfast | Book her a taxi
+#q What else does the clerk do as an apology? | Removes one night's charge | Gives her a gift card | Offers free parking | Upgrades her to a suite
+#q What is her new room number? | 1018 | 712 | 1012 | 718
+#sec
+Ingrid: One more thing. Is there somewhere quiet in the hotel where I can prepare for my meeting this morning?
+Clerk: Yes. Our business centre on the second floor has private work booths. It's free for guests, and there's coffee and a printer.
+Ingrid: Perfect. I need to print some documents.
+#q Where can the woman prepare for her meeting? | In the business centre | In the lobby | In the restaurant | In her new room
+#q What does the business centre offer? | Private booths, coffee, and a printer | Free lunch | A meeting room for groups | A gym
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Zoe: Ari, are you coming to the holiday potluck on Friday?
+Ari: I think so. What should I bring? I'm not much of a cook.
+Zoe: Don't worry. There's a sign-up sheet in the kitchen. So far, we have lots of desserts and three salads, but not many main dishes.
+Ari: Main dishes sound hard. What about drinks or bread?
+Zoe: Someone already signed up for drinks. Bread would be great, though. Or you could buy a roasted chicken from the grocery store. That counts as a main dish.
+Ari: Oh, that's easy. I'll do that.
+Zoe: Also, please write the ingredients on a small card next to your food. A few people have allergies, and one person is vegetarian.
+Ari: Good idea. Will it be in the meeting room?
+Zoe: Yes, from noon to two. And bring your own plate and cutlery if you can. We're trying to reduce waste this year.
+Ari: Okay, I'll bring a plate from home.
+#q What is happening on Friday? | A holiday potluck | A team meeting | A retirement party | A cooking contest
+#q What is the potluck missing? | Main dishes | Desserts | Salads | Drinks
+#q What will Ari bring? | A roasted chicken | Bread | A salad | Drinks
+#q! Why should people write ingredients on a card? | Some people have allergies or diet restrictions. | To win a prize. | So people can copy the recipe. | Because it is a company rule.
+#q Why should people bring their own plates? | To reduce waste | Because there are no plates | Because it's more elegant | Because the kitchen is closed
+
+== L3
+#ctx You will hear an organizer speaking at a community health fair.
+Organizer: Welcome to the Eastview Community Health Fair! I'm Aiko, one of the organizers. We have more than thirty booths today, and all services are free.
+Organizer: In the main hall, nurses are offering blood pressure checks and diabetes screening. The screening is a quick finger test, and you'll get your results in a few minutes. If your results are high, the nurse will give you information about seeing a doctor.
+Organizer: In Room B, pharmacists can review your medications. Bring a list or the actual bottles of all the medicine you take, including vitamins. They'll check for any medicines that shouldn't be taken together.
+Organizer: For families, the dental hygiene students from the college are offering free check-ups for children under twelve. They'll also give out toothbrushes.
+Organizer: At noon, there's a healthy cooking demonstration in the kitchen, and you can taste the food afterward.
+Organizer: Many of our volunteers speak other languages, including Punjabi, Mandarin, Tagalog, and Arabic. Look for the coloured badges if you'd like help in your language.
+#q How much do the services cost? | They are free. | Five dollars each | Ten dollars for all | It depends on the service.
+#q How quickly do people get diabetes screening results? | In a few minutes | In one week | The next day | In one hour
+#q What should people bring to the pharmacists? | A list or the bottles of their medications | Their health card only | A doctor's note | Their insurance information
+#q! Who can get free dental check-ups? | Children under twelve | Seniors | Everyone | Students
+#q What happens at noon? | A healthy cooking demonstration | A fitness class | A lecture by a doctor | A prize draw
+#q How can people find volunteers who speak other languages? | Look for coloured badges | Ask at the main desk | Check the website | Call ahead
+
+== L4
+#ctx You will hear a news report.
+Reporter: The City of Ottawa has launched a rebate program to encourage residents to buy electric bicycles, as part of its plan to reduce car trips and greenhouse gas emissions.
+Reporter: Residents can receive up to five hundred dollars back when they buy a new e-bike from a local store. Low-income residents can receive up to one thousand dollars.
+Reporter: The program has a budget of two million dollars, which should be enough for about three thousand rebates. Applications opened on Monday, and more than eight hundred people applied on the first day.
+Reporter: To qualify, the bike must cost at least one thousand dollars and be bought from a store within the city. Bikes bought online from outside the city are not eligible.
+Reporter: Local bike shops say they are already seeing more customers, and some have hired extra staff to handle the demand.
+#q What is the purpose of the rebate program? | To reduce car trips and emissions | To support car dealers | To repair roads | To build bike lanes
+#q! How much can low-income residents receive? | Up to one thousand dollars | Up to five hundred dollars | Up to two thousand dollars | Up to three hundred dollars
+#q How many people applied on the first day? | More than eight hundred | About three thousand | About two hundred | About fifty
+#q Which bikes are not eligible? | Bikes bought online from outside the city | Bikes over one thousand dollars | Bikes from local stores | Used bikes from local stores
+#q How have local bike shops responded? | Some have hired extra staff. | Some have closed. | They raised prices. | They stopped selling e-bikes.
+
+== L5
+#ctx You will hear three friends planning a group fitness challenge.
+Lily: So, we all said we wanted to get fitter this year. What if we do a group challenge together?
+Sean: I'm in. What kind of challenge?
+Kim: How about a step challenge? We each try to walk ten thousand steps a day for a month, and we track it on our phones.
+Lily: I like that, but ten thousand might be hard for me. I have a desk job and a long commute.
+Sean: Maybe we each set our own goal, based on what we usually walk now, and try to increase it by twenty percent.
+Kim: That's fairer. Then everyone is challenging themselves, not competing against each other.
+Lily: What if we also do one group activity each weekend? Like a hike or a bike ride.
+Sean: Good idea. It's more fun together. I can plan the first hike to Lynn Canyon.
+Kim: Should there be a prize?
+Lily: Let's each put twenty dollars in. At the end of the month, whoever reaches their goal the most days chooses a restaurant, and we use the money for a group dinner.
+Kim: Love it. I'll create a group chat where we can post our steps every evening.
+Sean: And I'll send everyone the details about the hike.
+#q What kind of challenge does Kim suggest? | A step challenge | A running race | A diet challenge | A weight-lifting contest
+#q Why is ten thousand steps hard for Lily? | She has a desk job and a long commute. | She has an injury. | She doesn't have a phone. | She lives far from parks.
+#q What does Sean suggest about goals? | Each person increases their usual steps by twenty percent. | Everyone walks ten thousand steps. | Only one person sets the goal. | Goals change every week.
+#q! What will they do each weekend? | A group activity | A competition | A cooking class | A team meeting
+#q Where will the first hike be? | Lynn Canyon | Grouse Mountain | Stanley Park | The beach
+#q How much will each person contribute? | Twenty dollars | Ten dollars | Fifty dollars | Nothing
+#q What will the money be used for? | A group dinner | New running shoes | A gym membership | A donation
+#q What will Kim create? | A group chat | A spreadsheet | A website | A poster
+
+== L6
+#ctx You will hear a discussion on a radio program about charging tourists more than locals.
+Host: Some museums and parks around the world charge tourists higher prices than local residents. Should Canadian attractions do the same? I'm joined by Pedro Alves, who manages a museum, and Aiko Tanaka, a tourism researcher.
+Pedro: I think there's a strong argument for it. Local residents already support museums and parks through their taxes. Offering them a lower price is a way to say thank you and to encourage them to visit more often.
+Aiko: I understand that, but it can create a bad impression for tourists. Visitors might feel they're being treated unfairly, and tourism is very important for many Canadian communities. If people feel they're being overcharged, they may choose other destinations.
+Pedro: Most tourists understand. Many other countries do this, and the difference is usually small.
+Aiko: That may be true for some, but it also raises practical questions. How do you check who is a local? Do people have to show ID? What about people who just moved here, or students from other provinces?
+Pedro: At our museum, residents simply show a driver's licence or a utility bill with a local address. It's quick.
+Aiko: That works for some places. But I think a better approach is to offer free or discounted days for everyone, or annual passes, which locals naturally benefit from because they can visit often.
+Pedro: Annual passes are a good idea. We actually sell many of them, and most buyers are local families.
+#q What is Pedro's main argument? | Residents already support attractions through taxes. | Tourists have more money. | Museums need more visitors. | Prices are too low.
+#q What concern does Aiko raise? | Tourists may feel treated unfairly. | Locals won't visit. | Museums will lose money. | It is illegal.
+#q What practical question does Aiko ask? | How to check who is a local | How much to charge | When to open | Where to advertise
+#q How do residents prove they are local at Pedro's museum? | By showing a licence or utility bill | By signing a form | By answering questions | By booking online
+#q What does Aiko suggest as a better approach? | Free days or annual passes | Higher prices for everyone | Closing to tourists | Charging only locals
+#q What does Pedro say about annual passes? | Most buyers are local families. | Nobody buys them. | They are too expensive. | Tourists buy most of them.
+
+== R1
+#passage
+Dear Student,
+Your application for a parking permit at Riverside University has been approved. This permit allows you to park in Lot C, located behind the Science Building, from September 2 to April 30.
+The cost of the permit is $420 for the academic year. Payment must be made through the student portal by August 25. If payment is not received by this date, your permit will be cancelled and offered to another student on the waiting list.
+Once payment is received, a digital permit will be linked to your licence plate number. You do not need to display a paper permit in your car. Parking officers use cameras to check licence plates. If you change or rent a vehicle, you must update your plate number in the portal before parking, or you may receive a ticket.
+Please note that Lot C is often full between 9:00 a.m. and noon. Having a permit does not guarantee a space. If Lot C is full, you may park in Lot E, near the stadium, which has more space. A free shuttle runs between Lot E and the main campus every fifteen minutes.
+Students with disabilities who need accessible parking should contact the Accessibility Office.
+Sincerely,
+Parking Services
+Riverside University
+#q What is the main purpose of the letter? | To confirm a parking permit and explain the rules | To offer a job | To cancel a permit | To announce new parking lots
+#q What happens if payment is not made by August 25? | The permit will be cancelled. | The price will increase. | The student will get a ticket. | Nothing happens.
+#q How do parking officers check permits? | By using cameras to check licence plates | By looking for a paper permit | By scanning student cards | By asking drivers
+#q What must students do if they change vehicles? | Update their plate number in the portal | Buy a new permit | Call parking services | Display a paper permit
+#q What should students do if Lot C is full? | Park in Lot E | Park on the street | Go home | Wait for a space
+#q What runs between Lot E and the main campus? | A free shuttle | A paid bus | A train | A bike share
+#resp
+Dear Parking Services,
+Thank you for approving my parking permit. I will [7] the payment through the student portal this week.
+I have a question. My car is currently being [8] at a garage after an accident, and it might not be ready until mid-September. In the meantime, I will be driving my mother's car. Should I [9] her licence plate to my account?
+Also, I have classes at 9:30 a.m. every morning, so I'm worried that Lot C will often be [10]. How long does the shuttle from Lot E usually [11]?
+Thank you,
+Daniel Cho
+#b 7 | make | cancel | return | lose
+#b 8 | repaired | sold | built | washed
+#b 9 | add | remove | sell | hide
+#b 10 | full | empty | closed | free
+#b 11 | take | cost | run | wait
+
+== R2
+#diagram
+<div class="dg"><h3>Happy Tails Dog Training — Classes</h3>
+<table><tr><th>Class</th><th>Age of dog</th><th>Length</th><th>Price</th><th>Day</th></tr>
+<tr><td>Puppy Basics</td><td>8–16 weeks</td><td>6 weeks</td><td>$180</td><td>Saturday 10 a.m.</td></tr>
+<tr><td>Basic Obedience</td><td>4 months+</td><td>8 weeks</td><td>$220</td><td>Tuesday 7 p.m.</td></tr>
+<tr><td>Leash Manners</td><td>6 months+</td><td>4 weeks</td><td>$120</td><td>Thursday 6 p.m.</td></tr>
+<tr><td>Private session</td><td>Any age</td><td>1 hour</td><td>$90</td><td>By appointment</td></tr>
+</table><p>All dogs must have up-to-date vaccines. Maximum 8 dogs per group class.<br>Bring treats and a 2-metre leash (no retractable leashes). Missed classes cannot be refunded.</p></div>
+#email
+Hi Nina,
+We finally adopted a puppy! Max is ten weeks old, so he can join [1] on Saturday mornings.
+The course lasts [2] and costs $180.
+I need to bring treats and a regular leash, because [3] leashes are not allowed.
+Since Max pulls a lot on walks, I might sign him up for Leash Manners later, but he has to be at least [4] old.
+If he has any special problems, I could also book a [5] session.
+Talk soon,
+Carlos
+#b 1 | Puppy Basics | Basic Obedience | Leash Manners | Private
+#b 2 | 6 weeks | 8 weeks | 4 weeks | 10 weeks
+#b 3 | retractable | short | leather | red
+#b 4 | 6 months | 4 months | 8 weeks | 1 year
+#b 5 | private | group | free | weekend
+#q Which class is held on Tuesday evenings? | Basic Obedience | Puppy Basics | Leash Manners | Private session
+#q What is the maximum number of dogs in a group class? | 8 | 6 | 10 | 4
+#q How much would two private sessions cost? | $180 | $90 | $120 | $220
+
+== R3
+#passage
+A. In Canada's far north, fresh fruit and vegetables are extremely expensive. Most food must be flown in from the south, and a head of lettuce can cost more than ten dollars in some communities. As a result, many families have difficulty eating a healthy diet.
+B. To address this problem, several northern communities have started growing their own food in greenhouses. In Inuvik, in the Northwest Territories, an old hockey arena was turned into a community greenhouse, where residents rent garden plots and grow vegetables in summer.
+C. Some projects use new technology. Shipping containers have been converted into high-tech farms, using LED lights and controlled temperatures to grow lettuce, herbs, and kale all year round, even during the dark winter months. These systems use much less water than traditional farming.
+D. These projects face challenges, including the high cost of electricity and the need for trained workers. However, they also create jobs, teach young people new skills, and help communities become less dependent on expensive imported food.
+#s Food in the north is expensive because it is flown in. | A
+#s An old arena became a greenhouse. | B
+#s Some farms are built inside shipping containers. | C
+#s Electricity costs are a challenge. | D
+#s Some systems grow food even in winter. | C
+#s Residents can rent plots to grow vegetables. | B
+#s The projects create jobs and teach skills. | D
+#s Some families struggle to eat healthy food. | A
+#s Northern greenhouses mostly grow tropical fruit. | E
+
+== R4
+#passage
+The Return of Mending
+For years, when clothes got a hole or lost a button, many people simply threw them away and bought something new. Cheap "fast fashion" made replacing clothes easier than fixing them. But a growing number of Canadians are rediscovering the old skill of mending.
+Part of the reason is environmental. The fashion industry produces huge amounts of waste, and millions of tonnes of clothing end up in landfills every year. Repairing clothes helps them last longer and reduces the need to buy new ones.
+Mending has also become a creative trend. "Visible mending" uses bright thread or colourful patches to repair clothes in a way that stands out, rather than hiding the repair. Many people share photos of their mended jeans and sweaters on social media, turning repairs into a kind of art.
+Workshops on sewing and mending are popular at libraries and community centres, and some repair cafés offer free help. Many participants say they find mending relaxing, like a form of meditation.
+However, some experts say that mending alone won't solve the problem. "We also need to buy fewer, better-quality clothes," says sustainability researcher Dr. Emma Clarke. "Clothes that are made well are much easier to repair."
+#q Why did many people stop mending clothes? | Cheap fashion made replacing clothes easy. | Sewing machines became expensive. | Schools stopped teaching it. | Clothes became stronger.
+#q What is one environmental reason for mending? | It reduces clothing waste in landfills. | It saves electricity. | It reduces water pollution from washing. | It supports farmers.
+#q What is "visible mending"? | Repairing clothes in a way that stands out | Hiding repairs completely | Using a sewing machine | Buying new clothes
+#q Where are mending workshops offered? | At libraries and community centres | Only in clothing stores | Only online | In universities
+#q What does Dr. Clarke recommend? | Buying fewer, better-quality clothes | Mending all clothes | Never buying new clothes | Wearing only second-hand clothing
+#comment
+I took a mending workshop at my local library last month, and I [6] it. I had a pile of clothes with small holes that I was going to [7] away. Now I've fixed most of them. I even repaired my favourite jeans with a bright yellow patch, and my friends think it looks [8]. I agree with Dr. Clarke, though. Some of my cheap shirts were too thin to [9]. From now on, I'm going to buy fewer clothes but [10] quality.
+#b 6 | loved | hated | missed | forgot
+#b 7 | throw | give | sell | put
+#b 8 | cool | strange | old | ugly
+#b 9 | repair | wear | buy | wash
+#b 10 | better | lower | cheaper | faster
+
+== W1
+#title A Problem with a Used Car
+#info You bought a used car from a dealership three weeks ago. Since then, a warning light has come on, and the car is making a strange noise.
+#task Write an email to the dealership manager in about 150-200 words. Your email should do the following things:
+#point Give details about your purchase.
+#point Describe the problems with the car.
+#point Say what you want the dealership to do.
+#sample
+Dear Mr. Petrov,
+I am writing about the 2019 Mazda 3 that I purchased from your dealership, Valley Auto Sales, on March 2. I paid $17,500 for the car, and I was told that it had passed a full safety inspection and was in excellent condition. The salesperson, Kevin, also said it came with a 90-day limited warranty.
+Unfortunately, about two weeks after I bought the car, the "check engine" light came on. A few days later, the car started making a loud knocking noise when I accelerate, especially on the highway. I am worried that there may be a serious engine problem, and I no longer feel safe driving the car, especially with my children.
+Since the car is still under your 90-day warranty, I would like you to inspect it and repair the problem at no cost to me. I would also appreciate it if you could provide a loaner car while mine is being repaired, as I need a vehicle to get to work every day. If the problem cannot be fixed, I would like to discuss returning the car for a full refund.
+Please contact me at 403-555-0128 to arrange a time.
+Sincerely,
+Maria Fernandez
+== W2
+#title Weekend Street Use
+#info Your neighbourhood association wants to use the main street in new ways on weekends. Residents are asked to choose between two options.
+#optA A weekly Saturday street market with local vendors and food.
+#optB "Car-free Sundays," when the main street is closed to cars for walking, cycling, and play.
+#sample
+I would choose Option B, car-free Sundays.
+My main reason is that it would give everyone a safe and free space to enjoy the street. Families could let their children ride bikes and scooters without worrying about traffic, seniors could walk comfortably, and people could simply meet their neighbours outside. Unlike a market, which is mainly about shopping, car-free Sundays would welcome everyone, whether they have money to spend or not.
+Second, car-free Sundays would encourage people to be more active and help the environment. Fewer cars would mean less noise and pollution, even if only for one day a week. Many cities, such as Bogotá and Montreal, have similar programs that have become very popular.
+I understand that a street market would support local businesses and bring visitors to the area, which is also important. However, local shops could also benefit from car-free Sundays, since more people would be walking past their stores. Shops could even set up tables outside. For these reasons, I believe car-free Sundays are the best choice for our neighbourhood.
+
+== S1
+#text A friend of yours always feels disorganized at work and often misses deadlines. Give your friend some advice.
+#sample
+I understand, it's easy to feel overwhelmed. Here are a few things that really help me. First, write everything down. Don't try to remember all your tasks. Use one place, like a notebook or an app, and add every task and deadline as soon as you hear about it. Second, plan your day the evening before or first thing in the morning. Choose the three most important tasks and do those first, before checking emails. Third, break big projects into smaller steps with mini-deadlines, so they don't feel so scary. Fourth, set reminders in your calendar a few days before each deadline, not just on the day. And try to reduce distractions. Turn off notifications when you need to focus, and maybe use headphones. Finally, if you have too much work, talk to your manager. It's better to ask for help early than to miss a deadline later.
+== S2
+#text Talk about the most beautiful place you have ever visited. Describe it and explain why it was special.
+#sample
+The most beautiful place I've ever visited is Moraine Lake in Banff National Park. I went there three summers ago with my best friend. We woke up at four in the morning to arrive before sunrise, because we'd heard it gets very crowded. When we got there, it was still dark and cold, and only a few people were there. Slowly, the sun started rising over the mountains, and the light hit the water. The lake was an incredible turquoise colour, almost unreal, and the ten mountain peaks around it were reflected perfectly in the water. Everything was completely silent. We sat on the rocks with hot coffee and just watched for an hour. It felt peaceful and magical. What made it special was not only the view but also sharing it with my friend after a difficult year. I still have the photo on my desk, and it reminds me how beautiful Canada is.
+== S3
+#scene bg=beach
+⛴️ 50 34 70
+🌊 50 60 50
+🧑‍🤝‍🧑 30 50 40
+🧒 66 50 30
+🦅 80 10 26
+🏝️ 88 40 40
+☀️ 12 8 30
+#sample
+This picture shows a ferry crossing the water on a sunny day. In the middle of the picture, there's a large ferry, and on the deck, you can see some passengers. On the left side, there's a couple standing together, probably enjoying the view and the fresh air. On the right side, there's a child looking out over the water, maybe excited to see the island in the distance. In the top right corner, there's an eagle flying in the sky, and further right, there's a small island with trees. The sun is shining in the top left corner, and the water looks calm. Overall, it looks like a relaxing trip. The passengers seem to be enjoying the beautiful scenery, and I imagine they might be travelling to the island for a holiday or a day trip.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+☂️ 40 34 40
+🧍‍♀️ 40 52 46
+💨 70 36 40
+🌧️ 50 8 40
+🏢 86 30 50
+#sample
+In this picture, a woman is walking down the street in the rain, holding an umbrella. On the right side, I can see strong wind blowing toward her, and it's raining heavily. I think a strong gust of wind will hit her umbrella and turn it inside out, or maybe even pull it out of her hands. The umbrella might fly down the street, and she'll have to chase after it. Without the umbrella, she'll get completely wet in a few seconds. She'll probably feel frustrated, but she might also laugh at the situation. Then she'll probably run to the building on the right to stand under the entrance and wait for the rain and wind to calm down. She might decide to buy a stronger umbrella, or wear a raincoat next time.
+== S5
+#scenario Your family wants to go camping for a week this summer. Two options have been suggested. Choose the one you prefer.
+#a Buy a Tent | Buy a large family tent and camping gear for about $600. You can use it for many years.
+#b Rent a Cabin | Rent a basic cabin at the campground for $700 for the week. No gear needed.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know renting a cabin sounds comfortable, but I think we should buy a tent and gear this year. First, it's a long-term investment. The tent and gear cost about six hundred dollars, but we can use them for many years. The cabin is seven hundred dollars for just one week, and next year we'd have to pay again. After two summers, the tent will have saved us a lot of money. Second, a tent gives us more freedom. We could camp at many different parks, not just the ones with cabins, and we could go for a weekend whenever we want. Third, the kids would love sleeping in a tent. It's more of an adventure, and it's a real camping experience. I know you're worried about rain, but the tent I found is fully waterproof and has a big covered area. And if the weather's terrible, we can always drive into town for a few hours.
+== S6
+#situation Your landlord has told you that your rent will increase by twenty percent next month. You think this is too much, and it would be very difficult for you to pay.
+#a Talk to your landlord about the rent increase.
+#b Talk to a tenant advice centre about your rights.
+#sample
+Hi, Mr. Lawson, thanks for meeting with me. I wanted to talk to you about the rent increase you mentioned. I've really enjoyed living here for the past four years, and I think I've been a good tenant. I always pay on time, and I take good care of the apartment. But a twenty percent increase would be very difficult for me. That's over three hundred dollars more a month, and my salary hasn't increased that much. I also checked, and I believe the provincial rules limit how much rent can go up each year for existing tenants, and it's much lower than twenty percent. I'd really like to stay here, so I was hoping we could agree on an increase within the legal limit. I'd also be willing to sign a longer lease if that helps you. Could we discuss this and find a solution that works for both of us?
+== S7
+#q Some people think restaurants should serve smaller portions to help people eat more healthily. Others think customers should decide how much to eat. What is your opinion? Explain your reasons.
+#sample
+In my opinion, restaurants should offer smaller portion options, but customers should still be able to choose. My first reason is health. Restaurant portions in North America have become very large, often two or three times what a person needs. Many people feel they should finish their plate, so they eat too much, which can lead to weight gain and other health problems. Second, smaller portions would reduce food waste. A lot of food is thrown away every day because portions are too big. Third, offering different sizes could help customers save money, because they could pay less for a smaller meal. However, I don't think restaurants should force everyone to eat smaller portions. Some people are very active or very hungry, and they should be able to order a bigger meal. So I think the best solution is to offer both regular and smaller sizes, so customers can decide.
+== S8
+#text Your friend's toaster is broken, and they want something that can also bake small meals. You found the appliance below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🔲 46 50 80
+🍞 76 40 30
+#sample
+Hi, I'm at the appliance store, and I found something better than a regular toaster for you. It's a toaster oven, about the size of a large microwave, so it would fit on your counter. It's black and stainless steel with a glass door in the front, so you can see the food cooking. Inside, there's room for six slices of bread or even a small pizza or a whole chicken. It has several functions: toast, bake, broil, and air fry, so you can make crispy fries without much oil. On the front, there are three knobs to set the temperature, the timer and the cooking mode. It comes with a baking tray, a wire rack and an air-fry basket. There's also a tray at the bottom that slides out, so it's easy to clean the crumbs. It costs one hundred and fifty-nine dollars, but it's on sale this week for one twenty-nine. What do you think?
