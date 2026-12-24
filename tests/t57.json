@@ -1,0 +1,1261 @@
+{
+ "id": "t57",
+ "title": "Practice Test 57",
+ "speakers": {
+  "Narrator": "N",
+  "Officer": "M",
+  "Hana": "F",
+  "Ali": "M",
+  "Beth": "F",
+  "Leader": "F",
+  "Reporter": "M",
+  "Kate": "F",
+  "Ryan": "M",
+  "Joy": "F",
+  "Host": "M",
+  "Susan": "F",
+  "Peter": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and an officer at a lost property office at a train station.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Officer",
+        "Good morning. How can I help you?"
+       ],
+       [
+        "Hana",
+        "Hi. I left my backpack on the train yesterday evening. I was on the six fifteen train from Union Station to Oakville."
+       ],
+       [
+        "Officer",
+        "I'm sorry to hear that. Can you describe the backpack?"
+       ],
+       [
+        "Hana",
+        "It's dark blue with a small red logo on the front. Inside, there's a laptop, a black notebook, and a water bottle with stickers on it."
+       ],
+       [
+        "Officer",
+        "Let me check our records. Hmm, we received three backpacks from that line yesterday. One is dark blue. Can you tell me anything else that would help identify it?"
+       ],
+       [
+        "Hana",
+        "Yes, there's a keychain shaped like a cat on the zipper."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did the woman lose?",
+        "opts": [
+         "A phone",
+         "A wallet",
+         "A backpack",
+         "A suitcase"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When did she lose it?",
+        "opts": [
+         "Two days ago",
+         "Last week",
+         "Yesterday evening",
+         "This morning"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How does the woman prove the backpack is hers?",
+        "opts": [
+         "She knows the laptop password.",
+         "She shows her ID card inside.",
+         "She describes a cat keychain.",
+         "She shows a receipt."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Officer",
+        "Yes, I see it here. There's a cat keychain. It's definitely yours. I'll need to see some photo ID before I can give it back to you."
+       ],
+       [
+        "Hana",
+        "Of course. Here's my driver's licence."
+       ],
+       [
+        "Officer",
+        "Thank you. Please check that everything is inside."
+       ],
+       [
+        "Hana",
+        "Yes, my laptop is here, and my notebook. Oh, but my wallet isn't here. I thought I put it in the front pocket."
+       ],
+       [
+        "Officer",
+        "I'm sorry, but no wallet was turned in with the backpack. You can fill out a lost item report, and we'll contact you if it's found."
+       ],
+       [
+        "Hana",
+        "Okay, I'll do that. I'd better cancel my credit cards too."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the officer need before returning the backpack?",
+        "opts": [
+         "A receipt",
+         "Photo ID",
+         "A phone number",
+         "A train ticket"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is missing from the backpack?",
+        "opts": [
+         "Her wallet",
+         "Her water bottle",
+         "Her notebook",
+         "Her laptop"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will the woman do next?",
+        "opts": [
+         "Take the train again",
+         "Buy a new wallet",
+         "Call the police",
+         "Fill out a lost item report"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Officer",
+        "Here's the form. Please write down a description of the wallet and your phone number."
+       ],
+       [
+        "Hana",
+        "Thank you. How long do you keep lost items?"
+       ],
+       [
+        "Officer",
+        "We keep them for thirty days. After that, unclaimed items are donated to charity."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long does the office keep lost items?",
+        "opts": [
+         "One week",
+         "Six months",
+         "Thirty days",
+         "One year"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What happens to unclaimed items?",
+        "opts": [
+         "They are sent to the police.",
+         "They are thrown away.",
+         "They are sold.",
+         "They are donated to charity."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ali",
+        "Beth, have you heard that the city wants to build an apartment building on the empty lot at the end of our street?"
+       ],
+       [
+        "Beth",
+        "Yes, I saw the sign. It's supposed to be twelve storeys, right?"
+       ],
+       [
+        "Ali",
+        "That's right. There's a public meeting next Thursday where residents can share their opinions."
+       ],
+       [
+        "Beth",
+        "I'm not sure how I feel about it. We definitely need more housing in this city, but twelve storeys seems very tall for our neighbourhood."
+       ],
+       [
+        "Ali",
+        "I agree. Most of the buildings here are houses or three-storey townhouses. I'm also worried about traffic and parking."
+       ],
+       [
+        "Beth",
+        "The plan says there will be underground parking for the residents. And it's close to the new bus line."
+       ],
+       [
+        "Ali",
+        "That's true. And the developer says thirty percent of the units will be affordable housing."
+       ],
+       [
+        "Beth",
+        "That's good. My daughter is looking for an apartment, and rents are so high right now."
+       ],
+       [
+        "Ali",
+        "Maybe we should go to the meeting and suggest a shorter building, like eight storeys, with a small park on the ground floor."
+       ],
+       [
+        "Beth",
+        "That's a good idea. I'll go with you."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the city want to build?",
+        "opts": [
+         "An apartment building",
+         "A park",
+         "A school",
+         "A shopping mall"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How tall is the proposed building?",
+        "opts": [
+         "Twenty storeys",
+         "Twelve storeys",
+         "Three storeys",
+         "Eight storeys"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is Ali worried about?",
+        "opts": [
+         "Traffic and parking",
+         "Noise from construction",
+         "Property taxes",
+         "Crime"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What percentage of units will be affordable housing?",
+        "opts": [
+         "Thirty percent",
+         "Fifty percent",
+         "Twelve percent",
+         "Ten percent"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Ali and Beth suggest at the meeting?",
+        "opts": [
+         "No building at all",
+         "A taller building",
+         "More parking",
+         "A shorter building with a small park"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a leader speaking to parents at the start of a youth summer camp.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Leader",
+        "Good morning, parents, and welcome to Camp Maple Leaf! I'm Sophie, the camp director. Your children are going to have an amazing week with us."
+       ],
+       [
+        "Leader",
+        "Camp runs Monday to Friday, from nine a.m. to four p.m. Please drop off your children at the main lodge, and sign them in with one of our counsellors. At pick-up time, only the people listed on your registration form can take your child home. They'll need to show photo ID."
+       ],
+       [
+        "Leader",
+        "Every day, children will take part in activities like swimming, canoeing, crafts, and hiking. Please make sure your child brings a swimsuit, a towel, sunscreen, a hat, and a reusable water bottle every day."
+       ],
+       [
+        "Leader",
+        "Lunch is not provided, so please pack a healthy lunch and two snacks. We are a nut-free camp, so please don't send any food containing peanuts or tree nuts."
+       ],
+       [
+        "Leader",
+        "If your child has any medical needs or allergies, please tell our nurse at the first aid station before you leave today."
+       ],
+       [
+        "Leader",
+        "On Friday afternoon, we'll have a family barbecue and a small show where the children will perform songs they've learned this week. Everyone is welcome!"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What are the camp hours?",
+        "opts": [
+         "Nine a.m. to four p.m.",
+         "Ten a.m. to three p.m.",
+         "Nine a.m. to noon",
+         "Eight a.m. to six p.m."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who can pick up children?",
+        "opts": [
+         "Any adult",
+         "Only people listed on the registration form",
+         "Older siblings",
+         "Counsellors"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should children bring every day?",
+        "opts": [
+         "A swimsuit, towel, sunscreen, hat and water bottle",
+         "Money for lunch",
+         "A laptop",
+         "A tent and sleeping bag"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why shouldn't parents send food with nuts?",
+        "opts": [
+         "Nuts are expensive.",
+         "Lunch is provided.",
+         "It is a nut-free camp.",
+         "The children don't like nuts."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Where should parents report medical needs?",
+        "opts": [
+         "On Friday",
+         "At the main lodge",
+         "By email",
+         "At the first aid station"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will happen on Friday afternoon?",
+        "opts": [
+         "A family barbecue and show",
+         "A camping trip",
+         "A swimming competition",
+         "A field trip"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A major Canadian bank has announced that it will close about forty branches across the country over the next year, as more customers switch to online and mobile banking."
+       ],
+       [
+        "Reporter",
+        "The bank says the number of customers visiting branches has fallen by more than fifty percent over the past ten years. Most transactions, like paying bills and transferring money, are now done online."
+       ],
+       [
+        "Reporter",
+        "However, the decision has raised concerns in small towns and rural areas, where some residents, especially seniors, still rely on in-person banking. In some communities, the closing branch is the only bank in town."
+       ],
+       [
+        "Reporter",
+        "The bank says it will keep ATMs in many communities and offer free online banking lessons for seniors. It will also introduce a mobile banking van that will visit rural areas once a week."
+       ],
+       [
+        "Reporter",
+        "Employees at the closing branches will be offered positions at other locations."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many branches will the bank close?",
+        "opts": [
+         "About ten",
+         "About forty",
+         "About fifty",
+         "About four hundred"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is the bank closing branches?",
+        "opts": [
+         "The buildings are old.",
+         "Employees are retiring.",
+         "More customers bank online.",
+         "The bank is losing money."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who is most concerned about the closures?",
+        "opts": [
+         "Business owners in big cities",
+         "Residents of small towns, especially seniors",
+         "Students",
+         "Bank employees only"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will visit rural areas once a week?",
+        "opts": [
+         "A mobile banking van",
+         "A bus",
+         "A bank manager",
+         "A delivery truck"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will happen to employees at closing branches?",
+        "opts": [
+         "They will be offered positions at other locations.",
+         "They will retire early.",
+         "They will lose their jobs.",
+         "They will work from home."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a weekend road trip.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Kate",
+        "So, are we still doing the road trip to Tofino next weekend?"
+       ],
+       [
+        "Ryan",
+        "Definitely! I've been looking forward to it for weeks."
+       ],
+       [
+        "Joy",
+        "Me too. But we need to plan a few things. First, how are we getting there? We need to take the ferry from Vancouver to Nanaimo."
+       ],
+       [
+        "Kate",
+        "I checked the ferry schedule. There's one at seven a.m. on Saturday. We should book in advance, because it's a busy weekend."
+       ],
+       [
+        "Ryan",
+        "Seven a.m.? That's early. Is there a later one?"
+       ],
+       [
+        "Kate",
+        "There's one at nine, but if we take that one, we won't get to Tofino until around three in the afternoon."
+       ],
+       [
+        "Joy",
+        "Let's take the early ferry. Then we'll have more time at the beach."
+       ],
+       [
+        "Ryan",
+        "Okay, fine. Where are we staying?"
+       ],
+       [
+        "Joy",
+        "I found a cabin that sleeps four people, near Chesterman Beach. It's three hundred dollars for two nights, so one hundred dollars each."
+       ],
+       [
+        "Kate",
+        "That's a good deal. I'll drive my car. You two can help pay for gas."
+       ],
+       [
+        "Ryan",
+        "Sounds fair. I'll book the ferry tonight."
+       ],
+       [
+        "Joy",
+        "And I'll book the cabin. Should we bring food or eat out?"
+       ],
+       [
+        "Kate",
+        "Let's bring breakfast food and eat dinner at restaurants."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where are they going on their road trip?",
+        "opts": [
+         "Whistler",
+         "Kelowna",
+         "Victoria",
+         "Tofino"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What time is the early ferry?",
+        "opts": [
+         "Six a.m.",
+         "Seven a.m.",
+         "Nine a.m.",
+         "Eight a.m."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why do they choose the early ferry?",
+        "opts": [
+         "Because it is cheaper",
+         "To have more time at the beach",
+         "Because Ryan prefers it",
+         "Because the later one is full"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where is the cabin?",
+        "opts": [
+         "Near Chesterman Beach",
+         "Near the ferry terminal",
+         "In Nanaimo",
+         "In downtown Tofino"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much will each person pay for the cabin?",
+        "opts": [
+         "One hundred dollars",
+         "Fifty dollars",
+         "One hundred and fifty dollars",
+         "Three hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Whose car will they use?",
+        "opts": [
+         "A rental car",
+         "Joy's",
+         "Kate's",
+         "Ryan's"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Ryan do tonight?",
+        "opts": [
+         "Book the cabin",
+         "Buy groceries",
+         "Pack the car",
+         "Book the ferry"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will they do for meals?",
+        "opts": [
+         "Bring all their food",
+         "Eat out for every meal",
+         "Bring breakfast food and eat dinner at restaurants",
+         "Cook all meals"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether people should be allowed to work past age sixty-five.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "In many workplaces, people are expected to retire around sixty-five. But should older workers be encouraged to keep working? I'm joined by Susan Taylor, a human resources consultant, and Peter Wong, a retired engineer who now works part-time."
+       ],
+       [
+        "Peter",
+        "I retired at sixty-five, but after six months, I was bored. I missed using my skills and being around people. Now I work three days a week as a consultant, and I love it."
+       ],
+       [
+        "Susan",
+        "Many older workers feel the same way. And companies benefit too. Older employees bring decades of experience, and they can mentor younger staff."
+       ],
+       [
+        "Peter",
+        "Exactly. I train young engineers on projects, and I think they appreciate learning from someone with real experience."
+       ],
+       [
+        "Susan",
+        "However, there are some concerns. Some younger workers feel that if older employees don't retire, there are fewer opportunities for promotion."
+       ],
+       [
+        "Peter",
+        "That's understandable. But part-time arrangements like mine can help. I'm not taking a full-time position away from anyone."
+       ],
+       [
+        "Susan",
+        "Another issue is that some jobs are physically demanding, and not everyone can or should continue working past sixty-five."
+       ],
+       [
+        "Peter",
+        "Of course. I think it should be a personal choice, based on health and the type of job."
+       ],
+       [
+        "Susan",
+        "I agree. Flexible options, like part-time work or phased retirement, are the best solution."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did Peter return to work?",
+        "opts": [
+         "His wife wanted him to.",
+         "His company asked him.",
+         "He was bored after retiring.",
+         "He needed money."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many days a week does Peter work now?",
+        "opts": [
+         "One",
+         "Five",
+         "Three",
+         "Two"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What benefit do older workers bring, according to Susan?",
+        "opts": [
+         "Lower salaries",
+         "Decades of experience",
+         "Better computer skills",
+         "More energy"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern do some younger workers have?",
+        "opts": [
+         "Fewer opportunities for promotion",
+         "Older workers are slow",
+         "Older workers don't like change",
+         "Older workers earn too much"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How does Peter say part-time work helps?",
+        "opts": [
+         "He isn't taking a full-time position from anyone.",
+         "It gives him more vacation.",
+         "It is easier.",
+         "It pays more."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do both speakers agree on?",
+        "opts": [
+         "Flexible options are the best solution.",
+         "Everyone should work until seventy.",
+         "Retirement should be banned.",
+         "Everyone should retire at sixty-five."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Members,",
+    "Thank you for being a member of the Greenfield Community Pool. We are writing to let you know about important changes to our schedule and fees, which will take effect on January 1.",
+    "Due to high demand, we are adding early morning lap swimming from 6:00 to 7:30 a.m., Monday to Friday. Lap swimming lanes are for adults and teens aged fourteen and older. Swimmers should choose a slow, medium, or fast lane based on their speed.",
+    "Family swim times will move from Saturday afternoons to Sunday afternoons from 1:00 to 4:00 p.m. During family swim, children under eight must be accompanied in the water by an adult.",
+    "Our membership fees will increase slightly to cover rising energy and maintenance costs. An annual adult membership will cost $420, up from $390. Senior and student memberships will increase from $260 to $280. Family memberships will remain at $750.",
+    "Members who renew their membership before December 15 will pay the current rate for another year.",
+    "We will also be closing the pool for maintenance from December 23 to January 2. During this time, members may use the Westside Pool for free with their membership card.",
+    "Thank you for your continued support.",
+    "Greenfield Community Pool"
+   ],
+   "resp": [
+    "Dear Greenfield Community Pool,",
+    "Thank you for the update. I'm very [7] that you're adding early morning lap swimming. I work at 8:00 a.m., so this new time will be [8] for me.",
+    "I'd like to [9] my annual adult membership before December 15 to keep the current rate. Can I do this online, or do I need to come to the front desk?",
+    "Also, I'm a university student. Would I be [10] for the student membership? If so, what [11] do I need to show?",
+    "Thank you,",
+    "Jordan Lee"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce the pool is closing permanently",
+      "To announce changes to the schedule and fees",
+      "To ask for donations",
+      "To invite members to a party"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who can use the early morning lap swimming?",
+     "opts": [
+      "Families with children",
+      "Only adults",
+      "Adults and teens aged fourteen and older",
+      "Seniors only"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When will family swim take place?",
+     "opts": [
+      "Weekday evenings",
+      "Saturday afternoons",
+      "Saturday mornings",
+      "Sunday afternoons"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much will an annual adult membership cost from January 1?",
+     "opts": [
+      "$280",
+      "$750",
+      "$420",
+      "$390"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How can members avoid the price increase?",
+     "opts": [
+      "Bring a friend",
+      "Pay monthly",
+      "Renew before December 15",
+      "Swim more often"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What can members do while the pool is closed?",
+     "opts": [
+      "Use the Westside Pool for free",
+      "Nothing",
+      "Swim at a hotel",
+      "Get a refund"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "happy",
+      "worried",
+      "bored",
+      "sorry"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "perfect",
+      "difficult",
+      "expensive",
+      "late"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "cancel",
+      "sell",
+      "lose",
+      "renew"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "late",
+      "ready",
+      "busy",
+      "eligible"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "documents",
+      "money",
+      "clothes",
+      "towels"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Harbour Bike Rentals — Prices</h3>\n<table><tr><th>Bike type</th><th>1 hour</th><th>4 hours</th><th>Full day</th></tr>\n<tr><td>City bike</td><td>$12</td><td>$35</td><td>$50</td></tr>\n<tr><td>Mountain bike</td><td>$18</td><td>$50</td><td>$70</td></tr>\n<tr><td>E-bike</td><td>$25</td><td>$70</td><td>$95</td></tr>\n<tr><td>Kids' bike</td><td>$8</td><td>$20</td><td>$30</td></tr>\n</table><p>Helmets and locks included free. Child seats: $5 extra.<br>Photo ID and a credit card are required as a deposit. Late returns: $10 per 30 minutes.</p></div>",
+   "email": [
+    "Hi Lisa,",
+    "We're renting bikes to ride around Stanley Park on Saturday! I'll get a city bike for [1], which costs $35.",
+    "My son is 8, so he'll ride a [2] bike, which is only $20 for four hours.",
+    "My husband wants an e-bike, which costs [3] for four hours, because he says the hills are too hard.",
+    "We don't need to buy helmets, because they're [4].",
+    "We'll need to bring photo ID and a [5] for the deposit.",
+    "Talk soon,",
+    "Amanda"
+   ],
+   "qs": [
+    {
+     "q": "How much is a mountain bike for a full day?",
+     "opts": [
+      "$18",
+      "$50",
+      "$70",
+      "$95"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much is a late return of one hour?",
+     "opts": [
+      "$30",
+      "$5",
+      "$20",
+      "$10"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What costs extra?",
+     "opts": [
+      "Locks",
+      "Child seats",
+      "Maps",
+      "Helmets"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "a full day",
+      "1 hour",
+      "2 hours",
+      "4 hours"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "mountain",
+      "city",
+      "kids'",
+      "e-"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "$70",
+      "$95",
+      "$50",
+      "$25"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "optional",
+      "required",
+      "included",
+      "expensive"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "phone number",
+      "credit card",
+      "passport",
+      "cash"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every spring, people across Canada gather to watch the cherry blossoms bloom. In Vancouver, more than forty thousand cherry trees line the streets and parks, creating a beautiful display of pink and white flowers that usually lasts from March to April.",
+    "B. Many of Vancouver's cherry trees were gifts from Japan. In the 1930s, the cities of Kobe and Yokohama gave hundreds of trees to Vancouver as a symbol of friendship. These gifts were also meant to honour Japanese Canadian soldiers who fought in the First World War.",
+    "C. Today, the Vancouver Cherry Blossom Festival celebrates the trees with events such as guided walks, picnics, photography contests, and Japanese cultural performances. A popular website even shows maps of where trees are currently in bloom.",
+    "D. However, cherry blossoms are sensitive to weather. A warm winter can cause them to bloom earlier, while heavy rain or strong winds can make the petals fall quickly. Scientists say climate change is making blooming times less predictable."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Many trees were gifts from Japan.",
+     "ans": "B"
+    },
+    {
+     "s": "A website shows where trees are blooming.",
+     "ans": "C"
+    },
+    {
+     "s": "Vancouver has more than forty thousand cherry trees.",
+     "ans": "A"
+    },
+    {
+     "s": "Climate change is making blooming less predictable.",
+     "ans": "D"
+    },
+    {
+     "s": "The trees honoured Japanese Canadian soldiers.",
+     "ans": "B"
+    },
+    {
+     "s": "Heavy rain can make petals fall quickly.",
+     "ans": "D"
+    },
+    {
+     "s": "The festival includes picnics and photography contests.",
+     "ans": "C"
+    },
+    {
+     "s": "The blossoms usually last from March to April.",
+     "ans": "A"
+    },
+    {
+     "s": "Cherry blossoms in Vancouver bloom in December.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Benefits of Learning to Cook",
+    "Many young adults today rely on takeout, meal delivery apps, and frozen meals. A recent survey found that nearly forty percent of Canadians aged eighteen to thirty-four cook a full meal at home less than three times a week. However, experts say learning to cook can benefit both health and finances.",
+    "Home-cooked meals are usually healthier than restaurant or takeout food. When you cook at home, you can control the ingredients and use less salt, sugar, and oil. People who cook at home regularly tend to eat more vegetables and have a healthier weight.",
+    "Cooking at home can also save a lot of money. A takeout meal can cost fifteen to twenty-five dollars, while a similar meal cooked at home might cost five to eight dollars. Over a year, the savings can be thousands of dollars.",
+    "Many people say they don't cook because they don't have time or don't know how. However, simple meals can be made in under thirty minutes, and there are many free online videos and recipes for beginners.",
+    "\"Start with a few basic recipes that you enjoy,\" suggests chef and food educator Maria Rossi. \"Once you feel confident, you can try new dishes and cook in larger batches to save time during the week.\""
+   ],
+   "comment": [
+    "Until last year, I ordered takeout almost every night. I was spending more than six hundred dollars a month on food, and I didn't feel very [6]. Then a friend [7] me how to make a few simple dishes, like stir-fry and pasta. Now I cook at home most nights, and I [8] a big batch of soup on Sundays for lunches during the week. I've saved a lot of money, and I've even [9] some weight. Cooking has become one of my favourite ways to [10] after work."
+   ],
+   "qs": [
+    {
+     "q": "What did the survey find?",
+     "opts": [
+      "Young adults spend little on food.",
+      "Nearly forty percent of young adults rarely cook a full meal at home.",
+      "Most young adults cook every day.",
+      "Young adults prefer frozen meals."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why are home-cooked meals usually healthier?",
+     "opts": [
+      "They have smaller portions.",
+      "They are cooked faster.",
+      "They are always vegetarian.",
+      "You can control the ingredients."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much might a home-cooked meal cost?",
+     "opts": [
+      "Thirty dollars",
+      "Five to eight dollars",
+      "Fifteen to twenty-five dollars",
+      "One dollar"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What reasons do people give for not cooking?",
+     "opts": [
+      "Not having a kitchen",
+      "Food is too expensive",
+      "No time or not knowing how",
+      "Disliking vegetables"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Maria Rossi suggest?",
+     "opts": [
+      "Buy expensive equipment",
+      "Start with a few basic recipes",
+      "Cook only on weekends",
+      "Take a cooking course"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "busy",
+      "rich",
+      "healthy",
+      "happy"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "asked",
+      "taught",
+      "paid",
+      "told"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "make",
+      "eat",
+      "buy",
+      "order"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "found",
+      "lost",
+      "gained",
+      "kept"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "relax",
+      "travel",
+      "sleep",
+      "work"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain which class you took.",
+    "Describe what you liked about it.",
+    "Suggest ways to improve it."
+   ],
+   "title": "Feedback for a Community Class",
+   "info": "You recently completed a ten-week evening class at your local community centre. You enjoyed the class, but you noticed some problems.",
+   "task": "Write an email to the community centre's program coordinator in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Program Coordinator,\nI recently completed the Beginner Photography class at the Lakeview Community Centre, which ran on Tuesday evenings from September to November. I am writing to share some feedback.\nOverall, I really enjoyed the class. Our instructor, Mr. Daniel Ruiz, was knowledgeable, patient, and very encouraging. He explained technical concepts, like shutter speed and aperture, in a clear and simple way. I especially liked the weekly photo assignments and the group feedback sessions, which helped me improve quickly. I also made several new friends in the class.\nHowever, I noticed a few problems. First, the classroom was too small for twenty students, and it was difficult for everyone to see the projector screen. Second, the class often ran late because the building's Wi-Fi was slow, so it took a long time to upload our photos. Finally, many students wished there were more opportunities to practise outdoors.\nI would suggest moving the class to a larger room, improving the Wi-Fi, and including at least two outdoor photography sessions. I would also love to see an intermediate class offered next term.\nThank you for offering such a great program.\nSincerely,\nKaren Liu"
+  },
+  "t2": {
+   "title": "Office Lunch Area",
+   "info": "Your company has extra space on one floor and wants to create a new area for employees. Employees are being asked to choose between two options.",
+   "options": [
+    "A quiet room for relaxing, reading, or taking a short nap.",
+    "A games room with a table tennis table, board games, and video games."
+   ],
+   "sample": "I would choose Option A, a quiet room for relaxing, reading, or taking a short nap.\nMy main reason is that our office is often very busy and noisy, especially with our open-plan layout. Many employees, including me, find it difficult to concentrate or take a real break during the day. A quiet room would give everyone a peaceful place to rest their minds, which can reduce stress and improve focus and productivity in the afternoon.\nSecond, a quiet room would benefit employees of all ages and personalities. Not everyone enjoys games or competitive activities, but everyone needs to relax sometimes. People could use the room to read, meditate, or simply sit quietly for a few minutes. It could also be helpful for employees who are feeling unwell or need a moment alone.\nI understand that a games room would be fun and could help colleagues bond and build team spirit. However, it could also create more noise in the office, which would make it harder for others to work. For these reasons, I believe a quiet room would be the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is going camping for the first time. Give your friend some advice.",
+   "sample": "That's exciting! Camping is a lot of fun if you're well prepared. Here's my advice. First, practise setting up your tent at home before you go, so you're not struggling with it in the dark or in the rain. Second, check the weather forecast and pack for all conditions. Even in summer, nights can be cold, so bring warm clothes, a rain jacket and a good sleeping bag. Third, bring enough food and water, and pack easy meals, like pasta, sandwiches and snacks. Don't forget a camping stove and matches. Fourth, if you're camping in an area with bears, store your food in the bear lockers or hang it in a tree, away from your tent. Fifth, bring a flashlight or headlamp, a first-aid kit and bug spray. And finally, leave the campsite clean. Take all your garbage with you, and respect nature."
+  },
+  "t2": {
+   "text": "Talk about a time when you helped a stranger. Describe what happened.",
+   "sample": "Last winter, I helped a tourist who was lost in downtown Montreal. It was a very cold evening, about minus twenty degrees, and I was walking home from work. I noticed an older woman standing on the corner, looking at a map on her phone and looking very confused. I asked her if she needed help. She spoke only a little English and French, but I understood that she was from Brazil and was trying to find her hotel. Her phone battery was almost dead, and she was shivering. I looked up the hotel on my phone, and it was about a fifteen-minute walk away. Since it was so cold, I decided to walk with her. On the way, she told me about her trip and her grandchildren. When we arrived, she thanked me many times and gave me a hug. It made me feel really good to know I had helped her."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "💻",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍💻",
+      "x": 40.0,
+      "y": 64.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 60.0,
+      "y": 46.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "☕",
+      "x": 70.0,
+      "y": 70.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "🪟",
+      "x": 80.0,
+      "y": 20.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows someone working from home. In the middle, there's a person sitting at a desk with a laptop. Next to the laptop, there's a cat sitting on the desk, maybe trying to get the person's attention. On the right side, there's a cup of coffee, and in the top right corner, there's a window. It looks like a cozy home office. The person might be in a video meeting or answering emails. I imagine the cat is going to walk across the keyboard or sit in front of the screen, which happens a lot when people work from home with pets. Overall, it looks like a relaxed and comfortable work environment."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🐶",
+      "x": 30.0,
+      "y": 66.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🦮",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🐿️",
+      "x": 60.0,
+      "y": 60.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 76.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is walking his dog on a leash on the sidewalk. Just ahead of them, near a tree on the right side, there's a squirrel on the ground. I think the dog will see the squirrel and suddenly start running toward it. The dog might pull very hard on the leash, and the man might lose his balance or even drop the leash. The squirrel will quickly run up the tree to escape. The dog will probably stand at the bottom of the tree, barking and jumping. The man will run after the dog and grab the leash again. He might be a little annoyed, but he'll probably laugh about it. Then they'll continue their walk, and the dog will keep looking back at the tree."
+  },
+  "t5": {
+   "scenario": "Your community wants to improve a local park. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "New Playground",
+    "desc": "Replace the old playground with modern, accessible equipment for children of all abilities."
+   },
+   "b": {
+    "name": "Walking Path",
+    "desc": "Build a lit walking and jogging path around the park with benches and exercise stations."
+   },
+   "persuade": "A neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a walking path would be popular, but I think the new playground is more important for our community. First, the current playground is old and unsafe. The slide is cracked, and the swings are rusty. Many parents have stopped bringing their children there. A new playground would give families a safe place to play again. Second, the new playground would be accessible for children of all abilities, including children who use wheelchairs. Right now, there's no accessible playground in our neighbourhood, so these children are left out. This would make our community more inclusive. Third, playgrounds bring families together. Parents meet each other while their children play, which helps build a stronger community. People can already walk on the sidewalks around the park, but children need a proper place to play."
+  },
+  "t6": {
+   "situation": "Your neighbour's tree has grown over your fence, and its branches are dropping leaves and fruit into your backyard, creating a mess.",
+   "a": "Talk to your neighbour about the tree.",
+   "b": "Talk to the city about the rules for trees.",
+   "sample": "Hi, Mrs. Chen, how are you? I hope you're doing well. I wanted to talk to you about something. Your apple tree is beautiful, and I know you love it. But some of its branches have grown over the fence into my backyard. This fall, a lot of leaves and apples have fallen into my yard, and it's been difficult to keep it clean. Some apples have also attracted wasps, which is a concern because my kids play there. I was wondering if we could trim the branches that hang over the fence. I'd be happy to share the cost of hiring someone, or I could help trim them myself if you're okay with that. And of course, you're welcome to the apples from those branches. I really value being your neighbour, so I wanted to talk to you first. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think that children should spend more time learning practical skills, like cooking and managing money, at school. Others think schools should focus on academic subjects. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, schools should include more practical skills, while still focusing on academic subjects. My first reason is that many young people finish school without knowing how to manage money, cook a healthy meal or fill out a tax form. These are skills that everyone needs in daily life. When young adults move out, they often struggle with budgeting and fall into debt. Learning these skills at school would prepare them for real life. Second, practical skills can make learning more interesting. For example, cooking can teach math through measuring and chemistry through how ingredients react. Third, not all parents have the time or knowledge to teach these skills at home. However, academic subjects like math, science and reading are still important, because they develop critical thinking and prepare students for higher education and careers. So I think schools should find a balance by adding a practical life skills course to the curriculum."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a new pair of running shoes. You found the shoes below in a store. Call your friend and describe them in detail. Your friend cannot see them.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "👟",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🏃",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the sports store, and I found some running shoes that would be perfect for your marathon training. They're a well-known brand, and they're designed for long-distance running. They're light grey with bright orange details and a black sole. The best feature is the thick foam cushioning, which absorbs impact, so they're gentle on your knees, which you said were bothering you. They're also very light, only about two hundred and fifty grams each. The upper part is made of breathable mesh, so your feet won't get too hot. There's a reflective strip on the back, which is good for running early in the morning or at night. They have good grip on both roads and trails. They come in your size, ten. They're one hundred and sixty dollars, but the store has a buy-one-get-one-half-price deal on running socks. What do you think?"
+  }
+ }
+}

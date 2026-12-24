@@ -1,0 +1,1253 @@
+{
+ "id": "t60",
+ "title": "Practice Test 60",
+ "speakers": {
+  "Narrator": "N",
+  "Agent": "F",
+  "Marco": "M",
+  "Jen": "F",
+  "Tom": "M",
+  "Volunteer": "F",
+  "Reporter": "M",
+  "Ellie": "F",
+  "Sam": "M",
+  "Rosa": "F",
+  "Host": "M",
+  "Karen": "F",
+  "Jason": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and an agent at an airline check-in counter.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Agent",
+        "Good morning. Where are you flying today?"
+       ],
+       [
+        "Marco",
+        "Good morning. I'm going to Calgary, and then connecting to Edmonton."
+       ],
+       [
+        "Agent",
+        "May I see your passport or ID, please? Thank you. Are you checking any bags today?"
+       ],
+       [
+        "Marco",
+        "Yes, just this one suitcase."
+       ],
+       [
+        "Agent",
+        "Let me weigh it. Hmm, it's twenty-five kilograms. The limit for economy class is twenty-three kilograms. There's an overweight fee of seventy-five dollars."
+       ],
+       [
+        "Marco",
+        "Seventy-five dollars? That's a lot. Can I move some things to my carry-on bag?"
+       ],
+       [
+        "Agent",
+        "Sure, you can step to the side and repack it. Your carry-on bag can weigh up to ten kilograms."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where is the man's final destination?",
+        "opts": [
+         "Edmonton",
+         "Vancouver",
+         "Toronto",
+         "Calgary"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much does his suitcase weigh?",
+        "opts": [
+         "Twenty-three kilograms",
+         "Ten kilograms",
+         "Twenty-five kilograms",
+         "Thirty kilograms"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the man decide to do?",
+        "opts": [
+         "Move some things to his carry-on",
+         "Buy a new suitcase",
+         "Leave the suitcase at home",
+         "Pay the fee"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Agent",
+        "Okay, now it's twenty-two point five kilograms. That's under the limit. Your bag will go directly to Edmonton, so you don't need to pick it up in Calgary."
+       ],
+       [
+        "Marco",
+        "Great. How long is my connection in Calgary?"
+       ],
+       [
+        "Agent",
+        "You have one hour and fifteen minutes. Your connecting flight leaves from gate C fourteen."
+       ],
+       [
+        "Marco",
+        "Is that enough time?"
+       ],
+       [
+        "Agent",
+        "Yes, it should be. You don't need to go through security again because it's a domestic flight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where will the man pick up his bag?",
+        "opts": [
+         "In Edmonton",
+         "It will be delivered.",
+         "In Calgary",
+         "At the gate"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long is his connection in Calgary?",
+        "opts": [
+         "Thirty minutes",
+         "One hour and fifteen minutes",
+         "Two hours",
+         "Forty-five minutes"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why doesn't he need to go through security again?",
+        "opts": [
+         "His flight is late.",
+         "He has no carry-on.",
+         "He has a special pass.",
+         "It is a domestic flight."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Agent",
+        "Here's your boarding pass. Boarding starts at nine fifteen at gate B six."
+       ],
+       [
+        "Marco",
+        "Thank you. Is there a place to get breakfast near the gate?"
+       ],
+       [
+        "Agent",
+        "Yes, there are several cafés just past security."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What time does boarding start?",
+        "opts": [
+         "Eight forty-five",
+         "Nine fifteen",
+         "Nine o'clock",
+         "Ten fifteen"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What gate does his first flight leave from?",
+        "opts": [
+         "C fourteen",
+         "B fourteen",
+         "A six",
+         "B six"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Jen",
+        "Tom, I heard you started volunteering at the animal shelter. How's it going?"
+       ],
+       [
+        "Tom",
+        "It's great! I go every Saturday morning for three hours."
+       ],
+       [
+        "Jen",
+        "What do you do there?"
+       ],
+       [
+        "Tom",
+        "Mostly I walk the dogs and clean the cages. Sometimes I help socialize the cats, so they're more comfortable around people and easier to adopt."
+       ],
+       [
+        "Jen",
+        "That sounds fun. Did you need any experience?"
+       ],
+       [
+        "Tom",
+        "No, but I had to attend a two-hour training session first. They taught us how to handle animals safely and what to do if a dog is nervous or aggressive."
+       ],
+       [
+        "Jen",
+        "I've been thinking about volunteering too. I love animals, but I can't adopt one because my building doesn't allow pets."
+       ],
+       [
+        "Tom",
+        "Then this would be perfect for you! The shelter always needs more volunteers, especially on weekdays."
+       ],
+       [
+        "Jen",
+        "I work during the day, but I could go on weekday evenings."
+       ],
+       [
+        "Tom",
+        "They have evening shifts from five to eight. You should apply on their website."
+       ],
+       [
+        "Jen",
+        "I'll do that tonight. Maybe we could volunteer together on a Saturday sometime."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How often does Tom volunteer?",
+        "opts": [
+         "Every Saturday morning",
+         "Every evening",
+         "Every Sunday",
+         "Once a month"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Tom mostly do at the shelter?",
+        "opts": [
+         "Walk dogs and clean cages",
+         "Train new volunteers",
+         "Answer phones",
+         "Cook food for animals"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What did Tom have to do before volunteering?",
+        "opts": [
+         "Attend a training session",
+         "Get a reference letter",
+         "Adopt an animal",
+         "Pay a fee"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why can't Jen adopt a pet?",
+        "opts": [
+         "Her building doesn't allow pets.",
+         "She travels a lot.",
+         "She is allergic.",
+         "She works long hours."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When are the evening shifts?",
+        "opts": [
+         "Seven to ten",
+         "Four to seven",
+         "Six to nine",
+         "Five to eight"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a volunteer speaking to visitors at a historic site.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Volunteer",
+        "Welcome to Fort York National Historic Site! I'm Hannah, and I'll be your guide today. Fort York was built in 1793 by the British army to protect the town of York, which is now the city of Toronto."
+       ],
+       [
+        "Volunteer",
+        "In 1813, during the War of 1812, the fort was attacked by American forces. The British soldiers were outnumbered and had to retreat, but before they left, they blew up the gunpowder storage, which caused a huge explosion. The Americans occupied the town for several days."
+       ],
+       [
+        "Volunteer",
+        "Today, Fort York has the largest collection of original War of 1812 buildings in Canada. You can visit the soldiers' barracks, the officers' quarters, and the gunpowder storage building."
+       ],
+       [
+        "Volunteer",
+        "At eleven a.m. and two p.m., our historical interpreters, dressed in uniforms from 1812, will demonstrate how soldiers fired muskets. The demonstrations are loud, so you may want to cover your ears."
+       ],
+       [
+        "Volunteer",
+        "There's also a visitor centre with exhibits and a short film about the history of the fort. The film is fifteen minutes long and starts every half hour."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When was Fort York built?",
+        "opts": [
+         "1812",
+         "1813",
+         "1867",
+         "1793"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Toronto's old name?",
+        "opts": [
+         "Upper Canada",
+         "New York",
+         "York",
+         "Fort York"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What did the British soldiers do before retreating?",
+        "opts": [
+         "Blew up the gunpowder storage",
+         "Hid their weapons",
+         "Surrendered",
+         "Burned the town"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Fort York have the largest collection of?",
+        "opts": [
+         "Uniforms",
+         "Old weapons",
+         "Historic paintings",
+         "Original War of 1812 buildings"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When are the musket demonstrations?",
+        "opts": [
+         "At noon only",
+         "Every half hour",
+         "At eleven a.m. and two p.m.",
+         "At ten a.m. and four p.m."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long is the film in the visitor centre?",
+        "opts": [
+         "Thirty minutes",
+         "Five minutes",
+         "Fifteen minutes",
+         "One hour"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A new program in Saskatoon is helping seniors stay in their homes longer by matching them with university students who need affordable housing."
+       ],
+       [
+        "Reporter",
+        "Under the program, called \"Homeshare,\" students rent a room in a senior's home for a low price, about three hundred dollars a month. In exchange, they help with household tasks for about ten hours a week, such as grocery shopping, cooking, and snow shovelling."
+       ],
+       [
+        "Reporter",
+        "The program started last year with twenty matches, and it has now grown to more than sixty. Organizers carefully screen all participants and match them based on their interests and lifestyles."
+       ],
+       [
+        "Reporter",
+        "Seniors in the program say they feel less lonely and appreciate the help around the house. Students say they save money and enjoy learning from older adults."
+       ],
+       [
+        "Reporter",
+        "The city plans to expand the program next year and is looking for more seniors who have a spare room."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the program do?",
+        "opts": [
+         "Hires students to work in hospitals",
+         "Matches seniors with students who need housing",
+         "Provides free meals to seniors",
+         "Builds new student housing"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much do students pay for a room?",
+        "opts": [
+         "About one thousand dollars a month",
+         "Nothing",
+         "About three hundred dollars a month",
+         "About one hundred dollars a month"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do students do in exchange?",
+        "opts": [
+         "Drive seniors to appointments",
+         "Teach seniors to use computers",
+         "Help with household tasks",
+         "Pay extra rent"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many matches does the program have now?",
+        "opts": [
+         "More than sixty",
+         "About one hundred",
+         "About ten",
+         "Twenty"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do seniors say about the program?",
+        "opts": [
+         "It is too complicated.",
+         "They feel less lonely.",
+         "They want more money.",
+         "They prefer living alone."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing how to improve their team meetings.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ellie",
+        "I think our weekly team meetings are too long. Last week's meeting lasted almost two hours."
+       ],
+       [
+        "Sam",
+        "I agree. And we often talk about things that don't involve everyone."
+       ],
+       [
+        "Rosa",
+        "Maybe we should create an agenda for each meeting and send it out a day before. That way, people can prepare, and we can stay focused."
+       ],
+       [
+        "Ellie",
+        "Good idea. We could also set a time limit for each topic."
+       ],
+       [
+        "Sam",
+        "What about having a shorter meeting, like thirty minutes, and then smaller meetings for specific projects with only the people involved?"
+       ],
+       [
+        "Rosa",
+        "That makes sense. Not everyone needs to hear every detail."
+       ],
+       [
+        "Ellie",
+        "Another problem is that people are often late, so we waste the first ten minutes waiting."
+       ],
+       [
+        "Sam",
+        "Maybe we could start on time no matter what. People will learn to arrive early."
+       ],
+       [
+        "Rosa",
+        "And we could rotate who leads the meeting each week. That way, everyone feels more involved."
+       ],
+       [
+        "Ellie",
+        "I like all these ideas. Let's suggest them to our manager."
+       ],
+       [
+        "Sam",
+        "I'll write up a short proposal."
+       ],
+       [
+        "Rosa",
+        "And I'll create a template for the agenda."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Ellie's main complaint about team meetings?",
+        "opts": [
+         "They are boring.",
+         "They are too long.",
+         "They are too early.",
+         "They are too short."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long did last week's meeting last?",
+        "opts": [
+         "Three hours",
+         "Thirty minutes",
+         "Almost two hours",
+         "One hour"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Rosa suggest first?",
+        "opts": [
+         "Creating and sending an agenda in advance",
+         "Meeting online",
+         "Cancelling meetings",
+         "Meeting every day"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Sam suggest about meeting length?",
+        "opts": [
+         "A one-hour meeting",
+         "Longer meetings",
+         "A thirty-minute meeting plus smaller project meetings",
+         "No meetings"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What problem does Ellie mention about punctuality?",
+        "opts": [
+         "The room is often booked.",
+         "The meetings start too early.",
+         "People are often late.",
+         "The manager is late."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Sam suggest about late arrivals?",
+        "opts": [
+         "Lock the door",
+         "Start on time no matter what",
+         "Move the meeting later",
+         "Give penalties"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Rosa suggest about leadership?",
+        "opts": [
+         "Having no leader",
+         "Rotating who leads each week",
+         "Choosing a permanent leader",
+         "Letting the manager always lead"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Rosa create?",
+        "opts": [
+         "A proposal",
+         "A template for the agenda",
+         "A presentation",
+         "A schedule"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether schools should start later in the morning.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Many high schools in Canada start classes at around eight thirty a.m. Some experts say teenagers would benefit from a later start. I'm joined by Karen Moore, a sleep researcher, and Jason Clark, a high school principal."
+       ],
+       [
+        "Karen",
+        "Research shows that teenagers' sleep patterns change during adolescence. Their bodies naturally want to fall asleep later at night and wake up later in the morning. When school starts early, many teens don't get enough sleep, which affects their concentration, mood, and health."
+       ],
+       [
+        "Jason",
+        "I understand the science, but changing school start times is complicated. Bus schedules are shared with elementary schools, and many students have after-school jobs or sports. A later start means a later finish."
+       ],
+       [
+        "Karen",
+        "Those are real challenges, but some school districts in the United States have made the change, and they've seen positive results: better attendance, higher grades, and fewer car accidents involving teen drivers."
+       ],
+       [
+        "Jason",
+        "That's impressive. But many parents also need to drop their children off before work. A later start could be difficult for working families."
+       ],
+       [
+        "Karen",
+        "Schools could offer supervised morning activities, like a library or breakfast program, for students who arrive early."
+       ],
+       [
+        "Jason",
+        "That's a good idea. Maybe we could start with a small change, like starting thirty minutes later, and see how it works."
+       ],
+       [
+        "Karen",
+        "Even thirty minutes can make a big difference for teenagers' health."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Karen say about teenagers' sleep patterns?",
+        "opts": [
+         "They need less sleep than adults.",
+         "Their bodies naturally want to sleep and wake later.",
+         "They should go to bed earlier.",
+         "They sleep too much."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What problem does Jason mention about bus schedules?",
+        "opts": [
+         "They are shared with elementary schools.",
+         "There aren't enough drivers.",
+         "Buses are often late.",
+         "Buses are too expensive."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What results did some U.S. school districts see?",
+        "opts": [
+         "More homework",
+         "Lower test scores",
+         "More absences",
+         "Better attendance and higher grades"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What concern does Jason have about working families?",
+        "opts": [
+         "Parents prefer early starts.",
+         "Parents work too late.",
+         "Parents need to drop children off before work.",
+         "Parents can't afford buses."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Karen suggest for students who arrive early?",
+        "opts": [
+         "Staying home",
+         "Supervised morning activities",
+         "Starting classes early",
+         "Online lessons"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Jason suggest?",
+        "opts": [
+         "Starting school at noon",
+         "Keeping the current schedule",
+         "Starting thirty minutes later as a trial",
+         "Ending school earlier"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Residents,",
+    "The City of Brookside is pleased to announce that the Elm Street Community Centre will be expanded and renovated, beginning on June 1. The project is expected to take about eighteen months to complete.",
+    "The renovated centre will include a new gymnasium, a larger fitness room, a teaching kitchen, and a multi-purpose room for events and classes. The outdoor playground will also be replaced with new, accessible equipment for children of all abilities.",
+    "During construction, the community centre will be closed. Most programs will move temporarily to the Oak Park Recreation Centre, located at 450 Oak Avenue. A free shuttle bus will run between Elm Street and Oak Park every thirty minutes from 8:00 a.m. to 8:00 p.m. on weekdays.",
+    "Swimming lessons will continue at the Elm Street pool, which will remain open during construction. However, the pool will be closed for two weeks in August for maintenance.",
+    "Current members will have their memberships automatically transferred to Oak Park at no extra cost.",
+    "We invite residents to attend an open house on May 15 from 6:00 to 8:00 p.m. at City Hall, where you can see the plans and ask questions.",
+    "We apologize for any inconvenience and thank you for your patience.",
+    "City of Brookside, Recreation Department"
+   ],
+   "resp": [
+    "Dear Recreation Department,",
+    "Thank you for the information about the community centre renovation. I'm very [7] about the new teaching kitchen, because I love cooking classes.",
+    "I have a question about the shuttle bus. I take a seniors' exercise class on Saturday mornings. Will the shuttle be [8] on weekends? I don't drive, so I [9] on public transportation.",
+    "Also, I'm interested in [10] the open house on May 15, but I'm not sure if City Hall is wheelchair accessible. Could you please [11]?",
+    "Thank you,",
+    "Margaret Chen"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the notice?",
+     "opts": [
+      "To ask for donations",
+      "To advertise summer programs",
+      "To announce the renovation of a community centre",
+      "To announce a new pool"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How long will the project take?",
+     "opts": [
+      "About two years",
+      "About one year",
+      "About eighteen months",
+      "About six months"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Where will most programs move during construction?",
+     "opts": [
+      "City Hall",
+      "A local school",
+      "The Elm Street pool",
+      "The Oak Park Recreation Centre"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How often will the shuttle bus run?",
+     "opts": [
+      "Every fifteen minutes",
+      "Every thirty minutes",
+      "Every hour",
+      "Twice a day"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What will happen to the pool in August?",
+     "opts": [
+      "It will open longer.",
+      "It will offer free swimming.",
+      "It will close for two weeks.",
+      "It will be demolished."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What will happen on May 15?",
+     "opts": [
+      "The renovation will begin",
+      "The pool will close",
+      "An open house at City Hall",
+      "A new playground will open"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "worried",
+      "excited",
+      "sorry",
+      "bored"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "cancelled",
+      "late",
+      "available",
+      "full"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "depend",
+      "work",
+      "wait",
+      "spend"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "planning",
+      "avoiding",
+      "missing",
+      "attending"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "refuse",
+      "forget",
+      "confirm",
+      "cancel"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>City Parking Rates — Downtown Lots</h3>\n<table><tr><th>Lot</th><th>Per hour</th><th>Daily max</th><th>Evening (after 6 p.m.)</th></tr>\n<tr><td>Lot A (City Hall)</td><td>$4.00</td><td>$24</td><td>$8 flat</td></tr>\n<tr><td>Lot B (Library)</td><td>$3.50</td><td>$20</td><td>$6 flat</td></tr>\n<tr><td>Lot C (Arena)</td><td>$5.00</td><td>$30</td><td>$15 on event nights</td></tr>\n</table><p>Monthly passes: Lot A $280, Lot B $240. Pay by app or machine.<br>Electric vehicle charging available in Lots A and B. Parking is free on Sundays.</p></div>",
+   "email": [
+    "Hi Sophie,",
+    "I'm going to the library on Saturday, so I'll park in [1], which costs $3.50 an hour.",
+    "I'll probably stay all day, but I won't pay more than [2], because that's the daily maximum.",
+    "In the evening, we're going to a hockey game at the arena. Parking at Lot C costs [3] on event nights.",
+    "I'm also thinking about getting a monthly pass for Lot A for work, which costs [4].",
+    "Did you know parking is [5] on Sundays? We should go downtown more often on Sundays!",
+    "Talk soon,",
+    "Ben"
+   ],
+   "qs": [
+    {
+     "q": "Which lots have electric vehicle charging?",
+     "opts": [
+      "Lot C only",
+      "All lots",
+      "None",
+      "Lots A and B"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much is evening parking at Lot A?",
+     "opts": [
+      "$6 flat",
+      "$4.00 per hour",
+      "$8 flat",
+      "$15"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How can drivers pay?",
+     "opts": [
+      "By app or machine",
+      "Only with cash",
+      "By mail",
+      "Only by credit card at an office"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Lot B",
+      "Lot A",
+      "the street",
+      "Lot C"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$20",
+      "$30",
+      "$3.50",
+      "$24"
+     ],
+     "ans": 0
+    },
+    "3": {
+     "opts": [
+      "$15",
+      "$6",
+      "$30",
+      "$8"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "$20",
+      "$240",
+      "$280",
+      "$24"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "free",
+      "more expensive",
+      "half price",
+      "not allowed"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Many Canadians spend more time indoors than ever before, especially during the long winter months. On average, people in North America spend about ninety percent of their time inside buildings, including homes, offices, and schools.",
+    "B. Spending so much time indoors can affect our health. A lack of sunlight can lower levels of vitamin D, which is important for strong bones and a healthy immune system. It can also affect sleep patterns and mood, especially in winter.",
+    "C. Indoor air can also be a problem. Air inside buildings can contain dust, chemicals from cleaning products, and mould. Experts recommend opening windows regularly, using air purifiers, and keeping indoor plants, which may help improve air quality.",
+    "D. Doctors encourage people to spend time outdoors every day, even in winter. A short walk in a park can improve mood, reduce stress, and boost energy. Some doctors in Canada now even prescribe nature visits to their patients as part of their treatment."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "People in North America spend about ninety percent of their time indoors.",
+     "ans": "A"
+    },
+    {
+     "s": "Indoor air can contain chemicals from cleaning products.",
+     "ans": "C"
+    },
+    {
+     "s": "Some doctors prescribe nature visits.",
+     "ans": "D"
+    },
+    {
+     "s": "A lack of sunlight can lower vitamin D levels.",
+     "ans": "B"
+    },
+    {
+     "s": "Opening windows can improve air quality.",
+     "ans": "C"
+    },
+    {
+     "s": "Spending time indoors can affect sleep and mood.",
+     "ans": "B"
+    },
+    {
+     "s": "A short walk can reduce stress.",
+     "ans": "D"
+    },
+    {
+     "s": "People spend time in homes, offices and schools.",
+     "ans": "A"
+    },
+    {
+     "s": "Canadians spend more time outdoors in winter than in summer.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Why Are More People Choosing Electric Bikes?",
+    "Electric bikes, or e-bikes, have become one of the fastest-growing forms of transportation in Canada. These bikes have a small electric motor that helps the rider pedal, making it easier to climb hills and travel longer distances without getting tired.",
+    "One reason for their popularity is that e-bikes are much cheaper to use than cars. Charging an e-bike costs only a few cents, and there are no costs for gas, insurance, or parking. For many commuters, an e-bike can save thousands of dollars a year.",
+    "E-bikes are also good for the environment and for health. They produce no emissions while riding, and even though the motor helps, riders still get exercise. Studies show that e-bike riders often ride more often and for longer distances than people with regular bikes.",
+    "However, there are some concerns. E-bikes can be expensive to buy, usually between one thousand five hundred and four thousand dollars. There have also been concerns about safety, as e-bikes can travel faster than regular bikes, and some cities have limited bike lanes.",
+    "\"E-bikes have huge potential to reduce traffic and pollution,\" says transportation expert Dr. Emily Wong. \"But cities need to build more protected bike lanes so people feel safe riding them.\""
+   ],
+   "comment": [
+    "Last spring, I bought an e-bike, and it has completely [6] my daily commute. I live about fifteen kilometres from my office, and there's a big hill on the way. With a regular bike, I would arrive tired and [7], but with my e-bike, I arrive feeling fresh. I've [8] a lot of money on gas and parking, and I feel healthier too. The only problem is that some parts of my route don't have bike lanes, so I have to [9] with cars on busy roads. I agree with Dr. Wong that cities need to build more [10] bike lanes."
+   ],
+   "qs": [
+    {
+     "q": "What does the motor on an e-bike do?",
+     "opts": [
+      "It only works downhill.",
+      "It helps the rider pedal.",
+      "It replaces pedalling completely.",
+      "It charges a phone."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why are e-bikes cheaper to use than cars?",
+     "opts": [
+      "They are free to buy.",
+      "The government pays for them.",
+      "They last forever.",
+      "Charging costs only a few cents and there are no gas or insurance costs."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What do studies show about e-bike riders?",
+     "opts": [
+      "They exercise less than other cyclists.",
+      "They ride only on weekends.",
+      "They prefer driving.",
+      "They often ride more often and longer distances."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is one concern about e-bikes?",
+     "opts": [
+      "They cannot climb hills.",
+      "They produce emissions.",
+      "They are too slow.",
+      "They can be expensive to buy."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Dr. Wong recommend?",
+     "opts": [
+      "Banning e-bikes",
+      "Requiring licences for e-bikes",
+      "Lowering e-bike prices",
+      "Building more protected bike lanes"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "ended",
+      "ruined",
+      "changed",
+      "slowed"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "sweaty",
+      "relaxed",
+      "early",
+      "happy"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "borrowed",
+      "spent",
+      "lost",
+      "saved"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "share the road",
+      "stop",
+      "park",
+      "race"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "crowded",
+      "narrow",
+      "expensive",
+      "protected"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the problem.",
+    "Explain how it is affecting you.",
+    "Say what you want the landlord to do."
+   ],
+   "title": "Request to a Landlord",
+   "info": "You rent an apartment. The heating system has not been working properly for a week, and the apartment is very cold. You have called the landlord, but nothing has been done.",
+   "task": "Write an email to your landlord in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Robertson,\nI am writing about a serious problem with the heating in my apartment, Unit 302 at 145 Pine Street. I first noticed the problem last Monday, December 2, when the radiators in my living room and bedroom stopped producing heat. I called your office that day and left a message, and I called again on Wednesday, but I have not received a reply.\nSince then, the temperature in my apartment has dropped to about fourteen degrees, even with the thermostat set to twenty-two. With the outside temperature below zero, the apartment is extremely cold. I have been sleeping in my winter coat, and my two-year-old daughter has developed a cold. I have also had to buy two space heaters, which will increase my electricity bill.\nAs you know, landlords are required to provide adequate heat. I would appreciate it if you could send a technician to repair the heating system within the next forty-eight hours. I would also like you to reimburse me for the cost of the space heaters, which was $120. I have kept the receipt.\nPlease contact me at 416-555-0164 as soon as possible.\nSincerely,\nJennifer Lopez"
+  },
+  "t2": {
+   "title": "School Lunch Program",
+   "info": "Your child's school wants to improve its lunch program. Parents are being asked to choose between two options.",
+   "options": [
+    "Provide free hot lunches for all students, paid for by the school board.",
+    "Offer healthier food options in the cafeteria at a low cost."
+   ],
+   "sample": "I would choose Option A, providing free hot lunches for all students.\nMy main reason is that some children in our school come to class hungry because their families cannot afford to pack a healthy lunch every day. With the rising cost of food, this problem is growing. Hungry children have trouble concentrating and learning. A free lunch program would make sure that every student, no matter their family's income, has a nutritious meal in the middle of the day.\nSecond, a free program for all students would avoid embarrassment. If only low-income students received free meals, some children might feel ashamed. When everyone eats the same lunch, nobody feels different. It would also save time and stress for busy parents.\nI understand that a free program would be expensive for the school board, and that offering healthier, low-cost food is a good improvement. However, even low-cost meals can be too expensive for some families. Many countries, like Finland and Japan, provide free school lunches, and studies show it improves students' health and grades. For these reasons, I believe free hot lunches for all students would be the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to volunteer but doesn't know where to start. Give your friend some advice.",
+   "sample": "That's great that you want to volunteer. Here's my advice to help you get started. First, think about what you enjoy and what skills you have. If you love animals, you could volunteer at an animal shelter. If you like working with people, you could help at a food bank, a seniors' home or a community centre. Second, decide how much time you can give. Some organizations need volunteers every week, while others need help only for special events. Third, look online. Websites like Volunteer Canada list opportunities in your area. You can also check with your local library or community centre. Fourth, be prepared for some organizations to ask for a background check or a short training session, especially if you work with children or seniors. And finally, start small. Try one or two shifts to see if you enjoy it, and then commit to more."
+  },
+  "t2": {
+   "text": "Talk about a time when you received a compliment that made you feel proud. Describe what happened.",
+   "sample": "A few years ago, I received a compliment from my manager that made me very proud. I was working at a small software company, and our team was preparing a big presentation for an important client. Our manager was sick on the day of the presentation, so she asked me to lead it instead. I was extremely nervous, because I had never presented to a client before. I stayed up late the night before, practising my slides again and again. During the presentation, I explained our product clearly and answered all of the client's questions. The client was very impressed and signed a contract with us the next week. When my manager returned, she called me into her office and said, \"You did an amazing job. The client told me you were very professional and confident.\" I felt so proud, because I had overcome my fear. It gave me confidence to take on more responsibility at work."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚲",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🛴",
+      "x": 60.0,
+      "y": 64.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🚶‍♀️",
+      "x": 76.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚦",
+      "x": 20.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 86.0,
+      "y": 30.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a busy street in a city. On the left side, there's a traffic light, and in the middle, there's a person riding a bicycle. Next to the cyclist, there's someone riding an electric scooter. On the right side, there's a woman walking on the sidewalk, and there's a tree in the background. It looks like a modern city with different ways of getting around. The cyclist and the scooter rider seem to be using a bike lane. Overall, the street looks quite active. I think it might be morning, and people are probably on their way to work or school."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🥛",
+      "x": 50.0,
+      "y": 50.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 66.0,
+      "y": 46.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🍪",
+      "x": 50.0,
+      "y": 64.0,
+      "s": 24.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a child is sitting at the kitchen table with a glass of milk and some cookies. On the right side, there's a cat that has jumped onto the table and is walking toward the glass of milk. The child doesn't seem to notice the cat. I think the cat will try to drink the milk, or it might accidentally knock the glass over with its tail. The milk will spill all over the table and onto the cookies. The child will probably shout in surprise, and the cat will jump down and run away. Then a parent will probably come into the kitchen to help clean up the mess. They might give the child a new glass of milk and some fresh cookies, and remind everyone to keep the cat off the table."
+  },
+  "t5": {
+   "scenario": "Your apartment building has some extra money in its budget. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Security Cameras",
+    "desc": "Install security cameras at all entrances and in the parking garage."
+   },
+   "b": {
+    "name": "Bike Room",
+    "desc": "Turn an unused storage room into a secure bike room with racks and a repair station."
+   },
+   "persuade": "Your neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a bike room would be useful, but I think security cameras are more important for our building. First, there have been several break-ins in our parking garage over the past few months. Two cars were broken into, and someone stole packages from the lobby. Security cameras would help prevent these crimes, because thieves are less likely to target buildings with cameras. Second, if something does happen, the cameras would provide video evidence for the police, which could help catch the people responsible and recover stolen items. Third, cameras would benefit every resident, not only those who ride bikes. Everyone would feel safer coming home late at night or leaving their cars in the garage. Also, a bike room might not be very secure without cameras anyway. Once we have cameras, we could think about creating a bike room in the future."
+  },
+  "t6": {
+   "situation": "Your sister has asked you to take care of her two young children for a whole week while she goes on a business trip. You love your niece and nephew, but you also have a busy work schedule that week.",
+   "a": "Talk to your sister about the situation.",
+   "b": "Talk to your manager about taking time off.",
+   "sample": "Hi, Emma. Thanks for asking me to look after the kids next week. You know I love spending time with them, and I really want to help you. But I need to be honest about my schedule. Next week is very busy at work. I have an important project deadline on Wednesday and a client meeting on Thursday afternoon. I don't think I can take care of them all day, every day. But I'd like to find a solution that works for both of us. I could take care of them in the evenings and on the weekend. For the daytime, maybe Mom could help on Monday and Tuesday, and I could work from home on Friday. Or we could look into a day camp for those days. I really want to support you, so let's figure out a plan together."
+  },
+  "t7": {
+   "q": "Some people think that it is better to have a few close friends. Others think it is better to have many friends. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's better to have a few close friends than many casual friends. My first reason is that close friendships are deeper and more meaningful. With close friends, you can share your thoughts and feelings honestly, and you know they'll support you during difficult times, like when you lose a job or face a family problem. It's hard to have that kind of trust with a large group of friends. Second, maintaining friendships takes time and energy. With busy lives, it's difficult to stay in touch with many people. Focusing on a few close friends allows you to invest more in those relationships. Third, research shows that having strong, close relationships is one of the most important factors for happiness and good mental health. However, I understand that having many friends can be fun and can create more social and career opportunities. But for me, quality is more important than quantity."
+  },
+  "t8": {
+   "text": "Your friend wants a new desk for their home office. You found the desk below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🖥️",
+      "x": 46.0,
+      "y": 40.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🪑",
+      "x": 46.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the furniture store, and I found a desk that would be perfect for your home office. It's a standing desk, which means you can raise or lower it with a button, so you can sit or stand while you work. That's great for your back, since you said you've been sitting too much. The desktop is made of light oak wood, and it's about one hundred and forty centimetres wide, so there's plenty of space for your laptop, a monitor and some papers. The frame is white metal, and it looks very modern. It has a memory function that saves your favourite heights. There's also a cable tray underneath to keep your wires organized, and two hooks on the side for headphones or bags. It's very stable, even at its highest position. It costs four hundred and twenty dollars, and delivery is free. What do you think?"
+  }
+ }
+}

@@ -1,0 +1,290 @@
+@title Practice Test 58
+@speakers Narrator:N Pharmacist:M Wendy:F Jake:M Lily:F Manager:F Reporter:M Hugo:M Ana:F Zoe:F Host:F Claire:F Daniel:M
+
+== L1
+#ctx You will hear a conversation between a woman and a pharmacist.
+#sec
+Pharmacist: Hi there. Are you picking up a prescription?
+Wendy: Yes, for my son, Ethan Clark. His doctor called it in this morning.
+Pharmacist: Let me check. Yes, it's an antibiotic for an ear infection. It's ready. Has Ethan taken this medication before?
+Wendy: No, this is the first time.
+Pharmacist: Okay. He needs to take one teaspoon, three times a day, for ten days. It's important to finish the whole bottle, even if he feels better after a few days.
+Wendy: Why is that important?
+Pharmacist: If he stops too early, the infection might come back, and it could be harder to treat.
+#q Who is the prescription for? | The woman's son | The woman | The woman's husband | The woman's mother
+#q What is the medication for? | An ear infection | A cold | An allergy | A sore throat
+#q! Why should he finish the whole bottle? | The infection might come back if he stops early. | It is expensive. | The doctor wants to check it. | It tastes better at the end.
+#sec
+Wendy: Does it need to be kept in the fridge?
+Pharmacist: Yes, please keep it in the fridge, and shake the bottle well before each dose. Use the measuring spoon that comes with it, not a kitchen spoon.
+Wendy: Okay. Are there any side effects?
+Pharmacist: Some children get an upset stomach or mild diarrhea. Giving it with food can help. If he gets a rash or has trouble breathing, stop the medicine and call a doctor right away.
+Wendy: Got it. How much is it?
+Pharmacist: It's twelve dollars after your insurance.
+#q Where should the medicine be stored? | In the fridge | In a warm place | In a dark cupboard | In the freezer
+#q What should she use to measure each dose? | The measuring spoon that comes with it | A kitchen spoon | A cup | A dropper from home
+#q What can help prevent an upset stomach? | Giving it with food | Giving it at night | Mixing it with juice | Giving half the dose
+#sec
+Wendy: Great, thank you. Oh, and can I also get some children's pain reliever?
+Pharmacist: Sure. It's in aisle three. I can help you choose the right one based on his weight.
+#q How much does the prescription cost? | Twelve dollars | Twenty dollars | Nothing | Three dollars
+#q What else does the woman want to buy? | Children's pain reliever | Vitamins | Cough syrup | Bandages
+
+== L2
+#ctx You will hear a conversation between two friends.
+Jake: Lily, you look tired. Are you okay?
+Lily: I'm exhausted. I've been working late every night this week to finish a big project.
+Jake: That sounds stressful. When is it due?
+Lily: Friday. But my manager keeps adding new tasks, and I don't know how to say no.
+Jake: Have you told her how much you're working?
+Lily: Not really. I don't want her to think I can't handle it.
+Jake: I understand, but she might not realize how much you have on your plate. It's better to be honest than to burn out.
+Lily: Maybe you're right. What should I say?
+Jake: You could list your current tasks and ask her which ones are the highest priority. Then she can decide what can wait.
+Lily: That's a good idea. That way, I'm not refusing work, I'm just asking for help with priorities.
+Jake: Exactly. And after Friday, try to take a day off to rest.
+Lily: I will. Thanks, Jake.
+#q Why is Lily tired? | She has been working late every night. | She has a new baby. | She has been sick. | She has been travelling.
+#q When is her project due? | Friday | Today | Next month | Monday
+#q! Why hasn't Lily told her manager how much she's working? | She doesn't want to seem unable to handle it. | Her manager is on vacation. | She likes working late. | Her manager won't listen.
+#q What does Jake suggest Lily do? | Ask her manager which tasks are the highest priority | Quit her job | Work on weekends | Ask a co-worker to do her work
+#q What does Jake suggest after Friday? | Taking a day off | Asking for a raise | Starting a new project | Working from home
+
+== L3
+#ctx You will hear a manager speaking to new employees at a coffee shop.
+Manager: Good morning, everyone, and welcome to Bean & Brew! I'm Teresa, the store manager. Today is your first training day.
+Manager: First, let's talk about hygiene. Always wash your hands when you start your shift, after a break, and after handling money. Long hair must be tied back, and you must wear your hat or visor at all times behind the counter.
+Manager: During your first week, you'll learn to use the cash register and make basic drinks, like drip coffee and tea. In your second week, you'll start training on the espresso machine.
+Manager: Customer service is very important to us. Greet every customer within ten seconds of them coming in, and always repeat their order back to them to avoid mistakes.
+Manager: Employees get a free drink during each shift and fifty percent off food items. Please make your drink during your break, not while customers are waiting.
+Manager: Finally, if you need to change a shift, you must find someone to cover it and get my approval at least forty-eight hours in advance.
+#q When should employees wash their hands? | At the start of a shift, after breaks and after handling money | Only at the end of a shift | Once a day | Only after cleaning
+#q What will new employees learn in their first week? | The cash register and basic drinks | The espresso machine | How to bake | How to order supplies
+#q! How quickly should employees greet customers? | Within ten seconds | Within one minute | Within thirty seconds | When they reach the counter
+#q Why should employees repeat orders back to customers? | To avoid mistakes | To practise speaking | To be polite | To increase sales
+#q What discount do employees get on food? | Fifty percent | Ten percent | Twenty-five percent | Food is free
+#q How far in advance must shift changes be approved? | At least forty-eight hours | At least one week | At least twenty-four hours | On the same day
+
+== L4
+#ctx You will hear a news report.
+Reporter: Scientists in British Columbia have discovered a new species of deep-sea octopus off the coast of Vancouver Island.
+Reporter: The octopus was found at a depth of about two thousand metres by a remotely operated underwater vehicle. It is pale pink, about thirty centimetres long, and has unusually large eyes, which may help it see in the dark.
+Reporter: Researchers say the discovery shows how much we still don't know about the deep ocean. Less than twenty percent of the world's ocean floor has been mapped in detail.
+Reporter: The research team also observed the octopus guarding a group of eggs, which suggests that the area may be an important nesting site.
+Reporter: Scientists are now asking the government to protect the area from deep-sea mining and bottom trawling, which could damage the habitat.
+#q What did scientists discover? | A new species of deep-sea octopus | A shipwreck | A new type of whale | An underwater volcano
+#q At what depth was it found? | About two thousand metres | About two hundred metres | About twenty metres | About ten thousand metres
+#q! Why might the octopus have large eyes? | To help it see in the dark | To scare predators | To attract a mate | To find food on land
+#q How much of the ocean floor has been mapped in detail? | Less than twenty percent | About half | About eighty percent | Almost all of it
+#q What are scientists asking the government to do? | Protect the area from mining and trawling | Allow more fishing | Build a research station | Open the area to tourists
+
+== L5
+#ctx You will hear three colleagues planning a charity run for their company.
+Hugo: Our company wants to organize a charity run this spring to raise money for the children's hospital. We need to plan it.
+Ana: That's a great idea. What distance should it be?
+Zoe: Maybe we should offer two options: a five-kilometre run and a two-kilometre walk. That way, everyone can take part, even people who don't run.
+Hugo: Good idea. And families could join the walk with their kids.
+Ana: Where should we hold it? We need a safe route away from traffic.
+Zoe: Lakeside Park has a paved path that's perfect. It's about two and a half kilometres around the lake, so the five-kilometre run would be two laps.
+Hugo: We'd need permission from the city to use the park. I can apply for a permit.
+Ana: How will we raise money? Should we charge a registration fee?
+Zoe: Yes, maybe twenty dollars per adult and free for children. We could also ask participants to collect donations from friends and family.
+Hugo: And the company has agreed to match all donations up to ten thousand dollars.
+Ana: That's amazing! I'll design the T-shirts and find a printer.
+Zoe: And I'll create an online registration page.
+#q What will the charity run raise money for? | The children's hospital | An animal shelter | A food bank | A school
+#q What distances will be offered? | A five-kilometre run and a two-kilometre walk | A ten-kilometre run only | A marathon | A one-kilometre walk
+#q! Why is Lakeside Park a good location? | It has a safe paved path away from traffic. | It is close to the office. | It is free to use. | It has a lot of parking.
+#q How many laps will the five-kilometre run be? | Two | One | Five | Three
+#q What will Hugo do? | Apply for a permit | Design T-shirts | Create a registration page | Collect donations
+#q How much is the registration fee for adults? | Twenty dollars | Ten dollars | Fifty dollars | Free
+#q What has the company agreed to do? | Match donations up to ten thousand dollars | Pay for T-shirts | Give employees a day off | Provide food
+#q What will Ana do? | Design T-shirts and find a printer | Apply for a permit | Create a registration page | Contact the hospital
+
+== L6
+#ctx You will hear a discussion on a radio program about whether cities should provide free menstrual products in public washrooms.
+Host: Some Canadian cities and schools now provide free menstrual products, like pads and tampons, in public washrooms. Should this be expanded? I'm joined by Claire Martin, a health advocate, and Daniel Ross, a city budget analyst.
+Claire: Menstrual products are a basic need, just like toilet paper. But many people, especially students and people with low incomes, struggle to afford them. Some miss school or work because they don't have the products they need. Providing them for free in public places would help solve this problem.
+Daniel: I agree it's an important issue, but cities have limited budgets. Providing free products in every public washroom would cost millions of dollars each year.
+Claire: The cost is actually lower than many people think. The City of Toronto estimated it would cost less than one dollar per resident per year. And it would improve health, dignity and school attendance.
+Daniel: Another concern is that people might take large amounts of products, which would increase costs.
+Claire: Studies from schools in Scotland, where products are free, show that most people only take what they need.
+Daniel: That's reassuring. Perhaps the city could start with a pilot program in community centres and libraries to see how it works.
+Claire: That's a good first step. Schools should also be a priority.
+#q What do some cities and schools now provide? | Free menstrual products | Free toilet paper | Free lunches | Free transit passes
+#q According to Claire, who struggles to afford menstrual products? | Students and people with low incomes | Only seniors | Teachers | Tourists
+#q! What is Daniel's main concern? | The cost to the city | Products might be unsafe | People won't use them | It would take too long
+#q How much did Toronto estimate the cost would be? | Less than one dollar per resident per year | Ten dollars per resident | One million dollars per month | Nothing
+#q What do studies from Scotland show? | Most people only take what they need. | People take too many products. | The program failed. | Costs doubled.
+#q What does Daniel suggest? | A pilot program in community centres and libraries | Ending the discussion | Charging a small fee | Providing products only in schools
+
+== R1
+#passage
+Dear Parents and Guardians,
+Sunrise Elementary School will be hosting its annual Winter Concert on Thursday, December 12, at 6:30 p.m. in the school gymnasium. All students from kindergarten to Grade 6 will perform songs and short plays.
+Students should arrive at their classrooms by 6:00 p.m. to get ready. Please dress your child in black pants or a skirt and a white shirt or blouse. Students may also wear a festive hat or scarf if they wish.
+Seating in the gym is limited, so each family can reserve up to four tickets. Tickets are free but must be reserved online by December 6. Any remaining seats will be available on a first-come, first-served basis on the night of the concert.
+The Parent Advisory Council will be selling hot chocolate, cookies, and baked goods before the concert and during intermission. All proceeds will go toward new books for the school library.
+For the safety and privacy of all students, please do not post videos or photos of other children on social media. A professional video of the concert will be available for purchase after the event.
+We look forward to seeing you there!
+Ms. Karen Lee, Principal
+#q What is the main purpose of the letter? | To invite families to the Winter Concert | To announce a school closure | To ask parents to volunteer | To sell books
+#q What time should students arrive at their classrooms? | 6:00 p.m. | 6:30 p.m. | 5:30 p.m. | 7:00 p.m.
+#q What should students wear? | Black pants or a skirt and a white shirt | Their school uniform | A costume | Sports clothes
+#q How many tickets can each family reserve? | Up to four | Up to two | Up to six | As many as they want
+#q What will the money from the bake sale be used for? | New library books | A school trip | Sports equipment | The concert
+#q What are parents asked not to do? | Post photos of other children on social media | Bring food into the gym | Arrive late | Sit in the front row
+#resp
+Dear Ms. Lee,
+Thank you for the information about the Winter Concert. My twins, Lucas and Mia, are in Grade 2, and they are very [7] about performing.
+I [8] four tickets online last week. However, my parents are visiting from out of town, so we now need six tickets in total. Would it be possible to [9] two more tickets?
+Also, I'd be happy to [10] some cookies for the bake sale. Please let me know if there are any [11] I should be aware of, such as nut-free requirements.
+Thank you,
+Sophie Tremblay
+#b 7 | excited | worried | bored | sorry
+#b 8 | reserved | cancelled | sold | lost
+#b 9 | request | return | sell | refuse
+#b 10 | bake | eat | buy | sell
+#b 11 | rules | prices | tickets | songs
+
+== R2
+#diagram
+<div class="dg"><h3>Coastal Ferries — Fares (one way)</h3>
+<table><tr><th>Passenger/Vehicle</th><th>Regular</th><th>Peak (Fri–Sun)</th></tr>
+<tr><td>Adult</td><td>$18</td><td>$21</td></tr>
+<tr><td>Child (5–11)</td><td>$9</td><td>$10.50</td></tr>
+<tr><td>Senior (65+)</td><td>$12</td><td>$14</td></tr>
+<tr><td>Car</td><td>$60</td><td>$72</td></tr>
+</table><p>Children under 5 travel free. Reservations: $15 extra per vehicle (recommended in summer).<br>Bicycles: $2. Arrive at least 30 minutes before departure.</p></div>
+#email
+Hi Kim,
+We're taking the ferry to the island on Saturday. Since it's the weekend, we'll pay the [1] fares.
+For me and my husband, it'll be $21 each, and our daughter, who is 8, will be [2].
+Our son is only 3, so he travels [3].
+We're taking our car, which costs $72, and I'll pay an extra [4] for a reservation, because it's summer.
+We need to arrive at least [5] before the ferry leaves.
+See you soon,
+Rachel
+#b 1 | peak | regular | senior | child
+#b 2 | $10.50 | $9 | $21 | free
+#b 3 | free | half price | for $9 | for $2
+#b 4 | $15 | $72 | $60 | $2
+#b 5 | 30 minutes | 1 hour | 15 minutes | 2 hours
+#q How much is a regular fare for a senior? | $12 | $14 | $18 | $9
+#q How much does it cost to bring a bicycle? | $2 | $15 | $9 | Free
+#q Which days are peak days? | Friday to Sunday | Monday to Friday | Saturday only | Every day in summer
+
+== R3
+#passage
+A. Many Canadians enjoy a cup of tea, but few know that Canada once had a tea industry. In the early 1900s, a small number of farmers in British Columbia experimented with growing tea, but the cold winters made it very difficult, and the idea was abandoned.
+B. Today, tea farming is making a comeback in Canada. On Vancouver Island, where winters are milder, a few farms have successfully grown tea plants. These farms produce small amounts of high-quality green and black tea, which are sold at local markets and specialty shops.
+C. Growing tea in Canada is challenging. Tea plants need a lot of rain, warm temperatures, and protection from frost. Farmers use special techniques, like planting on hillsides and covering plants in winter, to protect them.
+D. Canadian-grown tea is expensive because production is small and labour costs are high. However, many customers are willing to pay more for local, sustainable products. Some farms also offer tours and tastings, which have become popular with tourists.
+#s Tea plants need protection from frost. | C
+#s Some farms offer tours and tastings. | D
+#s Farmers experimented with tea in the early 1900s. | A
+#s A few farms on Vancouver Island grow tea. | B
+#s Canadian tea is expensive because production is small. | D
+#s Farmers plant on hillsides. | C
+#s Cold winters made early tea farming difficult. | A
+#s Canadian tea is sold at local markets. | B
+#s Canada is now the world's largest tea producer. | E
+
+== R4
+#passage
+Why Are Board Game Cafés So Popular?
+In recent years, board game cafés have opened in cities across Canada. These cafés offer hundreds of board games that customers can play while enjoying food and drinks. Customers usually pay a small fee, around five to ten dollars per person, to play for as long as they want.
+One reason for their popularity is that many people want to spend time with friends without looking at screens. Board games encourage face-to-face interaction, conversation, and laughter. For families, they offer a fun activity that people of all ages can enjoy together.
+Board game cafés also make it easy to try new games. Modern board games can be expensive, often costing fifty dollars or more. At a café, customers can try many games before deciding which ones to buy. Staff members, sometimes called "game gurus," explain the rules and recommend games based on the group's interests.
+Many cafés also host events, such as game nights, tournaments, and meetups for people looking to make new friends. These events are especially popular with newcomers and university students.
+"Board games bring people together in a way that technology often doesn't," says café owner Ryan Lee. "People come in as strangers and leave as friends."
+#q How much do customers usually pay to play? | Around five to ten dollars per person | Fifty dollars per game | Nothing | Twenty dollars per hour
+#q Why are board game cafés popular? | People want to spend time together without screens. | Board games are free. | Cafés serve cheap food. | They are open all night.
+#q How do cafés help customers try new games? | Customers can try games before buying them. | They give games away. | They sell games at a discount. | They show videos.
+#q What do "game gurus" do? | Explain rules and recommend games | Cook food | Clean tables | Sell tickets
+#q What events do many cafés host? | Game nights, tournaments and meetups | Concerts | Cooking classes | Movie nights
+#comment
+When I moved to Halifax for university, I didn't know anyone. A classmate [6] me to a board game night at a local café, and I decided to go, even though I was a bit [7]. The game guru taught us a strategy game, and I had so much fun. I've been going every Thursday since then, and I've [8] a group of friends there. We've even [9] some of our favourite games to play at home. I'd [10] board game cafés to anyone who wants to meet new people.
+#b 6 | invited | sold | asked | paid
+#b 7 | nervous | excited | proud | tired
+#b 8 | made | lost | found | left
+#b 9 | bought | sold | broken | lost
+#b 10 | recommend | refuse | avoid | forget
+
+== W1
+#title A Noisy Neighbour Problem
+#info You live in an apartment building. Your upstairs neighbour has a dog that barks for hours while the owner is at work. You have already spoken to the neighbour, but the problem continues.
+#task Write an email to your building manager in about 150-200 words. Your email should do the following things:
+#point Describe the problem.
+#point Explain what you have already tried.
+#point Say what you would like the building manager to do.
+#sample
+Dear Mr. Patel,
+My name is Anna Kowalski, and I live in Apartment 405 at Maple Court. I am writing to ask for your help with a noise problem.
+For the past two months, the dog in Apartment 505, directly above me, has been barking for several hours every weekday, usually from about 9:00 a.m. to 3:00 p.m. I work from home, so the constant barking makes it very difficult for me to concentrate and attend online meetings. Other neighbours on my floor have also complained about the noise.
+Three weeks ago, I spoke politely with the owner of the dog. He apologized and said he would try to solve the problem, perhaps by hiring a dog walker. Unfortunately, the barking has continued, and nothing seems to have changed. I left him a friendly note last week, but I have not received a reply.
+I understand that pets are allowed in our building, but our lease also states that tenants must not disturb others. I would appreciate it if you could speak with the tenant and remind him of the building's noise rules. Perhaps you could also suggest some solutions, like a dog daycare.
+Thank you for your help.
+Sincerely,
+Anna Kowalski
+== W2
+#title Choosing a Charity
+#info Your workplace donates money to one charity each year. Employees have been asked to vote between two options.
+#optA A local food bank that helps families in your community.
+#optB An international organization that builds schools in developing countries.
+#sample
+I would choose Option A, the local food bank.
+My main reason is that our donation would directly help families in our own community. With the rising cost of living, more and more people, including working families and seniors, are struggling to afford food. Our local food bank has reported a huge increase in demand this year. By supporting it, we would be helping our neighbours, and possibly even some of our own colleagues' families.
+Second, supporting a local charity allows us to see the impact of our donation. Employees could also volunteer at the food bank, for example by sorting donations or helping at food drives. This would make our support more meaningful and could also be a great team-building activity.
+I understand that building schools in developing countries is very important, because education can change lives and help communities escape poverty. However, there are many large organizations and governments that support international education. Local food banks depend more on community donations. For these reasons, I believe our company should support the local food bank this year.
+
+== S1
+#text A friend of yours wants to lose weight and become healthier. Give your friend some advice.
+#sample
+That's a great goal, and I'm happy to share some tips. First, focus on small, realistic changes instead of extreme diets. For example, try to eat more vegetables, choose whole grains and drink water instead of sugary drinks. Second, try to cook at home more often. Restaurant and takeout meals are often high in salt, sugar and fat. Third, add physical activity to your daily routine. You don't need to go to the gym every day. Walking for thirty minutes, taking the stairs or riding a bike can make a big difference. Fourth, get enough sleep, because a lack of sleep can make you feel hungrier. Fifth, track your progress, but don't focus only on the scale. Notice how you feel and how your clothes fit. And finally, be patient with yourself. Healthy changes take time, so don't give up if you have a bad day.
+== S2
+#text Talk about a holiday or celebration that is important in your culture. Describe how you celebrate it.
+#sample
+One of the most important celebrations in my culture is Lunar New Year. My family is from Vietnam, where it's called Tết. It usually takes place in late January or February. Preparations start a few weeks before. We clean the whole house to sweep away bad luck from the past year, and we decorate with yellow flowers and red decorations, which represent good fortune. On New Year's Eve, my whole family gathers for a big dinner. My grandmother makes traditional dishes, like bánh chưng, which is sticky rice cake wrapped in banana leaves. At midnight, we watch fireworks. On New Year's Day, children wish their elders a happy and healthy year, and in return, they receive red envelopes with money. It's my favourite holiday because it's all about family, respect and hope for the future. Even in Canada, we still celebrate it every year.
+== S3
+#scene bg=beach
+🏄 50 50 40
+🌊 60 64 60
+🧑 30 70 40
+📷 26 64 20
+☀️ 86 10 30
+#sample
+This picture shows a sunny day at the beach. In the middle, there's a surfer riding a big wave. The water looks rough, with large waves. On the left side, there's a person standing on the sand, holding a camera, so they're probably taking photos of the surfer. Maybe they're friends, or the person might be a photographer. The sun is shining in the top right corner, so it looks like a perfect day for surfing. I imagine this could be in Tofino, which is famous for surfing in Canada. The surfer looks skilled and confident. After this wave, they'll probably paddle back out to catch another one.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+🖨️ 50 50 50
+📄 50 70 30
+🧑‍💼 30 56 40
+⚠️ 50 30 24
+#sample
+In this picture, a man is standing next to a printer in an office. There's a warning sign above the printer, and there are some papers stuck or coming out of the machine. It looks like the printer is jammed. I think the man is in a hurry, maybe because he needs these documents for a meeting. He'll probably try to open the printer and remove the stuck paper. He might get some ink on his hands or accidentally tear the paper. If he can't fix it, he'll probably call the IT department or ask a co-worker for help. Or he might send his document to another printer on a different floor. In the end, he'll probably be a few minutes late for his meeting.
+== S5
+#scenario Your family wants to buy a new pet. Two options have been suggested. Choose the one you prefer.
+#a Adopt a Dog | Adopt an adult dog from a local shelter. Needs daily walks and attention.
+#b Adopt a Cat | Adopt a cat from a local shelter. More independent, can stay alone during the day.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know you love dogs, but I think adopting a cat would be better for our family right now. First, we both work full-time, and our kids are at school all day. A dog would be alone for eight or nine hours, which isn't fair to the dog. Dogs are very social and need walks several times a day. A cat, on the other hand, is more independent and is happy to stay home alone during the day. Second, cats need less space, which is important because we live in an apartment. Third, cats are generally less expensive. We wouldn't need to pay for a dog walker, training classes, or as many vet visits. And cats can still be very affectionate. The kids could play with it in the evenings, and it would cuddle with us on the couch. Maybe we could adopt a dog in the future when we have a house with a yard.
+== S6
+#situation You have been asked by your manager to take on an extra project, but you already have too much work and are feeling stressed.
+#a Talk to your manager about your workload.
+#b Talk to a colleague about sharing the work.
+#sample
+Hi, Sarah, do you have a few minutes? Thank you for thinking of me for the new marketing project. I'm really glad you trust me with it. But I need to be honest with you about my current workload. Right now, I'm working on the annual report, the client presentation for next week and the website update. I've been staying late almost every day to keep up, and I'm worried that if I take on another project, the quality of my work will suffer. I'd love to work on the new project, because it sounds interesting. Could we talk about priorities? Maybe I could hand over the website update to someone else, or we could move the deadline of the annual report. Or if the new project isn't urgent, I could start it after the client presentation. What do you think would work best?
+== S7
+#q Some people believe that it is better to live in the countryside. Others believe that it is better to live in the city. What is your opinion? Explain your reasons.
+#sample
+In my opinion, living in the countryside is better, especially for families and people who value a peaceful lifestyle. My first reason is that the countryside offers a healthier environment. The air is cleaner, there's less noise and there's more green space for walking, gardening and outdoor activities. Second, life in the countryside is usually less stressful. There's less traffic and fewer crowds, and people often know their neighbours, which creates a strong sense of community. Third, housing is generally much more affordable. Families can have a larger home with a yard for the same price as a small apartment in the city. However, I understand that cities offer many advantages, such as more job opportunities, better public transit, and access to hospitals, universities and cultural activities. With more people working remotely, though, it's now easier to enjoy the benefits of the countryside while keeping a good job.
+== S8
+#text Your friend wants to buy a gift for their niece, who loves art. You found the gift below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🎨 46 50 80
+🖌️ 78 40 26
+#sample
+Hi, it's me. I'm at the art supply store, and I found a great gift for your niece. It's a deluxe art set in a large wooden case. When you open it, there are three layers that slide out. It includes twenty-four coloured pencils, twenty-four oil pastels, twelve watercolour paints, six brushes of different sizes and some sketching pencils and erasers. There's also a small sketchbook with thick paper that works with watercolours. The wooden case has a handle, so she can carry it around easily, and everything stays organized. It's suitable for kids aged eight and up, and the quality looks really good, much better than the cheap plastic sets. It costs sixty-five dollars, and they offer free gift wrapping. I think she'd love it, since she's always drawing. What do you think?

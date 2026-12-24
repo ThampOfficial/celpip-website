@@ -1,0 +1,1263 @@
+{
+ "id": "t56",
+ "title": "Practice Test 56",
+ "speakers": {
+  "Narrator": "N",
+  "Mechanic": "M",
+  "Rita": "F",
+  "Noah": "M",
+  "Chloe": "F",
+  "Guide": "M",
+  "Reporter": "F",
+  "Ivan": "M",
+  "Mei": "F",
+  "Sara": "F",
+  "Host": "M",
+  "Linda": "F",
+  "Omar": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a mechanic at a car repair shop.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Mechanic",
+        "Hi, are you here to pick up your car?"
+       ],
+       [
+        "Rita",
+        "Not yet. I dropped it off this morning for an oil change, but you called and said you found another problem?"
+       ],
+       [
+        "Mechanic",
+        "Yes. When we lifted the car, we noticed that your front brake pads are almost completely worn out. They're down to about two millimetres."
+       ],
+       [
+        "Rita",
+        "Is that dangerous?"
+       ],
+       [
+        "Mechanic",
+        "It's not safe to drive much longer. If the pads wear out completely, the metal will scrape against the brake discs and damage them. Then the repair would cost a lot more."
+       ],
+       [
+        "Rita",
+        "How much would it cost to replace the pads now?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why did the woman bring her car in?",
+        "opts": [
+         "For a car wash",
+         "For a brake check",
+         "For an oil change",
+         "For new tires"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What problem did the mechanic find?",
+        "opts": [
+         "A tire is flat.",
+         "The battery is weak.",
+         "The engine is leaking oil.",
+         "The front brake pads are almost worn out."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What could happen if the pads wear out completely?",
+        "opts": [
+         "The car would not start.",
+         "The brake discs could be damaged.",
+         "The oil would leak.",
+         "The tires would wear out."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Mechanic",
+        "For the front brake pads, it's one hundred and eighty dollars, including parts and labour. If the discs need replacing too, it would be about four hundred more."
+       ],
+       [
+        "Rita",
+        "Okay, please just do the pads. How long will it take?"
+       ],
+       [
+        "Mechanic",
+        "About an hour and a half. Your car will be ready by four o'clock."
+       ],
+       [
+        "Rita",
+        "That's fine. I'll pick it up after work. Did you notice anything else?"
+       ],
+       [
+        "Mechanic",
+        "Your tires are in good shape, but you'll need winter tires soon. We have a fifteen percent discount on winter tire packages this month."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much will it cost to replace the brake pads?",
+        "opts": [
+         "Five hundred and eighty dollars",
+         "One hundred and eighty dollars",
+         "Four hundred dollars",
+         "Fifteen dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When will the car be ready?",
+        "opts": [
+         "Tomorrow morning",
+         "In thirty minutes",
+         "By four o'clock",
+         "By noon"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What discount is offered this month?",
+        "opts": [
+         "Ten percent on oil changes",
+         "Fifty percent on discs",
+         "Free brake pads",
+         "Fifteen percent on winter tire packages"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Rita",
+        "I'll think about the winter tires. Can I book them for next month?"
+       ],
+       [
+        "Mechanic",
+        "Sure. I'll put you down for November fifth at ten a.m."
+       ],
+       [
+        "Rita",
+        "Perfect. See you at four."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the woman decide about winter tires?",
+        "opts": [
+         "She will book them for next month.",
+         "She doesn't need them.",
+         "She will buy them today.",
+         "She will buy them elsewhere."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When is the next appointment?",
+        "opts": [
+         "November fifth at ten a.m.",
+         "Tomorrow at four",
+         "December fifth",
+         "Next week"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Noah",
+        "Chloe, I'm thinking about selling my car and just using transit and car sharing."
+       ],
+       [
+        "Chloe",
+        "Really? Why?"
+       ],
+       [
+        "Noah",
+        "I added up my costs. Between insurance, gas, parking at work, and repairs, I spend almost seven hundred dollars a month on my car."
+       ],
+       [
+        "Chloe",
+        "Wow, that's a lot. But won't it be inconvenient without a car?"
+       ],
+       [
+        "Noah",
+        "Maybe sometimes, but I live close to a SkyTrain station, and my office is downtown. I usually take the train anyway because parking is so expensive."
+       ],
+       [
+        "Chloe",
+        "What about grocery shopping or visiting your parents in Langley?"
+       ],
+       [
+        "Noah",
+        "For groceries, I can walk to the store or order delivery. For trips to Langley, I'd use a car-sharing service. It costs about fifteen dollars an hour."
+       ],
+       [
+        "Chloe",
+        "That's a good plan. You'd probably save at least four hundred dollars a month."
+       ],
+       [
+        "Noah",
+        "That's what I calculated. I could use that money to pay off my student loan faster."
+       ],
+       [
+        "Chloe",
+        "Why don't you try it for a month first? Leave your car parked and see if you miss it."
+       ],
+       [
+        "Noah",
+        "Good idea. I'll start next week."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is Noah thinking about selling his car?",
+        "opts": [
+         "He is moving abroad.",
+         "It keeps breaking down.",
+         "He doesn't have a licence.",
+         "It costs too much."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much does Noah spend on his car each month?",
+        "opts": [
+         "Almost seven hundred dollars",
+         "About four hundred dollars",
+         "About fifteen hundred dollars",
+         "About two hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How does Noah usually get to work?",
+        "opts": [
+         "By bike",
+         "On foot",
+         "By car",
+         "By train"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much does car sharing cost?",
+        "opts": [
+         "About forty dollars an hour",
+         "About fifteen dollars an hour",
+         "About one hundred dollars a day",
+         "About seven dollars a day"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Chloe suggest?",
+        "opts": [
+         "Moving closer to work",
+         "Buying a cheaper car",
+         "Taking a taxi",
+         "Trying it for a month first"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking at the start of a museum tour.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Guide",
+        "Good afternoon, everyone, and welcome to the Royal Museum of Natural History. My name is David, and I'll be your guide for today's tour, which will last about ninety minutes."
+       ],
+       [
+        "Guide",
+        "We'll begin in the Dinosaur Hall, where you'll see the skeleton of a Tyrannosaurus rex found in Alberta in 1991. It's one of the most complete skeletons ever discovered."
+       ],
+       [
+        "Guide",
+        "Then we'll visit the Ocean Gallery, which includes a life-size model of a blue whale, the largest animal that has ever lived. After that, we'll stop at the Indigenous Peoples Gallery, which was created in partnership with First Nations communities."
+       ],
+       [
+        "Guide",
+        "Photography is allowed in most galleries, but please don't use flash, as it can damage some objects. In the Indigenous Peoples Gallery, some sacred items cannot be photographed. There are signs to indicate these items."
+       ],
+       [
+        "Guide",
+        "Please stay with the group and don't touch the displays unless there's a sign that says \"Please Touch.\""
+       ],
+       [
+        "Guide",
+        "After the tour, you're welcome to visit the special exhibition on space exploration, which is included in your ticket today."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long will the tour last?",
+        "opts": [
+         "About one hour",
+         "About two hours",
+         "About ninety minutes",
+         "About thirty minutes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Where was the Tyrannosaurus rex found?",
+        "opts": [
+         "In the United States",
+         "In British Columbia",
+         "In Ontario",
+         "In Alberta"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is in the Ocean Gallery?",
+        "opts": [
+         "A sunken ship",
+         "A coral reef aquarium",
+         "A real shark",
+         "A life-size model of a blue whale"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How was the Indigenous Peoples Gallery created?",
+        "opts": [
+         "By a private collector",
+         "In partnership with First Nations communities",
+         "By university students",
+         "By the government alone"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why shouldn't visitors use flash?",
+        "opts": [
+         "It is against copyright.",
+         "It can damage some objects.",
+         "The guide doesn't like it.",
+         "It disturbs other visitors."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is included in today's ticket?",
+        "opts": [
+         "A souvenir",
+         "A film",
+         "A free lunch",
+         "A special exhibition on space exploration"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "The province of Nova Scotia has announced it will make public transit free for all residents aged sixty-five and older starting in January."
+       ],
+       [
+        "Reporter",
+        "The program will apply to all public buses and ferries in the province. Officials estimate that about one hundred and twenty thousand seniors will be eligible."
+       ],
+       [
+        "Reporter",
+        "The government says the goal is to help seniors stay active and connected to their communities, especially those who no longer drive. It also hopes to reduce loneliness among older adults."
+       ],
+       [
+        "Reporter",
+        "Seniors will need to apply for a free transit card online or at a service centre. They will need to show proof of age, such as a driver's licence or health card."
+       ],
+       [
+        "Reporter",
+        "The program will cost about eight million dollars a year. Some critics say the money would be better spent improving transit service in rural areas, where buses are rare."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has Nova Scotia announced?",
+        "opts": [
+         "Free transit for students",
+         "New bus routes",
+         "Free transit for seniors",
+         "Higher transit fares"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many seniors are expected to be eligible?",
+        "opts": [
+         "About eight thousand",
+         "About one million",
+         "About twelve thousand",
+         "About one hundred and twenty thousand"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is one goal of the program?",
+        "opts": [
+         "To increase tourism",
+         "To reduce loneliness among older adults",
+         "To sell more cars",
+         "To reduce traffic"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do seniors need to show to get a transit card?",
+        "opts": [
+         "A doctor's note",
+         "A bank statement",
+         "Proof of income",
+         "Proof of age"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What do some critics say?",
+        "opts": [
+         "The program is too cheap.",
+         "Transit should be free for everyone.",
+         "Seniors don't need transit.",
+         "Money should improve rural transit."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing how to welcome a new team member.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ivan",
+        "So, our new team member, Amara, starts next Monday. How can we make her feel welcome?"
+       ],
+       [
+        "Mei",
+        "I remember my first day here. Nobody showed me where anything was, and I ate lunch alone. I don't want that to happen to Amara."
+       ],
+       [
+        "Sara",
+        "Let's make a welcome plan. First, her desk should be ready with a laptop, login information, and a welcome card signed by the team."
+       ],
+       [
+        "Ivan",
+        "Good idea. Should we take her out for lunch on the first day?"
+       ],
+       [
+        "Mei",
+        "Definitely. Maybe that Italian place across the street. The company might even pay for it."
+       ],
+       [
+        "Sara",
+        "I'll ask our manager. Also, we could assign her a buddy for the first month, someone she can ask questions without feeling embarrassed."
+       ],
+       [
+        "Ivan",
+        "I'd be happy to be her buddy. I've been here the longest."
+       ],
+       [
+        "Mei",
+        "And maybe we could make a simple guide with useful information, like how to book meeting rooms, where the printers are, and who to contact for IT problems."
+       ],
+       [
+        "Sara",
+        "That would be useful for future employees too."
+       ],
+       [
+        "Ivan",
+        "Great. I'll prepare her desk on Friday."
+       ],
+       [
+        "Mei",
+        "I'll write the guide this week."
+       ],
+       [
+        "Sara",
+        "And I'll get the card and talk to the manager about lunch."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When does the new team member start?",
+        "opts": [
+         "Tomorrow",
+         "Next Friday",
+         "Next Monday",
+         "Next month"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What happened on Mei's first day?",
+        "opts": [
+         "She was late.",
+         "She got lost in the building.",
+         "Her computer didn't work.",
+         "She ate lunch alone."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will be on Amara's desk?",
+        "opts": [
+         "A company T-shirt",
+         "A plant",
+         "Flowers and chocolates",
+         "A laptop, login information and a welcome card"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where might they take Amara for lunch?",
+        "opts": [
+         "The company cafeteria",
+         "An Italian place across the street",
+         "A sushi restaurant",
+         "A food truck"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the purpose of a buddy?",
+        "opts": [
+         "To answer questions without embarrassment",
+         "To train her on software",
+         "To check her work",
+         "To drive her home"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who will be Amara's buddy?",
+        "opts": [
+         "The manager",
+         "Sara",
+         "Ivan",
+         "Mei"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the guide include?",
+        "opts": [
+         "Salary information",
+         "How to book rooms and contact IT",
+         "The company's history",
+         "A list of restaurants"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Mei do this week?",
+        "opts": [
+         "Buy the card",
+         "Prepare the desk",
+         "Write the guide",
+         "Book lunch"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether grocery stores should stop selling food in plastic packaging.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some grocery stores in Europe have introduced plastic-free aisles. Should Canadian stores do the same? I'm joined by Linda Park, an environmental advocate, and Omar Saleh, a grocery store manager."
+       ],
+       [
+        "Linda",
+        "Plastic packaging creates huge amounts of waste. Most of it can't be recycled and ends up in landfills or the ocean. Customers want alternatives. Plastic-free aisles, where products are sold loose or in paper and glass, would give them that choice."
+       ],
+       [
+        "Omar",
+        "I support reducing plastic, but packaging has an important purpose. It protects food from damage and keeps it fresh longer. For example, a cucumber wrapped in plastic lasts about three times longer than an unwrapped one."
+       ],
+       [
+        "Linda",
+        "That's true for some products, but many items, like bananas or oranges, already have natural protection. And there are alternatives, like compostable packaging made from plants."
+       ],
+       [
+        "Omar",
+        "Those alternatives are often more expensive, and the cost would be passed on to customers, which is difficult when food prices are already high."
+       ],
+       [
+        "Linda",
+        "Bulk sections could actually reduce prices, since customers only buy what they need and can bring their own containers."
+       ],
+       [
+        "Omar",
+        "We tried a bulk section at our store, and it's popular, but it requires more staff to keep it clean and refilled."
+       ],
+       [
+        "Linda",
+        "I think it's worth the investment. Stores could start with a few products and expand gradually."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What have some grocery stores in Europe introduced?",
+        "opts": [
+         "Organic sections",
+         "Self-checkout machines",
+         "Free delivery",
+         "Plastic-free aisles"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Linda say happens to most plastic packaging?",
+        "opts": [
+         "It is reused.",
+         "It ends up in landfills or the ocean.",
+         "It is recycled.",
+         "It is burned for energy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What example does Omar give about plastic packaging?",
+        "opts": [
+         "Plastic is cheaper than paper.",
+         "A wrapped cucumber lasts three times longer.",
+         "Glass breaks easily.",
+         "Bananas need plastic."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern does Omar have about alternatives?",
+        "opts": [
+         "They don't exist.",
+         "They are often more expensive.",
+         "Customers don't like them.",
+         "They are unsafe."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Linda say about bulk sections?",
+        "opts": [
+         "They are too small.",
+         "They could reduce prices.",
+         "They waste food.",
+         "They are unhealthy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What challenge did Omar's store find with bulk sections?",
+        "opts": [
+         "They lose money.",
+         "They require more staff.",
+         "They attract pests.",
+         "Customers don't use them."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Customer,",
+    "Thank you for your order from HomeComfort Furniture. We are writing to inform you about a delay in the delivery of your sofa (Order #HC-48213).",
+    "Due to a shortage of fabric from our supplier, your sofa will now be delivered approximately three weeks later than originally scheduled. Your new estimated delivery date is November 14, instead of October 24.",
+    "We sincerely apologize for this delay. We understand that you may have made plans based on the original delivery date. As a gesture of goodwill, we would like to offer you the following options:",
+    "1. Keep your order and receive a $100 store credit, which can be used on any future purchase.",
+    "2. Choose a different sofa from our in-stock collection, which can be delivered within one week. If the new sofa costs less, we will refund the difference.",
+    "3. Cancel your order and receive a full refund, including the delivery fee.",
+    "Please let us know your choice by replying to this email or calling our customer service team at 1-800-555-0192 by October 20. If we do not hear from you, we will assume you wish to keep your order and will add the store credit to your account.",
+    "Thank you for your patience and understanding.",
+    "Sincerely,",
+    "HomeComfort Furniture Customer Service"
+   ],
+   "resp": [
+    "Dear HomeComfort Customer Service,",
+    "Thank you for letting me know about the delay. I'm a little [7], because I'm hosting a family dinner on November 1 and was hoping to have the sofa by then.",
+    "I'm interested in [8] 2. Could you please send me a list of the sofas you have in stock? I'm looking for something in a [9] colour, like grey or beige, that can seat at least three people.",
+    "If I can't find a suitable sofa, I'll [10] my original order and accept the store credit.",
+    "Please reply as soon as possible, so I can make a [11] before October 20.",
+    "Thank you,",
+    "Rachel Kim"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To request a payment",
+      "To inform the customer about a delivery delay",
+      "To confirm a new order",
+      "To advertise a sale"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why is the delivery delayed?",
+     "opts": [
+      "There is a shortage of fabric.",
+      "The store is closed.",
+      "The customer changed the order.",
+      "The delivery truck broke down."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is the new estimated delivery date?",
+     "opts": [
+      "October 20",
+      "November 14",
+      "October 24",
+      "November 4"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does option 2 offer?",
+     "opts": [
+      "Free delivery on the next order",
+      "A $100 store credit",
+      "A different sofa delivered within one week",
+      "A full refund"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What will happen if the customer doesn't reply by October 20?",
+     "opts": [
+      "The customer will pay a fee.",
+      "The order will be cancelled.",
+      "The order will continue with a store credit.",
+      "The customer will get a refund."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How can customers choose an option?",
+     "opts": [
+      "By replying to the email or calling",
+      "By visiting the store only",
+      "By mail",
+      "Through social media"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "disappointed",
+      "relieved",
+      "excited",
+      "bored"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "fabric",
+      "price",
+      "option",
+      "delivery"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "bright",
+      "dark",
+      "mixed",
+      "neutral"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "cancel",
+      "keep",
+      "change",
+      "sell"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "delivery",
+      "payment",
+      "decision",
+      "complaint"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Westside Language School — Fall Courses</h3>\n<table><tr><th>Course</th><th>Level</th><th>Schedule</th><th>Price</th></tr>\n<tr><td>Conversational French</td><td>Beginner</td><td>Mon &amp; Wed, 6–8 p.m.</td><td>$320</td></tr>\n<tr><td>Spanish for Travel</td><td>Beginner</td><td>Tue, 7–9 p.m.</td><td>$220</td></tr>\n<tr><td>Business English</td><td>Intermediate</td><td>Sat, 10 a.m.–1 p.m.</td><td>$380</td></tr>\n<tr><td>Mandarin Basics</td><td>Beginner</td><td>Thu, 6–8 p.m.</td><td>$280</td></tr>\n</table><p>All courses run for 10 weeks, starting September 15. Textbook: $40 (not included).<br>Early registration discount: 15% off if you register before August 31.</p></div>",
+   "email": [
+    "Hi Ana,",
+    "I've decided to sign up for a language course this fall! I'm going to take [1], since I'm planning a trip to Mexico next year.",
+    "The class is on Tuesday evenings and costs [2].",
+    "If I register before August 31, I'll get [3] off.",
+    "I'll also need to buy a textbook, which costs [4] extra.",
+    "The course lasts for [5] weeks, so I'll finish just before the holidays.",
+    "Talk soon,",
+    "Lisa"
+   ],
+   "qs": [
+    {
+     "q": "Which course is held on Saturdays?",
+     "opts": [
+      "Spanish for Travel",
+      "Conversational French",
+      "Mandarin Basics",
+      "Business English"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Which course meets twice a week?",
+     "opts": [
+      "Mandarin Basics",
+      "Conversational French",
+      "Business English",
+      "Spanish for Travel"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "When do all courses start?",
+     "opts": [
+      "August 31",
+      "October 1",
+      "September 15",
+      "September 1"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Conversational French",
+      "Mandarin Basics",
+      "Business English",
+      "Spanish for Travel"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "$380",
+      "$220",
+      "$320",
+      "$280"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "$40",
+      "20%",
+      "10%",
+      "15%"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "$20",
+      "$15",
+      "$50",
+      "$40"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "10",
+      "12",
+      "8",
+      "15"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Hockey is often described as Canada's national winter sport, but lacrosse is actually Canada's official national summer sport. Lacrosse was first played by Indigenous peoples in North America hundreds of years ago, long before Europeans arrived.",
+    "B. For many Indigenous communities, lacrosse was much more than a game. It was called \"the Creator's game\" and was played for spiritual reasons, to heal the sick, and to settle disputes between communities. Some games involved hundreds of players and lasted for days.",
+    "C. In the 1800s, Europeans in Canada began playing lacrosse and created formal rules. In 1994, the Canadian government officially declared lacrosse the national summer sport, while hockey became the national winter sport.",
+    "D. Today, lacrosse is played in schools and leagues across Canada, especially in Ontario and British Columbia. The Haudenosaunee Nationals, a team representing the Haudenosaunee Confederacy, compete internationally, which is a source of great pride for Indigenous communities."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Lacrosse was declared the national summer sport in 1994.",
+     "ans": "C"
+    },
+    {
+     "s": "Some games involved hundreds of players.",
+     "ans": "B"
+    },
+    {
+     "s": "Lacrosse was first played by Indigenous peoples.",
+     "ans": "A"
+    },
+    {
+     "s": "The Haudenosaunee Nationals compete internationally.",
+     "ans": "D"
+    },
+    {
+     "s": "Lacrosse was played to heal the sick.",
+     "ans": "B"
+    },
+    {
+     "s": "Europeans created formal rules in the 1800s.",
+     "ans": "C"
+    },
+    {
+     "s": "Lacrosse is popular in Ontario and British Columbia.",
+     "ans": "D"
+    },
+    {
+     "s": "Lacrosse is Canada's official national summer sport.",
+     "ans": "A"
+    },
+    {
+     "s": "Lacrosse was invented in Europe in the 1900s.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Restaurants Charge for Tap Water?",
+    "In most Canadian restaurants, customers can ask for a glass of tap water for free. However, some restaurants have started adding a small charge for water service, usually between one and three dollars per table, and the practice has caused debate.",
+    "Restaurant owners who charge for water say it helps cover rising costs. Serving water requires staff time, clean glasses, ice, and dishwashing. With food and labour costs increasing, some owners say every small charge helps them stay in business.",
+    "However, many customers feel that charging for tap water is unfair. Water is a basic need, and tap water in most Canadian cities is safe and very inexpensive. Some customers say they would avoid restaurants that charge for it.",
+    "Some restaurants offer a middle option: free tap water, but a charge for filtered or sparkling water, which requires special equipment.",
+    "Consumer advocate Linda Brooks says restaurants should be transparent. \"If a restaurant charges for water, it should be clearly stated on the menu,\" she says. \"Customers shouldn't be surprised when they see the bill.\""
+   ],
+   "comment": [
+    "Last week, I went to a new restaurant downtown, and when I got the bill, I was [6] to see a three-dollar charge for water. Nobody told us about it, and it wasn't [7] on the menu. When I asked the server, she said it was for \"water service.\" I understand that restaurants have rising costs, but I think charging for tap water without warning is [8]. If they had told us, I would have [9] something else to drink. I agree with Linda Brooks that restaurants should be more [10]."
+   ],
+   "qs": [
+    {
+     "q": "What have some restaurants started doing?",
+     "opts": [
+      "Banning bottled water",
+      "Charging for tap water",
+      "Offering free meals",
+      "Serving only sparkling water"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why do some owners charge for water?",
+     "opts": [
+      "Because water is expensive",
+      "Because customers ask for it",
+      "To help cover rising costs",
+      "To reduce water use"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why do many customers think the charge is unfair?",
+     "opts": [
+      "Water is a basic need.",
+      "The water is unsafe.",
+      "It is illegal.",
+      "Restaurants are too expensive."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What middle option do some restaurants offer?",
+     "opts": [
+      "Free tap water, but a charge for filtered or sparkling water",
+      "Free water only at lunch",
+      "Water only for children",
+      "A discount for regular customers"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Linda Brooks recommend?",
+     "opts": [
+      "Charging more for water",
+      "Banning water charges",
+      "Clearly stating the charge on the menu",
+      "Serving only bottled water"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "bored",
+      "relieved",
+      "happy",
+      "surprised"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "cooked",
+      "listed",
+      "served",
+      "priced"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "cheap",
+      "unfair",
+      "normal",
+      "fair"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "ordered",
+      "refused",
+      "cooked",
+      "spilled"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "creative",
+      "crowded",
+      "expensive",
+      "transparent"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about the event and where you were sitting.",
+    "Describe the item you lost.",
+    "Explain why it is important to you."
+   ],
+   "title": "Lost Item at a Concert",
+   "info": "You attended a concert last weekend at a large arena and lost an important item. You want to ask the arena for help finding it.",
+   "task": "Write an email to the arena's lost and found department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Lost and Found Department,\nI am writing to ask for your help in finding an item that I lost at your arena last weekend. I attended the Northern Lights concert on Saturday, October 12, which started at 8:00 p.m. I was sitting in Section 112, Row F, Seat 14, near the stage on the lower level.\nDuring the concert, I lost a small silver bracelet. It has five small charms on it, including a heart, a star, a maple leaf, a tiny camera, and the letter \"E.\" I believe it fell off my wrist when I was dancing near my seat, or possibly when I was walking to the washroom near Section 110.\nThis bracelet is very important to me because it was a gift from my grandmother, who passed away last year. She gave me a new charm every year on my birthday since I was ten years old. It has little monetary value, but it has huge sentimental value to me.\nIf your staff find the bracelet, please contact me at 604-555-0158 or by replying to this email. I would be very grateful for any help you can provide.\nSincerely,\nEmily Chen"
+  },
+  "t2": {
+   "title": "Library Budget Decision",
+   "info": "Your city's public library has received extra money and is asking residents to help decide how to use it.",
+   "options": [
+    "Extend library opening hours to 10 p.m. every evening.",
+    "Buy more e-books and audiobooks for the digital library."
+   ],
+   "sample": "I would choose Option A, extending the library's opening hours to 10 p.m.\nMy main reason is that many people cannot visit the library during its current hours. The library closes at 6 p.m. on most days, which is right when many people finish work. Students also often need a quiet place to study in the evening, especially those who live in small or crowded homes. Longer hours would allow more residents to use the library's books, computers, and study spaces.\nSecond, the library is more than just a place to borrow books. It's a safe, free community space. Evening hours would allow the library to offer programs like homework help, English conversation groups, and job search workshops for adults who work during the day.\nI understand that e-books and audiobooks are popular and convenient, because people can borrow them from home at any time. However, the library already has a large digital collection, and there are often other ways to access e-books. A physical space that is open in the evening is something only the library can provide. For these reasons, I believe extending opening hours is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to start a small business selling handmade products online. Give your friend some advice.",
+   "sample": "That's a great idea! Here are some tips to help you get started. First, research your market. Look at what similar products are selling for online, and find out who your customers will be. Second, take high-quality photos of your products. Good lighting and a clean background make a huge difference online. Third, choose the right platform. Etsy is good for handmade items, but you could also sell on Instagram or create your own website. Fourth, calculate your costs carefully, including materials, packaging, shipping and platform fees, so that you set prices that actually give you a profit. Fifth, provide excellent customer service. Reply to messages quickly and package your products nicely. Happy customers will leave good reviews and recommend you to others. And finally, start small. You don't need a big inventory at the beginning. Test what sells, and grow slowly."
+  },
+  "t2": {
+   "text": "Talk about a memorable meal you had. Describe where you were, who you were with, and why it was memorable.",
+   "sample": "One of the most memorable meals I've ever had was at a small seafood restaurant in Lunenburg, Nova Scotia. I was on a road trip with my parents about three years ago, and it was the first time they had visited Canada since I moved here. The restaurant was right by the harbour, and we sat on the patio as the sun was setting over the colourful boats. We ordered fresh lobster, mussels and fish chowder. My parents had never eaten lobster before, so the server showed them how to crack it open, which made us all laugh. The food was absolutely delicious, very fresh and simple. But what made it really special was spending time with my parents after being apart for so long. My father told stories about his childhood near the sea, and my mother kept saying how proud she was of me. I'll never forget that evening."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🏃‍♀️",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🏃",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🎽",
+      "x": 70.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🏁",
+      "x": 86.0,
+      "y": 40.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👏",
+      "x": 20.0,
+      "y": 76.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a running race in a park. There are several runners, and on the right side, I can see a finish line flag. One runner in the middle seems to be wearing a race number, and they're all running toward the finish line. At the bottom left, there are people clapping, so they're probably spectators cheering for the runners. It looks like a community fun run or a charity race. The runners look tired but determined. I imagine many of them have been training for weeks. When they cross the finish line, they'll probably receive a medal and some water, and their friends and family will congratulate them."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🍝",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "💨",
+      "x": 40.0,
+      "y": 34.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 76.0,
+      "y": 50.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🔥",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is in the kitchen, and there's a pot of pasta on the stove. I can see steam coming from the pot, and it looks like the water is boiling very hard. On the right side, the woman is looking at her phone and isn't paying attention to the stove. I think the water will boil over and spill onto the stove. This might put out the gas flame or make a big mess. The hissing sound will probably get her attention, and she'll quickly put down her phone and rush to the stove to turn down the heat. She might burn her hand a little on the steam if she's not careful. Then she'll have to clean up the mess. Hopefully, the pasta will still be okay, and she'll be able to finish cooking dinner."
+  },
+  "t5": {
+   "scenario": "Your company is choosing a location for its annual team retreat. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Mountain Lodge",
+    "desc": "A lodge in the mountains with hiking trails and team-building activities. Two hours away."
+   },
+   "b": {
+    "name": "City Hotel",
+    "desc": "A modern hotel downtown with meeting rooms, restaurants, and evening entertainment."
+   },
+   "persuade": "Your colleague prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a city hotel would be convenient, but I really think the mountain lodge would be a better choice for our team retreat. First, the main purpose of a retreat is to step away from our everyday work environment and connect as a team. In a downtown hotel, it would feel just like another workday, with people checking emails and leaving for dinner on their own. At the mountain lodge, we'd be together in a relaxing place, which would help us build stronger relationships. Second, the lodge offers team-building activities like guided hikes and outdoor challenges, which are fun and help us learn to work together. Third, nature can boost creativity and reduce stress. We could have our planning sessions in the morning and enjoy the outdoors in the afternoon. The two-hour drive isn't too far, and we could rent a bus so everyone travels together."
+  },
+  "t6": {
+   "situation": "You have been invited to your coworker's wedding, but on the same day, your best friend is having a large birthday party that you promised to attend months ago.",
+   "a": "Talk to your best friend about the situation.",
+   "b": "Talk to your coworker about the situation.",
+   "sample": "Hey, Jess, do you have a minute? There's something I need to talk to you about, and I feel bad about it. You know how excited I am about your thirtieth birthday party. I've been looking forward to it for months. But I just found out that my coworker, Daniel, is getting married on the same day, and he's invited me to the wedding. We've worked closely together for five years, and he's become a good friend, so it would mean a lot to him if I came. I don't want to miss your party, though. The wedding ceremony is in the afternoon, so I was thinking I could go to the ceremony and then come to your party in the evening, maybe around eight. I'd still be there for the cake and the celebration. I hope that's okay with you. I really don't want to disappoint you."
+  },
+  "t7": {
+   "q": "Some people think that governments should spend more money on space exploration. Others think the money should be spent on problems on Earth. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, governments should continue to fund space exploration, but problems on Earth should be the priority. My first reason is that there are urgent issues on our planet that need money right now, such as poverty, climate change, healthcare and education. Millions of people don't have clean water or enough food, and many countries are facing more frequent natural disasters. Second, I believe that investing in these areas would improve more people's lives in the short term. However, I don't think we should stop space exploration completely. Space research has led to many important inventions that we use every day, like GPS, weather forecasting, and some medical technologies. Satellites also help scientists monitor climate change. So I think governments should spend a smaller portion of their budgets on space programs, while focusing most of their resources on solving problems on Earth."
+  },
+  "t8": {
+   "text": "Your friend has asked you to help find a gift for their father, who loves gardening. You found the gift below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧰",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🌿",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me. I'm at the garden centre, and I think I found the perfect gift for your dad. It's a gardening tool set in a canvas tote bag. The bag is dark green with brown leather handles, and it has lots of pockets on the outside. Inside, there are six tools: a trowel, a transplanter, a hand rake, pruning shears, a weeder and a small hand fork. The tools have wooden handles and stainless steel heads, so they won't rust. There's also a pair of gardening gloves that are padded on the palms. The tote bag is perfect for carrying everything around the garden. It's sturdy and well-made, and the quality looks really good. The whole set costs eighty-five dollars, and they can gift wrap it for free. If we split it, it would be about forty-three dollars each. What do you think?"
+  }
+ }
+}

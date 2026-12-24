@@ -1,0 +1,290 @@
+@title Practice Test 59
+@speakers Narrator:N Clerk:M Olivia:F Sam:M Nina:F Trainer:M Reporter:F Leo:M Tess:F Raj:M Host:F Monica:F Brian:M
+
+== L1
+#ctx You will hear a conversation between a woman and a clerk at a hardware store.
+#sec
+Clerk: Hi there. Can I help you find something?
+Olivia: Yes, please. I want to paint my living room, but I've never painted before. I don't know what I need.
+Clerk: No problem. First, how big is the room?
+Olivia: It's about four metres by five metres, with normal ceilings.
+Clerk: Okay. You'll probably need about two cans of paint, around four litres each, if you do two coats. What colour are you thinking?
+Olivia: A light grey. The walls are white now.
+Clerk: Then you'll also need a primer if the walls have any stains. Otherwise, you can paint directly.
+#q What does the woman want to do? | Paint her living room | Build a shelf | Fix a door | Install a light
+#q How big is the room? | About four metres by five metres | About two metres by three metres | About ten metres by ten metres | About six metres by eight metres
+#q! How much paint will she probably need? | About two cans | One can | Five cans | Ten cans
+#sec
+Clerk: For tools, you'll need a roller, a paint tray, a few brushes for the corners, and painter's tape to protect the edges of the ceiling and windows.
+Olivia: What about the floor?
+Clerk: Use a drop cloth to cover the floor and furniture. Plastic is cheaper, but a canvas cloth is less slippery and can be reused.
+Olivia: I'll take the canvas one. How much will everything cost?
+Clerk: The paint is forty-eight dollars per can, so ninety-six dollars for two. The tools and drop cloth are about forty-five dollars. So around one hundred and forty dollars in total.
+#q What should she use to protect the edges of the ceiling? | Painter's tape | A drop cloth | A brush | Newspaper
+#q Why does she choose a canvas drop cloth? | It is less slippery and reusable. | It is cheaper. | It is lighter. | It is waterproof.
+#q How much will everything cost in total? | Around one hundred and forty dollars | Around ninety-six dollars | Around forty-five dollars | Around two hundred dollars
+#sec
+Olivia: Great. Any tips for a beginner?
+Clerk: Open the windows for fresh air, and wait about four hours between coats. Also, we offer a free painting workshop every Saturday morning.
+Olivia: That's perfect. I'll come on Saturday.
+#q How long should she wait between coats? | About four hours | About one hour | About one day | About thirty minutes
+#q What does the store offer every Saturday morning? | A free painting workshop | A discount on paint | Free delivery | A paint colour consultation
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Sam: Nina, are you taking the new online course the company is offering?
+Nina: Which one? There are several.
+Sam: The one on project management. It's free for employees, and you get a certificate at the end.
+Nina: I saw the email, but I wasn't sure if I'd have time. How long is it?
+Sam: It's eight weeks, about three hours a week. You can do it at your own pace, whenever you want.
+Nina: That sounds manageable. Does it count toward a promotion?
+Sam: Our manager said that having the certificate would help if we apply for team leader positions.
+Nina: That's a good reason to do it. I've been thinking about applying for a team leader role next year.
+Sam: Me too. Maybe we could study together. We could meet once a week at lunch to discuss the lessons.
+Nina: Great idea. It's easier to stay motivated with a study partner.
+Sam: The registration deadline is Friday, so don't forget to sign up.
+Nina: I'll do it today.
+#q What is the online course about? | Project management | Customer service | Computer programming | Accounting
+#q How long is the course? | Eight weeks | Three weeks | Six months | One year
+#q! How much time does the course require each week? | About three hours | About eight hours | About one hour | About ten hours
+#q Why does Nina want to take the course? | It could help her get a team leader role. | It is required for her job. | Her manager told her to. | She wants to change careers.
+#q What does Sam suggest? | Studying together at lunch | Taking the course next year | Asking their manager for help | Taking a different course
+
+== L3
+#ctx You will hear a trainer speaking at the start of a fitness class.
+Trainer: Good morning, everyone, and welcome to Total Body Fitness. I'm Jason, and I'll be leading today's class, which will last fifty minutes.
+Trainer: We'll start with a ten-minute warm-up to get your heart rate up and prepare your muscles. Then we'll do thirty minutes of circuit training, where you'll move between eight different stations, spending one minute at each station.
+Trainer: The stations include squats, push-ups, jumping jacks, and exercises with light weights and resistance bands. If an exercise is too difficult, I'll show you an easier version. Please don't push yourself too hard if you're new.
+Trainer: We'll finish with ten minutes of stretching and cool-down exercises, which are very important to prevent injuries and reduce muscle soreness.
+Trainer: Please make sure you have a water bottle and a towel with you. If you feel dizzy or have any pain, stop immediately and let me know.
+Trainer: Finally, if this is your first class, please talk to me after class, and I'll give you a free fitness assessment.
+#q How long will the class last? | Fifty minutes | Thirty minutes | One hour | Ninety minutes
+#q How long will participants spend at each station? | One minute | Five minutes | Ten minutes | Thirty seconds
+#q! What will the trainer do if an exercise is too difficult? | Show an easier version | Ask the person to stop | Add more weight | Skip the station
+#q Why is stretching important? | To prevent injuries and reduce soreness | To burn more calories | To build muscle | To finish the class quickly
+#q What should participants do if they feel dizzy? | Stop and tell the trainer | Drink coffee | Keep going | Lie down outside
+#q What will first-time participants receive? | A free fitness assessment | A free T-shirt | A discount | A water bottle
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new survey has found that more Canadians are choosing to take vacations within Canada rather than travelling abroad.
+Reporter: According to the survey, about sixty-five percent of Canadians plan to travel within the country this summer, up from about fifty percent five years ago.
+Reporter: The main reasons given were the high cost of international flights, the weak Canadian dollar, and a desire to explore Canada's natural beauty. National parks, such as Banff and Jasper, and coastal destinations, like Prince Edward Island, were the most popular choices.
+Reporter: Tourism businesses in small communities say they are seeing more visitors than ever. Some hotels and campgrounds are already fully booked for July and August.
+Reporter: However, some national parks are concerned about overcrowding and have introduced reservation systems for popular trails and campgrounds.
+#q What did the survey find? | More Canadians are vacationing within Canada. | Fewer Canadians are travelling. | More Canadians are travelling abroad. | Canadians are taking shorter vacations.
+#q What percentage plan to travel within Canada this summer? | About sixty-five percent | About fifty percent | About thirty percent | About eighty percent
+#q! What is one reason given for the change? | The high cost of international flights | Better weather in Canada | New airports | Longer vacations
+#q Which destinations were most popular? | National parks and coastal destinations | Big cities | Ski resorts | Theme parks
+#q What have some national parks introduced? | Reservation systems | Higher entrance fees | Shorter hours | New hotels
+
+== L5
+#ctx You will hear three friends discussing how to help a friend who is moving.
+Leo: So, Maria is moving to her new apartment next Saturday. She asked if we could help.
+Tess: Of course! What does she need help with?
+Raj: She said she's hired movers for the big furniture, like the sofa and the bed, but she needs help packing boxes and moving smaller things.
+Leo: I can bring my car. It's an SUV, so it has a lot of space.
+Tess: Good. I can help her pack on Friday evening. I'm good at organizing.
+Raj: I'll come on Saturday morning to help carry boxes. What time are the movers coming?
+Leo: Nine a.m. So we should probably be there by eight thirty.
+Tess: We should also make sure she has enough boxes. The grocery store near my place gives away free boxes.
+Raj: Great. I'll pick some up on Thursday.
+Leo: And after we finish, let's take her out for dinner to celebrate her new place.
+Tess: Yes! Maybe that new Thai restaurant near her apartment.
+Raj: I'll make a reservation for Saturday evening.
+#q When is Maria moving? | Next Saturday | Next Friday | Tomorrow | Next month
+#q What will the movers take? | The big furniture | The boxes | Everything | Only the kitchen items
+#q! Why will Leo bring his car? | It's an SUV with a lot of space. | Maria doesn't have a car. | It's raining. | The movers are late.
+#q When will Tess help Maria pack? | Friday evening | Saturday morning | Thursday | Sunday
+#q What time are the movers coming? | Nine a.m. | Eight thirty a.m. | Ten a.m. | Noon
+#q Where can they get free boxes? | A grocery store near Tess's place | The movers | A hardware store | The post office
+#q What will they do after the move? | Take Maria out for dinner | Watch a movie | Go to a party | Clean Tess's apartment
+#q What will Raj do? | Pick up boxes and make a reservation | Bring his car | Pack on Friday | Hire movers
+
+== L6
+#ctx You will hear a discussion on a radio program about whether companies should allow employees to bring their pets to work.
+Host: Some companies now allow employees to bring their dogs to the office. Is this a good idea? I'm joined by Monica Reyes, a business owner who allows pets at work, and Brian Hall, a workplace health and safety consultant.
+Monica: Since we started allowing dogs in our office two years ago, employee happiness has increased significantly. People love having their dogs with them, and it reduces stress. Employees also don't have to worry about leaving their pets alone all day.
+Brian: I understand the benefits, but there are some concerns. Some employees are allergic to dogs, and others are afraid of them. Their comfort and health need to be considered too.
+Monica: That's why we have clear rules. Dogs must be well-behaved, vaccinated, and stay in certain areas. We also have dog-free zones for employees with allergies.
+Brian: Another concern is distraction. Dogs can bark, need walks, or have accidents in the office.
+Monica: That's true, but our employees take short breaks to walk their dogs, which is actually healthy for them too. And if a dog causes repeated problems, the owner can't bring it anymore.
+Brian: I think it can work in some offices, but not in all workplaces. Places with food or medical equipment, for example, aren't suitable.
+Monica: I agree. Every company needs to decide what's right for their workplace.
+#q What has increased since Monica's company allowed dogs? | Employee happiness | Sales | Office noise | Absences
+#q What concern does Brian mention first? | Allergies and fear of dogs | Cost of pet food | Damage to furniture | Insurance
+#q! What rules does Monica's company have? | Dogs must be well-behaved, vaccinated and stay in certain areas | Dogs must be small | Dogs can only come on Fridays | Dogs must stay outside
+#q What does Monica say about dog walks? | They are healthy for employees too. | They take too much time. | They are not allowed. | A dog walker does them.
+#q Which workplaces does Brian say aren't suitable? | Places with food or medical equipment | Small offices | Banks | Schools
+#q What do both speakers agree on? | Every company should decide what's right for them. | All companies should allow dogs. | Dogs should be banned at work. | Only cats should be allowed.
+
+== R1
+#passage
+Dear Customer,
+Thank you for choosing Northern Gas & Electric as your energy provider. We are writing to inform you about a new program that can help you save money on your energy bills this winter.
+Our Home Energy Savings Program offers free home energy assessments to all residential customers. During the assessment, a certified energy advisor will visit your home and check for problems, such as air leaks around windows and doors, poor insulation, and inefficient heating systems. The assessment takes about two hours.
+After the assessment, you will receive a personalized report with recommendations for improving your home's energy efficiency. You may also qualify for rebates of up to $5,000 for upgrades such as new windows, insulation, or a high-efficiency furnace or heat pump.
+In addition, all customers who complete an assessment will receive a free energy-saving kit, which includes LED light bulbs, weather stripping, and a low-flow shower head.
+To book an assessment, please visit our website or call 1-800-555-0177. Appointments are available Monday to Saturday. Due to high demand, we recommend booking early.
+Sincerely,
+Northern Gas & Electric
+#q What is the main purpose of the letter? | To inform customers about a free energy program | To announce higher prices | To advertise new furnaces | To request a payment
+#q What does an energy advisor check during the assessment? | Air leaks, insulation and heating systems | The electrical wiring | The roof and gutters | Water pipes
+#q How long does an assessment take? | About two hours | About thirty minutes | About one day | About four hours
+#q How much can customers receive in rebates? | Up to $5,000 | Up to $500 | Up to $50,000 | Nothing
+#q What is included in the free energy-saving kit? | LED bulbs, weather stripping and a shower head | A new thermostat | A space heater | A furnace filter
+#q Why does the company recommend booking early? | Due to high demand | Because the program ends soon | Because prices will increase | Because advisors are on vacation
+#resp
+Dear Northern Gas & Electric,
+Thank you for the information about the Home Energy Savings Program. I'm very [7] in booking an assessment.
+My house is about forty years old, and it feels very cold in winter, even when the heat is on. Our heating bills are also very [8]. I think the windows might be the problem, because I can feel cold air coming in.
+I work from Monday to Friday, so I would [9] a Saturday appointment if possible. Could you please let me know which Saturdays are [10] next month?
+Also, could you tell me if the rebates are [11] for windows that are installed by any company, or only by approved companies?
+Thank you,
+Thomas Nguyen
+#b 7 | interested | worried | bored | surprised
+#b 8 | high | low | late | strange
+#b 9 | prefer | refuse | cancel | forget
+#b 10 | available | busy | closed | expensive
+#b 11 | valid | broken | cheap | late
+
+== R2
+#diagram
+<div class="dg"><h3>Lakeshore Yoga Studio — Class Passes</h3>
+<table><tr><th>Pass</th><th>Price</th><th>Valid for</th></tr>
+<tr><td>Single drop-in</td><td>$22</td><td>1 class</td></tr>
+<tr><td>5-class pass</td><td>$95</td><td>2 months</td></tr>
+<tr><td>10-class pass</td><td>$175</td><td>4 months</td></tr>
+<tr><td>Unlimited monthly</td><td>$140</td><td>30 days</td></tr>
+</table><p>New students: first week unlimited for $25. Students and seniors: 15% off any pass.<br>Mats can be rented for $3. Please arrive 10 minutes early.</p></div>
+#email
+Hi Jen,
+I've finally started doing yoga! Since I'm a new student, I bought the [1] unlimited for $25, so I can try different classes.
+After that, I'm thinking of buying the [2] pass, which costs $175 and is valid for four months.
+Since I'm a university student, I'll get [3] off.
+I don't have my own mat yet, so I'll rent one for [4] each class.
+They ask students to arrive [5] early, so I'll leave work a bit sooner.
+Talk soon,
+Amy
+#b 1 | first week | single drop-in | monthly | 5-class
+#b 2 | 10-class | 5-class | unlimited | single
+#b 3 | 15% | 10% | 20% | $3
+#b 4 | $3 | $5 | $22 | $10
+#b 5 | 10 minutes | 5 minutes | 30 minutes | 1 hour
+#q How long is a 5-class pass valid? | 2 months | 1 month | 4 months | 30 days
+#q How much is a single drop-in class? | $22 | $25 | $19 | $14
+#q Who can get 15% off? | Students and seniors | New students only | Everyone on weekends | Children
+
+== R3
+#passage
+A. Snow is a familiar part of winter in most of Canada, but it is also a fascinating natural phenomenon. Each snowflake forms when water vapour freezes onto a tiny particle of dust or pollen high in the atmosphere.
+B. Snowflakes almost always have six sides, because of the way water molecules join together when they freeze. However, the shape of each snowflake depends on the temperature and humidity of the air as it falls. This is why people say that no two snowflakes are exactly alike.
+C. Snow is important for the environment. A thick layer of snow acts like a blanket, keeping the ground warmer and protecting plants and small animals from extreme cold. When it melts in spring, snow also provides water for rivers, lakes, and farms.
+D. Canadians have found many ways to enjoy snow, from skiing and snowboarding to building snowmen and snow sculptures. Quebec City's Winter Carnival is famous for its giant snow sculptures, created by artists from around the world.
+#s Snow keeps the ground warmer. | C
+#s Snowflakes almost always have six sides. | B
+#s Quebec City's Winter Carnival has giant snow sculptures. | D
+#s Snowflakes form around tiny particles of dust or pollen. | A
+#s Melting snow provides water for farms. | C
+#s The shape depends on temperature and humidity. | B
+#s Canadians enjoy skiing and snowboarding. | D
+#s Water vapour freezes high in the atmosphere. | A
+#s Snow only falls in the Arctic regions of Canada. | E
+
+== R4
+#passage
+Are Smart Speakers Listening Too Much?
+Smart speakers, such as those that respond to voice commands, have become common in Canadian homes. People use them to play music, check the weather, set timers, and control lights. According to recent surveys, about one in three Canadian households now has at least one smart speaker.
+These devices are designed to listen for a "wake word," such as the device's name. When they hear it, they start recording and send the user's request to the company's servers to be processed. Companies say this allows the devices to respond quickly and improve over time.
+However, privacy experts have raised concerns. Sometimes, smart speakers mistakenly think they heard the wake word and start recording private conversations. In some cases, companies have admitted that employees listened to recordings to improve the technology.
+There are steps users can take to protect their privacy. Most smart speakers have a button to turn off the microphone. Users can also review and delete their recordings in the device's app and adjust privacy settings.
+"Smart speakers can be very convenient," says privacy researcher Dr. Mark Wilson. "But people should understand how they work and decide where to place them. Bedrooms and home offices may not be the best locations."
+#q How many Canadian households have a smart speaker? | About one in three | About half | About one in ten | Almost all
+#q What does a smart speaker do when it hears the wake word? | It starts recording and sends the request to servers. | It turns off. | It plays music. | It calls the company.
+#q What privacy concern is mentioned? | Speakers sometimes record private conversations by mistake. | Speakers are too loud. | Speakers break easily. | Speakers are expensive.
+#q How can users protect their privacy? | Turn off the microphone and delete recordings | Unplug the speaker every night | Speak quietly | Use only one speaker
+#q What does Dr. Wilson suggest? | Thinking carefully about where to place speakers | Never using smart speakers | Buying more speakers | Placing them in bedrooms
+#comment
+When I got a smart speaker for my birthday, I [6] it right away. I use it to play music while cooking and to set timers. But last month, it suddenly started talking during a private conversation with my sister, even though we hadn't said the wake word. That really [7] me. After reading about privacy, I [8] all my old recordings in the app and moved the speaker from my bedroom to the kitchen. Now I [9] the microphone when I'm not using it. I still like the speaker, but I'm more [10] about privacy now.
+#b 6 | loved | hated | sold | broke
+#b 7 | worried | relaxed | pleased | bored
+#b 8 | deleted | saved | shared | played
+#b 9 | turn off | turn up | buy | fix
+#b 10 | careful | careless | excited | tired
+
+== W1
+#title Problem with a Renovation
+#info You hired a company to renovate your bathroom. The work was supposed to be finished two weeks ago, but it is still incomplete, and some of the work is poor quality.
+#task Write an email to the owner of the renovation company in about 150-200 words. Your email should do the following things:
+#point Describe the project and agreement.
+#point Explain the problems.
+#point Say what you want the company to do.
+#sample
+Dear Mr. Silva,
+I am writing about the bathroom renovation that your company, Silva Home Renovations, is doing at my house at 22 Oak Street. We signed a contract on February 1, and I paid a deposit of $5,000. The total cost is $15,000, and the work was supposed to be completed by March 15.
+Unfortunately, it is now March 29, and the work is still not finished. Your workers have not been to my house for over a week, and nobody has answered my phone calls. The shower and toilet have not been installed, so my family has been unable to use the bathroom for more than a month. In addition, some of the work that has been completed is poor quality. Several floor tiles are uneven, and two of them are already cracked.
+I would like your workers to return this week to finish the renovation and replace the damaged tiles at no extra cost. I would also like a written schedule showing when the work will be completed. If the work is not finished by April 10, I will have to hire another company and ask for a partial refund.
+I look forward to your quick response.
+Sincerely,
+Laura Bennett
+== W2
+#title New Recreation Facility
+#info Your town has money to build one new recreation facility. Residents are being asked to choose between two options.
+#optA An indoor sports centre with a gym, basketball courts, and a running track.
+#optB An outdoor water park with slides and splash pads for summer.
+#sample
+I would choose Option A, an indoor sports centre.
+My main reason is that an indoor sports centre could be used all year round. Our town has long, cold winters, and there are very few places where people can exercise indoors. A sports centre with a gym, basketball courts, and a running track would allow residents to stay active even when it's snowing or raining outside. In contrast, an outdoor water park could only be used for two or three months in the summer.
+Second, an indoor sports centre would benefit people of all ages. Children could join basketball leagues, teenagers could have a safe place to spend their free time, adults could use the gym after work, and seniors could walk on the indoor track during the winter. It could also host community events and tournaments, which would bring people together.
+I understand that a water park would be fun for families and would attract visitors during the summer. However, our town already has a public beach and a lake. For these reasons, I believe an indoor sports centre would be the better investment.
+
+== S1
+#text A friend of yours wants to buy their first car. Give your friend some advice.
+#sample
+That's exciting! Buying your first car is a big decision, so here's some advice. First, set a budget. Remember to include not only the price of the car, but also insurance, gas, maintenance and parking. Insurance can be very expensive for new drivers, so get some quotes before you buy. Second, think about what kind of car you really need. If you drive mostly in the city, a small, fuel-efficient car might be best. Third, consider buying a used car. They're much cheaper, and they lose value more slowly. But if you buy used, ask for the vehicle history report and have a mechanic inspect it before you buy. Fourth, take the car for a test drive, and check everything, like the brakes, lights and air conditioning. And finally, don't be afraid to negotiate the price. Most sellers expect it.
+== S2
+#text Talk about a time when you had to adapt to a big change in your life. Describe what happened.
+#sample
+The biggest change in my life was moving from a small town in India to Toronto about five years ago. I had never lived in a big city before, and I had never been away from my family. At first, everything was overwhelming. The city was huge and busy, the weather was much colder than I expected and I didn't know anyone. I also had trouble understanding some Canadian accents and expressions. I felt very lonely during my first few months. To adapt, I joined a community centre where I took English conversation classes and met other newcomers. I also started volunteering at a food bank, which helped me make friends and learn more about Canadian culture. Slowly, I got used to taking the subway, dressing for winter and cooking for myself. Now, Toronto feels like home. This experience taught me that change is difficult, but it can also help you grow.
+== S3
+#scene bg=kitchen
+👩‍🍳 30 50 50
+🧁 50 64 30
+👧 70 56 36
+🎂 50 40 30
+🎈 80 20 30
+#sample
+This picture shows a mother and her daughter baking in the kitchen. On the left side, there's a woman wearing an apron, and on the right side, there's a little girl who seems very excited. In the middle, there are some cupcakes on the counter, and above them, there's a birthday cake. In the top right corner, there's a balloon, so maybe they're preparing for a birthday party. Perhaps it's the girl's birthday, or they're making a surprise for another family member. They both look happy. I think after they finish decorating the cupcakes, they'll get ready for the party and welcome their guests.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🪁 50 20 30
+🧒 40 60 36
+🌳 70 40 60
+💨 20 30 30
+#sample
+In this picture, a child is flying a kite in the park on a windy day. The kite is high in the sky, and there's a big tree on the right side. I can also see strong wind blowing from the left. I think the wind will push the kite toward the tree, and the kite will get stuck in the branches. The child will probably try to pull the string to get it down, but it might break. The child might start crying because they've lost their kite. A parent will probably come over to try to help. They might try to shake the branches or use a long stick to reach the kite. If they can't get it down, the parent might promise to buy a new kite. Next time, they'll probably fly the kite in an open area, away from trees.
+== S5
+#scenario Your company is choosing how to celebrate its 10th anniversary. Two options have been suggested. Choose the one you prefer.
+#a Company Party | A formal dinner party at a hotel with music, awards, and speeches for employees.
+#b Volunteer Day | Employees spend a day volunteering together at local charities, followed by a casual lunch.
+#persuade Your colleague prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a formal party would be fun, but I think a volunteer day would be a more meaningful way to celebrate our tenth anniversary. First, our company has been successful for ten years thanks to the support of our community. A volunteer day would be a great way to give back and show our appreciation. We could help at food banks, plant trees, or clean up parks. Second, volunteering together is an excellent team-building experience. Employees from different departments would work side by side and get to know each other in a relaxed setting. Third, a volunteer day would be good for our company's reputation. We could share photos on social media and show our customers that we care about the community. And we'd still celebrate with a casual lunch afterward, so everyone could relax together. A party is fun for one night, but a volunteer day would create lasting memories.
+== S6
+#situation Your friend has invited you to a very expensive dinner at a fancy restaurant for their birthday. You want to celebrate with them, but you cannot afford it right now.
+#a Talk to your friend about the situation.
+#b Talk to another friend about what to do.
+#sample
+Hey, Alex, I wanted to talk to you about your birthday dinner. First, thank you so much for inviting me. I really want to celebrate with you, and I know how much you've been looking forward to this restaurant. But I have to be honest with you. Right now, money is a bit tight for me. I had some unexpected car repairs this month, and I'm trying to save money. I looked at the restaurant's menu, and I don't think I can afford it this time. I don't want to miss your birthday, though. Maybe I could join you for dessert or drinks after the dinner? Or I'd love to take you out for brunch on the weekend to celebrate just the two of us. I hope you understand. Your friendship means a lot to me.
+== S7
+#q Some people think that people should have the right to work from home if their job allows it. Others think employees should work in the office. What is your opinion? Explain your reasons.
+#sample
+In my opinion, people should have the right to work from home if their job allows it, but a hybrid model is probably the best solution. My first reason is that working from home saves time and money. Many people spend one or two hours a day commuting, which is tiring and expensive. Without a commute, they have more time for their families, exercise and rest. Second, many people are more productive at home, because there are fewer interruptions and they can create a comfortable workspace. Third, working from home gives employees more flexibility, which is especially helpful for parents and people with health issues. However, I also believe that meeting in person has value. Face-to-face communication helps teams build relationships, solve problems and share ideas more easily. So I think a hybrid model, with two or three days in the office and the rest at home, gives the best of both worlds.
+== S8
+#text Your friend wants to buy a good umbrella because they often walk to work in the rain. You found the umbrella below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+☂️ 46 50 80
+🌧️ 78 30 26
+#sample
+Hi, it's me. I'm at the department store, and I found an umbrella that would be perfect for your walks to work in the rain. It's a large, windproof umbrella, about one hundred and twenty centimetres wide, so it'll keep you and your bag dry. It's dark navy blue with a light grey pattern inside. The best feature is that it has a double canopy with vents, so the wind passes through and it won't flip inside out, even on very windy days. The frame is made of fibreglass, which is strong but flexible. It also has an automatic button, so it opens and closes with one touch, which is great when you're carrying other things. The handle is rubber, so it's comfortable and won't slip. It comes with a carrying case. It costs forty-five dollars, and it has a lifetime warranty. What do you think?
