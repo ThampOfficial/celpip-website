@@ -1,0 +1,1260 @@
+{
+ "id": "t97",
+ "title": "Practice Test 97",
+ "speakers": {
+  "Narrator": "N",
+  "Adjuster": "M",
+  "Linda": "F",
+  "Carl": "M",
+  "Nadia": "F",
+  "Speaker": "F",
+  "Reporter": "M",
+  "Ben": "M",
+  "Chloe": "F",
+  "Raj": "M",
+  "Host": "M",
+  "Wendy": "F",
+  "Martin": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a home insurance claims adjuster.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Adjuster",
+        "Good morning. This is Alpine Insurance. My name is Tom. How can I help you?"
+       ],
+       [
+        "Linda",
+        "Hi. I'd like to make a claim. A pipe burst in my basement last night, and there's water everywhere."
+       ],
+       [
+        "Adjuster",
+        "I'm sorry to hear that. Is everyone safe?"
+       ],
+       [
+        "Linda",
+        "Yes, we're fine. My husband turned off the main water valve right away."
+       ],
+       [
+        "Adjuster",
+        "Good. That was the right thing to do. Can you describe the damage?"
+       ],
+       [
+        "Linda",
+        "The carpet is soaked, and the bottom of the walls is wet. Some boxes of books and my son's video game console were also damaged."
+       ],
+       [
+        "Adjuster",
+        "Okay. Please take photos of all the damage before you clean anything. They'll be important for your claim."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened in Linda's basement?",
+        "opts": [
+         "There was a fire.",
+         "A pipe burst.",
+         "Someone broke in.",
+         "The roof leaked."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What did Linda's husband do right away?",
+        "opts": [
+         "Turned off the main water valve",
+         "Called the police",
+         "Called a plumber",
+         "Moved the furniture"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What should Linda do before cleaning?",
+        "opts": [
+         "Throw away the carpet",
+         "Buy new items",
+         "Take photos of all the damage",
+         "Dry the walls"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Linda",
+        "Should I start removing the water?"
+       ],
+       [
+        "Adjuster",
+        "Yes. It's important to remove the water quickly to prevent mould. We'll send a water damage company to your home today. They'll bring special fans and machines to dry everything."
+       ],
+       [
+        "Linda",
+        "That's great. Will my insurance cover the cost?"
+       ],
+       [
+        "Adjuster",
+        "Your policy covers sudden water damage from burst pipes. The damage company and repairs will be covered, minus your deductible of one thousand dollars."
+       ],
+       [
+        "Linda",
+        "What about the items that were damaged?"
+       ],
+       [
+        "Adjuster",
+        "Please make a list of the damaged items, with their approximate value. If you have receipts, send them to us too."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is it important to remove the water quickly?",
+        "opts": [
+         "To keep the house warm",
+         "To prevent mould",
+         "To save money",
+         "To protect the electricity"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Linda's policy cover?",
+        "opts": [
+         "Only fire damage",
+         "Nothing",
+         "Sudden water damage from burst pipes",
+         "Only floods from rain"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much is Linda's deductible?",
+        "opts": [
+         "Five hundred dollars",
+         "One thousand dollars",
+         "There's no deductible.",
+         "Two thousand dollars"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Linda",
+        "How long will it take to fix everything?"
+       ],
+       [
+        "Adjuster",
+        "Drying usually takes three to five days. After that, repairs can take a few weeks, depending on the damage."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long does drying usually take?",
+        "opts": [
+         "One month",
+         "Two weeks",
+         "One day",
+         "Three to five days"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should Linda send with the list of damaged items?",
+        "opts": [
+         "A letter from a plumber",
+         "Her passport",
+         "Her bank statement",
+         "Receipts, if she has them"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Carl",
+        "Nadia, how was your trip to Iceland?"
+       ],
+       [
+        "Nadia",
+        "It was incredible! The landscapes were like nothing I've ever seen."
+       ],
+       [
+        "Carl",
+        "What was the best part?"
+       ],
+       [
+        "Nadia",
+        "Definitely seeing the Northern Lights. We went on a tour outside the city, and the sky was filled with green lights. It was magical."
+       ],
+       [
+        "Carl",
+        "Wow. Was it very cold?"
+       ],
+       [
+        "Nadia",
+        "Yes, especially at night. But I brought warm clothes, so I was fine. I also went to a hot spring, which was amazing in the cold weather."
+       ],
+       [
+        "Carl",
+        "That sounds wonderful. Was it expensive?"
+       ],
+       [
+        "Nadia",
+        "Yes, Iceland is quite expensive, especially food. A simple meal at a restaurant cost about thirty-five dollars."
+       ],
+       [
+        "Carl",
+        "How did you save money?"
+       ],
+       [
+        "Nadia",
+        "We stayed in an apartment with a kitchen, so we cooked most of our meals. We bought groceries at the supermarket."
+       ],
+       [
+        "Carl",
+        "Smart idea. I'd love to go someday."
+       ],
+       [
+        "Nadia",
+        "You should! I'll lend you my guidebook."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where did Nadia travel?",
+        "opts": [
+         "Finland",
+         "Norway",
+         "Iceland",
+         "Greenland"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What was the best part of Nadia's trip?",
+        "opts": [
+         "Visiting museums",
+         "Seeing the Northern Lights",
+         "Eating at restaurants",
+         "Shopping"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where did Nadia go in the cold weather?",
+        "opts": [
+         "A hot spring",
+         "A museum",
+         "An ice hotel",
+         "A ski resort"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much did a simple restaurant meal cost?",
+        "opts": [
+         "About thirty-five dollars",
+         "About ten dollars",
+         "About twenty dollars",
+         "About one hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How did Nadia save money?",
+        "opts": [
+         "By cooking most of her meals",
+         "By not going on tours",
+         "By travelling in summer",
+         "By staying with friends"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at an information session about adopting a pet from an animal shelter.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Hello, everyone, and thank you for coming to the Valley Animal Shelter's adoption information session. I'm Karen, the adoption coordinator. Adopting a pet is a wonderful decision, but it's also a big responsibility."
+       ],
+       [
+        "Speaker",
+        "First, think carefully about your lifestyle. Dogs need daily walks and more attention, while cats are usually more independent. If you work long hours or travel often, a cat might be a better choice."
+       ],
+       [
+        "Speaker",
+        "Second, consider the costs. In addition to the adoption fee, you'll need to pay for food, supplies, vet visits, and possibly pet insurance. A dog can cost over two thousand dollars per year."
+       ],
+       [
+        "Speaker",
+        "Our adoption fees include vaccinations, a microchip, and spaying or neutering. Adult cats are one hundred and fifty dollars, and adult dogs are three hundred dollars."
+       ],
+       [
+        "Speaker",
+        "The adoption process starts with an application form. Then, you'll meet the animal, and one of our staff members will visit your home to make sure it's a safe environment."
+       ],
+       [
+        "Speaker",
+        "Finally, if things don't work out, please don't abandon your pet. You can always bring it back to us, and we'll help find it a new home."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who is Karen?",
+        "opts": [
+         "A pet store owner",
+         "The adoption coordinator",
+         "A dog trainer",
+         "A veterinarian"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What pet might be better for someone who works long hours?",
+        "opts": [
+         "A bird",
+         "A rabbit",
+         "A cat",
+         "A dog"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much can a dog cost per year?",
+        "opts": [
+         "About five hundred dollars",
+         "About one hundred dollars",
+         "Over two thousand dollars",
+         "Over ten thousand dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do the adoption fees include?",
+        "opts": [
+         "Toys and a bed",
+         "Food for one year",
+         "Vaccinations, a microchip, and spaying or neutering",
+         "Pet insurance"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much is the adoption fee for an adult dog?",
+        "opts": [
+         "Two thousand dollars",
+         "One hundred and fifty dollars",
+         "Fifty dollars",
+         "Three hundred dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will a staff member do during the adoption process?",
+        "opts": [
+         "Visit the adopter's home",
+         "Deliver the pet",
+         "Call the adopter's employer",
+         "Train the pet"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A group of seniors in Calgary has started a popular new program where they teach young people traditional skills, like knitting, woodworking, and cooking."
+       ],
+       [
+        "Reporter",
+        "The program, called Skills Across Generations, takes place every Saturday at the local community centre. Seniors volunteer to teach small groups of teenagers and young adults."
+       ],
+       [
+        "Reporter",
+        "The idea came from seventy-eight-year-old Margaret Brown, who noticed that many young people in her neighbourhood didn't know how to sew a button or cook a simple meal from scratch."
+       ],
+       [
+        "Reporter",
+        "The program has also helped reduce loneliness among seniors, many of whom live alone. Participants say they've formed close friendships across generations."
+       ],
+       [
+        "Reporter",
+        "More than one hundred and fifty young people have taken part in the program so far, and there's now a waiting list. Organizers are looking for more senior volunteers to teach new skills, such as gardening and basic car repair."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What do seniors teach in the program?",
+        "opts": [
+         "Computer skills",
+         "Foreign languages",
+         "Sports",
+         "Traditional skills like knitting and cooking"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When does the program take place?",
+        "opts": [
+         "Every Saturday",
+         "Every weekday evening",
+         "Once a month",
+         "Every Sunday"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What did Margaret Brown notice?",
+        "opts": [
+         "Young people wanted jobs.",
+         "The community centre was empty.",
+         "Seniors were bored.",
+         "Many young people didn't know basic skills."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What has the program also helped reduce?",
+        "opts": [
+         "Crime",
+         "Loneliness among seniors",
+         "Traffic",
+         "Unemployment"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What new skills are organizers looking to add?",
+        "opts": [
+         "Music and singing",
+         "Coding and robotics",
+         "Painting and dance",
+         "Gardening and basic car repair"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three roommates discussing how to share household expenses.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ben",
+        "Okay, we need to figure out how to split our bills fairly. It's getting confusing."
+       ],
+       [
+        "Chloe",
+        "I agree. Right now, I'm paying the internet bill, Raj pays for electricity, and Ben pays for groceries. But the amounts are really different."
+       ],
+       [
+        "Raj",
+        "Yeah, the electricity bill was much higher last month because of the heater."
+       ],
+       [
+        "Ben",
+        "What if we put all our shared expenses into one app? It would calculate who owes what."
+       ],
+       [
+        "Chloe",
+        "That's a great idea. I've used one before. It's free, and you can upload photos of receipts."
+       ],
+       [
+        "Raj",
+        "What about groceries? We don't always eat the same things."
+       ],
+       [
+        "Ben",
+        "Maybe we could share basic items, like milk, bread, eggs, and cleaning supplies, and buy our own personal food separately."
+       ],
+       [
+        "Chloe",
+        "That sounds fair. And what about the rent? My room is smaller than yours."
+       ],
+       [
+        "Raj",
+        "True. Your room is about half the size of mine. Maybe you should pay a little less rent."
+       ],
+       [
+        "Ben",
+        "How about Chloe pays thirty percent, and Raj and I each pay thirty-five percent?"
+       ],
+       [
+        "Chloe",
+        "That works for me. Thanks, guys."
+       ],
+       [
+        "Raj",
+        "I'll download the app tonight and invite everyone."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What are the roommates discussing?",
+        "opts": [
+         "How to clean the apartment",
+         "Where to move",
+         "How to share household expenses",
+         "Who should cook"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who pays the internet bill now?",
+        "opts": [
+         "They share it.",
+         "Raj",
+         "Chloe",
+         "Ben"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why was the electricity bill higher last month?",
+        "opts": [
+         "Because of the air conditioner",
+         "Because of the heater",
+         "Because of a new TV",
+         "Because of a guest"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Ben suggest using?",
+        "opts": [
+         "An app",
+         "A spreadsheet",
+         "A bank account",
+         "A notebook"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can users upload to the app?",
+        "opts": [
+         "Photos of receipts",
+         "Videos",
+         "Bank statements",
+         "Grocery lists"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Which grocery items will they share?",
+        "opts": [
+         "Only snacks",
+         "All their food",
+         "Nothing",
+         "Milk, bread, eggs, and cleaning supplies"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What percentage of the rent will Chloe pay?",
+        "opts": [
+         "Fifty percent",
+         "Thirty percent",
+         "Thirty-five percent",
+         "Twenty-five percent"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Raj do tonight?",
+        "opts": [
+         "Buy groceries",
+         "Download the app and invite everyone",
+         "Pay the electricity bill",
+         "Move to a bigger room"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether it's a good idea to buy an electric car.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Electric vehicle sales are increasing in Canada. Are they the right choice for most drivers? I'm joined by Wendy Chang, an electric vehicle owner, and Martin Hughes, an auto mechanic."
+       ],
+       [
+        "Wendy",
+        "I bought my electric car two years ago, and I love it. I save hundreds of dollars every month on gas, and I rarely need maintenance. There's no oil to change, and the brakes last longer."
+       ],
+       [
+        "Martin",
+        "Those are real benefits. But electric cars are still more expensive to buy than gas cars, even with government rebates. Many families can't afford them."
+       ],
+       [
+        "Wendy",
+        "That's true, but the price difference is getting smaller every year. And when you include the savings on gas and maintenance, the total cost over several years is often lower."
+       ],
+       [
+        "Martin",
+        "My biggest concern is the cold weather. In Canadian winters, electric car batteries lose some of their range. Some drivers are surprised when they can travel much shorter distances on a full charge."
+       ],
+       [
+        "Wendy",
+        "Yes, my range drops by about thirty percent in winter. But I mostly drive in the city, so it's not a problem for me. For long road trips, I plan ahead and use fast-charging stations."
+       ],
+       [
+        "Martin",
+        "That works if you have a place to charge at home. People who live in apartments without charging stations might find it more difficult."
+       ],
+       [
+        "Wendy",
+        "That's a fair point. More charging stations in apartment buildings would help a lot."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Wendy love her electric car?",
+        "opts": [
+         "She saves on gas and rarely needs maintenance.",
+         "It's cheaper to buy.",
+         "It has more space.",
+         "It's very fast."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is Martin's concern about the price?",
+        "opts": [
+         "They lose value quickly.",
+         "Insurance is too high.",
+         "Electric cars are still more expensive to buy.",
+         "Parts are hard to find."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What happens to electric car batteries in winter?",
+        "opts": [
+         "They last longer.",
+         "They stop working.",
+         "They charge faster.",
+         "They lose some of their range."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much does Wendy's range drop in winter?",
+        "opts": [
+         "About ten percent",
+         "About thirty percent",
+         "About fifty percent",
+         "About seventy percent"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Wendy use for long road trips?",
+        "opts": [
+         "A rental car",
+         "Fast-charging stations",
+         "The train",
+         "A gas car"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who might find electric cars more difficult to own?",
+        "opts": [
+         "People living in apartments without charging stations",
+         "People who drive in the city",
+         "People who work from home",
+         "People with garages"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Residents,",
+    "The Eastside Public Library is pleased to announce our new \"Book a Librarian\" service, starting Monday, February 3.",
+    "With this free service, you can book a one-on-one session with a librarian for up to forty-five minutes. Our librarians can help you with a variety of needs, including researching a topic, finding information about your family history, learning how to use e-books and audiobooks, or getting started with online job applications.",
+    "Sessions are available Monday to Friday between 10:00 a.m. and 7:00 p.m., and on Saturdays between 10:00 a.m. and 2:00 p.m. To book a session, visit our website or speak to a staff member at the information desk. Please book at least three days in advance.",
+    "When booking, you will be asked to describe what you need help with, so the librarian can prepare before your session. If you need help in a language other than English, please let us know. Some of our librarians speak French, Mandarin, Punjabi, and Spanish.",
+    "If you can't attend your session, please cancel at least twenty-four hours in advance so that another person can use the time.",
+    "We look forward to helping you!",
+    "Eastside Public Library"
+   ],
+   "resp": [
+    "Dear Eastside Public Library,",
+    "I'm very interested in your new \"Book a Librarian\" [7]. My grandmother recently told me some stories about our family's history in Ukraine, and I'd like to [8] more about my ancestors.",
+    "I'd like to book a session on a Saturday, as I work during the [9]. Could you please tell me if there are any [10] available on February 15?",
+    "Also, my grandmother would like to join me. She speaks Ukrainian and only a little English. Do you have any librarians who speak Ukrainian? If not, I'll be happy to [11] for her.",
+    "Thank you,",
+    "Anna Petrenko"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce new library hours",
+      "To ask for donations",
+      "To announce a new librarian help service",
+      "To announce a book sale"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How long can a session be?",
+     "opts": [
+      "Up to fifteen minutes",
+      "Up to forty-five minutes",
+      "Up to one day",
+      "Up to two hours"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What can librarians help with?",
+     "opts": [
+      "Fixing computers",
+      "Researching, family history, e-books, and job applications",
+      "Teaching languages",
+      "Writing books"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How far in advance should people book?",
+     "opts": [
+      "On the same day",
+      "At least one month",
+      "At least one week",
+      "At least three days"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why are people asked to describe what they need?",
+     "opts": [
+      "To choose a room",
+      "To check their library card",
+      "To charge a fee",
+      "So the librarian can prepare"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should people do if they can't attend?",
+     "opts": [
+      "Send a friend",
+      "Call after the session",
+      "Cancel at least twenty-four hours in advance",
+      "Nothing"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "service",
+      "book",
+      "event",
+      "sale"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "learn",
+      "forget",
+      "sell",
+      "hide"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "holiday",
+      "night",
+      "weekend",
+      "week"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "librarians",
+      "books",
+      "sessions",
+      "rooms"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "pay",
+      "wait",
+      "write",
+      "translate"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Mountainview Campground — Site Fees (per night)</h3>\n<table><tr><th>Site type</th><th>Price</th><th>Features</th></tr>\n<tr><td>Tent site</td><td>$28</td><td>Fire pit, picnic table</td></tr>\n<tr><td>RV site</td><td>$45</td><td>Electricity &amp; water hookup</td></tr>\n<tr><td>Lakefront tent site</td><td>$38</td><td>Fire pit, picnic table, lake view</td></tr>\n<tr><td>Cabin (sleeps 4)</td><td>$95</td><td>Beds, electricity, no bathroom</td></tr>\n</table><p>Firewood: $10/bundle (outside firewood not allowed). Quiet hours 10 p.m.–7 a.m.<br>Max 6 people per site. Showers: $2 for 5 minutes. Reservations open January 15.</p></div>",
+   "email": [
+    "Hi Mark,",
+    "I've booked a campsite for our trip in July. Since we want to see the water, I reserved a [1] for $38 per night.",
+    "It has a fire pit, so we can have campfires, but we can't bring our own firewood. We'll have to buy it there for [2] a bundle.",
+    "There are showers, but they cost [3] for five minutes, so bring some coins.",
+    "Remember that quiet hours start at [4].",
+    "The maximum is [5] people per site, so we can invite two more friends.",
+    "See you,",
+    "Lisa"
+   ],
+   "qs": [
+    {
+     "q": "What does an RV site include?",
+     "opts": [
+      "A lake view",
+      "A bathroom",
+      "Electricity and water hookup",
+      "Beds"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When do reservations open?",
+     "opts": [
+      "July 1",
+      "January 15",
+      "May 1",
+      "December 15"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How many people can sleep in a cabin?",
+     "opts": [
+      "6",
+      "8",
+      "2",
+      "4"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "lakefront tent site",
+      "tent site",
+      "cabin",
+      "RV site"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$5",
+      "$2",
+      "$10",
+      "$28"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "$5",
+      "$2",
+      "$1",
+      "$10"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "11 p.m.",
+      "7 a.m.",
+      "10 p.m.",
+      "9 p.m."
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "four",
+      "eight",
+      "ten",
+      "six"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Inuit are Indigenous peoples who live in the Arctic regions of Canada, as well as Alaska, Greenland, and Russia. In Canada, most Inuit live in an area called Inuit Nunangat, which includes Nunavut and parts of the Northwest Territories, Quebec, and Labrador.",
+    "B. For thousands of years, the Inuit have lived in one of the coldest environments on Earth. They developed amazing skills for survival, such as building igloos from snow blocks for temporary shelter and creating warm clothing from animal skins.",
+    "C. Inuit art is famous around the world. Artists create beautiful sculptures from stone, bone, and ivory, as well as prints and textiles. Many pieces show animals, hunting scenes, and traditional stories.",
+    "D. The Inuit language, Inuktitut, is one of the official languages of Nunavut. Today, many efforts are being made to keep the language strong, including teaching it in schools and using it in government services and media."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Inuktitut is an official language of Nunavut.",
+     "ans": "D"
+    },
+    {
+     "s": "The Inuit built igloos for temporary shelter.",
+     "ans": "B"
+    },
+    {
+     "s": "Inuit sculptures are made from stone, bone, and ivory.",
+     "ans": "C"
+    },
+    {
+     "s": "Most Inuit in Canada live in Inuit Nunangat.",
+     "ans": "A"
+    },
+    {
+     "s": "They created warm clothing from animal skins.",
+     "ans": "B"
+    },
+    {
+     "s": "Many art pieces show animals and hunting scenes.",
+     "ans": "C"
+    },
+    {
+     "s": "Inuktitut is taught in schools.",
+     "ans": "D"
+    },
+    {
+     "s": "The Inuit also live in Alaska, Greenland, and Russia.",
+     "ans": "A"
+    },
+    {
+     "s": "The Inuit originally came from South America.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Are Smart Speakers a Privacy Risk?",
+    "Smart speakers, which respond to voice commands, have become common in many Canadian homes. People use them to play music, check the weather, set timers, and control lights and other devices.",
+    "Supporters say smart speakers make daily life more convenient. They can be especially helpful for people with disabilities or seniors, who might find it difficult to use phones or computers. For example, a person with limited vision can ask the speaker to read the news or call a family member.",
+    "However, some experts are concerned about privacy. Smart speakers are always listening for their \"wake word,\" such as the device's name. Sometimes, they accidentally start recording when they hear a word that sounds similar. These recordings may be stored on company servers and, in some cases, reviewed by employees to improve the technology.",
+    "To protect their privacy, experts recommend that users review the privacy settings on their devices, regularly delete stored recordings, and turn off the microphone when it's not needed. Most smart speakers have a button that disables the microphone.",
+    "\"Smart speakers can be very useful,\" says technology expert Dr. Ryan Cole. \"But users should understand what data is collected and take control of their privacy settings.\""
+   ],
+   "comment": [
+    "I bought a smart speaker for my elderly father, who lives alone and has trouble seeing. It has made a big [6] in his life. He uses it to listen to audiobooks, check the time, and call me whenever he needs [7]. At first, I was a bit worried about [8], so I checked the settings and turned off the option that saves recordings. I also showed him how to [9] the microphone when he has visitors. Overall, I think the benefits are much [10] than the risks."
+   ],
+   "qs": [
+    {
+     "q": "What are smart speakers used for?",
+     "opts": [
+      "Printing documents",
+      "Watching movies",
+      "Playing music, checking the weather, and controlling devices",
+      "Taking photos"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who can smart speakers be especially helpful for?",
+     "opts": [
+      "People with disabilities and seniors",
+      "Only business owners",
+      "Only children",
+      "Only students"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why do some experts have privacy concerns?",
+     "opts": [
+      "They are too expensive.",
+      "They use too much electricity.",
+      "Smart speakers may accidentally record conversations.",
+      "They break easily."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do experts recommend users do?",
+     "opts": [
+      "Keep them in the bathroom",
+      "Share them with neighbours",
+      "Never use smart speakers",
+      "Review privacy settings and delete stored recordings"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Dr. Ryan Cole say?",
+     "opts": [
+      "Privacy doesn't matter.",
+      "Smart speakers are not useful.",
+      "Smart speakers should be banned.",
+      "Users should understand what data is collected."
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "problem",
+      "mistake",
+      "noise",
+      "difference"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "help",
+      "music",
+      "food",
+      "money"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "privacy",
+      "size",
+      "cost",
+      "colour"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "buy",
+      "turn off",
+      "break",
+      "turn up"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "greater",
+      "fewer",
+      "worse",
+      "smaller"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Thank your neighbour for their help.",
+    "Describe something specific they did that you appreciated.",
+    "Offer to do something for them in return."
+   ],
+   "title": "Thanking a Neighbour",
+   "info": "While you were away on vacation for two weeks, your neighbour took care of your home, including watering your plants and collecting your mail.",
+   "task": "Write an email to your neighbour in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mrs. Thompson,\nI hope you're doing well. I just wanted to send you a quick message to say a huge thank you for taking care of our home while we were away in Portugal for the past two weeks. It meant so much to us to know that our house was in good hands.\nWhen we came home on Sunday evening, everything was perfect. Our plants looked healthier than ever, and our mail and packages were neatly stacked on the kitchen table. I especially appreciated that you noticed the leak under the bathroom sink and called the plumber for us. If you hadn't noticed it so quickly, we might have come home to a much bigger problem. Thank you so much for going above and beyond.\nWe brought you a small gift from Portugal, a box of traditional custard tarts and a bottle of olive oil, which I'll bring over tomorrow. I'd also love to return the favour. I know you're planning to visit your daughter in Halifax next month, so please let me know if you'd like me to take care of your cat and water your garden while you're away.\nThank you again for being such a wonderful neighbour.\nWarm regards,\nJennifer Clark"
+  },
+  "t2": {
+   "title": "Choosing an Activity for Teenagers",
+   "info": "Your community centre wants to offer a new program for teenagers. Residents are asked to choose between two options.",
+   "options": [
+    "A free job skills program that teaches resume writing and interview skills.",
+    "A free youth sports league with basketball and soccer."
+   ],
+   "sample": "I would choose Option A, a free job skills program that teaches resume writing and interview skills.\nMy main reason is that finding a first job can be very difficult for teenagers, especially those who don't have family members or friends who can help them. Many teenagers don't know how to write a resume, what to say during an interview, or how to present themselves professionally. A job skills program would give them practical tools that would help them get part-time and summer jobs.\nSecond, having a job helps teenagers develop independence, responsibility and confidence. They also learn how to manage money and work with others. These skills will benefit them for the rest of their lives, not just during their teenage years.\nThird, the program could especially help teenagers from low-income families, who might need to work to help support their families or save money for post-secondary education.\nI understand that a youth sports league would be fun and help teenagers stay active and make friends. However, there are already several sports programs available through schools and local clubs. For these reasons, I believe a job skills program would be a more valuable choice for our community."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to reduce the amount of plastic they use. Give your friend some advice.",
+   "sample": "That's a great idea! Reducing plastic is good for the environment. Here are some simple tips. First, always bring reusable bags when you go shopping. You can keep a few in your car or backpack, so you never forget them. Second, carry a reusable water bottle and coffee cup. Many cafés even give you a discount if you bring your own cup. Third, buy food in bulk or choose products with less packaging. Some stores let you bring your own containers to fill with rice, pasta or nuts. Fourth, use glass or metal containers to store leftovers instead of plastic wrap or plastic bags. Fifth, say no to plastic straws and plastic cutlery when you order takeout. And finally, try switching to products like bar soap and shampoo bars, which don't come in plastic bottles. Small changes can make a big difference over time."
+  },
+  "t2": {
+   "text": "Talk about a time when you visited a place that you really enjoyed. Describe what happened.",
+   "sample": "A few years ago, I visited Banff National Park in Alberta, and it was one of the most beautiful places I've ever seen. I went with two friends in the summer, and we stayed in a small cabin near the town of Banff for five days. On our first day, we visited Lake Louise. The water was a bright turquoise colour, surrounded by snowy mountains and a big glacier. It looked like a painting! We rented a canoe and paddled across the lake, which was so peaceful. Over the next few days, we went hiking on different trails, and we saw lots of wildlife, including elk, mountain goats and even a black bear from a safe distance. We also took a gondola to the top of Sulphur Mountain, where we had an amazing view of the whole valley. In the evenings, we relaxed in the hot springs. I'd love to go back someday."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚒",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👩‍🚒",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 70.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 74.0,
+      "y": 36.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👧",
+      "x": 84.0,
+      "y": 66.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a scene on a street, where a fire truck has arrived. On the left side, there's a red fire truck, and in the middle, there's a firefighter. On the right side, there's a tall tree with a cat stuck at the top, and below the tree, there's a little girl. It looks like the girl's cat climbed up the tree and couldn't get down, so someone called the fire department for help. The firefighter is probably preparing a ladder to rescue the cat. The girl looks worried, but hopeful. I imagine the firefighter will climb up and safely bring the cat back down to her."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "👩‍💼",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "📞",
+      "x": 46.0,
+      "y": 56.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🎂",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "👥",
+      "x": 80.0,
+      "y": 40.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is working at her desk and talking on the phone. On the right side, there's a group of co-workers who are carrying a birthday cake, and they seem to be walking toward her quietly. I think they're planning to surprise her for her birthday. When she finishes her phone call, they will start singing \"Happy Birthday\" loudly. The woman will be very surprised and happy. She might even get a little emotional because she didn't expect it. Then, everyone will gather around her desk, she'll blow out the candles, and they'll cut the cake together. They'll probably take a short break to chat and enjoy the cake before getting back to work."
+  },
+  "t5": {
+   "scenario": "Your company has some money to improve the employee break room. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Coffee Machine",
+    "desc": "Buy a high-quality coffee machine that makes espresso, lattes, and cappuccinos."
+   },
+   "b": {
+    "name": "Comfortable Furniture",
+    "desc": "Replace old chairs and tables with comfortable sofas and armchairs."
+   },
+   "persuade": "A co-worker prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a fancy coffee machine sounds great, but I believe comfortable furniture would be a better choice for our break room. First, comfortable furniture would benefit every employee, including those who don't drink coffee. Many of our co-workers prefer tea, or they don't drink caffeine at all. Second, the main purpose of a break room is to help employees relax and recharge. Right now, our chairs are old and uncomfortable, so most people eat lunch at their desks instead. With comfortable sofas and armchairs, more employees would take real breaks, which would reduce stress and improve productivity. Third, a cozy break room would encourage co-workers to sit together and chat, which would help build better relationships across teams. Also, a high-quality coffee machine would need regular maintenance and expensive supplies, like coffee beans and milk. Employees can still bring coffee from home or buy it nearby."
+  },
+  "t6": {
+   "situation": "Your elderly mother lives alone and has fallen twice recently. You think she should move into a retirement home, but she wants to stay in her house.",
+   "a": "Encourage your mother to move into a retirement home.",
+   "b": "Suggest ways to make her house safer so she can stay.",
+   "sample": "Hi, Mom. Thank you for making time to talk with me. I know how much you love this house, and I understand that it holds so many wonderful memories for you. I've been thinking a lot about what happened recently, and I'm really worried about you. You've fallen twice in the past two months, and the last time, you were on the floor for an hour before you could call for help. I can't stop thinking about what might happen if you fall again and can't reach the phone. I've visited a retirement home near my house, and it's really nice. You'd have your own apartment, but there would be staff available twenty-four hours a day if you need help. There are also lots of activities, and you could make new friends. Plus, you'd be closer to me and the kids, so we could visit you more often. Would you be willing to visit it with me this weekend?"
+  },
+  "t7": {
+   "q": "Some people think it is better to live in a house. Others think it is better to live in an apartment. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, living in an apartment is better, especially for people living in big cities. My first reason is that apartments are usually more affordable than houses, both to buy and to rent. This allows people to save money for other goals, like travel or retirement. Second, apartments require less maintenance. In a house, you're responsible for everything, like cutting the grass, shovelling snow and fixing the roof. In an apartment, many of these tasks are taken care of by the building management. Third, apartments are often located closer to public transit, shops and workplaces, which saves time on commuting. However, I understand that houses also have many advantages. They offer more space, privacy and a backyard, which is great for families with children or pets. There's also less noise from neighbours. But overall, I believe apartments are a more practical choice for most people today."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good winter coat. You found the coat below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧥",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "❄️",
+      "x": 78.0,
+      "y": 30.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the outdoor clothing store, and I found a winter coat that would be perfect for the cold winters here. It's a long down-filled parka that goes down to your knees, so it will keep your legs warm too. It's dark navy blue. The coat is rated for temperatures as low as minus thirty degrees, so it's warm enough even for the coldest days. It has a hood with fake fur around the edge, which protects your face from the wind. The outside material is waterproof and windproof. There are four pockets, including two deep front pockets lined with fleece to keep your hands warm, and an inside pocket for your phone. The sleeves have stretchy cuffs inside, so cold air won't get in. It's three hundred and sixty dollars, but it's twenty percent off this week. What do you think? Should I buy it for you?"
+  }
+ }
+}

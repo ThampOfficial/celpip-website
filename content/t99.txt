@@ -1,0 +1,289 @@
+@title Practice Test 99
+@speakers Narrator:N Guide:F Paul:M Rina:F Theo:M Speaker:F Reporter:M Ana:F Mike:M Jess:F Host:M Carol:F Scott:M
+
+== L1
+#ctx You will hear a conversation between a man and a tour company employee.
+#sec
+Guide: Good morning, Pacific Whale Tours. How can I help you?
+Paul: Hi. I'd like to book a whale-watching tour for my family this weekend.
+Guide: Wonderful. How many people?
+Paul: Four. Two adults and two children, aged nine and fourteen.
+Guide: Great. We have two types of tours. Our regular tour is on a large boat with an indoor cabin and lasts three hours. Our adventure tour is on a smaller, open boat and lasts two hours. It's faster and gets closer to the whales.
+Paul: Which one would you recommend for kids?
+Guide: The regular tour is usually better for families. The indoor cabin keeps everyone warm and dry, and there's a café on board with snacks and hot drinks.
+#q How many people are going on the tour? | Four | Two | Three | Five
+#q! How long does the regular tour last? | Three hours | Two hours | One hour | Four hours
+#q Why is the regular tour better for families? | The indoor cabin keeps everyone warm and dry. | It's cheaper. | It's shorter. | It gets closer to the whales.
+#sec
+Paul: Okay, let's do the regular tour. How much is it?
+Guide: It's one hundred and twenty dollars for adults and seventy-five dollars for children under thirteen. Teenagers pay the adult price.
+Paul: So that's three adult tickets and one child ticket. What times are available on Saturday?
+Guide: We have tours at nine a.m. and one p.m. The morning tour usually has calmer water.
+Paul: My younger son sometimes gets seasick. Let's do the morning tour.
+Guide: Good choice. I'd also suggest he takes seasickness medication about an hour before the tour.
+#q How much is a child's ticket? | Seventy-five dollars | One hundred and twenty dollars | Fifty dollars | Ninety dollars
+#q! Why does Paul choose the morning tour? | His younger son sometimes gets seasick, and the water is calmer. | It's cheaper. | The afternoon is full. | They have plans in the afternoon.
+#q When should the son take seasickness medication? | About an hour before the tour | During the tour | The night before | After the tour
+#sec
+Paul: Thanks. What if we don't see any whales?
+Guide: We have a ninety percent success rate. But if we don't see any whales, you'll receive a free ticket for another tour.
+#q What is the company's success rate? | Ninety percent | Fifty percent | One hundred percent | Seventy percent
+#q What happens if they don't see any whales? | They'll receive a free ticket for another tour. | They'll get a full refund. | They'll get a discount. | Nothing.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Rina: Theo, I'm thinking of learning to play the guitar.
+Theo: That's great! I've been playing for ten years. What made you want to start?
+Rina: I've always loved music, and I want a hobby that helps me relax after work.
+Theo: Guitar is perfect for that. Are you going to take lessons?
+Rina: I'm not sure. Lessons are expensive. I was thinking of learning from online videos.
+Theo: Online videos are great for learning songs. But I'd suggest taking a few lessons at first. A teacher can show you the right way to hold the guitar and position your fingers. Bad habits are hard to fix later.
+Rina: That makes sense. Should I buy an electric or acoustic guitar?
+Theo: For beginners, I'd recommend an acoustic guitar. It's simpler, and you don't need an amplifier.
+Rina: How much should I spend?
+Theo: You can get a good beginner guitar for about two hundred dollars. I could come with you to the music store, if you like.
+Rina: That would be great. How about Saturday?
+#q How long has Theo been playing guitar? | Ten years | Two years | Five years | Twenty years
+#q! Why does Rina want to learn guitar? | She wants a relaxing hobby after work. | She wants to join a band. | Her friend asked her. | She wants to become famous.
+#q Why does Theo suggest taking a few lessons? | A teacher can show the right techniques. | Online videos are bad. | Lessons are cheap. | It's faster.
+#q What type of guitar does Theo recommend for beginners? | An acoustic guitar | An electric guitar | A bass guitar | A classical guitar
+#q How much does a good beginner guitar cost? | About two hundred dollars | About fifty dollars | About one thousand dollars | About five hundred dollars
+
+== L3
+#ctx You will hear a speaker at a seminar about planning for retirement.
+Speaker: Good evening, everyone. I'm Susan, a financial planner. Tonight, I'll share some tips to help you plan for a comfortable retirement. It's never too early, or too late, to start.
+Speaker: First, start saving as early as possible. Thanks to compound interest, money you save in your twenties or thirties can grow significantly by the time you retire.
+Speaker: Second, take advantage of retirement savings plans, like RRSPs and TFSAs. These accounts offer tax benefits that help your savings grow faster.
+Speaker: Third, if your employer offers a pension plan or matches your contributions, make sure you participate. It's like getting free money.
+Speaker: Fourth, think about the lifestyle you want in retirement. Will you travel? Will you move to a smaller home? Knowing your goals will help you estimate how much you'll need to save.
+Speaker: Finally, remember that government programs, like the Canada Pension Plan and Old Age Security, will provide some income, but usually not enough to cover all your expenses. That's why personal savings are so important.
+#q Who is Susan? | A financial planner | A bank teller | A lawyer | A retired teacher
+#q! Why should people start saving early? | Money can grow significantly thanks to compound interest. | Taxes are lower for young people. | Banks require it. | It's easier to save when young.
+#q What are RRSPs and TFSAs? | Retirement savings plans with tax benefits | Types of loans | Insurance policies | Government programs
+#q What does Susan say about employer matching? | It's like getting free money. | It's not important. | It's too complicated. | It's only for managers.
+#q Why should people think about their retirement lifestyle? | To estimate how much they'll need to save | To choose a new home | To plan vacations | To find a new job
+#q What does Susan say about government programs? | They usually don't cover all expenses. | They cover all expenses. | They're not available anymore. | They're only for low-income people.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new program in Ontario is helping people with disabilities find jobs by training employers to make their workplaces more accessible.
+Reporter: The program, called Open Doors, provides free training to businesses on topics such as how to adapt job interviews, how to make physical changes to the workplace, and how to use assistive technology.
+Reporter: According to recent statistics, people with disabilities in Canada are much less likely to be employed than people without disabilities, even though many are highly skilled and want to work.
+Reporter: Since the program started one year ago, more than three hundred businesses have participated, and over five hundred people with disabilities have been hired.
+Reporter: Business owners say they've benefited too. Many report that their new employees are loyal, hardworking, and bring fresh ideas. The program is now planning to expand to other provinces.
+#q What does the program help people with disabilities do? | Find jobs | Get free housing | Attend university | Travel
+#q What does the program provide to businesses? | Free training | Free equipment | Tax reductions | Free advertising
+#q! How many people with disabilities have been hired? | Over five hundred | About three hundred | About fifty | Over five thousand
+#q What do business owners say about their new employees? | They are loyal, hardworking, and bring fresh ideas. | They need more training. | They work slowly. | They are expensive.
+#q What is the program planning to do? | Expand to other provinces | Close next year | Charge businesses | Hire more managers
+
+== L5
+#ctx You will hear three friends planning a hiking trip and discussing safety.
+Ana: Are we still going hiking at Mount Seymour on Saturday?
+Mike: Yes, but have you checked the weather? There might be fog in the afternoon.
+Jess: I saw that. Fog can make it hard to see the trail. Maybe we should start early in the morning.
+Ana: Good idea. Let's meet at seven a.m. at the parking lot.
+Mike: We should also tell someone where we're going and when we expect to be back.
+Jess: Yes, my sister always asks me to text her my plans when I go hiking.
+Ana: What should we bring?
+Mike: Lots of water, snacks, a first-aid kit, a flashlight, and extra warm clothes. It gets cold on the mountain, even in summer.
+Jess: And a map. Cell phone service can be poor in the mountains.
+Ana: I'll bring my paper map and a compass.
+Mike: I'll bring the first-aid kit. I just bought a new one.
+Jess: And I'll pack sandwiches and trail mix for everyone.
+Ana: Let's also agree that if anyone feels tired or the weather gets worse, we'll turn back.
+Mike: Agreed. Safety comes first.
+#q Where are they going hiking? | Mount Seymour | Grouse Mountain | Whistler | Garibaldi Lake
+#q! Why should they start early? | There might be fog in the afternoon. | The parking lot fills up. | It's cooler in the morning. | The trail closes at noon.
+#q What time will they meet? | Seven a.m. | Six a.m. | Eight a.m. | Nine a.m.
+#q Why should they tell someone their plans? | So someone knows where they are and when they'll be back | To invite them | To get a ride | It's required by law
+#q Why should they bring a map? | Cell phone service can be poor in the mountains. | The trail is new. | They've never been there. | Maps are required.
+#q What will Ana bring? | A paper map and a compass | The first-aid kit | Sandwiches | A flashlight
+#q What will Mike bring? | The first-aid kit | Food | A map | Water for everyone
+#q What will they do if the weather gets worse? | Turn back | Keep going | Wait in the car | Call for help
+
+== L6
+#ctx You will hear a discussion on a radio program about whether employees should be paid for overtime work done by email after hours.
+Host: Many employees check and answer work emails after hours and on weekends. Should they be paid for this time? I'm joined by Carol Evans, a labour rights lawyer, and Scott Wilson, the owner of a marketing company.
+Carol: Answering emails after work is still work. Employees often feel pressure to respond quickly, even late at night. This affects their personal lives and can lead to stress and burnout. Some countries, like France, have introduced a "right to disconnect" law, which allows employees to ignore work messages outside of work hours. Ontario has a similar policy.
+Scott: I understand the concern, but in some industries, like marketing, clients sometimes need urgent responses. If we only work strictly nine to five, we could lose important clients.
+Carol: That's true, but if the work is urgent, employees should be compensated, either with overtime pay or extra time off.
+Scott: That's fair. At my company, we've started giving employees a day off if they have to work on weekends. We've also asked managers not to send emails after seven p.m. unless it's an emergency.
+Carol: Those are excellent steps. Clear rules help employees feel respected and rested.
+Scott: And honestly, our employees seem happier and more productive since we made these changes.
+#q! What does Carol say about answering emails after work? | It's still work. | It's not real work. | It's a good habit. | It's only for managers.
+#q What is the "right to disconnect" law? | Employees can ignore work messages outside of work hours. | Employees must answer all emails. | Companies can't use email. | Employees work only from home.
+#q Why does Scott say strict nine-to-five hours could be a problem? | Clients sometimes need urgent responses. | Employees don't like it. | It's illegal. | It costs more money.
+#q How does Carol say employees should be compensated? | With overtime pay or extra time off | With gift cards | With promotions | They shouldn't be compensated.
+#q What has Scott's company started doing? | Giving employees a day off if they work on weekends | Paying double salaries | Banning all emails | Hiring more staff
+#q What has Scott noticed since making changes? | Employees seem happier and more productive. | Employees work less. | Clients have complained. | Profits have dropped.
+
+== R1
+#passage
+Dear Valued Patient,
+We are writing to inform you that Dr. Sarah Lin will be retiring from Westside Family Clinic on June 30, after more than twenty-five years of caring for our community.
+We are pleased to announce that Dr. James Park will be taking over Dr. Lin's patients starting July 1. Dr. Park completed his medical training at the University of Toronto and has been practising family medicine for eight years. He speaks English, Korean, and French.
+Your medical records will be transferred automatically to Dr. Park, so you do not need to do anything. Your appointments scheduled after July 1 will continue as planned with Dr. Park.
+If you would prefer to transfer to a different doctor at our clinic, or to another clinic, please contact our front desk by June 15. You will need to sign a form to allow us to transfer your records.
+Dr. Lin would like to thank all her patients for their trust over the years. A farewell gathering will be held at the clinic on Friday, June 27, from 3:00 to 5:00 p.m. All patients are welcome to stop by and say goodbye.
+Westside Family Clinic
+#q What is the main purpose of the letter? | To inform patients about a doctor's retirement | To announce the clinic is closing | To announce higher fees | To ask patients to book appointments
+#q How long has Dr. Lin worked at the clinic? | More than twenty-five years | About eight years | About ten years | More than forty years
+#q What languages does Dr. Park speak? | English, Korean, and French | English and Chinese | English only | English, Spanish, and French
+#q What do patients need to do to continue with Dr. Park? | Nothing | Sign a form | Call the clinic | Book a new appointment
+#q When should patients contact the front desk if they want a different doctor? | By June 15 | By June 30 | By July 1 | By June 27
+#q What will happen on June 27? | A farewell gathering for Dr. Lin | Dr. Park's first day | The clinic will close | A health fair
+#resp
+Dear Westside Family Clinic,
+I was sad to hear that Dr. Lin is [7]. She has been my family doctor for fifteen years, and she has always been so [8] and caring.
+I'm happy to continue with Dr. Park. However, my elderly mother, who is also Dr. Lin's patient, speaks mainly Korean. She'll be very [9] to know that Dr. Park speaks Korean too!
+I have an appointment scheduled for July 3. Will it be [10] by Dr. Park, or do I need to reschedule?
+Also, I'd love to attend the farewell gathering. Would it be okay to bring a card and some [11] for Dr. Lin?
+Thank you,
+Grace Choi
+#b 7 | retiring | moving | starting | returning
+#b 8 | kind | rude | busy | late
+#b 9 | relieved | worried | upset | angry
+#b 10 | kept | cancelled | moved | ignored
+#b 11 | flowers | medicine | forms | records
+
+== R2
+#diagram
+<div class="dg"><h3>Lakeside Dental Clinic — Fees</h3>
+<table><tr><th>Service</th><th>Price</th></tr>
+<tr><td>Check-up &amp; cleaning (adult)</td><td>$180</td></tr>
+<tr><td>Check-up &amp; cleaning (child under 12)</td><td>$120</td></tr>
+<tr><td>X-rays</td><td>$75</td></tr>
+<tr><td>Teeth whitening</td><td>$350</td></tr>
+</table><p>Open Mon–Sat. Evening appointments Tue &amp; Thu until 8 p.m.<br>We bill most insurance companies directly. Cancel at least 24 hours ahead to avoid a $50 fee.</p></div>
+#email
+Hi Dan,
+I booked check-ups for the whole family at Lakeside Dental Clinic. For you and me, it's $180 each, and for Lucas, who is eight, it's [1].
+The dentist also recommended [2] for Lucas, which costs $75.
+Since we both work during the day, I booked an evening appointment on [3].
+The good news is that they bill most [4] directly, so we won't have to pay upfront.
+Just remember, if we need to cancel, we have to do it at least [5] in advance, or we'll pay a $50 fee.
+See you tonight,
+Rachel
+#b 1 | $120 | $180 | $75 | $350
+#b 2 | X-rays | teeth whitening | a cleaning | a filling
+#b 3 | Thursday | Sunday | Monday | Friday
+#b 4 | insurance companies | banks | employers | schools
+#b 5 | 24 hours | one week | two days | one hour
+#q How much is teeth whitening? | $350 | $180 | $75 | $120
+#q When is the clinic closed? | Sundays | Saturdays | Mondays | Tuesday evenings
+#q What is the fee for late cancellation? | $50 | $75 | $24 | $120
+
+== R3
+#passage
+A. Montreal, in the province of Quebec, is the second-largest city in Canada and one of the largest French-speaking cities in the world. Most residents speak both French and English.
+B. The city is famous for its festivals. The Montreal International Jazz Festival is the largest jazz festival in the world, attracting about two million visitors each summer. Many of the concerts are free and take place outdoors.
+C. Montreal is also known for its delicious food. Two of its most famous foods are Montreal-style bagels, which are smaller, sweeter, and denser than New York bagels, and smoked meat sandwiches.
+D. In winter, Montreal can be very cold. To deal with the cold, the city has a huge underground network of tunnels, called the "Underground City." It connects shopping malls, metro stations, offices, and hotels, so people can move around without going outside.
+#s The Underground City connects malls and metro stations. | D
+#s Montreal bagels are smaller and sweeter. | C
+#s The jazz festival attracts about two million visitors. | B
+#s Montreal is the second-largest city in Canada. | A
+#s Many jazz concerts are free. | B
+#s Smoked meat sandwiches are a famous food. | C
+#s People can move around without going outside. | D
+#s Most residents speak both French and English. | A
+#s Montreal is the capital of Canada. | E
+
+== R4
+#passage
+Should Students Wear School Uniforms?
+In Canada, most public schools don't require uniforms, but many private and Catholic schools do. The debate over school uniforms continues among parents, students, and teachers.
+Supporters say uniforms create a sense of equality. When everyone wears the same clothes, students are less likely to be judged or bullied for what they wear, especially students from low-income families who can't afford expensive brands. Uniforms can also help students focus on learning instead of fashion.
+Uniforms can also make mornings easier for families, because students don't have to spend time choosing what to wear. Some parents say uniforms save money in the long run.
+However, critics argue that uniforms limit students' ability to express their personality and individuality. Teenagers, in particular, often use clothing to show their identity. Some studies have also found that uniforms don't actually improve behaviour or academic performance.
+"The most important thing is that students feel comfortable and respected," says school principal David Morris. "Some schools find a middle ground, like a simple dress code instead of a full uniform."
+#q Which schools in Canada often require uniforms? | Private and Catholic schools | Most public schools | Only elementary schools | Universities
+#q What do supporters say uniforms create? | A sense of equality | More stress | More competition | Higher costs
+#q How can uniforms make mornings easier? | Students don't have to choose what to wear. | Students can sleep later. | Parents don't have to drive. | Schools start later.
+#q What do critics say uniforms limit? | Students' ability to express their personality | Students' grades | Teachers' salaries | School budgets
+#q What middle ground does David Morris mention? | A simple dress code instead of a full uniform | No rules at all | Uniforms only on Fridays | Uniforms for teachers
+#comment
+My children attend a school with uniforms, and honestly, I [6] it. Before, my daughter spent twenty minutes every morning trying to [7] what to wear, and we were often late. Now, our mornings are much more [8]. I was also worried that the uniforms would be expensive, but they're actually quite [9] because the clothes last a long time. My son sometimes complains that he can't show his personal style, but the school [10] students to wear their own shoes and accessories, which helps.
+#b 6 | love | hate | avoid | ignore
+#b 7 | decide | buy | wash | lose
+#b 8 | relaxed | stressful | expensive | difficult
+#b 9 | affordable | expensive | uncomfortable | ugly
+#b 10 | allows | forbids | forces | prevents
+
+== W1
+#title Problem with Noise from a Restaurant
+#info A new restaurant has opened below your apartment. Loud music and noise from the restaurant continue late into the night.
+#task Write an email to the restaurant owner in about 150-200 words. Your email should do the following things:
+#point Introduce yourself.
+#point Describe the noise problem.
+#point Suggest a solution.
+#sample
+Dear Restaurant Owner,
+My name is Michael Brown, and I live in apartment 202, directly above your restaurant, Bella Notte, on Main Street. First, I'd like to welcome you to the neighbourhood. I had dinner at your restaurant last week, and the pasta was delicious.
+However, I'm writing because of a noise problem. Since you opened three weeks ago, there has been loud music coming from the restaurant every night until about midnight, and on Fridays and Saturdays, until 1:00 a.m. The bass from the speakers is so strong that I can feel it through my floor. I also hear loud voices from customers on the patio and the sound of staff moving chairs and tables late at night. I have to wake up at 5:30 a.m. for work, so I've been having trouble sleeping, and I'm very tired.
+I would really appreciate it if you could lower the volume of the music after 10:00 p.m., especially the bass. Perhaps you could also place soft pads under the chairs and tables to reduce noise when they're moved. I'm sure we can find a solution that works for both of us.
+Thank you for your understanding.
+Sincerely,
+Michael Brown
+== W2
+#title Choosing a Project for Students
+#info Your child's school wants students to do a project that helps the environment. Parents are asked to choose between two options.
+#optA Plant a vegetable garden at the school.
+#optB Organize a recycling program at the school.
+#sample
+I would choose Option A, planting a vegetable garden at the school.
+My main reason is that a school garden would give students a hands-on learning experience about nature and where food comes from. Students could learn about plants, soil, insects and weather in a fun and practical way. It would also connect to many subjects, like science, math and even art.
+Second, a vegetable garden would encourage students to eat healthier. When children grow their own vegetables, they're more likely to try them and enjoy eating them. The vegetables could be used in the school cafeteria or given to students' families.
+Third, a garden helps the environment by providing a home for pollinators, like bees and butterflies, and by reducing the distance food has to travel.
+I understand that a recycling program would also be valuable, and it would teach students about reducing waste. However, many schools already have basic recycling bins, and students learn about recycling at home. A garden would be a new and exciting experience that students would remember for years. For these reasons, I believe a vegetable garden is the better choice.
+
+== S1
+#text A friend of yours is stressed about an upcoming exam. Give your friend some advice.
+#sample
+I understand how stressful exams can be, but here's some advice that might help. First, make a study schedule. Divide the material into small sections and plan what you'll study each day, so you don't have to cram everything at the last minute. Second, study in a quiet place without distractions. Put your phone in another room or turn on "do not disturb." Third, take short breaks. Studying for twenty-five minutes and then taking a five-minute break can help you focus better. Fourth, test yourself with practice questions, or explain the material to a friend. This helps you remember it better than just reading your notes. Fifth, take care of your body. Get enough sleep, eat healthy food and try to exercise, even if it's just a short walk. And finally, on the day of the exam, arrive early and take a few deep breaths. You've got this!
+== S2
+#text Talk about a time when you learned an important lesson from a family member. Describe what happened.
+#sample
+When I was about fifteen years old, I learned an important lesson about honesty from my father. One day, I broke my neighbour's window by accident while playing baseball in the street. I was scared, so I ran home and didn't tell anyone. That evening, the neighbour came to our house and asked if anyone knew what happened. I said I didn't know. After the neighbour left, my father, who had seen everything from the window, sat down with me. He didn't yell at me. Instead, he calmly explained that everyone makes mistakes, but what matters is taking responsibility for them. He said that lying would only make things worse and damage people's trust in me. The next day, I went to the neighbour's house, apologized and offered to pay for the window with my savings. The neighbour thanked me for my honesty. I've never forgotten that lesson.
+== S3
+#scene bg=office
+👨‍🏫 30 50 50
+🧑‍💻 56 56 40
+👩‍💻 76 56 40
+🖥️ 30 26 40
+#sample
+This picture shows a computer class or a training session. On the left side, there's a teacher, and above him, there's a screen, probably showing a presentation. On the right side, there are two students working on laptops. It looks like they're learning a new computer skill, maybe a software program or coding. The students seem focused and interested. Overall, it looks like an adult education class, perhaps at a community centre or a college. I imagine the teacher is explaining step-by-step instructions, and the students are following along on their own computers.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🧒 30 56 40
+🍦 36 46 24
+🐝 50 36 22
+🌸 70 60 34
+#sample
+In this picture, a young child is eating an ice cream cone in the park, and there's a bee flying nearby. On the right side, there are some flowers. I think the bee will be attracted to the sweet ice cream and fly toward the child. The child will probably get scared and start running or waving their arms to make the bee go away. They might accidentally drop their ice cream on the ground. Then, the child will probably start crying because they lost their ice cream. A parent will likely come over to comfort the child and explain that the bee won't hurt them if they stay calm. Then, the parent might buy the child a new ice cream, and they'll move to a different area, away from the flowers.
+== S5
+#scenario Your community wants to reduce the number of cars on the road. Two options have been suggested. Choose the one you prefer.
+#a Bike Share Program | Place shared bicycles at stations around the city.
+#b Carpooling App | Create a free app that helps residents share rides to work.
+#persuade A neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a carpooling app sounds practical, but I believe a bike share program would be a better way to reduce cars on the road. First, bike share completely removes cars from the road for short trips, while carpooling still uses cars. Many trips in our city are less than five kilometres, which is a perfect distance for cycling. Second, cycling is great for people's health. It's a good way to get daily exercise, which can reduce stress and prevent health problems. Third, a bike share program would be easy to use. People could pick up a bike at one station and drop it off at another, without needing to coordinate schedules with other people. With carpooling, people depend on others, and if the driver is late or sick, it can cause problems. Also, bike share stations near bus and train stops would make public transit more convenient too.
+== S6
+#situation Your co-worker often arrives late to team meetings, and it's causing delays. You are the team leader.
+#a Talk to your co-worker about arriving on time.
+#b Talk to your co-worker about changing the meeting time.
+#sample
+Hi, Kevin. Do you have a few minutes to talk? I wanted to discuss something with you privately. First, I want to say that I really value your work on the team. Your ideas during meetings are always helpful. However, I've noticed that you've arrived late to our last several meetings, usually by about ten or fifteen minutes. When this happens, we often have to repeat information or wait to start important discussions, which delays the whole team. I wanted to check in with you to see if everything is okay. Is there something that's making it difficult for you to arrive on time, like your workload or another meeting before ours? If there's a problem, I'd be happy to help find a solution. But going forward, I'd really appreciate it if you could make an effort to be on time. Does that sound fair?
+== S7
+#q Some people think that it is better to buy expensive, high-quality products. Others think it is better to buy cheaper products. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's usually better to buy high-quality products, even if they're more expensive. My first reason is that high-quality products last much longer. For example, a good pair of shoes might cost twice as much as a cheap pair, but it could last three or four times longer. In the long run, this actually saves money. Second, buying fewer, better-quality products is better for the environment, because it reduces waste. Cheap products often break quickly and end up in landfills. Third, high-quality products usually work better and are more comfortable or safer to use. However, I understand that not everyone can afford expensive products, especially families with tight budgets. Also, for some items, like products you'll only use once or that children will quickly outgrow, cheaper options make more sense. But overall, I believe investing in quality is the smarter choice when possible.
+== S8
+#text Your friend wants to buy a good air purifier for their bedroom. You found the air purifier below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🌬️ 46 50 80
+🛏️ 78 60 26
+#sample
+Hi, it's me! I'm at the home appliance store, and I found an air purifier that would be great for your bedroom, especially since you have allergies. It's a medium-sized, white air purifier, about the size of a small trash can, so it won't take up much space. It has a special filter that removes dust, pollen, pet hair and smoke from the air. It's suitable for rooms up to thirty square metres, which is perfect for your bedroom. The best part is that it has a "sleep mode," which makes it very quiet at night, and it turns off the display lights, so it won't disturb your sleep. It also has an air quality sensor that changes the colour of a small light, depending on how clean the air is. You only need to replace the filter once a year. It's one hundred and ninety-nine dollars. What do you think?

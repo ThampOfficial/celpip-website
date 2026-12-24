@@ -1,0 +1,1258 @@
+{
+ "id": "t98",
+ "title": "Practice Test 98",
+ "speakers": {
+  "Narrator": "N",
+  "Receptionist": "F",
+  "Daniel": "M",
+  "Ivy": "F",
+  "Mark": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Lily": "F",
+  "Sam": "M",
+  "Kate": "F",
+  "Host": "F",
+  "Brenda": "F",
+  "Howard": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a hotel receptionist.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Receptionist",
+        "Good evening. How can I help you?"
+       ],
+       [
+        "Daniel",
+        "Hi. I'm in room four-fifteen. I'm afraid there's a problem with my room."
+       ],
+       [
+        "Receptionist",
+        "I'm sorry to hear that. What's the problem?"
+       ],
+       [
+        "Daniel",
+        "The air conditioning isn't working, and it's very hot in the room. I also requested a quiet room when I booked, but my room is right next to the elevator, and I can hear it all night."
+       ],
+       [
+        "Receptionist",
+        "I apologize for that. Let me check if we have another room available."
+       ],
+       [
+        "Daniel",
+        "Thank you. I have an important meeting tomorrow morning, so I really need a good night's sleep."
+       ],
+       [
+        "Receptionist",
+        "I understand. I have a room on the eighth floor at the end of the hall, far from the elevator. It also has a view of the harbour."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What room is Daniel in?",
+        "opts": [
+         "Room eight-fifteen",
+         "Room four-fifty",
+         "Room four-fifteen",
+         "Room five-fourteen"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What two problems does Daniel have?",
+        "opts": [
+         "The shower is broken, and there are no towels.",
+         "The bed is uncomfortable, and the Wi-Fi is slow.",
+         "The air conditioning isn't working, and the room is noisy.",
+         "The TV doesn't work, and the room is dirty."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Daniel need a good night's sleep?",
+        "opts": [
+         "He has an important meeting tomorrow morning.",
+         "He's sick.",
+         "He drove for a long time.",
+         "He has an early flight."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Daniel",
+        "That sounds perfect. Is there an extra charge for the harbour view?"
+       ],
+       [
+        "Receptionist",
+        "Normally there is, but since you've had problems with your room, we'll upgrade you at no extra cost."
+       ],
+       [
+        "Daniel",
+        "That's very kind. Thank you."
+       ],
+       [
+        "Receptionist",
+        "I'll also give you a voucher for a free breakfast tomorrow at our restaurant. It opens at six thirty a.m."
+       ],
+       [
+        "Daniel",
+        "Great, I'll need an early breakfast. Can someone help me move my luggage?"
+       ],
+       [
+        "Receptionist",
+        "Of course. I'll send someone from the front desk to your current room in about ten minutes."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much extra will Daniel pay for the upgrade?",
+        "opts": [
+         "Fifty dollars",
+         "Ten percent more",
+         "Nothing",
+         "Twenty dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Daniel receive?",
+        "opts": [
+         "A free dinner",
+         "A spa voucher",
+         "A free night",
+         "A voucher for a free breakfast"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When does the restaurant open?",
+        "opts": [
+         "Eight a.m.",
+         "Six a.m.",
+         "Six thirty a.m.",
+         "Seven a.m."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Daniel",
+        "Thank you. Also, could I get a wake-up call at six a.m.?"
+       ],
+       [
+        "Receptionist",
+        "Certainly. I'll set that up for your new room, eight-twenty-two."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What time does Daniel want a wake-up call?",
+        "opts": [
+         "Seven a.m.",
+         "Six thirty a.m.",
+         "Six a.m.",
+         "Five thirty a.m."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is Daniel's new room number?",
+        "opts": [
+         "Eight-twelve",
+         "Two-twenty-eight",
+         "Four-fifteen",
+         "Eight-twenty-two"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two parents.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ivy",
+        "Mark, have you signed up your son for summer camp yet?"
+       ],
+       [
+        "Mark",
+        "Not yet. I'm still trying to decide between a sports camp and a science camp."
+       ],
+       [
+        "Ivy",
+        "What does he prefer?"
+       ],
+       [
+        "Mark",
+        "He loves soccer, but he's also really interested in robots lately."
+       ],
+       [
+        "Ivy",
+        "My daughter went to a robotics camp last year at the university. She built a small robot and learned some basic coding. She loved it."
+       ],
+       [
+        "Mark",
+        "That sounds great. How long was it?"
+       ],
+       [
+        "Ivy",
+        "It was two weeks, from nine to three each day. It cost about six hundred dollars."
+       ],
+       [
+        "Mark",
+        "Hmm, that's a bit expensive. The soccer camp is only three hundred dollars for two weeks."
+       ],
+       [
+        "Ivy",
+        "Maybe he could do one week of each? Some camps offer one-week options."
+       ],
+       [
+        "Mark",
+        "That's a good idea. He'd get the best of both."
+       ],
+       [
+        "Ivy",
+        "Just make sure to register soon. The robotics camp filled up quickly last year."
+       ],
+       [
+        "Mark",
+        "I'll check the websites tonight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Mark trying to decide between?",
+        "opts": [
+         "Two different schools",
+         "A sports camp and a science camp",
+         "Swimming and art",
+         "Two soccer camps"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What has Mark's son been interested in lately?",
+        "opts": [
+         "Painting",
+         "Music",
+         "Animals",
+         "Robots"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much did the robotics camp cost?",
+        "opts": [
+         "About three hundred dollars",
+         "About one thousand dollars",
+         "About two hundred dollars",
+         "About six hundred dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Ivy suggest?",
+        "opts": [
+         "Only the soccer camp",
+         "No camp this year",
+         "One week of each camp",
+         "Only the robotics camp"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should Mark register soon?",
+        "opts": [
+         "The robotics camp filled up quickly last year.",
+         "The price will increase.",
+         "The camp starts next week.",
+         "There's a discount for early registration."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at an information session about volunteering abroad.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good evening, everyone. I'm Jason from Global Hands, a non-profit organization that sends volunteers to communities around the world. Tonight, I'll explain how our volunteer programs work."
+       ],
+       [
+        "Speaker",
+        "We offer programs in teaching, healthcare, construction, and environmental conservation, in more than twenty countries. Programs last from two weeks to six months."
+       ],
+       [
+        "Speaker",
+        "Volunteers must be at least eighteen years old. For healthcare programs, you need to be a student or professional in a medical field, such as nursing or medicine."
+       ],
+       [
+        "Speaker",
+        "Volunteers pay a program fee, which covers accommodation, meals, local transportation, and training. However, flights and travel insurance are not included."
+       ],
+       [
+        "Speaker",
+        "Before you leave, you'll attend a two-day training session, where you'll learn about the local culture, safety, and how to communicate respectfully with community members."
+       ],
+       [
+        "Speaker",
+        "Many of our volunteers say the experience changed their lives. But it's important to remember that volunteering is about supporting the community, not just about travel. Be open-minded, respectful, and ready to learn."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What types of programs does Global Hands offer?",
+        "opts": [
+         "Tourism and travel",
+         "Only teaching",
+         "Teaching, healthcare, construction, and conservation",
+         "Only healthcare"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long do programs last?",
+        "opts": [
+         "From one year to two years",
+         "From two weeks to six months",
+         "From one week to one month",
+         "Only one month"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who can join healthcare programs?",
+        "opts": [
+         "Only teachers",
+         "Anyone over eighteen",
+         "Students or professionals in a medical field",
+         "Only doctors"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is not included in the program fee?",
+        "opts": [
+         "Accommodation",
+         "Flights and travel insurance",
+         "Training",
+         "Meals"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long is the training session?",
+        "opts": [
+         "One day",
+         "One week",
+         "Two days",
+         "Two weeks"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the speaker say volunteering is about?",
+        "opts": [
+         "Learning languages",
+         "Making money",
+         "Supporting the community",
+         "Travelling to new places"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A small town in British Columbia has opened Canada's first \"repair café\" in a public library, where volunteers help people fix broken items for free."
+       ],
+       [
+        "Reporter",
+        "The repair café, located in the Nelson Public Library, is open on the first Saturday of every month. Residents can bring broken items, such as lamps, toasters, clothes, bicycles, and even computers."
+       ],
+       [
+        "Reporter",
+        "Volunteers, including retired engineers, electricians, and tailors, help people repair their items and teach them how to do it themselves."
+       ],
+       [
+        "Reporter",
+        "Organizers say the goal is to reduce waste and help people save money. Many items that are thrown away can be easily repaired with a small part or a few minutes of work."
+       ],
+       [
+        "Reporter",
+        "In the first six months, volunteers repaired more than four hundred items. The most common items brought in were small kitchen appliances and clothing."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the repair café offer?",
+        "opts": [
+         "Free coffee",
+         "Free computers",
+         "Free help fixing broken items",
+         "Discounts on new items"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When is the repair café open?",
+        "opts": [
+         "Every day",
+         "On the first Saturday of every month",
+         "Every Sunday",
+         "Once a year"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who are the volunteers?",
+        "opts": [
+         "Retired engineers, electricians, and tailors",
+         "Store owners",
+         "Library staff",
+         "Students"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many items were repaired in the first six months?",
+        "opts": [
+         "About one hundred",
+         "More than four thousand",
+         "About forty",
+         "More than four hundred"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What were the most common items brought in?",
+        "opts": [
+         "Computers and phones",
+         "Furniture",
+         "Bicycles",
+         "Small kitchen appliances and clothing"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing whether to adopt a meal planning routine.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Lily",
+        "I'm so tired of deciding what to eat every night. I end up ordering takeout almost every day."
+       ],
+       [
+        "Sam",
+        "Same here. It's expensive and not very healthy."
+       ],
+       [
+        "Kate",
+        "Have you tried meal planning? I started doing it last month, and it's made a huge difference."
+       ],
+       [
+        "Lily",
+        "How does it work?"
+       ],
+       [
+        "Kate",
+        "Every Sunday, I plan all my dinners for the week. Then I make a shopping list and buy everything at once."
+       ],
+       [
+        "Sam",
+        "Doesn't that take a long time?"
+       ],
+       [
+        "Kate",
+        "Planning takes about twenty minutes. And on Sunday afternoon, I prepare some ingredients in advance, like chopping vegetables and cooking rice."
+       ],
+       [
+        "Lily",
+        "That's smart. How much money have you saved?"
+       ],
+       [
+        "Kate",
+        "About two hundred dollars a month, because I rarely order takeout now."
+       ],
+       [
+        "Sam",
+        "Wow, that's a lot. What if you get bored of eating the same things?"
+       ],
+       [
+        "Kate",
+        "I try one new recipe every week. It keeps things interesting."
+       ],
+       [
+        "Lily",
+        "I want to try this. Could you share some of your recipes?"
+       ],
+       [
+        "Kate",
+        "Of course! I'll send you my favourite ones."
+       ],
+       [
+        "Sam",
+        "Let's all try it this week and compare notes next Sunday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is Lily tired?",
+        "opts": [
+         "She exercises too much.",
+         "She works too much.",
+         "She's tired of deciding what to eat every night.",
+         "She doesn't sleep well."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How often does Lily order takeout?",
+        "opts": [
+         "Almost every day",
+         "Twice a month",
+         "Never",
+         "Once a week"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When does Kate plan her meals?",
+        "opts": [
+         "Every Friday",
+         "Once a month",
+         "Every Sunday",
+         "Every morning"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long does planning take?",
+        "opts": [
+         "About two hours",
+         "About twenty minutes",
+         "About one hour",
+         "About five minutes"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Kate prepare in advance?",
+        "opts": [
+         "Chopped vegetables and cooked rice",
+         "Sandwiches",
+         "Desserts",
+         "Soups"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much money does Kate save each month?",
+        "opts": [
+         "About two hundred dollars",
+         "About five hundred dollars",
+         "About fifty dollars",
+         "About one hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How does Kate keep meals interesting?",
+        "opts": [
+         "She cooks with friends.",
+         "She changes her shopping list.",
+         "She tries one new recipe every week.",
+         "She eats out on weekends."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will they do next Sunday?",
+        "opts": [
+         "Cook together",
+         "Go shopping",
+         "Compare notes",
+         "Order takeout"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether cash should be eliminated.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "More and more people pay with cards and smartphones, and some stores no longer accept cash. Should Canada move toward a cashless society? I'm joined by Brenda Jones, a financial technology expert, and Howard Bell, who works with a seniors' advocacy group."
+       ],
+       [
+        "Brenda",
+        "Digital payments are faster, more convenient, and more secure than cash. They also make it harder for criminals to hide money, and they reduce the costs of printing and transporting cash."
+       ],
+       [
+        "Howard",
+        "I understand the benefits, but many people still depend on cash. Some seniors aren't comfortable using cards or apps, and some low-income people don't have bank accounts. If cash disappears, these people could be left behind."
+       ],
+       [
+        "Brenda",
+        "That's a valid point. But banks are now offering simple, low-cost accounts, and there are programs to teach seniors how to use digital payments."
+       ],
+       [
+        "Howard",
+        "Those programs are helpful, but not everyone can learn quickly. Also, cash is important during emergencies, like power outages, when card machines and the internet don't work."
+       ],
+       [
+        "Brenda",
+        "I agree that we need a backup plan for emergencies. Maybe we don't need to eliminate cash completely, but just make digital payments easier for everyone."
+       ],
+       [
+        "Howard",
+        "That's a more balanced approach. Stores should continue to accept cash, so everyone has a choice."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Brenda say about digital payments?",
+        "opts": [
+         "They're only for young people.",
+         "They're faster, more convenient, and more secure.",
+         "They're slower than cash.",
+         "They're more expensive."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who does Howard say could be left behind?",
+        "opts": [
+         "Seniors and low-income people",
+         "Business owners",
+         "Students",
+         "Tourists"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What are banks offering, according to Brenda?",
+        "opts": [
+         "Simple, low-cost accounts",
+         "Higher interest rates",
+         "Free phones",
+         "Free credit cards"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When does Howard say cash is important?",
+        "opts": [
+         "When shopping online",
+         "During emergencies, like power outages",
+         "When travelling abroad",
+         "During holidays"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Brenda suggest at the end?",
+        "opts": [
+         "Stop using cards",
+         "Eliminate cash immediately",
+         "Print more cash",
+         "Make digital payments easier, without eliminating cash completely"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Howard think stores should do?",
+        "opts": [
+         "Charge fees for cash",
+         "Close earlier",
+         "Only accept cards",
+         "Continue to accept cash"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Riders,",
+    "Starting Monday, September 8, City Transit will introduce several changes to make your travel easier.",
+    "First, we are launching a new contactless payment system. You can now pay your fare by tapping your credit card, debit card, or smartphone directly on the card reader when you board. You will no longer need to buy a ticket or a transit card in advance. The fare will remain the same: $3.25 for adults and $2.10 for seniors and youth.",
+    "If you tap with the same card within ninety minutes, you can transfer between buses and trains for free.",
+    "Second, we are adding express bus service on Route 99 during rush hours. Express buses will run every eight minutes from 6:30 a.m. to 9:30 a.m., and from 3:30 p.m. to 6:30 p.m., Monday to Friday. They will only stop at major stations.",
+    "Third, all buses will now have real-time arrival information available on our app and on screens at major bus stops.",
+    "Monthly passes will still be available for riders who travel frequently. We encourage you to download our app for the latest updates.",
+    "City Transit"
+   ],
+   "resp": [
+    "Dear City Transit,",
+    "I'm really happy about the new contactless payment system. It will be much more [7] than buying tickets.",
+    "However, I have a question. I'm a senior, and I usually buy a monthly pass at a [8] price. If I tap my credit card, will the system know that I'm a senior and charge me the senior [9]?",
+    "Also, I live near Route 99, but I usually travel around noon. Will express buses run in the middle of the day too? If not, I hope you will [10] adding more express service in the future.",
+    "Thank you for [11] public transit for everyone.",
+    "Sincerely,",
+    "Margaret Lee"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce a fare increase",
+      "To ask for feedback",
+      "To announce a strike",
+      "To announce changes to the transit system"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How can riders now pay their fare?",
+     "opts": [
+      "Only with a monthly pass",
+      "Only with tickets",
+      "Only with cash",
+      "By tapping a credit card, debit card, or smartphone"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much is the adult fare?",
+     "opts": [
+      "$1.50",
+      "$3.25",
+      "$5.00",
+      "$2.10"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How long can riders transfer for free?",
+     "opts": [
+      "Within thirty minutes",
+      "All day",
+      "Within two hours",
+      "Within ninety minutes"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When will express buses run?",
+     "opts": [
+      "All day every day",
+      "Only at night",
+      "During rush hours on weekdays",
+      "Only on weekends"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Where will real-time arrival information be available?",
+     "opts": [
+      "On the app and screens at major stops",
+      "In newspapers",
+      "Only on the website",
+      "Only by phone"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "crowded",
+      "difficult",
+      "expensive",
+      "convenient"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "discounted",
+      "regular",
+      "higher",
+      "double"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "route",
+      "card",
+      "fare",
+      "pass"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "refuse",
+      "stop",
+      "consider",
+      "forget"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "ending",
+      "improving",
+      "closing",
+      "raising"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Willow Creek Daycare — Programs</h3>\n<table><tr><th>Program</th><th>Ages</th><th>Hours</th><th>Monthly fee</th></tr>\n<tr><td>Infant</td><td>6–18 months</td><td>7:30 a.m.–5:30 p.m.</td><td>$1,100</td></tr>\n<tr><td>Toddler</td><td>18 months–3 years</td><td>7:30 a.m.–5:30 p.m.</td><td>$950</td></tr>\n<tr><td>Preschool (full day)</td><td>3–5 years</td><td>8:00 a.m.–5:00 p.m.</td><td>$750</td></tr>\n<tr><td>Preschool (half day)</td><td>3–5 years</td><td>8:30–11:30 a.m.</td><td>$400</td></tr>\n</table><p>Healthy lunch and two snacks included (except half day: one snack). Late pick-up: $15 per 15 minutes.<br>Waitlist registration fee: $50. Government fee reduction available for eligible families.</p></div>",
+   "email": [
+    "Hi Sarah,",
+    "I'm thinking of putting my son, who's four, into the [1] program at Willow Creek Daycare, since I've just started working part-time in the mornings.",
+    "It runs from 8:30 to 11:30 a.m., and it costs [2] per month.",
+    "The half-day program includes [3] snack, but no lunch.",
+    "I'll need to pay a [4] registration fee to join the waitlist.",
+    "I also want to check if we qualify for the government [5].",
+    "Talk soon,",
+    "Emily"
+   ],
+   "qs": [
+    {
+     "q": "How much is late pick-up?",
+     "opts": [
+      "$10 per hour",
+      "$50 per hour",
+      "$15 per 15 minutes",
+      "Free"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What ages are in the Toddler program?",
+     "opts": [
+      "1 to 2 years",
+      "18 months to 3 years",
+      "6 to 18 months",
+      "3 to 5 years"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What time does the full-day preschool end?",
+     "opts": [
+      "11:30 a.m.",
+      "5:30 p.m.",
+      "5:00 p.m.",
+      "6:00 p.m."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "half-day preschool",
+      "full-day preschool",
+      "toddler",
+      "infant"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$950",
+      "$750",
+      "$400",
+      "$1,100"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "one",
+      "three",
+      "two",
+      "no"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "$400",
+      "$15",
+      "$50",
+      "$100"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "fee reduction",
+      "bus service",
+      "tax refund",
+      "lunch program"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Halifax, the capital of Nova Scotia, is one of Canada's oldest cities. It was founded in 1749 by the British and has one of the largest natural harbours in the world.",
+    "B. In 1917, Halifax was the site of a terrible disaster. Two ships collided in the harbour, and one of them was carrying explosives. The huge explosion destroyed a large part of the city and killed nearly two thousand people. It was one of the largest human-made explosions before the atomic bomb.",
+    "C. Every year, Halifax sends a large Christmas tree to the city of Boston, in the United States. This tradition is a way of thanking Boston for the help it sent immediately after the 1917 explosion, including doctors, nurses, and supplies.",
+    "D. Today, Halifax is a lively city with a beautiful waterfront, many historic buildings, and a large university population. Visitors can explore the Halifax Citadel, a star-shaped fort on a hill overlooking the city."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Halifax sends a Christmas tree to Boston every year.",
+     "ans": "C"
+    },
+    {
+     "s": "Two ships collided in the harbour.",
+     "ans": "B"
+    },
+    {
+     "s": "The Halifax Citadel is a star-shaped fort.",
+     "ans": "D"
+    },
+    {
+     "s": "Halifax was founded in 1749.",
+     "ans": "A"
+    },
+    {
+     "s": "The explosion killed nearly two thousand people.",
+     "ans": "B"
+    },
+    {
+     "s": "Boston sent doctors, nurses, and supplies.",
+     "ans": "C"
+    },
+    {
+     "s": "Halifax has a large university population.",
+     "ans": "D"
+    },
+    {
+     "s": "It has one of the largest natural harbours in the world.",
+     "ans": "A"
+    },
+    {
+     "s": "Halifax is the largest city in Canada.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Kids Start School Later in the Day?",
+    "In most Canadian high schools, classes start between 8:00 and 8:30 a.m. However, a growing number of sleep experts believe that teenagers would benefit from starting school later, around 9:00 or 9:30 a.m.",
+    "During the teenage years, the body's internal clock naturally shifts. Most teenagers start to feel sleepy later at night, often around 11:00 p.m., and they need about eight to ten hours of sleep. If they have to wake up early for school, many don't get enough sleep.",
+    "Research shows that lack of sleep can affect teenagers' concentration, memory, mood, and even physical health. In schools that have moved to later start times, students have reported feeling more alert, and attendance and grades have improved. There has also been a decrease in car accidents among teenage drivers.",
+    "However, changing school start times can be complicated. It may affect bus schedules, after-school activities, part-time jobs, and parents' work schedules. Some parents need to drop off their children early before going to work.",
+    "\"The science is clear,\" says sleep researcher Dr. Mia Thompson. \"Teenagers need more sleep, and later start times can help. But communities need to work together to find practical solutions.\""
+   ],
+   "comment": [
+    "Last year, my son's school changed its start time from 8:15 to 9:00 a.m. I was [6] at first, because I thought he would just stay up later. But I've been [7] surprised. He now gets about an hour more sleep every night, and he's much less [8] in the mornings. His teachers say he's more focused in class, and his grades have [9]. The change did mean I had to adjust my work schedule, but I think it was [10] it."
+   ],
+   "qs": [
+    {
+     "q": "When do most Canadian high schools start?",
+     "opts": [
+      "At 10:00 a.m.",
+      "At 7:00 a.m.",
+      "Between 8:00 and 8:30 a.m.",
+      "At 9:30 a.m."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When do most teenagers start to feel sleepy?",
+     "opts": [
+      "After midnight",
+      "Around 8:00 p.m.",
+      "Around 11:00 p.m.",
+      "Around 9:00 p.m."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much sleep do teenagers need?",
+     "opts": [
+      "About six to seven hours",
+      "About twelve hours",
+      "About eight to ten hours",
+      "About five to six hours"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What has happened in schools with later start times?",
+     "opts": [
+      "Students are more tired.",
+      "More students have dropped out.",
+      "Grades have dropped.",
+      "Attendance and grades have improved."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Dr. Mia Thompson say?",
+     "opts": [
+      "Teenagers sleep too much.",
+      "Start times don't matter.",
+      "Communities need to work together to find practical solutions.",
+      "Schools should start earlier."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "excited",
+      "doubtful",
+      "angry",
+      "happy"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "rarely",
+      "hardly",
+      "badly",
+      "pleasantly"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "awake",
+      "cheerful",
+      "grumpy",
+      "active"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "disappeared",
+      "stopped",
+      "dropped",
+      "improved"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "without",
+      "under",
+      "worth",
+      "against"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the problem.",
+    "Explain how it is affecting you.",
+    "Say what you would like the building manager to do."
+   ],
+   "title": "Request for Help from a Building Manager",
+   "info": "The elevator in your apartment building has been broken for over a week. You live on the tenth floor.",
+   "task": "Write an email to your building manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Robertson,\nI am writing about the elevator in our building at 255 Cedar Avenue. My name is Grace Kim, and I live in unit 1004 on the tenth floor.\nAs you know, the elevator stopped working on Monday, March 3, and it has now been out of service for more than a week. There's a sign on the elevator that says \"Out of Order,\" but there has been no information about when it will be repaired.\nThis situation has been very difficult for me and my family. I have a two-year-old daughter, and I have to carry her, her stroller and our groceries up ten flights of stairs every day. My elderly father, who lives with us, has knee problems, and he hasn't been able to leave the apartment at all this week, which means he has missed two medical appointments. I've also spoken to several neighbours, including seniors and people with disabilities, who are having similar problems.\nI would like you to let all residents know when the elevator will be repaired. In the meantime, could you arrange for help for residents who can't use the stairs, such as assistance with carrying groceries?\nThank you for your attention to this matter.\nSincerely,\nGrace Kim"
+  },
+  "t2": {
+   "title": "Choosing a Way to Improve Traffic Safety",
+   "info": "Your city wants to improve traffic safety near schools. Residents are asked to choose between two options.",
+   "options": [
+    "Install speed cameras near all schools.",
+    "Hire more crossing guards for school zones."
+   ],
+   "sample": "I would choose Option A, installing speed cameras near all schools.\nMy main reason is that speed cameras work all day, every day, while crossing guards only work during certain hours, usually in the morning and afternoon. Many children walk to and from school at different times, for example, after soccer practice or music lessons. Speed cameras would make drivers slow down at all times, protecting children whenever they're near the school.\nSecond, speed cameras are very effective at changing driver behaviour. When drivers know there are cameras in an area, they're much more likely to follow the speed limit. Studies in several cities have shown that speed cameras can reduce speeding and serious accidents near schools significantly.\nThird, speed cameras can be more cost-effective in the long run. The money from speeding tickets could be used to pay for the cameras and other safety improvements, such as better crosswalks and sidewalks.\nI understand that crossing guards offer a friendly, personal presence and help young children cross busy streets safely. However, it can be difficult to find enough crossing guards for every school. For these reasons, I believe speed cameras are the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to start running but has never exercised regularly. Give your friend some advice.",
+   "sample": "That's great that you want to start running! Here's some advice for beginners. First, start slowly. You don't need to run for a long time at first. Try a walk-run program, where you run for one minute and walk for two minutes, and repeat that for twenty minutes. Each week, you can run a little longer. Second, buy a good pair of running shoes. Go to a running store, where they can help you find shoes that fit your feet properly and reduce the risk of injury. Third, always warm up with a few minutes of walking before you run, and stretch afterward. Fourth, set a realistic goal, like running five kilometres in three months. It will keep you motivated. Fifth, find a running buddy or join a beginner running group. And finally, listen to your body. If something hurts, take a break."
+  },
+  "t2": {
+   "text": "Talk about a time when you were proud of yourself. Describe what happened.",
+   "sample": "I felt very proud of myself when I passed my driving test in Canada. When I first moved here, I didn't know how to drive at all, because in my home country, I always took the bus or the train. But here, public transit isn't very convenient in my area, so I knew I needed to learn. I was really nervous, because I was already thirty-five, and I thought it would be very difficult to learn at my age. I took twenty lessons with a driving instructor, and I practised every weekend with my husband in empty parking lots. I failed my first road test because I didn't stop completely at a stop sign. I was very disappointed, but I didn't give up. I practised even more, and two months later, I passed my second test. When the examiner told me I passed, I almost cried. Now, I drive to work every day, and I feel much more independent."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "⛸️",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🤝‍🧑",
+      "x": 50.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "❄️",
+      "x": 20.0,
+      "y": 20.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🌲",
+      "x": 80.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a winter scene, probably at an outdoor skating rink in a park. In the middle, there are two people, maybe a couple or friends, and at the bottom, there are ice skates, so they're probably skating. On the left side, there are snowflakes falling, and on the right side, there's a big pine tree covered in snow. It looks like a cold but beautiful winter day. The two people seem to be enjoying their time together, maybe holding hands while they skate. Overall, it looks like a fun and romantic winter activity. I imagine they'll get some hot chocolate afterward to warm up."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚶",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 36.0,
+      "y": 46.0,
+      "s": 22.0,
+      "label": ""
+     },
+     {
+      "e": "🚧",
+      "x": 56.0,
+      "y": 66.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🕳️",
+      "x": 64.0,
+      "y": 76.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is walking down the street while looking at his phone. In front of him, there's a construction barrier and a big hole in the sidewalk. I think the man won't notice the barrier because he's so focused on his phone. He might walk right into the construction barrier, or even worse, he might trip and fall into the hole. If he falls, he could get hurt, and some construction workers nearby might come to help him. He'll probably feel very embarrassed. He might also drop his phone and break the screen. After this experience, he'll probably learn to pay more attention to where he's walking and put his phone away when he's on the street."
+  },
+  "t5": {
+   "scenario": "Your city wants to support local businesses. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Shop Local Gift Cards",
+    "desc": "The city sells gift cards that can be used at any local business, with a 10% bonus."
+   },
+   "b": {
+    "name": "Free Parking Downtown",
+    "desc": "Provide free parking downtown on weekends to encourage people to shop."
+   },
+   "persuade": "A city councillor prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why free parking might attract shoppers, but I believe shop local gift cards would be a more effective way to support local businesses. First, gift cards guarantee that money will be spent at local businesses. With free parking, people might come downtown but only spend money at big chain stores, or not spend money at all. Second, the ten percent bonus would encourage residents to buy gift cards, and the money would go directly to small businesses, like independent cafés, bookstores and restaurants. Third, gift cards can be used at businesses all over the city, not just downtown. This would help businesses in every neighbourhood. Also, free parking would encourage more people to drive, which would increase traffic and pollution, while many residents already take public transit downtown. Gift cards are also great presents, so they could boost sales during the holiday season."
+  },
+  "t6": {
+   "situation": "Your friend has asked you to be the best man or maid of honour at their wedding, but the wedding is in another country, and you can't afford the trip.",
+   "a": "Explain that you can't attend and suggest another way to be involved.",
+   "b": "Ask your friend if they can help with the travel costs.",
+   "sample": "Hi, Laura. First, I want to say how honoured I am that you asked me to be your maid of honour. It means so much to me, and I'm so happy for you and Tom. I've been thinking about it a lot, and I have to be honest with you, even though it's really hard to say. With my recent job change and my student loans, I just can't afford the flight to Italy and the hotel right now. I've looked at all the options, but it would cost more than two thousand dollars, and I don't have that much saved. I feel terrible, because I really want to be there for you. But I'd still love to help in other ways. I could help you plan things from here, organize your bridal shower before you leave, and maybe even give a video speech that could be played at the reception. I hope you understand."
+  },
+  "t7": {
+   "q": "Some people think that the government should spend more money on public transit. Others think it should spend more money on roads and highways. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, the government should spend more money on public transit. My first reason is that public transit is better for the environment. Buses and trains can carry many people at once, which reduces the number of cars on the road and lowers greenhouse gas emissions. Second, good public transit helps people who can't drive or can't afford a car, such as students, seniors and low-income families. It gives them access to jobs, schools and healthcare. Third, building more roads often doesn't solve traffic problems. Studies show that new roads usually attract more drivers, and traffic soon becomes just as bad as before. However, I understand that roads and highways are also important, especially in rural areas where public transit isn't practical, and for transporting goods. Roads also need to be maintained for safety. But overall, I believe investing in public transit is a better long-term solution for most cities."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good blender for making smoothies. You found the blender below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🥤",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🍌",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the kitchen store, and I found a blender that would be perfect for your morning smoothies. It's a high-speed blender with a powerful motor, so it can crush ice and frozen fruit easily. It's red with a black base, so it would look great in your kitchen. It comes with a large jug that holds about two litres, which is enough for the whole family. It also comes with two smaller cups with lids, so you can blend a smoothie directly in the cup and take it with you to work. There are five speed settings and a special smoothie button. The blades are made of stainless steel, and all the parts are dishwasher safe, which makes cleaning really easy. It's one hundred and fifty-nine dollars, and it comes with a seven-year warranty. What do you think?"
+  }
+ }
+}

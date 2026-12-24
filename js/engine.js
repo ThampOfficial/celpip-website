@@ -169,7 +169,7 @@
       if (src) {
         audio = audio || new Audio(); audio.src = src;
         audio.ontimeupdate = () => { if (bar() && audio.duration) bar().style.width = (audio.currentTime / audio.duration) * 100 + '%'; };
-        audio.onended = onEnd; const p = audio.play(); if (p && p.catch) p.catch(() => { if (tm()) tm().textContent = 'Tap 🔊 to play'; $('.lis-player .pl').onclick = () => audio.play(); });
+        audio.onended = onEnd; const p = audio.play(); if (p && p.catch) p.catch(() => { if (tm()) tm().textContent = 'Tap 🔊 to play'; const pb = $('.lis-player .pl'); if (pb) pb.onclick = () => audio.play(); });
         ctrl = { cancel() { audio.pause(); }, skip() { audio.pause(); onEnd(); } };
         return;
       }

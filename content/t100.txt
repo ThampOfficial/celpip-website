@@ -1,0 +1,292 @@
+@title Practice Test 100
+@speakers Narrator:N Banker:F Ahmed:M Rachel:F Tony:M Speaker:M Reporter:F Emma:F Jake:M Priya:F Host:M Diana:F Kevin:M
+
+== L1
+#ctx You will hear a conversation between a man and a bank employee.
+#sec
+Banker: Good morning. Welcome to Northern Bank. How can I help you today?
+Ahmed: Hi. I just moved to Canada last week, and I'd like to open a bank account.
+Banker: Welcome to Canada! We have a special newcomer package. It includes a chequing account with no monthly fees for the first year.
+Ahmed: That sounds great. What do I need to open the account?
+Banker: You'll need two pieces of identification, such as your passport and your permanent resident card. We also need your Canadian address.
+Ahmed: I have my passport and my permanent resident card. I'm staying in a temporary apartment right now. Is that okay?
+Banker: Yes, that's fine. You can update your address later when you move.
+#q When did Ahmed move to Canada? | Last week | Last month | Last year | Yesterday
+#q! What does the newcomer package include? | A chequing account with no monthly fees for the first year | A free credit card for life | A free car loan | A savings account with high interest
+#q What does Ahmed need to open the account? | Two pieces of identification and a Canadian address | A job letter | A credit history | A Canadian driver's licence
+#sec
+Ahmed: Can I also get a credit card? I don't have any credit history in Canada.
+Banker: Yes, our newcomer program offers a credit card with a limit of up to five thousand dollars, even without a Canadian credit history. Using it responsibly will help you build your credit score.
+Ahmed: That's important, because I'll want to rent an apartment and maybe buy a car later.
+Banker: Exactly. Landlords and lenders often check your credit score. Just make sure you pay your full balance every month to avoid interest.
+Ahmed: Good advice. Can I send money to my family overseas?
+Banker: Yes. With the newcomer package, you get five free international money transfers per year.
+#q What is the credit card limit for newcomers? | Up to five thousand dollars | Up to one thousand dollars | Up to ten thousand dollars | Up to five hundred dollars
+#q Why is building a credit score important for Ahmed? | Landlords and lenders often check it. | It's required for a job. | It lowers his taxes. | It's needed for citizenship.
+#q How many free international money transfers does Ahmed get? | Five per year | One per month | Ten per year | Unlimited
+#sec
+Ahmed: That's perfect. How long will it take to get my debit card?
+Banker: You'll receive your debit card today. Your credit card will be mailed to you within seven to ten business days.
+#q When will Ahmed receive his debit card? | Today | In seven to ten business days | Tomorrow | Next month
+#q How will Ahmed receive his credit card? | By mail | In person today | By courier tomorrow | He must pick it up.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Rachel: Tony, congratulations on finishing your first marathon!
+Tony: Thanks, Rachel! It was the hardest thing I've ever done, but I'm so proud.
+Rachel: How long did it take you?
+Tony: Four hours and twelve minutes. My goal was to finish under four and a half hours, so I'm really happy.
+Rachel: That's amazing. What was the hardest part?
+Tony: Around kilometre thirty-two, my legs felt so heavy. Runners call it "hitting the wall." I almost wanted to stop.
+Rachel: What kept you going?
+Tony: My family was cheering for me at kilometre thirty-five. When I saw them, I got a burst of energy.
+Rachel: That's so sweet. Are you going to run another one?
+Tony: Probably, but not right away. I need a few weeks to recover. My legs are still sore!
+Rachel: Maybe next time I'll join you. I've been thinking about starting with a half marathon.
+Tony: You should! I'd be happy to train with you.
+#q What did Tony finish? | His first marathon | A half marathon | A triathlon | A bike race
+#q! How long did it take Tony? | Four hours and twelve minutes | Four and a half hours | Three hours and fifty minutes | Five hours
+#q What does "hitting the wall" mean? | Feeling extremely tired during a long run | Running into a wall | Finishing the race | Taking a break
+#q What helped Tony keep going? | His family cheering for him | Music | Energy drinks | Other runners
+#q What is Rachel thinking about doing? | Starting with a half marathon | Running a full marathon | Joining a gym | Cycling
+
+== L3
+#ctx You will hear a speaker welcoming new citizens at a citizenship ceremony.
+Speaker: Good morning, everyone, and welcome to today's citizenship ceremony. My name is Judge Robert Chen. It's my great honour to welcome you as Canada's newest citizens. Today, people from thirty-two different countries will become Canadian.
+Speaker: Becoming a Canadian citizen comes with important rights. You now have the right to vote in elections and to run for political office. You can also apply for a Canadian passport, which allows you to travel to many countries without a visa.
+Speaker: Citizenship also comes with responsibilities. These include obeying the law, respecting the rights of others, and taking part in your community. I encourage you to vote in every election and to get involved through volunteering.
+Speaker: Canada is a country built by people from all over the world. Your cultures, languages, and traditions make Canada stronger. You don't have to give up your heritage to be Canadian.
+Speaker: In a moment, you will take the Oath of Citizenship. After the ceremony, you'll receive your citizenship certificate. Please keep it in a safe place, as you'll need it to apply for your passport.
+#q Who is giving the speech? | A judge | A police officer | A teacher | The prime minister
+#q! How many countries are the new citizens from? | Thirty-two | Twenty-three | Twelve | Fifty
+#q What is one right of Canadian citizens? | The right to vote in elections | The right to free housing | The right to free university | The right to a job
+#q What is one responsibility of citizens? | Obeying the law | Learning both official languages | Owning property | Paying for healthcare
+#q What does the judge say about newcomers' heritage? | They don't have to give it up to be Canadian. | They should forget it. | They should only speak English. | They must change their names.
+#q Why should new citizens keep their certificate safe? | They'll need it to apply for a passport. | They'll need it to vote. | They'll need it to get a job. | They'll need it to rent an apartment.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A group of high school students in Victoria has started a business that turns old fishing nets into colourful bracelets and keychains.
+Reporter: Abandoned fishing nets, sometimes called "ghost nets," are a serious problem in the ocean. They can trap and kill sea animals, such as fish, seals, and turtles, for many years.
+Reporter: The students collect old nets from local fishermen and beach clean-ups. They clean the nets and weave them into jewellery, which they sell online and at local markets.
+Reporter: In just one year, the students have removed more than two tonnes of fishing nets from the environment and sold over five thousand items.
+Reporter: Ten percent of their profits are donated to ocean conservation organizations. The students hope to expand their business and inspire other young people to create environmentally friendly businesses.
+#q What do the students make from old fishing nets? | Bracelets and keychains | Bags | Clothing | Toys
+#q! Why are "ghost nets" a problem? | They can trap and kill sea animals. | They make the water dirty. | They block ships. | They are expensive to replace.
+#q Where do the students get the nets? | From local fishermen and beach clean-ups | From stores | From other countries | From the government
+#q How much fishing net have the students removed? | More than two tonnes | About two hundred kilograms | More than twenty tonnes | About two kilograms
+#q What percentage of profits is donated? | Ten percent | Five percent | Twenty percent | Fifty percent
+
+== L5
+#ctx You will hear three friends planning a New Year's Eve party.
+Emma: New Year's Eve is in three weeks. Should we have a party at my place?
+Jake: That would be fun! How many people are you thinking of inviting?
+Emma: Maybe around twenty. My apartment isn't very big.
+Priya: Should we make it a potluck? That way, you don't have to cook everything.
+Emma: Good idea. Everyone can bring a dish or drinks.
+Jake: We should also have some games. Maybe a trivia game about the past year?
+Priya: Yes! I can make the questions. I love trivia.
+Emma: Should we have a theme? Like everyone dresses in gold and silver?
+Jake: That sounds fun. It would make the photos look great.
+Priya: What time should the party start?
+Emma: How about eight p.m.? That gives us plenty of time before midnight.
+Jake: We should also make sure people get home safely. Maybe we could share the information for taxi services and remind everyone not to drink and drive.
+Emma: Absolutely. And my couch can fit one or two people if they want to stay over.
+Jake: I'll bring a speaker for music.
+Priya: And I'll make the trivia questions.
+Emma: Great. I'll send out the invitations this weekend.
+#q When is New Year's Eve? | In three weeks | Next week | In two months | Tomorrow
+#q How many people will Emma invite? | Around twenty | Around fifty | Around ten | Around five
+#q! What kind of party will it be? | A potluck | A catered dinner | A restaurant party | A barbecue
+#q What game does Jake suggest? | A trivia game about the past year | Charades | Board games | Karaoke
+#q What theme does Emma suggest? | Dressing in gold and silver | Dressing in costumes | Dressing in black | A beach theme
+#q What time will the party start? | Eight p.m. | Seven p.m. | Ten p.m. | Nine p.m.
+#q What will Jake bring? | A speaker for music | Food | Drinks | Decorations
+#q What will Emma do this weekend? | Send out the invitations | Buy decorations | Cook | Make trivia questions
+
+== L6
+#ctx You will hear a discussion on a radio program about whether artificial intelligence should be used in schools.
+Host: Artificial intelligence tools, like chatbots, are now widely available. Should students be allowed to use them for schoolwork? I'm joined by Diana Ross, a high school teacher, and Kevin Lam, an education technology researcher.
+Diana: My main concern is that students might use AI to write their essays or complete their homework without actually learning anything. If students rely on AI too much, they may not develop important skills, like critical thinking and writing.
+Kevin: That's a valid concern. But AI can also be a powerful learning tool. For example, students can use it to get explanations of difficult concepts, practise a language, or get feedback on their writing. The key is teaching students how to use it responsibly.
+Diana: I agree that it can be helpful in some ways. But how do we know if students are doing their own work?
+Kevin: Teachers can design assignments that require personal reflection, class discussions, or work done during class time. Some teachers ask students to explain how they used AI in their work.
+Diana: That's an interesting idea. If students have to show their thinking process, it's harder to simply copy answers.
+Kevin: Exactly. AI is part of the world students will live and work in. Banning it completely might not prepare them for the future.
+Diana: I think clear rules and teaching students about honesty are essential. With the right guidance, AI could be a useful tool.
+#q! What is Diana's main concern? | Students might use AI without actually learning. | AI is too expensive. | AI is too slow. | Teachers will lose their jobs.
+#q What skills might students not develop if they rely on AI too much? | Critical thinking and writing | Sports skills | Art skills | Music skills
+#q How can AI be a learning tool, according to Kevin? | By explaining difficult concepts and giving writing feedback | By replacing teachers | By taking tests for students | By grading all homework
+#q What can teachers do to make sure students do their own work? | Design assignments with personal reflection and in-class work | Ban all computers | Give fewer assignments | Only give multiple-choice tests
+#q What does Kevin say about banning AI completely? | It might not prepare students for the future. | It's the best solution. | It's easy to do. | It would improve grades.
+#q What does Diana think is essential? | Clear rules and teaching students about honesty | Banning AI | More homework | Longer school days
+
+== R1
+#passage
+Dear Graduates,
+Congratulations on completing your studies at Riverside College! We are pleased to invite you and your families to the Spring Convocation Ceremony on Friday, June 6, at 10:00 a.m. in the Riverside Arena.
+Graduates must arrive at the arena by 8:30 a.m. to pick up their gowns and line up for the procession. Gowns can be picked up at the registration desk at the north entrance. Please bring your student ID card.
+Each graduate can invite up to four guests. Guest tickets must be reserved online by May 20. Tickets are free, but they are required for entry. Guests should arrive at least thirty minutes before the ceremony begins, as seating is first-come, first-served.
+The ceremony will last about two and a half hours. Professional photographers will take pictures of each graduate on stage, and photos can be purchased online after the event.
+If you or your guests require accessibility support, such as wheelchair seating or sign language interpretation, please contact the Convocation Office by May 25.
+A reception with light refreshments will follow the ceremony in the arena lobby.
+We look forward to celebrating your success!
+Convocation Office
+#q What is the main purpose of the letter? | To invite graduates to the convocation ceremony | To announce exam results | To ask graduates for donations | To announce new programs
+#q When must graduates arrive at the arena? | By 8:30 a.m. | By 10:00 a.m. | By 9:30 a.m. | By noon
+#q How many guests can each graduate invite? | Up to four | Up to two | Up to six | Unlimited
+#q When must guest tickets be reserved? | By May 20 | By May 25 | By June 6 | On the day of the ceremony
+#q How long will the ceremony last? | About two and a half hours | About one hour | About four hours | About thirty minutes
+#q What will follow the ceremony? | A reception with light refreshments | A dinner party | A dance | A tour of the campus
+#resp
+Dear Convocation Office,
+I'm so excited to [7] in the Spring Convocation Ceremony. My whole family is very proud of me, as I'm the first person in my family to [8] from college.
+I'd like to reserve tickets for four guests: my parents, my grandmother, and my younger brother. My grandmother uses a wheelchair, so I would like to [9] wheelchair seating for her. Would it be possible for my parents to sit [10] to her?
+Also, my grandmother doesn't speak much English. Is there any way she could [11] what is being said during the ceremony, for example, with a printed program in Spanish?
+Thank you,
+Maria Lopez
+#b 7 | participate | refuse | forget | complain
+#b 8 | graduate | quit | move | travel
+#b 9 | request | refuse | cancel | sell
+#b 10 | next | far | close | away
+#b 11 | understand | ignore | forget | repeat
+
+== R2
+#diagram
+<div class="dg"><h3>Greenwood Golf Course — Rates</h3>
+<table><tr><th>Option</th><th>Weekday</th><th>Weekend</th></tr>
+<tr><td>18 holes</td><td>$55</td><td>$70</td></tr>
+<tr><td>9 holes</td><td>$32</td><td>$40</td></tr>
+<tr><td>Twilight (after 4 p.m.)</td><td>$30</td><td>$35</td></tr>
+<tr><td>Junior (under 18)</td><td>$20</td><td>$25</td></tr>
+</table><p>Power cart: $20 per player. Club rental: $25. Driving range bucket: $10.<br>Book tee times online up to 7 days ahead. Collared shirts required.</p></div>
+#email
+Hi Joe,
+Want to play golf on Saturday? If we play after 4 p.m., we can get the [1] rate, which is only $35 on weekends.
+My son is fifteen, so he can play for [2] on Saturday.
+Since I don't have my own clubs anymore, I'll need to rent them for [3].
+We could warm up at the driving range first. A bucket of balls is [4].
+Remember to wear a [5] shirt, because it's required.
+Let me know,
+Mike
+#b 1 | twilight | 9-hole | 18-hole | junior
+#b 2 | $25 | $20 | $35 | $40
+#b 3 | $25 | $20 | $10 | $55
+#b 4 | $10 | $20 | $25 | $5
+#b 5 | collared | white | long-sleeved | team
+#q How much is 18 holes on a weekday? | $55 | $70 | $32 | $40
+#q How far ahead can tee times be booked? | Up to 7 days | Up to 30 days | Up to 1 day | Up to 14 days
+#q How much is a power cart? | $20 per player | $25 per player | $10 per player | Free
+
+== R3
+#passage
+A. Canada has two official languages: English and French. This means that the federal government provides services in both languages, and Canadians have the right to communicate with federal institutions in either language.
+B. French is the main language in the province of Quebec, where about eighty percent of residents speak French as their first language. There are also large French-speaking communities in New Brunswick, Ontario, and Manitoba.
+C. New Brunswick is Canada's only officially bilingual province. About one third of its population speaks French, and provincial government services are offered in both English and French.
+D. Many Canadian children learn French through French immersion programs, where most of their school subjects are taught in French, even if their parents don't speak the language. These programs have become very popular across the country.
+#s New Brunswick is the only officially bilingual province. | C
+#s Children can learn French through immersion programs. | D
+#s The federal government provides services in both languages. | A
+#s About eighty percent of Quebec residents speak French as their first language. | B
+#s About one third of New Brunswick's population speaks French. | C
+#s Immersion programs are popular across the country. | D
+#s There are French-speaking communities in Manitoba. | B
+#s Canada has two official languages. | A
+#s French is the main language in British Columbia. | E
+
+== R4
+#passage
+Is Social Media Good for Small Businesses?
+For many small businesses in Canada, social media has become an essential marketing tool. Platforms such as Instagram, Facebook, and TikTok allow businesses to reach thousands of potential customers at little or no cost.
+Supporters say social media helps small businesses compete with large companies. A bakery, for example, can post photos of its fresh products, share behind-the-scenes videos, and interact directly with customers through comments and messages. This creates a personal connection that big companies often can't offer.
+Social media can also help businesses understand their customers better. They can see which posts get the most likes or comments, and they can ask followers for feedback about new products.
+However, managing social media takes a lot of time and effort. Business owners need to post regularly, respond to messages quickly, and create interesting content. Negative comments or reviews can also spread quickly and damage a business's reputation.
+"Social media is a powerful tool, but it's not magic," says marketing consultant Jennifer Wong. "Small businesses should focus on one or two platforms that their customers use most, and post consistently, rather than trying to be everywhere at once."
+#q What do social media platforms allow businesses to do? | Reach thousands of potential customers at little or no cost | Pay lower taxes | Hire more employees | Open more stores
+#q How can social media help small businesses compete with large companies? | By creating a personal connection with customers | By offering lower prices | By selling more products | By advertising on TV
+#q How can social media help businesses understand customers? | By seeing which posts get the most likes and asking for feedback | By reading newspapers | By hiring researchers | By visiting customers' homes
+#q What is one challenge of managing social media? | It takes a lot of time and effort. | It's too expensive. | It's illegal. | Customers don't use it.
+#q What does Jennifer Wong recommend? | Focus on one or two platforms and post consistently | Use every platform | Stop using social media | Post only once a month
+#comment
+I own a small flower shop, and social media has [6] my business. Two years ago, I started posting photos of my flower arrangements on Instagram. At first, only a few friends [7] my page. But after I started posting short videos showing how I create bouquets, my followers grew quickly. Now, many customers [8] me online and visit my shop because of my posts. It does take time, so I [9] one hour every morning to social media. I agree with Jennifer Wong that it's important to focus on the platforms your customers use. For me, Instagram works best, so I don't [10] my time on other platforms.
+#b 6 | transformed | destroyed | ignored | stopped
+#b 7 | followed | blocked | deleted | hated
+#b 8 | discover | forget | avoid | ignore
+#b 9 | dedicate | refuse | lose | waste
+#b 10 | waste | save | spend | find
+
+== W1
+#title Welcoming a New Neighbour
+#info A new family has just moved into the house next to yours. They have recently arrived in Canada.
+#task Write an email to your new neighbours in about 150-200 words. Your email should do the following things:
+#point Introduce yourself and welcome them.
+#point Give some useful information about the neighbourhood.
+#point Offer your help.
+#sample
+Dear Sharma Family,
+My name is Linda Morgan, and I live in the blue house next to yours, at 18 Willow Lane, with my husband, David, and our two children, Ethan and Chloe. We wanted to warmly welcome you to the neighbourhood and to Canada! We saw the moving truck last weekend, and we're so happy to have new neighbours.
+I'd like to share some information that might be helpful. The closest grocery store is FreshMart, about a ten-minute walk away on Oak Street. Garbage and recycling are collected every Tuesday morning, so please put your bins out on Monday night. Maple Elementary School is just two blocks away, and it has a wonderful program for newcomer families. There's also a lovely park with a playground at the end of our street, where our kids love to play. The community centre on Main Street offers free English classes and many activities for families.
+Please don't hesitate to ask us for help with anything, whether it's finding a doctor, getting a library card or learning how to shovel snow in winter! We'd also love to invite you over for dinner next weekend, if you're available.
+Warm regards,
+Linda Morgan
+== W2
+#title Choosing a Way to Help the Community
+#info Your company wants employees to help the local community. Employees are asked to choose between two options.
+#optA Donate a portion of company profits to local charities.
+#optB Give each employee two paid days per year to volunteer.
+#sample
+I would choose Option B, giving each employee two paid days per year to volunteer.
+My main reason is that volunteering allows employees to make a direct, personal impact in the community. While money is important, many charities also need people to help with tasks like serving meals, tutoring children, cleaning parks and visiting seniors. When employees volunteer, they can see the difference they make, which is very rewarding.
+Second, volunteering benefits employees as well. It can reduce stress, improve mental health and help employees develop new skills, such as leadership and communication. It also gives employees a chance to bond with their co-workers outside the office, which can improve teamwork.
+Third, volunteering helps the company build stronger relationships with the community. When residents see our employees helping out, it creates a positive image of the company.
+I understand that donating money to charities is also valuable, and charities can use money to meet their most urgent needs. However, many companies already donate money, but fewer give employees time to volunteer. For these reasons, I believe paid volunteer days are the better choice.
+
+== S1
+#text A friend of yours has just moved to Canada and is preparing for their first Canadian winter. Give your friend some advice.
+#sample
+Welcome to Canada! Your first winter can be challenging, but here's some advice to help you stay warm and safe. First, buy a good winter coat, preferably a long, waterproof one that's rated for very cold temperatures. You'll also need warm boots with good grip, so you don't slip on ice. Second, dress in layers. Wear a thermal shirt, a sweater and your coat. This keeps you warmer than one thick layer. Third, don't forget a hat, gloves and a scarf. A lot of body heat is lost through your head and hands. Fourth, if you drive, put winter tires on your car and keep an emergency kit with a blanket, snacks and a shovel. Fifth, check the weather forecast every day, especially the wind chill. And finally, try to enjoy winter! Go skating, skiing or sledding. Winter is much more fun when you go outside and embrace it.
+== S2
+#text Talk about a time when you achieved an important goal. Describe what happened.
+#sample
+One of the most important goals I've achieved was becoming a Canadian citizen last year. When I moved to Canada eight years ago as an international student, I dreamed of building a life here. After finishing my studies, I found a job, and a few years later, I became a permanent resident. Then, I had to live in Canada for at least three years before applying for citizenship. I also had to pass a language test and a citizenship test about Canada's history, government and values. I studied the official guide every evening for two months, and I practised with online quizzes. When I finally received the invitation to the citizenship ceremony, I was so excited. At the ceremony, I took the Oath of Citizenship with people from many different countries. I felt so emotional and proud. My husband and children were there, cheering for me. It was a day I'll never forget.
+== S3
+#scene bg=park
+🎉 50 20 40
+🎂 50 60 34
+👨‍👩‍👧‍👦 30 50 50
+🎈 80 36 34
+#sample
+This picture shows a family celebration in a park. On the left side, there's a family with parents and children, and in the middle, there's a birthday cake on a table. At the top, there are some party decorations, and on the right side, there are colourful balloons. It looks like they're celebrating a birthday, maybe one of the children's. Everyone seems happy and excited. Overall, it looks like a fun outdoor party on a sunny day. I imagine they'll soon sing "Happy Birthday," cut the cake and play some games together in the park.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🧑 30 56 44
+🔑 46 70 22
+🚪 60 46 50
+🏠 66 40 60
+#sample
+In this picture, a man is standing outside his house, and it looks like he has dropped his keys on the ground near the door. I think he'll search his pockets and realize that his keys are missing. He might think he's locked himself out of his house and start to panic. Then, he'll probably look around and notice the keys on the ground. He'll feel relieved and pick them up. However, if the keys fell through a gap, like a drain near the door, it would be a bigger problem. In that case, he might have to call a family member who has a spare key or contact a locksmith to help him get inside. After this experience, he'll probably keep a spare key with a trusted neighbour.
+== S5
+#scenario Your city wants to celebrate diversity. Two options have been suggested. Choose the one you prefer.
+#a International Food Festival | A weekend festival where community members share food from their cultures.
+#b Language Exchange Program | A weekly program where residents teach and learn each other's languages.
+#persuade A city councillor prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why an international food festival would be popular, but I believe a language exchange program would have a more lasting impact on our community. First, a language exchange program would create ongoing connections between residents. A food festival is fun, but it only lasts one weekend, and people might not see each other again. In a weekly program, participants would meet regularly, build friendships and truly learn about each other's cultures. Second, learning a language is one of the best ways to understand another culture. Language includes values, humour and traditions that you can't learn just by eating food. Third, the program would help newcomers practise English or French, which would help them find jobs and feel more confident in their new community. At the same time, Canadian-born residents could learn new languages, which is great for their careers and personal growth. The program would also be inexpensive to run.
+== S6
+#situation Your younger sister wants to drop out of university to start her own business. Your parents are upset, and she has asked for your advice.
+#a Encourage your sister to finish university first.
+#b Support your sister's decision to start her business now.
+#sample
+Hi, Mia. Thanks for asking for my advice. I know this is a big decision, and I can see how passionate you are about your business idea. I think it's a great idea, and I believe you could be really successful. But I'd like to encourage you to finish university first. You only have one year left, and having a degree will give you a strong foundation and a backup plan if the business doesn't work out the way you hope. Many businesses take time to become profitable, and you'll be under a lot of financial pressure without a degree to fall back on. What if you started working on your business part-time while you finish your studies? You could test your idea, build a customer base and learn from the experience. Many universities also have programs that support student entrepreneurs, with mentors and even funding. That way, you could have the best of both worlds. What do you think?
+== S7
+#q Some people think that the best way to learn about a country is to visit it. Others think you can learn just as much from books, movies, and the internet. What is your opinion? Explain your reasons.
+#sample
+In my opinion, the best way to learn about a country is to visit it in person. My first reason is that visiting a country allows you to experience its culture with all your senses. You can taste the local food, hear the language, smell the markets and see how people live every day. Books and movies can describe these things, but they can't replace real experiences. Second, when you visit a country, you can talk to local people and hear their personal stories. This helps you understand their values, traditions and way of life much better than reading about them. Third, travelling often challenges our stereotypes and assumptions, which helps us become more open-minded. However, I understand that not everyone can afford to travel, and books, documentaries and the internet are excellent ways to learn before or instead of visiting. They can also provide historical and background information. But overall, I believe nothing compares to visiting a country in person.
+== S8
+#text Your friend wants to buy a good gift for their mother's sixtieth birthday. You found the gift below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🖼️ 46 50 80
+🎁 78 40 26
+#sample
+Hi, it's me! I'm at the department store, and I found what I think would be the perfect gift for your mom's sixtieth birthday. It's a digital photo frame. It has a ten-inch screen with a beautiful wooden frame, which would look lovely in her living room. The best part is that you and your family can send photos to the frame directly from your phones using an app, even if you live far away. So, whenever you take a nice photo of the grandchildren, it'll appear on her frame right away. It can also play short videos with sound. The screen is very bright and clear, and it automatically adjusts to the light in the room. It's very easy to use, so your mom won't need any technical skills. It also comes in a gift box. It's one hundred and forty-nine dollars. What do you think?

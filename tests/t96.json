@@ -1,0 +1,1253 @@
+{
+ "id": "t96",
+ "title": "Practice Test 96",
+ "speakers": {
+  "Narrator": "N",
+  "Pharmacist": "F",
+  "Victor": "M",
+  "Clara": "F",
+  "Ethan": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Rosa": "F",
+  "Jin": "M",
+  "Ali": "M",
+  "Host": "F",
+  "Megan": "F",
+  "Robert": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a pharmacist.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Pharmacist",
+        "Hi there. How can I help you?"
+       ],
+       [
+        "Victor",
+        "Hi. I've had a bad cold for three days. I have a sore throat, a runny nose, and I'm coughing a lot, especially at night."
+       ],
+       [
+        "Pharmacist",
+        "I'm sorry to hear that. Do you have a fever?"
+       ],
+       [
+        "Victor",
+        "No, I checked this morning. My temperature was normal."
+       ],
+       [
+        "Pharmacist",
+        "That's good. Are you taking any other medications right now?"
+       ],
+       [
+        "Victor",
+        "Yes, I take a pill every day for high blood pressure."
+       ],
+       [
+        "Pharmacist",
+        "Thank you for telling me. That's important, because some cold medicines can raise blood pressure. I'll recommend something that's safe for you."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long has Victor had a cold?",
+        "opts": [
+         "One week",
+         "Three days",
+         "Two weeks",
+         "One day"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When is Victor's cough worse?",
+        "opts": [
+         "Especially at night",
+         "In the morning",
+         "When he exercises",
+         "After eating"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is it important that Victor takes blood pressure medication?",
+        "opts": [
+         "Some cold medicines can raise blood pressure.",
+         "He needs a stronger medicine.",
+         "He can't take any medicine.",
+         "He should see a doctor first."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Pharmacist",
+        "For your cough, I'd suggest this cough syrup. Take one spoonful before bed. It will help you sleep better."
+       ],
+       [
+        "Victor",
+        "Great. What about my sore throat?"
+       ],
+       [
+        "Pharmacist",
+        "These throat lozenges will help. You can take one every two to three hours. Also, drink plenty of warm liquids, like tea with honey."
+       ],
+       [
+        "Victor",
+        "Okay. How long will it take to get better?"
+       ],
+       [
+        "Pharmacist",
+        "Most colds last seven to ten days. If you're not feeling better after ten days, or if you develop a high fever, you should see a doctor."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When should Victor take the cough syrup?",
+        "opts": [
+         "In the morning",
+         "After every meal",
+         "Before bed",
+         "Every two hours"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How often can Victor take the throat lozenges?",
+        "opts": [
+         "Every hour",
+         "Once a day",
+         "Twice a day",
+         "Every two to three hours"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When should Victor see a doctor?",
+        "opts": [
+         "Only if his cough stops",
+         "Tomorrow",
+         "After three days",
+         "If he's not better after ten days or has a high fever"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Victor",
+        "Thank you. How much is everything?"
+       ],
+       [
+        "Pharmacist",
+        "The cough syrup is eleven dollars, and the lozenges are six fifty, so the total is seventeen fifty before tax."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is the cough syrup?",
+        "opts": [
+         "Six fifty",
+         "Ten dollars",
+         "Seventeen fifty",
+         "Eleven dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the total before tax?",
+        "opts": [
+         "Seventeen fifty",
+         "Eleven dollars",
+         "Six fifty",
+         "Twenty dollars"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clara",
+        "Ethan, I've decided to take a year off before going to university."
+       ],
+       [
+        "Ethan",
+        "Really? What are you going to do?"
+       ],
+       [
+        "Clara",
+        "I want to travel and work in Australia. Canadians under thirty-five can get a working holiday visa there."
+       ],
+       [
+        "Ethan",
+        "That sounds amazing! What kind of work will you do?"
+       ],
+       [
+        "Clara",
+        "Maybe work at a café or on a farm. Many young travellers pick fruit during the harvest season."
+       ],
+       [
+        "Ethan",
+        "What do your parents think?"
+       ],
+       [
+        "Clara",
+        "At first, they were worried that I wouldn't go back to school. But I already have my acceptance letter, and the university allowed me to delay my start by one year."
+       ],
+       [
+        "Ethan",
+        "That's great. So you'll start university when you come back?"
+       ],
+       [
+        "Clara",
+        "Exactly. I think the experience will help me become more independent and mature."
+       ],
+       [
+        "Ethan",
+        "I'm a bit jealous! Will you write a blog about your travels?"
+       ],
+       [
+        "Clara",
+        "Yes, I'm planning to post photos and stories every week."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has Clara decided to do?",
+        "opts": [
+         "Take a year off before university",
+         "Get a full-time job",
+         "Move to Australia permanently",
+         "Start university early"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who can get a working holiday visa in Australia?",
+        "opts": [
+         "Students only",
+         "All Canadians",
+         "Canadians over twenty-five",
+         "Canadians under thirty-five"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What work might Clara do?",
+        "opts": [
+         "Work in an office",
+         "Work in a hospital",
+         "Work at a café or pick fruit on a farm",
+         "Teach English"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why were Clara's parents worried at first?",
+        "opts": [
+         "They didn't want her to work.",
+         "They thought Australia was dangerous.",
+         "They thought she wouldn't go back to school.",
+         "They thought it was too expensive."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Clara post every week?",
+        "opts": [
+         "Recipes",
+         "Videos",
+         "Photos and stories",
+         "Job reviews"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker giving a talk about composting at home.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good afternoon, everyone. I'm Daniel from the City Garden Club. Today, I'll explain how to make compost at home, which is a great way to reduce waste and create rich soil for your garden."
+       ],
+       [
+        "Speaker",
+        "Compost is made when organic materials, like food scraps and leaves, break down naturally. To make good compost, you need two types of materials: \"greens\" and \"browns.\" Greens include fruit and vegetable scraps, coffee grounds, and fresh grass. Browns include dry leaves, cardboard, and newspaper."
+       ],
+       [
+        "Speaker",
+        "A good rule is to use about three parts browns to one part greens. Too many greens can make your compost wet and smelly."
+       ],
+       [
+        "Speaker",
+        "Avoid putting meat, fish, dairy products, and oily foods in your home compost bin. These can attract animals like raccoons and rats."
+       ],
+       [
+        "Speaker",
+        "Turn your compost with a garden fork every one or two weeks to add air. This helps the materials break down faster."
+       ],
+       [
+        "Speaker",
+        "Depending on the weather, your compost should be ready in about three to six months. It will look dark and crumbly, and smell like earth."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What are \"greens\"?",
+        "opts": [
+         "Meat and fish",
+         "Fruit and vegetable scraps, coffee grounds, and fresh grass",
+         "Plastic bags",
+         "Dry leaves and cardboard"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the recommended ratio of browns to greens?",
+        "opts": [
+         "Only greens",
+         "Three parts browns to one part greens",
+         "Equal parts",
+         "One part browns to three parts greens"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What can happen if there are too many greens?",
+        "opts": [
+         "The compost can become wet and smelly.",
+         "Nothing happens.",
+         "It will be ready faster.",
+         "The compost will dry out."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why should meat and dairy be avoided?",
+        "opts": [
+         "They make the compost dry.",
+         "They can attract animals.",
+         "They're too expensive.",
+         "They don't break down."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How often should compost be turned?",
+        "opts": [
+         "Once a year",
+         "Every day",
+         "Every one or two weeks",
+         "Once a month"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How will finished compost look?",
+        "opts": [
+         "Dark and crumbly",
+         "Wet and green",
+         "Hard and smooth",
+         "Light and dusty"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A coffee shop in Winnipeg has introduced a \"pay it forward\" board, where customers can buy an extra coffee or meal for someone who can't afford it."
+       ],
+       [
+        "Reporter",
+        "When a customer pays for an extra item, a note is pinned to the board. Anyone in need can take a note and exchange it for the item at the counter, with no questions asked."
+       ],
+       [
+        "Reporter",
+        "The owner, Mark Thompson, started the idea last winter after noticing that some people experiencing homelessness were coming in to warm up but couldn't buy anything."
+       ],
+       [
+        "Reporter",
+        "Since then, customers have donated more than four thousand coffees and two thousand meals. On some days, the board is completely full of notes."
+       ],
+       [
+        "Reporter",
+        "The idea has spread to more than fifteen other cafés in Winnipeg, and Thompson says he receives messages from café owners across Canada who want to start their own boards."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What can customers do with the \"pay it forward\" board?",
+        "opts": [
+         "Leave reviews",
+         "Win prizes",
+         "Order online",
+         "Buy an extra coffee or meal for someone in need"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What do people in need do with a note?",
+        "opts": [
+         "Use it as a discount",
+         "Exchange it for the item at the counter",
+         "Keep it as a souvenir",
+         "Return it to the owner"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why did Mark Thompson start the idea?",
+        "opts": [
+         "He wanted more customers.",
+         "He won an award.",
+         "Some people experiencing homelessness couldn't buy anything.",
+         "A customer asked him to."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many coffees have customers donated?",
+        "opts": [
+         "More than forty thousand",
+         "More than four thousand",
+         "About four hundred",
+         "About two thousand"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many other cafés in Winnipeg have started the idea?",
+        "opts": [
+         "More than fifty",
+         "About five",
+         "More than fifteen",
+         "Two"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers planning a farewell party for a colleague.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rosa",
+        "As you know, Daniel is moving to Toronto at the end of the month. We should organize a farewell party for him."
+       ],
+       [
+        "Jin",
+        "Definitely. He's been with the company for eight years. Everyone loves him."
+       ],
+       [
+        "Ali",
+        "Where should we have it? In the office or at a restaurant?"
+       ],
+       [
+        "Rosa",
+        "A restaurant would be nicer. How about that Italian place across the street? He goes there for lunch all the time."
+       ],
+       [
+        "Jin",
+        "Good idea. They have a private room that holds about thirty people."
+       ],
+       [
+        "Ali",
+        "When should we have it? Daniel's last day is Friday the twenty-eighth."
+       ],
+       [
+        "Rosa",
+        "Let's do it on Thursday the twenty-seventh, after work. On his last day, he might be busy packing."
+       ],
+       [
+        "Jin",
+        "Should we get him a gift?"
+       ],
+       [
+        "Ali",
+        "Everyone could contribute twenty dollars. We could buy him a nice leather bag for his new job."
+       ],
+       [
+        "Rosa",
+        "That's perfect. He's been using the same old backpack for years."
+       ],
+       [
+        "Jin",
+        "We could also make a card for everyone to sign."
+       ],
+       [
+        "Ali",
+        "I'll collect the money and buy the bag."
+       ],
+       [
+        "Rosa",
+        "I'll call the restaurant to book the private room."
+       ],
+       [
+        "Jin",
+        "And I'll make the card and pass it around the office."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where is Daniel moving?",
+        "opts": [
+         "Toronto",
+         "Calgary",
+         "Montreal",
+         "Vancouver"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long has Daniel been with the company?",
+        "opts": [
+         "Two years",
+         "Five years",
+         "Eight years",
+         "Ten years"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Rosa suggest the Italian restaurant?",
+        "opts": [
+         "Daniel goes there for lunch all the time.",
+         "It has the best reviews.",
+         "It's near Daniel's home.",
+         "It's the cheapest option."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many people does the private room hold?",
+        "opts": [
+         "About ten",
+         "About twenty",
+         "About thirty",
+         "About fifty"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When will the party be?",
+        "opts": [
+         "Saturday evening",
+         "Monday morning",
+         "Friday the twenty-eighth",
+         "Thursday the twenty-seventh after work"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much will each person contribute?",
+        "opts": [
+         "Fifty dollars",
+         "Twenty dollars",
+         "Ten dollars",
+         "Thirty dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What gift will they buy?",
+        "opts": [
+         "A plane ticket",
+         "A book",
+         "A leather bag",
+         "A watch"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Jin do?",
+        "opts": [
+         "Make the card and pass it around",
+         "Book the restaurant",
+         "Collect the money",
+         "Buy the bag"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether cities should ban gas-powered leaf blowers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Several cities in North America have banned gas-powered leaf blowers. Should Canadian cities do the same? I'm joined by Megan Hall, who leads a neighbourhood environmental group, and Robert Klein, who owns a landscaping company."
+       ],
+       [
+        "Megan",
+        "Gas-powered leaf blowers are extremely loud and polluting. Using one for just one hour can produce as much pollution as driving a car for hundreds of kilometres. The noise is also a problem for people who work from home, young children, and seniors."
+       ],
+       [
+        "Robert",
+        "I understand those concerns. But for landscaping companies like mine, gas-powered blowers are essential. They're powerful and allow us to clean large areas quickly. Battery-powered blowers aren't as strong, and their batteries don't last long enough for a full workday."
+       ],
+       [
+        "Megan",
+        "Battery technology has improved a lot. Some cities that banned gas blowers have given businesses grants to help them switch to electric equipment."
+       ],
+       [
+        "Robert",
+        "Grants would definitely help. Electric equipment is still expensive, and I'd need to buy many extra batteries for my workers."
+       ],
+       [
+        "Megan",
+        "Another option would be to phase out gas blowers over several years, so businesses have time to adjust."
+       ],
+       [
+        "Robert",
+        "That would be much more reasonable. A sudden ban would hurt small businesses like mine."
+       ],
+       [
+        "Megan",
+        "I agree. The goal is to reduce noise and pollution, not to put people out of business."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Megan say about using a gas leaf blower for one hour?",
+        "opts": [
+         "It's better than raking.",
+         "It uses very little fuel.",
+         "It can produce as much pollution as driving hundreds of kilometres.",
+         "It's quieter than a car."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who does Megan say is bothered by the noise?",
+        "opts": [
+         "Only landscapers",
+         "Only dog owners",
+         "Tourists",
+         "People working from home, young children, and seniors"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does Robert say gas-powered blowers are essential?",
+        "opts": [
+         "They're quieter.",
+         "They're powerful and clean large areas quickly.",
+         "Customers prefer them.",
+         "They're cheaper to buy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What problem does Robert mention with battery-powered blowers?",
+        "opts": [
+         "They're too loud.",
+         "Batteries don't last long enough for a full workday.",
+         "They break easily.",
+         "They're too heavy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What have some cities given businesses?",
+        "opts": [
+         "Free gas",
+         "Grants to help them switch to electric equipment",
+         "Tax increases",
+         "New trucks"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Robert think is more reasonable?",
+        "opts": [
+         "Phasing out gas blowers over several years",
+         "An immediate ban",
+         "Banning electric blowers",
+         "No changes at all"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Customers,",
+    "We are excited to announce that FreshMart's online grocery delivery service is now available in your neighbourhood!",
+    "Ordering is easy. Visit freshmart.ca or download our app, choose your groceries, and select a delivery time that works for you. Deliveries are available seven days a week, between 8:00 a.m. and 9:00 p.m., in two-hour time slots.",
+    "Delivery is free for orders over seventy-five dollars. For smaller orders, there is a delivery fee of six dollars and ninety-nine cents.",
+    "Our trained shoppers carefully choose the freshest products for you. If an item is out of stock, we'll replace it with a similar product, unless you choose \"no substitutions\" when you place your order.",
+    "Frozen and refrigerated items are delivered in insulated bags to keep them cold. If you're not home at the time of delivery, our driver will leave your groceries at your door, but please note that we can't leave items containing alcohol without checking ID.",
+    "As a special welcome offer, use the code WELCOME10 to get ten dollars off your first order.",
+    "FreshMart"
+   ],
+   "resp": [
+    "Dear FreshMart,",
+    "I just placed my first order using your new delivery service, and I'd like to [7] you for making grocery shopping so much easier. As a busy parent of three young children, this service will save me a lot of [8].",
+    "However, I have a question. My youngest daughter has a serious nut allergy, so I need to be very [9] about the products I buy. If an item is out of stock, I'm worried that the substitute product might contain nuts. Is there a way to choose substitutions [10]?",
+    "Also, I live in an apartment building with a locked front door. Will the driver be able to [11] me when they arrive?",
+    "Thank you,",
+    "Angela Moore"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce a store closure",
+      "To advertise a new store",
+      "To ask for customer feedback",
+      "To announce a new grocery delivery service"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When are deliveries available?",
+     "opts": [
+      "Only on weekends",
+      "Only on weekdays",
+      "Twenty-four hours a day",
+      "Seven days a week, from 8:00 a.m. to 9:00 p.m."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When is delivery free?",
+     "opts": [
+      "Never",
+      "For all orders",
+      "For orders over seventy-five dollars",
+      "For first orders only"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What happens if an item is out of stock?",
+     "opts": [
+      "It will be delivered later.",
+      "It will be replaced with a similar product, unless chosen otherwise.",
+      "The order will be cancelled.",
+      "The customer will be charged extra."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What items can't be left at the door without checking ID?",
+     "opts": [
+      "Items containing alcohol",
+      "Frozen food",
+      "Fresh fruit",
+      "Medicine"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does the code WELCOME10 give?",
+     "opts": [
+      "Ten dollars off the first order",
+      "Ten percent off",
+      "Free delivery forever",
+      "A free gift"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "pay",
+      "ask",
+      "blame",
+      "thank"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "space",
+      "food",
+      "time",
+      "money"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "careful",
+      "happy",
+      "relaxed",
+      "quick"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "myself",
+      "never",
+      "twice",
+      "quickly"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "find",
+      "lock",
+      "call",
+      "open"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Harbour City Aquarium — Visitor Info</h3>\n<table><tr><th>Ticket</th><th>Price</th></tr>\n<tr><td>Adult</td><td>$38</td></tr>\n<tr><td>Senior (65+)</td><td>$30</td></tr>\n<tr><td>Child (3–12)</td><td>$22</td></tr>\n<tr><td>Annual Pass (adult)</td><td>$95</td></tr>\n</table><p>Open 9:30 a.m.–6 p.m. daily. Sea otter feeding: 11 a.m. &amp; 3 p.m. Shark talk: 1 p.m.<br>Timed-entry tickets must be booked online. Strollers welcome; no flash photography.</p></div>",
+   "email": [
+    "Hi Jamie,",
+    "I'm planning to take my nephews to the aquarium on Saturday. Since the tickets are timed, I need to book [1].",
+    "For me, a ticket is $38, and for the boys, who are eight and ten, it's [2] each.",
+    "I want them to see the [3] at 11 a.m., because they love otters.",
+    "After lunch, we could go to the shark talk at [4].",
+    "I'm also thinking about getting an [5], because it's only $95 and I'd like to go several times this year.",
+    "Talk soon,",
+    "Chris"
+   ],
+   "qs": [
+    {
+     "q": "What time does the aquarium close?",
+     "opts": [
+      "8 p.m.",
+      "6 p.m.",
+      "5 p.m.",
+      "9:30 p.m."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How much is a senior ticket?",
+     "opts": [
+      "$30",
+      "$38",
+      "$95",
+      "$22"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is not allowed in the aquarium?",
+     "opts": [
+      "Cameras",
+      "Children",
+      "Flash photography",
+      "Strollers"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "online",
+      "at the door",
+      "in person",
+      "by phone"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "free",
+      "$38",
+      "$22",
+      "$30"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "penguin show",
+      "sea otter feeding",
+      "dolphin show",
+      "shark talk"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "11 a.m.",
+      "1 p.m.",
+      "3 p.m.",
+      "6 p.m."
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "annual pass",
+      "child ticket",
+      "family pass",
+      "senior ticket"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Great Lakes are a group of five large freshwater lakes located on the border between Canada and the United States. They are Lake Superior, Lake Michigan, Lake Huron, Lake Erie, and Lake Ontario.",
+    "B. Together, the Great Lakes contain about twenty percent of the world's surface fresh water. Lake Superior is the largest freshwater lake in the world by surface area, and it's so big that it has waves as high as some ocean waves during storms.",
+    "C. The Great Lakes are very important for the economy. Ships use the lakes and the St. Lawrence River to transport goods, such as grain, iron, and coal, between the middle of North America and the Atlantic Ocean.",
+    "D. However, the lakes face several environmental problems. Pollution from farms and cities, plastic waste, and invasive species, like zebra mussels, have harmed water quality and wildlife. Governments in both countries are working together to protect the lakes."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Ships transport goods like grain and iron.",
+     "ans": "C"
+    },
+    {
+     "s": "Zebra mussels are an invasive species.",
+     "ans": "D"
+    },
+    {
+     "s": "Lake Superior can have waves as high as ocean waves.",
+     "ans": "B"
+    },
+    {
+     "s": "There are five Great Lakes.",
+     "ans": "A"
+    },
+    {
+     "s": "They contain about twenty percent of the world's surface fresh water.",
+     "ans": "B"
+    },
+    {
+     "s": "Governments in both countries work together to protect the lakes.",
+     "ans": "D"
+    },
+    {
+     "s": "Ships use the St. Lawrence River to reach the Atlantic Ocean.",
+     "ans": "C"
+    },
+    {
+     "s": "The lakes are on the border between Canada and the United States.",
+     "ans": "A"
+    },
+    {
+     "s": "The Great Lakes are salt water lakes.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Workplaces Offer Unlimited Vacation?",
+    "Some companies, especially in the technology industry, have introduced \"unlimited vacation\" policies. Instead of having a fixed number of vacation days, employees can take as much time off as they want, as long as they finish their work and their manager approves.",
+    "Supporters say unlimited vacation shows that companies trust their employees. It can improve employee happiness and help companies attract talented workers. Employees can take time off when they really need it, for example, to care for a sick family member or attend an important event.",
+    "However, research has found that employees with unlimited vacation often take fewer days off than those with a fixed number of days. Without a clear limit, many people feel guilty about taking time off or worry that it will affect their chances of promotion.",
+    "Another concern is that when employees leave the company, they don't receive payment for unused vacation days, which they would get with a traditional policy.",
+    "\"Unlimited vacation can work well, but only if managers encourage employees to use it,\" says workplace researcher Dr. Paul Simmons. \"Some companies now set a minimum number of vacation days that employees must take.\""
+   ],
+   "comment": [
+    "My company introduced unlimited vacation two years ago. At first, I was very [6], but in the first year, I only took six days off, much [7] than before! I felt guilty asking for time off when my co-workers weren't taking any. Last year, our manager [8] everyone to take at least fifteen days, and she took a long vacation herself. That made a big [9]. Now I feel much more comfortable taking a break when I need one. I think the policy can work, but only if managers set a good [10]."
+   ],
+   "qs": [
+    {
+     "q": "What is an unlimited vacation policy?",
+     "opts": [
+      "Employees can take as much time off as they want with approval",
+      "Employees get no vacation",
+      "Employees must work every day",
+      "Employees get one month off every year"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What do supporters say unlimited vacation shows?",
+     "opts": [
+      "Companies don't care.",
+      "Companies want to save money.",
+      "Companies trust their employees.",
+      "Employees work less."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What has research found?",
+     "opts": [
+      "Employees are less productive.",
+      "Employees with unlimited vacation often take fewer days off.",
+      "Employees quit more often.",
+      "Employees take too many days off."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why do some people feel uncomfortable taking time off?",
+     "opts": [
+      "They feel guilty or worry about promotion.",
+      "They don't like vacations.",
+      "They can't afford to travel.",
+      "Their managers forbid it."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What do some companies now set?",
+     "opts": [
+      "No vacation days",
+      "A minimum number of vacation days",
+      "A maximum number of vacation days",
+      "Longer working hours"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "angry",
+      "worried",
+      "bored",
+      "excited"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "better",
+      "longer",
+      "fewer",
+      "more"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "forbade",
+      "forced",
+      "prevented",
+      "encouraged"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "problem",
+      "difference",
+      "mistake",
+      "noise"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "example",
+      "time",
+      "price",
+      "rule"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your purchase.",
+    "Describe the problems with the phone.",
+    "Say what you want the store to do."
+   ],
+   "title": "Problem with a New Phone",
+   "info": "You bought a new smartphone from an electronics store two weeks ago. Since then, it has had several problems.",
+   "task": "Write an email to the store's customer service department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service,\nI am writing about a smartphone I bought at your store on Granville Street on September 5. It is a Nova X12, in black, with 256 GB of storage, and I paid $1,049 plus tax. My receipt number is GS-77421.\nUnfortunately, the phone has had several problems since I bought it. First, the battery drains very quickly. Even when I'm not using it much, it goes from fully charged to almost empty in about six hours. Second, the phone often freezes and restarts by itself, sometimes in the middle of phone calls. Third, the camera app frequently closes without warning, which means I've missed taking photos at my niece's birthday party. I've already tried restarting the phone and updating the software, as suggested on the manufacturer's website, but nothing has helped.\nSince the phone is still within your thirty-day return period, I would like to exchange it for a new phone of the same model. If that's not possible, I would like a full refund. I rely on my phone for work, so I would appreciate it if this could be resolved as soon as possible.\nSincerely,\nBrian Foster"
+  },
+  "t2": {
+   "title": "Choosing a Way to Celebrate a Milestone",
+   "info": "Your city is celebrating its 150th anniversary. Residents are asked to choose how the city should celebrate.",
+   "options": [
+    "Build a permanent monument in the city centre.",
+    "Hold a week-long festival with concerts, food, and events."
+   ],
+   "sample": "I would choose Option B, a week-long festival with concerts, food, and events.\nMy main reason is that a festival would bring the whole community together to celebrate. Residents of all ages and backgrounds could take part, enjoy music and food, and share the experience with their neighbours, friends and family. A monument is something people look at, but a festival is something people participate in and remember.\nSecond, a festival would support local businesses and artists. Restaurants, food trucks, musicians and craft vendors could take part, which would bring money into the local economy. It would also attract visitors from other cities, which would benefit hotels and shops.\nThird, a festival could celebrate the city's history and diverse cultures through different events, such as historical exhibits, cultural performances and food from around the world.\nI understand that a monument would be permanent and could remind future generations of this important anniversary. However, monuments can be very expensive to build, and many people walk past them without paying attention. For these reasons, I believe a week-long festival would be a better way to celebrate."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is planning to start their own small business. Give your friend some advice.",
+   "sample": "That's exciting! Starting your own business is a big step, so here's some advice. First, do your research. Find out if there are enough customers who need your product or service, and learn about your competitors. Second, write a business plan. It should include your goals, your target customers, how much money you'll need and how you'll make a profit. Third, start small and keep your costs low at the beginning. You don't need a fancy office right away. Fourth, keep your business and personal finances separate, and keep all your receipts. It will make taxes much easier. Fifth, use social media to promote your business. It's free and can help you reach many customers. And finally, don't be afraid to ask for help. There are free business advisors at community centres, and other business owners can share their experiences. Be patient, because success takes time."
+  },
+  "t2": {
+   "text": "Talk about a time when you went to an interesting event. Describe what happened.",
+   "sample": "Last summer, I went to a hot air balloon festival with my family, and it was one of the most amazing events I've ever attended. The festival was held in a large field outside the city, and we arrived very early in the morning, at about six a.m., because that's when the balloons take off. When we got there, dozens of colourful balloons were lying on the grass, and the crews were filling them with hot air. Slowly, the balloons started to rise, and soon, the sky was full of balloons of all shapes and colours. Some looked like animals, and one even looked like a giant birthday cake! My children were so excited. Later, we took a short balloon ride ourselves, and the view from above was breathtaking. We could see the river, farms and even the city in the distance. It was an unforgettable experience."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🚴",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🚴‍♀️",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🏞️",
+      "x": 70.0,
+      "y": 30.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🦌",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows two people cycling in a park or a nature area. On the left side and in the middle, there's a man and a woman riding bicycles. In the background, there's a beautiful landscape, maybe with mountains and a lake, and on the right side, there's a deer. It looks like they're enjoying a bike ride on a trail. They might be a couple or friends spending a day outdoors. Both of them seem to be enjoying the exercise and the fresh air. I imagine they might stop to take a photo of the deer before continuing their ride."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🧑",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🧂",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🍲",
+      "x": 50.0,
+      "y": 50.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "👵",
+      "x": 76.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a young man is cooking a pot of soup in the kitchen, and he's holding a salt shaker. On the right side, there's an older woman, maybe his grandmother, who seems to be watching him. I think the young man will add too much salt to the soup, because the lid of the salt shaker might fall off. His grandmother will probably laugh and come over to help him. She might suggest adding some potatoes or water to make the soup less salty. Then, they'll probably cook together, and she'll teach him her special family recipe. In the end, they'll sit down together to enjoy the soup, and the young man will learn a valuable cooking lesson."
+  },
+  "t5": {
+   "scenario": "Your community wants to help newcomers feel welcome. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Welcome Buddy Program",
+    "desc": "Volunteers are paired with newcomer families to help them settle in."
+   },
+   "b": {
+    "name": "Cultural Festival",
+    "desc": "An annual festival celebrating the cultures of community members."
+   },
+   "persuade": "Your neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a cultural festival would be wonderful, but I believe a welcome buddy program would be much more helpful for newcomers. First, newcomers face many practical challenges when they arrive, such as finding housing, registering their children for school, opening a bank account and understanding how public transit works. A buddy could guide them through these tasks and answer their questions. A festival is fun, but it only happens once a year and doesn't help with these daily challenges. Second, a buddy program would create real, lasting friendships. Newcomers often feel lonely and isolated, especially in the first year. Having a local friend who checks in regularly can make a huge difference to their mental health and sense of belonging. Third, a buddy program is low-cost, because it relies on volunteers, while a festival requires a large budget. We could still hold a cultural celebration in the future."
+  },
+  "t6": {
+   "situation": "Your friend has been feeling very stressed at work and wants to quit their job without having another one lined up.",
+   "a": "Encourage your friend to stay until they find a new job.",
+   "b": "Support your friend's decision to quit now.",
+   "sample": "Hi, Jason. I can tell that you've been really stressed lately, and I'm sorry you're going through this. Your health is very important, and I understand why you want to leave. But I'm a little worried about you quitting before you have another job. Finding a new job can sometimes take several months, and without an income, you might feel even more stressed about paying rent and bills. What if you started looking for a new job now, while you're still working? You could update your resume this weekend, and I'd be happy to help you. In the meantime, maybe you could talk to your manager about reducing your workload, or take a few days of vacation to rest. You could also talk to a counsellor through your company's employee assistance program. That way, you'd have more security when you leave. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think that high school students should be required to do community service. Others think it should be voluntary. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, high school students should be required to do some community service. My first reason is that community service teaches students important values, such as responsibility, kindness and empathy. By helping others, like seniors, children or people in need, students learn to understand different people's experiences. Second, community service helps students develop useful skills, such as teamwork, communication and problem-solving, which will help them in their future careers. It also gives them experience they can put on their resumes and university applications. Third, many students might never try volunteering if it weren't required, but once they try it, they often discover that they enjoy it. However, I understand that some students have busy schedules with part-time jobs or family responsibilities. So, I think the requirement should be reasonable, maybe forty hours over four years, and students should be able to choose the type of service they do."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good rice cooker. You found the rice cooker below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🍚",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "⏲️",
+      "x": 78.0,
+      "y": 36.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the kitchen store, and I found a rice cooker that I think you'd love. It's a medium-sized rice cooker that can make up to ten cups of rice, which is perfect for your family. It's white with a stainless steel lid, and it looks very modern. It has a digital display with different settings for white rice, brown rice, sushi rice and even porridge. There's also a steam basket on top, so you can steam vegetables or fish at the same time as cooking the rice. The best feature is the timer, so you can set it in the morning and the rice will be ready when you get home from work. It also has a \"keep warm\" function that keeps the rice warm for up to twelve hours. The inner pot is non-stick and easy to clean. It's one hundred and thirty-nine dollars. What do you think?"
+  }
+ }
+}
