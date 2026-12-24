@@ -1,0 +1,289 @@
+@title Practice Test 90
+@speakers Narrator:N Agent:F Marco:M Alice:F Tim:M Speaker:M Reporter:F Jade:F Ben:M Lucy:F Host:M Monica:F Steve:M
+
+== L1
+#ctx You will hear a conversation between a man and an agent at a car rental counter.
+#sec
+Agent: Good afternoon. Welcome to Coastline Car Rentals. Do you have a reservation?
+Marco: Yes, I booked a compact car online for five days. The name is Marco Silva.
+Agent: Let me check. Yes, I see your reservation. A compact car from today until Sunday. Could I see your driver's licence and a credit card, please?
+Marco: Here you go.
+Agent: Thank you. Would you like to add insurance? Our full coverage is twenty-five dollars a day.
+Marco: My credit card already includes rental car insurance, so I don't think I need it.
+Agent: That's fine. Just make sure your credit card covers the type of vehicle you're renting.
+#q How long did Marco book the car for? | Five days | Three days | One week | Two days
+#q! What kind of car did Marco book? | A compact car | An SUV | A van | A luxury car
+#q Why doesn't Marco want to buy insurance? | His credit card already includes rental car insurance. | It's too expensive. | He's a very careful driver. | He doesn't need a car for long.
+#sec
+Marco: Actually, I'm going to be driving in the mountains, and the weather forecast says it might snow. Is a compact car okay?
+Agent: For mountain driving in snow, I'd recommend upgrading to an SUV with all-wheel drive. It's an extra fifteen dollars a day.
+Marco: That sounds safer. Does it have winter tires?
+Agent: Yes, all our vehicles have winter tires from October to April, as required on many mountain highways in British Columbia.
+Marco: Great. I'll take the SUV.
+#q Where will Marco be driving? | In the mountains | In the city | Along the coast | In the desert
+#q How much extra does the SUV cost? | Fifteen dollars a day | Twenty-five dollars a day | Fifty dollars a day | Five dollars a day
+#q When do the vehicles have winter tires? | From October to April | All year | Only in January | From November to March
+#sec
+Agent: Your SUV has a full tank of gas. Please return it full, or we'll charge you for refuelling at a higher price.
+Marco: Understood. And what time should I return it on Sunday?
+Agent: By five p.m. If you're late, there's an extra charge for each hour.
+#q What should Marco do before returning the car? | Fill up the gas tank | Wash the car | Clean the inside | Check the tires
+#q When should Marco return the car on Sunday? | By five p.m. | By noon | By nine a.m. | By midnight
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Alice: Tim, are you okay? You look exhausted.
+Tim: I am. My new baby daughter isn't sleeping well at night, so I'm only getting about four hours of sleep.
+Alice: Oh, congratulations on your baby! But that sounds really tough.
+Tim: Thanks. She's wonderful, but I'm struggling to concentrate at work.
+Alice: Have you talked to our manager? The company has a parental leave policy.
+Tim: I took two weeks off when she was born, but I didn't know I could take more.
+Alice: You can take up to several months of parental leave, and the government provides benefits during that time. My husband took four months off when our son was born.
+Tim: Really? That would be amazing. I'd love to spend more time with her.
+Alice: You should also ask about flexible hours. Maybe you could start later in the morning for a few weeks.
+Tim: Thanks, Alice. I'll talk to our manager this afternoon.
+#q Why is Tim exhausted? | His baby daughter isn't sleeping well. | He works two jobs. | He's sick. | He moved to a new house.
+#q How much sleep is Tim getting? | About four hours | About six hours | About two hours | About eight hours
+#q! How much time off did Tim take when his daughter was born? | Two weeks | Four months | One month | Two days
+#q How long did Alice's husband take off? | Four months | Two weeks | One year | Six months
+#q What will Tim do this afternoon? | Talk to his manager | Go home early | Take a nap | Call his wife
+
+== L3
+#ctx You will hear a guide speaking to visitors at a historic site.
+Speaker: Good morning, and welcome to Fort Louisbourg in Nova Scotia! I'm Pierre, and I'll be your guide today. This is one of the largest historical reconstructions in North America.
+Speaker: The original fortress was built by the French in the early 1700s. At its peak, it was a busy town with about five thousand people, including soldiers, merchants, fishermen, and their families.
+Speaker: The fortress was attacked twice by the British, and it was finally destroyed in the 1760s. For almost two hundred years, it was mostly ruins.
+Speaker: In the 1960s, the Canadian government began rebuilding about one quarter of the original town. Today, you can explore houses, shops, and military buildings that look just like they did in 1744.
+Speaker: During your visit, you'll meet actors dressed in historical costumes. They'll show you how people cooked, made clothes, and lived in the 1700s. You can even taste bread baked using the same methods as back then.
+Speaker: Please wear comfortable shoes, as there's a lot of walking, and the paths are made of stone.
+#q Who built the original fortress? | The French | The British | The Spanish | The Dutch
+#q How many people lived there at its peak? | About five thousand | About five hundred | About fifty thousand | About one thousand
+#q! What happened to the fortress in the 1760s? | It was destroyed. | It was expanded. | It became a museum. | It was sold.
+#q How much of the original town was rebuilt? | About one quarter | About half | All of it | About ten percent
+#q What will visitors see actors doing? | Showing how people lived in the 1700s | Performing a play | Selling souvenirs | Leading a parade
+#q Why should visitors wear comfortable shoes? | There's a lot of walking on stone paths. | It's cold outside. | The fort is on a hill. | There's a hiking trail.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A town in northern Ontario is offering newcomers a unique deal to help grow its population: free land to build a home.
+Reporter: The town of Kirkland Lake has struggled with a declining population for many years, as young people moved to larger cities. Now, the town is giving away twenty plots of land to people who agree to build a house and live there for at least five years.
+Reporter: Applicants must have a plan to build within two years and prove that they can afford the construction costs. They must also agree to make the town their main residence.
+Reporter: Town officials say they've already received over one thousand applications from across Canada and around the world. Many applicants say they're attracted by the lower cost of living, the peaceful lifestyle, and the beautiful natural surroundings.
+Reporter: The town hopes the program will bring new families, workers, and businesses to the area.
+#q What is the town offering newcomers? | Free land to build a home | Free houses | Free rent for one year | Free job training
+#q Why has the town's population declined? | Young people moved to larger cities. | Factories closed. | The weather is too cold. | Houses are too expensive.
+#q! How long must people live in the town? | At least five years | At least two years | At least ten years | At least one year
+#q How many applications has the town received? | Over one thousand | About twenty | About five hundred | Over ten thousand
+#q What attracts many applicants? | Lower cost of living and a peaceful lifestyle | High salaries | Big shopping malls | Warm weather
+
+== L5
+#ctx You will hear three friends planning a weekend at a cabin.
+Jade: So, I booked the cabin by the lake for the long weekend in August. It sleeps up to six people.
+Ben: That's awesome! Who else is coming?
+Jade: So far, it's just the three of us and my cousin Mia. We could invite two more people.
+Lucy: What about Sam and his girlfriend? They love camping and the outdoors.
+Ben: Good idea. Sam's also a great cook.
+Jade: How much is it for the weekend?
+Lucy: You booked it, Jade. How much did it cost?
+Jade: Six hundred dollars for three nights. If there are six of us, that's one hundred dollars each.
+Ben: Not bad. Does the cabin have a kitchen?
+Jade: Yes, it has a full kitchen and a barbecue. There's also a canoe and two kayaks we can use for free.
+Lucy: Amazing! I'll bring my fishing rod. Maybe we can catch some fish for dinner.
+Ben: I'll make a shopping list for food. Let's plan meals so we don't buy too much.
+Jade: Great. And I'll send everyone the address and directions. It's about a three-hour drive.
+Lucy: I can drive. My car fits five people.
+#q How many people can the cabin sleep? | Up to six | Up to four | Up to eight | Up to ten
+#q! Who does Lucy suggest inviting? | Sam and his girlfriend | Mia and her brother | Ben's parents | Jade's co-workers
+#q How much will each person pay if there are six people? | One hundred dollars | Six hundred dollars | Two hundred dollars | Fifty dollars
+#q How many nights will they stay? | Three | Two | Four | One
+#q What can they use for free at the cabin? | A canoe and two kayaks | Bicycles | A boat with a motor | Fishing rods
+#q What will Lucy bring? | Her fishing rod | Food | A tent | A barbecue
+#q What will Ben do? | Make a shopping list | Book the cabin | Drive | Send directions
+#q How far is the cabin? | About a three-hour drive | About a one-hour drive | About a five-hour drive | About thirty minutes
+
+== L6
+#ctx You will hear a discussion on a radio program about whether university should be free in Canada.
+Host: University tuition in Canada has increased a lot over the past few decades. Should university be free? I'm joined by Monica Hayes, a student leader, and Steve Graham, an economist.
+Monica: Many students graduate with tens of thousands of dollars in student debt. This debt affects their lives for years. They delay buying homes, starting families, or starting businesses. Free tuition would give everyone an equal chance to get an education, regardless of their family's income.
+Steve: I agree that education is important. But making university free would be very expensive for taxpayers. It would cost billions of dollars every year.
+Monica: Other countries, like Germany and Norway, offer free or very low-cost university education. Their economies are strong, and they believe education is an investment in the future.
+Steve: That's true, but those countries also have much higher taxes. Also, free tuition mostly benefits students from wealthier families, who are more likely to attend university anyway.
+Monica: That's why it should be combined with more support for low-income students, like grants for living expenses.
+Steve: I'd prefer a system where tuition is free for low- and middle-income students, while wealthier families still pay. That way, the money goes to those who need it most.
+Monica: That would be a good start.
+#q! What problem does Monica mention? | Many students graduate with large student debt. | There are too few universities. | Professors are paid too little. | Classes are too large.
+#q How does student debt affect graduates, according to Monica? | They delay buying homes, starting families, or businesses. | They travel more. | They study longer. | They move abroad.
+#q What is Steve's main concern about free tuition? | It would be very expensive for taxpayers. | Universities would close. | Students would not study hard. | Fewer people would go to university.
+#q Which countries does Monica mention? | Germany and Norway | France and Spain | Japan and Korea | Sweden and Italy
+#q Who does Steve say mostly benefits from free tuition? | Students from wealthier families | Low-income students | International students | Older students
+#q What system does Steve prefer? | Free tuition for low- and middle-income students | Free tuition for everyone | Higher tuition for everyone | No government funding
+
+== R1
+#passage
+Dear Parents,
+We're excited to welcome your child to Sunny Days Summer Camp! Our camp runs from July 7 to August 15, Monday to Friday, from 9:00 a.m. to 4:00 p.m. Early drop-off starting at 7:30 a.m. and late pick-up until 6:00 p.m. are available for an extra fee of thirty dollars per week.
+Each day, campers will enjoy a variety of activities, including swimming, arts and crafts, sports, and nature hikes. Every Friday, we'll have a special theme day, such as superhero day or beach day.
+Please send your child with a backpack containing a packed lunch, two snacks, a refillable water bottle, sunscreen, a hat, and a swimsuit with a towel. Please label all items with your child's name. Note that our camp is nut-free, so please do not send any food containing nuts.
+For safety reasons, only parents or guardians listed on the registration form can pick up children. If someone else will be picking up your child, please inform us in writing in advance. They will need to show photo ID.
+If your child will be absent, please call the camp office before 9:00 a.m.
+We look forward to a fun and safe summer!
+Sunny Days Summer Camp
+#q What is the main purpose of the letter? | To give parents information about summer camp | To ask parents to volunteer | To announce camp is cancelled | To advertise a new school
+#q How much is early drop-off and late pick-up? | Thirty dollars per week | Thirty dollars per day | Free | Seven dollars per hour
+#q What happens every Friday? | A special theme day | A field trip | A parents' visit | No camp
+#q What food is not allowed at the camp? | Food containing nuts | Sandwiches | Fruit | Cookies
+#q What must someone not on the registration form do to pick up a child? | Show photo ID, with written notice from the parents | Call the camp | Sign a form only | Nothing
+#q What should parents do if their child will be absent? | Call the camp office before 9:00 a.m. | Send an email after camp | Tell the counsellor the next day | Nothing
+#resp
+Dear Sunny Days Summer Camp,
+Thank you for the [7] about camp. My son, Ethan, is very excited to join.
+I have a few questions. Ethan has a serious [8] to eggs, so I'm a little worried about lunchtime. Are the counsellors trained to [9] an allergic reaction? He carries an EpiPen in his backpack.
+Also, my mother will be [10] Ethan up on Wednesdays, since I work late that day. I'll send a written note with her name, as you requested.
+Finally, Ethan is a [11] swimmer. Will there be lifeguards at the pool during swimming time?
+Thank you,
+Grace Turner
+#b 7 | information | invitation | payment | complaint
+#b 8 | allergy | interest | love | fear
+#b 9 | respond to | ignore | cause | cook
+#b 10 | picking | dropping | waking | calling
+#b 11 | beginner | professional | fast | strong
+
+== R2
+#diagram
+<div class="dg"><h3>Ridgeview Ski Resort — Lift Tickets</h3>
+<table><tr><th>Ticket</th><th>Adult</th><th>Youth (13–18)</th><th>Child (6–12)</th></tr>
+<tr><td>Full day</td><td>$89</td><td>$69</td><td>$45</td></tr>
+<tr><td>Half day (from 12:30)</td><td>$65</td><td>$50</td><td>$32</td></tr>
+<tr><td>Night skiing (4–9 p.m.)</td><td>$39</td><td>$30</td><td>$22</td></tr>
+</table><p>Children 5 and under ski free. Equipment rental: $45/day (skis or snowboard).<br>Beginner lessons daily at 10 a.m. and 1 p.m. ($55, 90 minutes). Buy online and save 10%.</p></div>
+#email
+Hi Leo,
+Let's take the kids skiing next Saturday! If we arrive in the afternoon, we can buy a [1] ticket, which starts at 12:30.
+For adults, it's [2], and for Emma, who's ten, it's $32.
+Since the kids have never skied, they could take a beginner lesson at [3].
+Each lesson lasts [4].
+And if we buy the tickets [5], we'll save 10%.
+Talk soon,
+Nina
+#b 1 | half day | full day | night skiing | season
+#b 2 | $65 | $89 | $39 | $50
+#b 3 | 1 p.m. | 10 a.m. | 4 p.m. | noon
+#b 4 | 90 minutes | 60 minutes | two hours | 45 minutes
+#b 5 | online | at the resort | in advance by phone | at a store
+#q How much does equipment rental cost? | $45 per day | $55 per day | $89 per day | Free
+#q What are the hours for night skiing? | 4 to 9 p.m. | 6 to 11 p.m. | 12:30 to 9 p.m. | 5 to 10 p.m.
+#q Who skis for free? | Children 5 and under | Children 6 to 12 | Seniors | Youth
+
+== R3
+#passage
+A. Maple syrup is one of Canada's most famous products, and Canada produces about seventy-five percent of the world's supply. Most of it comes from the province of Quebec.
+B. In 2012, a large amount of maple syrup was stolen from a warehouse in Quebec. Thieves stole about three thousand tonnes of syrup, worth nearly nineteen million dollars. It became known as "the great maple syrup heist."
+C. Quebec keeps a strategic reserve of maple syrup, which is like a savings account for syrup. In years when the harvest is good, extra syrup is stored. In bad years, the reserve is used to make sure there's enough supply and to keep prices stable.
+D. Maple syrup is graded by colour and taste. Lighter syrups, made early in the season, have a delicate flavour. Darker syrups, made later in the season, have a stronger taste and are often used for cooking and baking.
+#s Quebec stores extra syrup in good years. | C
+#s Darker syrups have a stronger taste. | D
+#s Canada produces about seventy-five percent of the world's supply. | A
+#s Thieves stole about three thousand tonnes of syrup. | B
+#s The reserve helps keep prices stable. | C
+#s Syrup is graded by colour and taste. | D
+#s Most of Canada's syrup comes from Quebec. | A
+#s The theft became known as "the great maple syrup heist." | B
+#s Maple syrup was first produced in Europe. | E
+
+== R4
+#passage
+Should Grocery Stores Stop Using Self-Checkouts?
+Self-checkout machines have become common in grocery stores across Canada. Customers scan and pay for their items themselves, without the help of a cashier. However, some stores have recently started removing them.
+Supporters of self-checkouts say they save time, especially for customers buying only a few items. Many people also prefer them because they don't have to talk to anyone. For stores, self-checkouts can reduce labour costs, since one employee can supervise several machines at once.
+However, self-checkouts have some disadvantages. Many customers find them frustrating, because the machines often stop working or show error messages. Seniors and people who aren't comfortable with technology may find them difficult to use.
+Self-checkouts have also led to an increase in theft, as some people intentionally don't scan all their items. Some stores have reported that losses from theft are much higher at self-checkout machines than at regular cash registers.
+"Self-checkouts can be useful, but they shouldn't completely replace cashiers," says retail expert Dr. Karen Wells. "Stores need to offer both options, so customers can choose what works best for them."
+#q What do customers do at self-checkouts? | Scan and pay for their items themselves | Order items online | Wait for a cashier | Pay only in cash
+#q Why do some people prefer self-checkouts? | They don't have to talk to anyone. | They get discounts. | The machines are faster for large orders. | They get free bags.
+#q How can self-checkouts help stores? | They can reduce labour costs. | They increase prices. | They attract more customers. | They reduce electricity costs.
+#q What problem have self-checkouts led to? | An increase in theft | Longer lines | Fewer customers | Higher prices
+#q What does Dr. Karen Wells recommend? | Stores should offer both options. | Stores should remove all self-checkouts. | Stores should only use self-checkouts. | Stores should close earlier.
+#comment
+I'm seventy-two, and I really don't like self-checkout machines. Every time I try to use one, it gives me an error message, and I have to [6] for an employee to help me anyway. I also miss chatting with the cashiers. For many older people like me who live [7], talking to the cashier is one of the few social [8] we have during the day. I'm happy to hear that some stores are bringing back more cashiers. I [9] Dr. Wells that stores should give customers a [10].
+#b 6 | wait | pay | run | look
+#b 7 | alone | together | nearby | abroad
+#b 8 | interactions | problems | rules | costs
+#b 9 | agree with | argue with | disagree with | worry about
+#b 10 | choice | discount | gift | machine
+
+== W1
+#title Invitation to a Former Teacher
+#info Your high school is celebrating its 50th anniversary, and you are organizing a reunion for your graduating class. You want to invite your favourite former teacher.
+#task Write an email to your former teacher in about 150-200 words. Your email should do the following things:
+#point Remind the teacher who you are.
+#point Give details about the event.
+#point Explain why you would like the teacher to attend.
+#sample
+Dear Mr. Harrison,
+I hope this email finds you well. My name is Jessica Lam, and I was one of your students at Westside High School. I was in your Grade 11 and 12 English classes, and I graduated in 2010. You might remember me as the student who always asked for extra book recommendations, and who wrote a short story about a lighthouse for the school writing competition.
+I'm writing because our school is celebrating its 50th anniversary this year, and I'm organizing a reunion for my graduating class. The event will be held on Saturday, June 14, from 6:00 to 10:00 p.m. in the school gym. There will be dinner, music, a slideshow of old photos and a short tour of the renovated school.
+I would be truly honoured if you could attend. You were the teacher who inspired me to study literature in university, and today I work as an editor at a publishing company. Many of my classmates also say that your classes were their favourite. It would mean so much to all of us to see you again and thank you in person.
+Please let me know if you can join us.
+Warm regards,
+Jessica Lam
+== W2
+#title Choosing a Workplace Lunch Option
+#info Your company wants to improve lunchtime for employees. Employees are asked to choose between two options.
+#optA Build an outdoor seating area with tables and umbrellas.
+#optB Provide a free catered lunch once a week.
+#sample
+I would choose Option A, building an outdoor seating area with tables and umbrellas.
+My main reason is that an outdoor seating area would benefit employees every day, not just once a week. Right now, many of us eat lunch at our desks while checking emails, which means we never really take a break. A pleasant outdoor space would encourage people to step away from their computers, get some fresh air and relax. This would help reduce stress and make us more productive in the afternoon.
+Second, an outdoor seating area would help build stronger relationships between employees. People from different departments would have a place to meet, chat and get to know each other. This could improve teamwork and communication across the company.
+I understand that a free catered lunch would be popular, and everyone loves free food. However, it would only happen once a week, and it would be expensive for the company over time. Also, it might be difficult to meet everyone's dietary needs, such as allergies or vegetarian diets. An outdoor seating area is a one-time investment that would last for many years. For these reasons, I believe it is the better choice.
+
+== S1
+#text A friend of yours is going to start working night shifts. Give your friend some advice on staying healthy.
+#sample
+Working night shifts can be challenging, but here's some advice to help you stay healthy. First, try to keep a regular sleep schedule, even on your days off. Your body will adjust more easily if you go to bed and wake up at the same times. Second, make your bedroom as dark and quiet as possible during the day. Use blackout curtains, an eye mask and earplugs. You could also turn off your phone notifications. Third, eat healthy meals and snacks during your shift. Avoid too much fast food and sugary snacks, because they'll make you feel tired later. Fourth, don't drink coffee in the last few hours of your shift, so you can fall asleep when you get home. Fifth, try to get some sunlight and exercise when you wake up, like a short walk. And finally, make time to see your friends and family, so you don't feel isolated.
+== S2
+#text Talk about a time when you celebrated an important holiday. Describe what happened.
+#sample
+Last year, I celebrated Lunar New Year with my family, and it was one of the best celebrations I've had in a long time. My grandparents came from Vietnam to visit us in Canada, which made it extra special, because we hadn't seen them for five years. A few days before the holiday, we cleaned the whole house from top to bottom, which is a tradition to remove bad luck. Then, my mother and grandmother spent two days cooking traditional dishes, like sticky rice cakes and braised pork with eggs. On New Year's Eve, the whole family gathered for a big dinner. The next morning, we wore new clothes, and the children received red envelopes with money from the adults. We also visited the temple to pray for good health and luck. It was so meaningful to celebrate our traditions together with my grandparents, and I'll always remember it.
+== S3
+#scene bg=kitchen
+👩‍🍳 30 50 50
+🥗 50 66 30
+👨 70 56 40
+🍷 84 66 24
+#sample
+This picture shows two people in a kitchen. On the left side, there's a woman wearing a chef's hat, and in the middle, there's a bowl of salad. On the right side, there's a man, and next to him, there's a glass of wine. It looks like the woman is preparing dinner, maybe for a special occasion, like an anniversary or a date night. The man seems to be keeping her company or helping her. They both look relaxed and happy. Overall, it seems like a cozy evening at home. I imagine they will soon sit down together to enjoy a delicious meal.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+☔ 30 30 30
+🌧️ 50 20 40
+👩 40 56 44
+🚗 76 66 40
+💦 66 76 26
+#sample
+In this picture, a woman is walking on the sidewalk with an umbrella on a rainy day. On the right side, there's a car driving on the road, and there's a big puddle of water next to the sidewalk. I think the car will drive through the puddle quickly and splash water all over the woman. She'll be completely wet and very upset, because her umbrella can't protect her from water coming from the side. She might shout at the driver, but the car will probably keep going. The woman will probably have to go home to change her clothes, or if she's on her way to work, she might be late. Next time, she'll probably walk further away from the road on rainy days.
+== S5
+#scenario Your company wants to reward employees for a successful year. Two options have been suggested. Choose the one you prefer.
+#a Holiday Party | A formal holiday party at a hotel with dinner and dancing.
+#b Charity Day | Employees spend a paid workday volunteering together at a local charity.
+#persuade Your co-worker prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a holiday party sounds fun, but I think a charity day would be a more meaningful way to celebrate our successful year. First, volunteering together would allow us to give back to our community, which many employees care about. We could help at a food bank, build homes or plant trees, and we would see the positive impact of our work. Second, a charity day would be a great team-building experience. Working together on a shared goal outside the office helps people connect in a new way, more than just chatting at a party. Third, not everyone enjoys formal parties. Some employees don't drink alcohol, don't like dancing or have family responsibilities in the evening. A charity day happens during work hours, so everyone can participate. It would also improve our company's reputation in the community, and we could still have a small, casual celebration afterward.
+== S6
+#situation Your best friend has been offered a great job in another country, but they're not sure whether to accept it because they would miss their family and friends.
+#a Encourage your friend to accept the job.
+#b Encourage your friend to stay and look for opportunities here.
+#sample
+Hi, Lisa. I know this is a really hard decision, and I want you to know that whatever you choose, I'll support you. But honestly, I think you should accept the job. This is an amazing opportunity that doesn't come along very often. You've worked so hard for years to reach this level in your career, and this position would help you grow professionally and learn new skills. Living in another country would also be an incredible life experience. I know you'll miss your family and friends, and we'll miss you too. But these days, it's so easy to stay in touch with video calls and messages. We could talk every week, and I'd definitely come to visit you. Remember, you can always come back if it doesn't work out. I'd hate for you to look back years from now and regret not taking this chance. What do you think?
+== S7
+#q Some people believe that people should spend money on experiences, like travel. Others believe it is better to spend money on things, like a car or furniture. What is your opinion? Explain your reasons.
+#sample
+In my opinion, spending money on experiences is better than spending money on things. My first reason is that experiences create lasting memories. Years after a trip or a concert, we still remember how we felt and the people we were with. In contrast, the excitement of buying a new item usually fades quickly. Second, experiences help us grow as people. Travelling, for example, teaches us about other cultures and makes us more open-minded. Taking a class or trying a new activity helps us learn new skills. Third, experiences are often shared with others, which strengthens our relationships. However, I understand that some things are necessary and can improve our lives, like a reliable car for work or a comfortable bed. Buying quality items can also be a good long-term investment. But overall, I believe that experiences bring more happiness and meaning to our lives.
+== S8
+#text Your friend wants to buy a good camera for taking travel photos. You found the camera below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+📷 46 50 80
+🧳 78 40 26
+#sample
+Hi, it's me! I'm at the camera store, and I found a camera that would be great for your trip to Europe. It's a compact mirrorless camera, so it's much smaller and lighter than a big professional camera, but the photo quality is excellent. It's silver and black, with a classic retro design. It comes with a zoom lens that's good for both landscapes and close-up shots. The screen on the back flips up, which is great for taking selfies or shooting from different angles. It also has built-in Wi-Fi, so you can send photos directly to your phone and share them on social media right away. The battery lasts for about four hundred photos, and you can charge it with a USB cable. It also records 4K video. It's eight hundred and fifty dollars, including a carrying case and a memory card. What do you think?

@@ -1,0 +1,288 @@
+@title Practice Test 88
+@speakers Narrator:N Instructor:M Priya:F Jack:M Olivia:F Speaker:M Reporter:F Noah:M Ella:F Ryan:M Host:M Sandra:F Gordon:M
+
+== L1
+#ctx You will hear a conversation between a woman and a driving school instructor.
+#sec
+Instructor: Hello, Safe Roads Driving School. How can I help you?
+Priya: Hi. I recently moved to Canada, and I need to get a driver's licence here. I've been driving for ten years in India.
+Instructor: Welcome to Canada! Since you have driving experience, you may not need a full course. Do you already have your learner's licence?
+Priya: Yes, I passed the knowledge test last week.
+Instructor: Great. Then I'd recommend our refresher package. It includes five one-hour lessons focused on Canadian road rules, like four-way stops and driving in snow.
+Priya: That sounds good. Driving on snow is new for me.
+Instructor: Many newcomers say that. We also practise highway driving and parallel parking, which are part of the road test.
+#q How long has Priya been driving? | Ten years | Five years | One year | Twenty years
+#q! What did Priya pass last week? | The knowledge test | The road test | A highway test | An eye test
+#q What does the refresher package include? | Five one-hour lessons | Ten two-hour lessons | One lesson | A full course
+#sec
+Priya: How much does the package cost?
+Instructor: It's three hundred and twenty-five dollars. For an extra sixty dollars, you can use our car for the road test.
+Priya: Oh, that would be helpful. I don't have my own car yet.
+Instructor: When would you like to start?
+Priya: Are weekend lessons available? I work Monday to Friday.
+Instructor: Yes, we have Saturday and Sunday mornings. Our next opening is this Saturday at nine a.m.
+#q How much does the package cost? | Three hundred and twenty-five dollars | Sixty dollars | Three hundred and eighty-five dollars | Five hundred dollars
+#q Why does Priya want to use the school's car for the test? | She doesn't have her own car yet. | Her car is too old. | It's required. | It's cheaper.
+#q When is the next opening? | This Saturday at nine a.m. | This Sunday at ten a.m. | Monday evening | Next Friday
+#sec
+Priya: Perfect. Should I bring anything to the first lesson?
+Instructor: Yes, please bring your learner's licence and your glasses if you need them for driving.
+#q What should Priya bring to the first lesson? | Her learner's licence | Her passport | Proof of insurance | Her own car
+#q What else should Priya bring if needed? | Her glasses | A map | Her phone charger | Lunch
+
+== L2
+#ctx You will hear a conversation between two friends.
+Jack: Olivia, I've been thinking about running a marathon next year.
+Olivia: Wow, that's a big goal! Have you run long distances before?
+Jack: The longest I've run is ten kilometres. A marathon is over forty-two kilometres, so it'll be a big challenge.
+Olivia: You'll need a good training plan. When is the marathon?
+Jack: In October. So I have about ten months to train.
+Olivia: That's plenty of time. My sister ran her first marathon last year. She followed a plan where she increased her distance slowly every week.
+Jack: That makes sense. I don't want to get injured.
+Olivia: She also said it's important to get proper running shoes. She went to a running store where they watched her run and recommended the right shoes.
+Jack: I'll do that this weekend. Would your sister be willing to give me some tips?
+Olivia: I'm sure she would. I'll give you her number.
+#q What is Jack's goal? | To run a marathon | To run ten kilometres | To join a gym | To lose weight
+#q! What is the longest distance Jack has run? | Ten kilometres | Twenty-one kilometres | Five kilometres | Forty-two kilometres
+#q How long does Jack have to train? | About ten months | About one month | About two years | About six months
+#q What did Olivia's sister do at the running store? | Got recommendations for the right shoes | Joined a running club | Bought a watch | Signed up for a race
+#q What will Olivia do? | Give Jack her sister's number | Run with Jack | Buy Jack shoes | Make Jack a training plan
+
+== L3
+#ctx You will hear a speaker giving a tour of a recycling facility.
+Speaker: Welcome to the Greenfield Recycling Facility. I'm Tom, and I'll be your guide today. Every day, our facility processes about two hundred tonnes of recycling from homes and businesses in the region.
+Speaker: First, the recycling trucks unload everything onto this large floor. From here, the materials go onto conveyor belts, where machines and workers separate them into different types, such as paper, cardboard, plastic, glass, and metal.
+Speaker: We use magnets to pull out steel cans, and a special machine uses air to separate light paper from heavier items.
+Speaker: One of our biggest problems is contamination. That's when people put the wrong items in their recycling bins, like plastic bags, food waste, or clothing. Plastic bags are especially bad, because they get wrapped around our machines and cause them to stop.
+Speaker: Once the materials are sorted, they're pressed into large blocks called bales and sold to companies that turn them into new products. For example, plastic bottles can be made into clothing or carpets.
+Speaker: Remember, when in doubt, check your city's recycling guide before putting something in the bin.
+#q How much recycling does the facility process every day? | About two hundred tonnes | About twenty tonnes | About two thousand tonnes | About two tonnes
+#q What is used to pull out steel cans? | Magnets | Air machines | Workers | Water
+#q! What is contamination? | Putting the wrong items in recycling bins | Mixing paper and plastic | Pollution from trucks | Dirty water
+#q Why are plastic bags especially bad? | They wrap around machines and stop them. | They are heavy. | They are hard to see. | They melt.
+#q What are bales? | Large blocks of pressed materials | Types of trucks | Recycling bins | Conveyor belts
+#q What can plastic bottles be made into? | Clothing or carpets | Glass jars | Paper | Steel cans
+
+== L4
+#ctx You will hear a news report.
+Reporter: A hospital in Halifax has started a program where volunteers cuddle newborn babies who need to stay in the hospital for medical care.
+Reporter: The program, called Cuddle Buddies, is for babies in the neonatal intensive care unit, where many infants are born early or have health problems. Some of these babies stay in the hospital for weeks or even months.
+Reporter: Parents often can't be at the hospital all day because they have to work or care for other children. The volunteers hold, rock, and sing to the babies when their parents aren't there.
+Reporter: Research shows that gentle touch can help premature babies gain weight, sleep better, and reduce stress.
+Reporter: The program has become very popular. More than five hundred people have applied to be volunteers, but only forty have been selected. All volunteers must pass a background check and complete a training course.
+#q What do the volunteers do? | Cuddle newborn babies | Clean the hospital | Help doctors | Drive patients
+#q Why can't parents always be at the hospital? | They have to work or care for other children. | They live too far away. | They are not allowed. | They are sick.
+#q! What does research show about gentle touch? | It helps premature babies gain weight and sleep better. | It makes babies cry more. | It has no effect. | It is dangerous for babies.
+#q How many people have applied to be volunteers? | More than five hundred | About forty | About one hundred | More than five thousand
+#q What must all volunteers do? | Pass a background check and complete training | Be nurses | Have children of their own | Work full-time
+
+== L5
+#ctx You will hear three university students planning a group presentation.
+Noah: Okay, our presentation on renewable energy is due in two weeks. We should divide the work.
+Ella: Good idea. There are three main types we need to cover: solar, wind, and hydroelectric power.
+Ryan: Why don't we each take one type? I'm really interested in wind energy, so I'll take that.
+Ella: I'll do solar. I did a project on solar panels in high school.
+Noah: Then I'll take hydroelectric. That makes sense, since Canada produces a lot of its electricity from hydro.
+Ryan: How long should the presentation be?
+Ella: The professor said fifteen minutes, plus five minutes for questions.
+Noah: So each of us gets about five minutes. We should also have an introduction and a conclusion.
+Ryan: I can do the introduction, since I'm comfortable speaking in front of people.
+Ella: And I'll do the conclusion. Noah, could you put together the slides?
+Noah: Sure. Send me your information by next Monday, and I'll make the slides look consistent.
+Ella: Let's meet next Thursday to practise together.
+Ryan: Sounds good. Let's meet in the library at four.
+#q What is the topic of their presentation? | Renewable energy | Climate change | Recycling | Electric cars
+#q! Which energy type will Ryan cover? | Wind energy | Solar energy | Hydroelectric power | Nuclear power
+#q Why does Ella choose solar? | She did a project on solar panels in high school. | It's the easiest topic. | Her father works in solar. | She has solar panels at home.
+#q Why does Noah take hydroelectric? | Canada produces a lot of electricity from hydro. | He wants an easy topic. | No one else wants it. | He studies engineering.
+#q How long should the presentation be? | Fifteen minutes plus five minutes for questions | Thirty minutes | Ten minutes | One hour
+#q Who will do the introduction? | Ryan | Ella | Noah | The professor
+#q What will Noah do? | Put together the slides | Write the conclusion | Find a classroom | Ask the professor questions
+#q Where will they meet to practise? | In the library | In a café | In the classroom | At Noah's house
+
+== L6
+#ctx You will hear a discussion on a radio program about whether people should be required to retire at a certain age.
+Host: In Canada, there's no mandatory retirement age for most jobs. But some people think older workers should retire to make room for younger people. I'm joined by Sandra Lopez, a career counsellor, and Gordon Fraser, a seventy-year-old accountant who still works full-time.
+Gordon: I love my job, and I'm still very good at it. I have forty-five years of experience, and my clients trust me. Why should I be forced to stop working just because of my age?
+Sandra: I agree that experienced workers are valuable. But some young people say it's hard for them to get promoted when older employees stay in senior positions for many years.
+Gordon: I understand that, but age doesn't determine ability. Some people in their seventies are healthier and sharper than people in their forties. Each person is different.
+Sandra: That's true. Many companies now offer phased retirement, where older employees gradually reduce their hours. This allows them to keep working while also mentoring younger staff.
+Gordon: That's a great idea. In fact, I've been training two younger accountants at my firm. I'd be happy to share my knowledge.
+Sandra: Mentoring benefits everyone. Younger workers learn valuable skills, and the company keeps the knowledge of experienced employees.
+Gordon: Exactly. I think flexibility is better than a fixed retirement age.
+#q How old is Gordon? | Seventy | Sixty-five | Forty-five | Seventy-five
+#q How many years of experience does Gordon have? | Forty-five years | Seventy years | Thirty years | Twenty-five years
+#q! What concern do some young people have, according to Sandra? | It's hard to get promoted when older employees stay in senior positions. | Older workers are not skilled. | Older workers earn too much. | Older workers don't use technology.
+#q What does Gordon say about age and ability? | Age doesn't determine ability. | Older people are always better. | Younger people are always better. | Ability decreases with age.
+#q What is phased retirement? | Older employees gradually reduce their hours. | Retiring at sixty. | Working only from home. | Taking a long vacation.
+#q What has Gordon been doing at his firm? | Training two younger accountants | Planning his retirement | Looking for a new job | Reducing his hours
+
+== R1
+#passage
+Dear Library Card Holder,
+We are pleased to inform you about some exciting changes at the Westwood Public Library, starting January 1.
+First, we are eliminating late fines for all books, movies, and music. We believe that fines prevent some people, especially families with low incomes, from using the library. However, if an item is more than thirty days overdue, it will be considered lost, and you will be charged the replacement cost. Once the item is returned, the charge will be removed.
+Second, we are extending our opening hours. The library will now be open from 9:00 a.m. to 9:00 p.m., Monday to Saturday, and from 12:00 p.m. to 5:00 p.m. on Sundays.
+Third, we have created a new "Library of Things" collection. In addition to books, you can now borrow items such as musical instruments, telescopes, board games, and sewing machines. These items can be borrowed for up to two weeks.
+Finally, you can now renew items up to three times online, as long as no one else has placed a hold on them.
+We hope these changes make the library even more welcoming for everyone.
+Westwood Public Library
+#q What is the main purpose of the letter? | To inform card holders about changes at the library | To announce the library is closing | To ask for donations | To advertise a book sale
+#q Why is the library eliminating late fines? | Fines prevent some people from using the library. | It costs too much to collect fines. | The government requires it. | Fines are illegal.
+#q What happens if an item is more than thirty days overdue? | It is considered lost and the replacement cost is charged. | The card is cancelled. | Nothing happens. | The police are called.
+#q What are the new Sunday hours? | 12:00 p.m. to 5:00 p.m. | 9:00 a.m. to 9:00 p.m. | Closed | 10:00 a.m. to 2:00 p.m.
+#q What can people borrow from the "Library of Things"? | Musical instruments, telescopes, and board games | Cars | Furniture | Clothes
+#q How many times can items be renewed online? | Up to three times | Only once | Unlimited times | Up to five times
+#resp
+Dear Westwood Public Library,
+I just read about the new changes, and I [7] want to thank you. As a single mother of three children, I sometimes found it difficult to pay late fines, so I'm very [8] that you've eliminated them.
+I'm also excited about the "Library of Things." My son has been asking to learn the guitar, but I can't [9] to buy one right now. Do you have any guitars in the collection?
+Also, my children love board games. Is there a [10] on how many items from the "Library of Things" we can borrow at the same time?
+Thank you again for making the library more [11] for families like mine.
+Sincerely,
+Monica Reyes
+#b 7 | really | hardly | never | rarely
+#b 8 | grateful | angry | worried | sorry
+#b 9 | afford | decide | refuse | forget
+#b 10 | limit | price | fine | rule
+#b 11 | accessible | expensive | difficult | crowded
+
+== R2
+#diagram
+<div class="dg"><h3>Riverbend Hotel — Room Rates (per night)</h3>
+<table><tr><th>Room</th><th>Sun–Thu</th><th>Fri–Sat</th><th>Max guests</th></tr>
+<tr><td>Standard (1 queen)</td><td>$139</td><td>$169</td><td>2</td></tr>
+<tr><td>Deluxe (2 queens)</td><td>$169</td><td>$199</td><td>4</td></tr>
+<tr><td>Family Suite (kitchen)</td><td>$229</td><td>$269</td><td>6</td></tr>
+</table><p>Free breakfast and Wi-Fi. Parking: $15/night. Pets allowed in Standard rooms only ($25 per stay).<br>Check-in 3 p.m., check-out 11 a.m. Free cancellation up to 48 hours before arrival.</p></div>
+#email
+Hi Paul,
+I booked a hotel for our family trip next month. Since there are five of us, I booked the [1], which can hold up to six people.
+It also has a [2], so we can make some of our own meals.
+We're staying Friday and Saturday nights, so it's [3] per night.
+Breakfast and Wi-Fi are free, but parking is [4] per night.
+Unfortunately, we can't bring our dog, because pets are only allowed in [5] rooms.
+Talk soon,
+Linda
+#b 1 | Family Suite | Deluxe room | Standard room | Penthouse
+#b 2 | kitchen | balcony | pool | hot tub
+#b 3 | $269 | $229 | $199 | $169
+#b 4 | $15 | $25 | free | $10
+#b 5 | Standard | Deluxe | Family Suite | all
+#q What time is check-out? | 11 a.m. | 3 p.m. | Noon | 10 a.m.
+#q How much is a Deluxe room on a Tuesday? | $169 | $199 | $139 | $229
+#q When can guests cancel for free? | Up to 48 hours before arrival | Up to 24 hours before arrival | Anytime | Up to one week before arrival
+
+== R3
+#passage
+A. The Bay of Fundy, located between New Brunswick and Nova Scotia, has the highest tides in the world. The difference between high tide and low tide can be as much as sixteen metres, about the height of a four-storey building.
+B. Twice a day, about one hundred billion tonnes of seawater flow in and out of the bay. This is more than the combined flow of all the world's freshwater rivers.
+C. At low tide, visitors can walk on the ocean floor at places like Hopewell Rocks, where the water has carved unusual rock formations. These rocks are sometimes called "flowerpot rocks" because of their shape. A few hours later, at high tide, the same area is covered with water, and visitors can explore it by kayak.
+D. The tides also bring nutrients that support a rich variety of marine life. The bay is one of the best places in the world for whale watching, and several species of whales visit the area each summer to feed.
+#s Visitors can walk on the ocean floor at low tide. | C
+#s Whales visit the bay each summer to feed. | D
+#s The bay is between New Brunswick and Nova Scotia. | A
+#s Water flows in and out twice a day. | B
+#s Rocks are called "flowerpot rocks" because of their shape. | C
+#s The tide difference can be sixteen metres. | A
+#s The tides bring nutrients that support marine life. | D
+#s The flow is more than all the world's freshwater rivers. | B
+#s The bay freezes completely every winter. | E
+
+== R4
+#passage
+Should Restaurants Display Calorie Counts?
+Since 2017, large restaurant chains in Ontario have been required to display the number of calories for each item on their menus. Some people think this rule should be introduced across Canada.
+Supporters say calorie labels help customers make healthier choices. Many people don't realize how many calories are in restaurant meals. For example, a large muffin might contain more than five hundred calories, which is about a quarter of the recommended daily intake for many adults. When people see this information, some choose smaller portions or healthier options.
+Some studies have found that calorie labels lead people to order slightly fewer calories on average. Restaurants may also change their recipes to make their meals healthier, so the numbers look better on the menu.
+However, critics say calories are not the only measure of healthy food. A meal with fewer calories might still be high in salt or sugar. Others worry that calorie labels could be harmful for people who struggle with their relationship with food.
+"Calorie labels are one useful tool," says nutritionist Dr. Sarah Bennett. "But it's also important to look at the overall quality of food, such as whether it contains vegetables, whole grains, and protein."
+#q Since when have large restaurant chains in Ontario displayed calories? | Since 2017 | Since 2007 | Since 2020 | Since 2010
+#q How many calories might a large muffin contain? | More than five hundred | About one hundred | More than two thousand | About fifty
+#q How might restaurants respond to calorie labels? | By changing recipes to make meals healthier | By raising prices | By removing menus | By closing locations
+#q What do critics say? | Calories are not the only measure of healthy food. | Calorie labels are too expensive. | Customers don't read menus. | Restaurants will lose money.
+#q What does Dr. Sarah Bennett say? | It's important to look at the overall quality of food. | Calorie labels should be banned. | Calories don't matter. | People should only eat at home.
+#comment
+I used to buy a large coffee drink and a muffin every morning on my way to work. When I saw the calorie [6] on the menu, I was shocked to learn that my breakfast had almost eight hundred calories! Since then, I've [7] my order to a regular coffee and a piece of fruit. I don't think calorie labels are perfect, but they've [8] me become more aware of what I eat. I also appreciate that some restaurants now offer more [9] choices. I think all restaurants should be [10] to show this information.
+#b 6 | counts | prices | sizes | names
+#b 7 | changed | kept | lost | forgotten
+#b 8 | helped | stopped | forced | prevented
+#b 9 | healthy | expensive | large | sweet
+#b 10 | required | allowed | asked | forbidden
+
+== W1
+#title Feedback for a Community Centre Class
+#info You recently completed a ten-week Spanish class at your local community centre.
+#task Write an email to the community centre's program coordinator in about 150-200 words. Your email should do the following things:
+#point Say what you liked about the class.
+#point Describe one problem you had.
+#point Suggest an improvement for future classes.
+#sample
+Dear Ms. Garcia,
+My name is Thomas Wright, and I recently completed the ten-week beginner Spanish class at the Riverside Community Centre, which finished on November 20. I'm writing to share some feedback about my experience.
+Overall, I really enjoyed the class. Our teacher, Señora Ruiz, was friendly, patient and very knowledgeable. She made every lesson fun by using games, songs and role-plays, so we practised speaking from the very first day. I also liked that the class was small, with only twelve students, so everyone had a chance to participate.
+However, there was one problem. The classroom we used was right next to the gym, and it was often very noisy during our lessons because of the basketball games. Sometimes it was difficult to hear the teacher or our classmates, especially during listening activities.
+For future classes, I would suggest moving the Spanish class to a quieter room, perhaps on the second floor. It would also be great if the centre could offer an intermediate level, because many of my classmates and I would love to continue learning.
+Thank you for offering such a wonderful program.
+Best regards,
+Thomas Wright
+== W2
+#title Spending a School's Budget
+#info Your local high school has extra money in its budget. Parents are asked to choose between two options.
+#optA Hire a full-time mental health counsellor for students.
+#optB Buy new laptops for all classrooms.
+#sample
+I would choose Option A, hiring a full-time mental health counsellor for students.
+My main reason is that many teenagers today are struggling with stress, anxiety and depression. They face pressure from school, social media and relationships, and some don't know where to go for help. A full-time counsellor would provide a safe place for students to talk about their problems and get support before small problems become serious. This could truly change students' lives.
+Second, students who feel mentally healthy are better able to focus and learn. If a student is struggling emotionally, even the newest laptop won't help them succeed in school. Supporting students' well-being would likely improve attendance, behaviour and grades.
+I understand that new laptops would be useful, and technology is important for learning. However, most students already have access to computers at home or in the school library. Also, laptops become outdated in a few years, while the benefits of a counsellor would continue for many years. For these reasons, I believe hiring a mental health counsellor is the better choice for our school.
+
+== S1
+#text A friend of yours wants to adopt a cat for the first time. Give your friend some advice.
+#sample
+That's wonderful! Adopting a cat is a great decision, but here are some tips before you start. First, consider adopting from an animal shelter. There are many cats there that need a loving home, and the staff can help you choose a cat with a personality that suits your lifestyle. Second, prepare your home before the cat arrives. You'll need a litter box, food and water bowls, a scratching post, toys and a comfortable bed. Third, give the cat time to adjust. Start by keeping it in one quiet room for a few days, so it doesn't feel overwhelmed. Fourth, take your cat to the vet for a check-up and make sure it has all its vaccines. Fifth, think about the costs, like food, litter and vet bills, which can add up. And finally, spend time playing with your cat every day. It will help you build a strong bond.
+== S2
+#text Talk about a time when you tried a new food for the first time. Describe what happened.
+#sample
+When I first moved to Canada, my new co-worker invited me to try poutine, which is a famous Canadian dish. I had never heard of it before, so I was curious. We went to a small restaurant near our office, and when the waiter brought it to the table, I was a little surprised. It was a big plate of French fries covered with cheese curds and hot brown gravy. It didn't look very attractive, to be honest! But when I tried it, I was amazed. The fries were crispy, the cheese curds were soft and squeaky, and the gravy was rich and salty. It was the perfect comfort food on a cold winter day. My co-worker laughed when he saw how quickly I finished it. Since then, poutine has become one of my favourite foods, and I always recommend it to friends and family who visit Canada.
+== S3
+#scene bg=plain
+🧑‍🎨 30 50 50
+🎨 50 66 30
+🖼️ 70 40 40
+👧 84 60 34
+#sample
+This picture shows an art class or an art studio. On the left side, there's an artist, maybe an art teacher, and in the middle, there's a colour palette with paints. On the right side, there's a painting on an easel, and next to it, there's a young girl. It looks like the girl is learning to paint, and the teacher is showing her how to mix colours. The girl seems interested and excited. Overall, it looks like a creative and relaxing environment. I imagine that the girl will soon start painting her own picture, perhaps a landscape or a portrait of her family.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🧒 30 56 40
+🎈 34 30 30
+🌬️ 60 30 30
+🌳 80 46 50
+#sample
+In this picture, a young child is holding a balloon in the park, and it looks very windy. I think a strong gust of wind will blow, and the child will accidentally let go of the balloon. The balloon will float away into the sky, or it might get stuck in the branches of the big tree on the right. The child will probably start crying because they lost their balloon. A parent or a kind person nearby might try to reach the balloon if it's caught in the tree, maybe using a long stick. If they can't get it, the parent will probably comfort the child and promise to buy a new balloon. Next time, they might tie the balloon string around the child's wrist, so it won't fly away.
+== S5
+#scenario Your neighbourhood association wants to start a new program for seniors. Two options have been suggested. Choose the one you prefer.
+#a Technology Help Sessions | Volunteers teach seniors how to use smartphones and computers.
+#b Weekly Walking Group | Seniors meet every week for a guided walk in the neighbourhood.
+#persuade Your neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a walking group would be good for seniors' health, but I believe technology help sessions would make a bigger difference in their lives. First, more and more services are now online, like booking doctor's appointments, banking and even ordering groceries. Many seniors feel left behind because they don't know how to use smartphones or computers. Learning these skills would help them become more independent. Second, technology can help seniors stay connected with their families, especially grandchildren who live far away. They could video call their loved ones, which would reduce loneliness. Third, these sessions would also help protect seniors from online scams, by teaching them how to recognize suspicious messages. Also, many seniors already walk on their own or with friends, and there are walking groups at the community centre. But there are very few places where seniors can get patient, one-on-one help with technology.
+== S6
+#situation Your roommate often has friends over late at night on weekdays, and the noise keeps you awake. You have to wake up early for work.
+#a Talk to your roommate about setting some rules.
+#b Talk to your roommate about finding a new place to live.
+#sample
+Hey, Chris. Do you have a minute to talk? I really enjoy living with you, and I'm glad you have so many friends. But I wanted to talk about something that's been bothering me. Recently, your friends have been staying until after midnight on weekdays, and the noise has been keeping me awake. I have to wake up at six a.m. for work, and I've been really tired lately. I was wondering if we could agree on some simple rules. For example, maybe on weekdays, guests could leave by ten p.m., or you could keep the noise down after that. On weekends, I don't mind if you have people over later. I'd also be happy to let you know when I have an early morning, so you can plan around it. I think a few rules would help us both feel comfortable. What do you think?
+== S7
+#q Some people prefer to travel alone. Others prefer to travel with family or friends. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to travel with family or friends. My first reason is that sharing experiences makes them more enjoyable. When you see a beautiful view or try a delicious new food, it's more special when you can share that moment with someone you love. Later, you can look back on those memories together. Second, travelling with others is safer. If you get sick, lose your passport or get lost, someone is there to help you. Third, travelling with others can save money, because you can share costs like hotel rooms, taxis and meals. However, I understand that travelling alone also has advantages. You have complete freedom to choose where to go and what to do, and you might meet more new people. It can also help you become more independent and confident. But overall, I believe travelling with loved ones creates happier and more meaningful experiences.
+== S8
+#text Your friend wants to buy a good umbrella stroller for their baby. You found the stroller below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+👶 46 50 80
+🛒 78 40 26
+#sample
+Hi, it's me! I'm at the baby store, and I found a stroller that I think would be perfect for your trips. It's a lightweight stroller, only about six kilograms, so it's easy to carry up stairs or onto the bus. It folds up with one hand in just a few seconds, and it's small enough to fit in the trunk of your car or even in the overhead bin on an airplane. It's navy blue with grey trim. The seat reclines almost flat, so the baby can nap comfortably. There's a large sun canopy that extends to protect the baby from the sun, and it has a small window, so you can check on her. Underneath, there's a storage basket for the diaper bag. It also has a five-point safety harness. It's one hundred and ninety dollars. What do you think?

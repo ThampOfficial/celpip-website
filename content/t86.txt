@@ -1,0 +1,292 @@
+@title Practice Test 86
+@speakers Narrator:N Optician:F Greg:M Lena:F Sam:M Speaker:M Reporter:F Tara:F Will:M Zoe:F Host:M Joan:F Arthur:M
+
+== L1
+#ctx You will hear a conversation between a man and an optician at an eye clinic.
+#sec
+Optician: Hi, Mr. Walsh. What brings you in today?
+Greg: Hi. Lately, I've been having trouble reading small text, especially on my phone. I also get headaches after working on my computer for a few hours.
+Optician: How long has this been happening?
+Greg: About three or four months.
+Optician: And when was your last eye exam?
+Greg: Honestly, I think it was about five years ago.
+Optician: It's recommended that adults have an eye exam every two years. Let's do a full exam today, and we'll see what's going on.
+#q What problem does Greg have? | Trouble reading small text and headaches | Red, itchy eyes | Blurry vision when driving at night | Pain in one eye
+#q How long has the problem been happening? | About three or four months | About one week | About five years | About two years
+#q! How often should adults have an eye exam? | Every two years | Every five years | Every year | Every six months
+#sec
+Optician: Okay, the exam is finished. Your eyes are healthy, but you need reading glasses. This is very common for people over forty.
+Greg: I just turned forty-three. So, do I need to wear them all the time?
+Optician: No, only for reading and computer work. You could also consider glasses with a blue light filter for the computer.
+Greg: How much are the glasses?
+Optician: Frames start at ninety dollars, and the lenses are about one hundred and twenty dollars. The blue light filter is an extra forty.
+#q What does Greg need? | Reading glasses | Contact lenses | Eye surgery | Eye drops
+#q When does Greg need to wear the glasses? | Only for reading and computer work | All the time | Only while driving | Only at night
+#q How much does the blue light filter cost? | An extra forty dollars | An extra ninety dollars | An extra one hundred and twenty dollars | Nothing extra
+#sec
+Greg: My work benefits might cover some of it. Can you give me a receipt to submit?
+Optician: Of course. And your glasses will be ready in about one week. We'll text you when they arrive.
+#q What does Greg want for his work benefits? | A receipt to submit | A doctor's note | A discount | A free exam
+#q How will the clinic let Greg know the glasses are ready? | By text message | By email | By phone call | By mail
+
+== L2
+#ctx You will hear a conversation between two friends.
+Lena: Sam, I'm thinking of taking a pottery class. Do you want to join me?
+Sam: Pottery? I've never tried that. Where is it?
+Lena: At the art studio on Main Street. It's an eight-week beginner course on Wednesday evenings.
+Sam: That sounds fun, actually. How much is it?
+Lena: It's two hundred and eighty dollars, which includes all the clay and the firing of our pieces.
+Sam: What's firing?
+Lena: It's when they bake the pottery in a special oven called a kiln, so it becomes hard.
+Sam: Oh, I see. What will we make?
+Lena: The teacher said we'll learn to make bowls, mugs, and plates on the pottery wheel.
+Sam: I've always wanted to make my own coffee mug! But Wednesdays are tricky for me. I have soccer practice every other Wednesday.
+Lena: There's also a Sunday afternoon class. Would that work better?
+Sam: Yes, Sundays are perfect.
+Lena: Great. I'll sign us both up for Sunday.
+#q Where is the pottery class? | At the art studio on Main Street | At the community centre | At a college | At a friend's house
+#q! What does the course fee include? | All the clay and the firing | Only the lessons | A pottery wheel to take home | Coffee and snacks
+#q What is a kiln? | A special oven | A pottery wheel | A type of clay | A paint brush
+#q What has Sam always wanted to make? | His own coffee mug | A vase | A plate | A sculpture
+#q Why can't Sam go on Wednesdays? | He has soccer practice every other Wednesday. | He works late. | He has a class. | He visits his parents.
+
+== L3
+#ctx You will hear a ranger speaking to campers at a provincial park.
+Speaker: Good evening, campers, and welcome to Silver Lake Provincial Park. I'm Ranger Mike. Before you settle in, I'd like to go over a few important rules to keep you and the wildlife safe.
+Speaker: First, this is bear country. Never leave food, garbage, or anything with a smell, like toothpaste or sunscreen, in your tent. Store everything in your car or in the metal food lockers at each campsite.
+Speaker: Second, campfires are allowed only in the fire pits provided. Never leave a fire unattended, and make sure it's completely out before you go to bed. Pour water on it and stir the ashes until they're cool.
+Speaker: Third, quiet hours are from ten p.m. to seven a.m. Please respect your neighbours, as many people come here to enjoy the peace and nature.
+Speaker: Fourth, please don't feed any wild animals, including squirrels and birds. Human food can make them sick, and it teaches them to depend on people.
+Speaker: Finally, we have a guided nature walk every morning at nine a.m., starting at the visitor centre. It's free, and it's a great way to learn about the plants and animals in the park.
+#q! What should campers never leave in their tents? | Food, garbage, or anything with a smell | Sleeping bags | Flashlights | Shoes
+#q Where should campers store their food? | In their car or the metal food lockers | In a tree | In a cooler outside the tent | At the visitor centre
+#q Where are campfires allowed? | Only in the fire pits provided | Anywhere on the campsite | Near the lake | On the beach
+#q When are quiet hours? | From ten p.m. to seven a.m. | From nine p.m. to nine a.m. | From midnight to six a.m. | All day
+#q Why shouldn't campers feed wild animals? | Human food can make them sick and teaches them to depend on people. | It is expensive. | The animals might bite. | It attracts insects.
+#q Where does the guided nature walk start? | At the visitor centre | At the beach | At the parking lot | At the fire pit
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new study from the University of British Columbia has found that spending just two hours a week in nature can significantly improve people's mental health.
+Reporter: Researchers followed more than three thousand adults for one year. Participants who spent at least two hours a week in parks, forests, or near water reported lower stress levels, better sleep, and more positive moods than those who spent less time outdoors.
+Reporter: Interestingly, it didn't matter whether people spent the two hours all at once or in several short visits during the week.
+Reporter: The researchers say the findings are especially important for people living in cities, where access to green space may be limited. They are encouraging city planners to create more parks and green areas in urban neighbourhoods.
+Reporter: Some doctors in Canada have already started giving patients "nature prescriptions," which include free passes to national parks.
+#q! How much time in nature improves mental health, according to the study? | Just two hours a week | Two hours a day | Twenty minutes a week | Ten hours a week
+#q How many adults did the researchers follow? | More than three thousand | About three hundred | More than thirty thousand | About one thousand
+#q What did participants who spent time in nature report? | Lower stress, better sleep, and more positive moods | Weight loss | Better grades | Higher salaries
+#q What didn't matter, according to the study? | Whether the two hours were all at once or in short visits | The type of park | The weather | The person's age
+#q What are some doctors giving patients? | Nature prescriptions with free park passes | Free gym memberships | Free bicycles | Vitamin supplements
+
+== L5
+#ctx You will hear three friends planning a fundraiser for a local animal shelter.
+Tara: Thanks for meeting, guys. The animal shelter needs money for a new building, and I really want to help.
+Will: Me too. I adopted my cat from there. What kind of fundraiser should we do?
+Zoe: How about a pet photo contest? People pay five dollars to enter a photo of their pet, and everyone votes for the winner.
+Tara: That's fun! We could do it online, so more people can participate.
+Will: We could also sell a calendar with the winning photos. People love pet calendars.
+Zoe: Great idea. If we print two hundred calendars and sell them for twenty dollars each, that's four thousand dollars.
+Tara: But printing costs money. How much would it cost?
+Will: My uncle owns a print shop. I'll ask if he can give us a discount.
+Zoe: And we need prizes for the winners. Maybe local pet stores would donate gift cards.
+Tara: I'll contact the pet stores this week.
+Will: When should we start the contest?
+Zoe: Let's start on October first and end on the thirty-first. Then we'll have time to print the calendars before the holidays.
+Tara: Perfect. I'll also ask the shelter if they can share it on their social media.
+#q What does the animal shelter need money for? | A new building | Food | Vet bills | Staff salaries
+#q How much does it cost to enter the photo contest? | Five dollars | Ten dollars | Twenty dollars | It's free.
+#q! Where will the contest take place? | Online | At the shelter | At a pet store | At a park
+#q What will they sell with the winning photos? | A calendar | T-shirts | Mugs | Postcards
+#q How much would they make from two hundred calendars at twenty dollars each? | Four thousand dollars | Two thousand dollars | Two hundred dollars | Twenty thousand dollars
+#q Who owns a print shop? | Will's uncle | Tara's father | Zoe's sister | Will's neighbour
+#q What will Tara do this week? | Contact the pet stores | Print the calendars | Start the contest | Visit the shelter
+#q When will the contest end? | October thirty-first | October first | December first | November thirtieth
+
+== L6
+#ctx You will hear a discussion on a radio program about whether cities should build more bike lanes.
+Host: Many Canadian cities are adding bike lanes to their streets, but not everyone is happy about it. Today, I'm joined by Joan Fisher, a cycling advocate, and Arthur Bell, who owns a store on a downtown street.
+Joan: Bike lanes are essential for making cycling safe. Many people would like to bike to work, but they're afraid of riding in traffic. When cities build protected bike lanes, the number of cyclists increases dramatically. This reduces traffic congestion and pollution.
+Arthur: I'm not against cycling, but when the city built a bike lane on my street last year, it removed most of the parking spaces. My customers now have trouble finding parking, and my sales have dropped by about fifteen percent.
+Joan: I understand your concern. However, several studies have shown that cyclists and pedestrians actually spend more money at local businesses over time, because they visit more often.
+Arthur: Maybe that's true in some places, but it hasn't been my experience so far.
+Joan: It can take time for people to change their habits. Cities could also help businesses during the transition, for example, by adding parking on nearby side streets or offering delivery zones.
+Arthur: That would help a lot. If there were more parking nearby, I'd be much more supportive of the bike lanes.
+Joan: I think that's a reasonable request. Good planning should consider everyone who uses the street.
+#q Why does Joan think bike lanes are essential? | They make cycling safe. | They are cheap to build. | They reduce noise. | They make streets look nicer.
+#q! What happened when a bike lane was built on Arthur's street? | Most of the parking spaces were removed. | The street was closed. | His rent increased. | More customers came.
+#q How much have Arthur's sales dropped? | About fifteen percent | About fifty percent | About five percent | About thirty percent
+#q What have studies shown, according to Joan? | Cyclists and pedestrians spend more at local businesses over time. | Bike lanes increase traffic. | Cyclists don't shop downtown. | Bike lanes are unsafe.
+#q What does Joan suggest cities could do? | Add parking on side streets or offer delivery zones | Remove all bike lanes | Lower business taxes | Ban cars downtown
+#q What would make Arthur more supportive? | More parking nearby | Lower rent | More bike racks | A new bus route
+
+== R1
+#passage
+Dear Valued Customer,
+Thank you for choosing BrightHome Internet. We are writing to let you know about some important changes to your internet service.
+Starting March 1, we will be upgrading our network in your area to provide faster and more reliable internet. As part of this upgrade, your current modem will need to be replaced with a new one. The new modem will be sent to your home address free of charge within the next two weeks.
+To install the new modem, simply follow the step-by-step instructions included in the package. Most customers can complete the installation in about fifteen minutes. If you need help, our technical support team is available twenty-four hours a day by phone or online chat.
+After installing your new modem, please return your old modem using the prepaid shipping label included in the box. Old modems must be returned within thirty days, or a fee of seventy-five dollars will be added to your next bill.
+With this upgrade, your internet speed will increase from 100 to 250 megabits per second at no extra cost. Your monthly price will remain the same.
+Thank you for being a loyal customer.
+BrightHome Internet
+#q What is the main purpose of the letter? | To inform customers about an internet upgrade | To announce a price increase | To advertise a new phone plan | To apologize for an outage
+#q How much will the new modem cost? | Nothing | Seventy-five dollars | Fifteen dollars | Two hundred and fifty dollars
+#q How long does installation usually take? | About fifteen minutes | About two hours | About one day | About thirty minutes
+#q When is technical support available? | Twenty-four hours a day | Only on weekdays | From nine to five | Only by email
+#q What will happen if the old modem is not returned within thirty days? | A fee of seventy-five dollars will be charged. | Internet service will stop. | The new modem will stop working. | Nothing will happen.
+#q How will the upgrade affect the monthly price? | It will remain the same. | It will increase. | It will decrease. | It will double.
+#resp
+Dear BrightHome Internet,
+Thank you for your letter about the network [7]. I'm happy to hear that my internet will be faster.
+However, I have a small [8]. I will be travelling for work from February 20 to March 25, so I won't be home to receive the new modem or install it. Would it be possible to [9] the delivery until I return?
+I'm also worried about the thirty-day deadline for returning the old modem. Since I'll be away, could you please [10] the deadline for me, so I don't have to pay the fee?
+Thank you for your [11].
+Sincerely,
+Rebecca Stone
+#b 7 | upgrade | problem | outage | bill
+#b 8 | concern | gift | payment | modem
+#b 9 | delay | cancel | speed | change
+#b 10 | extend | shorten | ignore | forget
+#b 11 | understanding | payment | modem | complaint
+
+== R2
+#diagram
+<div class="dg"><h3>Lakeside Swimming Pool — Public Schedule</h3>
+<table><tr><th>Activity</th><th>Days</th><th>Times</th></tr>
+<tr><td>Lane Swim (adults)</td><td>Mon–Fri</td><td>6:00–8:30 a.m., 12:00–1:30 p.m.</td></tr>
+<tr><td>Family Swim</td><td>Sat &amp; Sun</td><td>1:00–4:00 p.m.</td></tr>
+<tr><td>Aquafit</td><td>Tue &amp; Thu</td><td>10:00–11:00 a.m.</td></tr>
+<tr><td>Teen Swim (13–17)</td><td>Fri</td><td>7:00–9:00 p.m.</td></tr>
+</table><p>Drop-in: Adult $6, Senior $4, Child $3, Family $14. 10-visit card: 10% off.<br>Children under 8 must be with an adult in the water. Lockers require a 25¢ coin.</p></div>
+#email
+Hi Rob,
+Do you want to take the kids to the pool this weekend? There's a [1] on Saturday and Sunday from 1 to 4.
+A family drop-in is [2], which is cheaper than paying for everyone separately.
+Since Max is only six, one of us will need to be [3] with him.
+Don't forget to bring a [4] for the lockers.
+Also, I'm thinking of buying a 10-visit card, because it gives you [5] off.
+See you,
+Kate
+#b 1 | Family Swim | Lane Swim | Teen Swim | Aquafit class
+#b 2 | $14 | $6 | $3 | $4
+#b 3 | in the water | at the front desk | outside | in the lobby
+#b 4 | 25¢ coin | lock | towel | key
+#b 5 | 10% | 25% | $10 | 5%
+#q When is Aquafit offered? | Tuesday and Thursday mornings | Saturday and Sunday afternoons | Every weekday at noon | Friday evenings
+#q Who can attend Teen Swim? | Ages 13 to 17 | All children | Adults only | Families
+#q How much is a senior drop-in? | $4 | $6 | $3 | $14
+
+== R3
+#passage
+A. Hockey is often called Canada's national winter sport, and it plays an important role in Canadian culture. Many Canadians grow up playing hockey on outdoor rinks in their neighbourhoods or on frozen ponds and lakes.
+B. The first organized indoor hockey game is believed to have been played in Montreal in 1875. Players used a flat wooden disc instead of a ball, which became the puck we know today.
+C. The Stanley Cup, the trophy awarded to the champions of the National Hockey League, is one of the oldest professional sports trophies in North America. It was donated in 1892 by Lord Stanley, who was the Governor General of Canada at the time.
+D. Today, women's hockey is also very popular. Canada's women's team has won many Olympic gold medals since women's hockey was added to the Olympics in 1998. Thousands of girls across the country now play in organized leagues.
+#s The first organized indoor game was played in Montreal. | B
+#s Women's hockey was added to the Olympics in 1998. | D
+#s The Stanley Cup was donated by a Governor General. | C
+#s Many Canadians play hockey on frozen ponds. | A
+#s Players used a flat wooden disc instead of a ball. | B
+#s Thousands of girls play in organized leagues. | D
+#s The Stanley Cup is one of the oldest trophies in North America. | C
+#s Hockey is called Canada's national winter sport. | A
+#s The first hockey game was played in Toronto in 1950. | E
+
+== R4
+#passage
+Should Children Learn to Code in Elementary School?
+Several provinces in Canada have added coding to the elementary school curriculum. Children as young as six are now learning the basics of computer programming, often through games and simple robots.
+Supporters say coding teaches important skills that go beyond technology. When children learn to code, they practise problem-solving, logical thinking, and creativity. They also learn to keep trying when something doesn't work, which builds patience and resilience.
+Supporters also point out that many future jobs will require some knowledge of technology. Learning to code early can help children feel confident with computers and open doors to careers in science and engineering.
+However, some teachers say they don't have enough training to teach coding well. Others worry that adding coding takes time away from other important subjects, such as reading, math, art, and physical education. Some parents are also concerned that children already spend too much time in front of screens.
+"Coding doesn't always require a computer," says education researcher Dr. Emily Hart. "Many activities teach coding ideas through puzzles, board games, and movement. The goal is to develop thinking skills, not just screen time."
+#q How are young children often learning to code? | Through games and simple robots | By reading textbooks | Through online exams | By watching videos only
+#q What skills does coding teach, according to supporters? | Problem-solving, logical thinking, and creativity | Handwriting | Public speaking | Cooking
+#q Why might learning to code early be helpful for the future? | Many future jobs will require technology knowledge. | It guarantees a high salary. | It replaces math classes. | It improves eyesight.
+#q What concern do some teachers have? | They don't have enough training. | Students don't like it. | Computers are too expensive. | It takes too long to learn.
+#q What does Dr. Emily Hart say? | Coding doesn't always require a computer. | Coding should be banned. | Only older children should learn coding. | Coding is the most important subject.
+#comment
+My son is in Grade 2, and he started learning coding at school this year. At first, I was [6] that it would mean more screen time. But his teacher uses lots of fun activities, like having the kids give step-by-step [7] to move a classmate across the room. Now my son loves solving [8] and even makes up his own games at home. I've noticed that he's more [9] when something is difficult, and he doesn't give up as easily. I think it's a great [10] to the curriculum.
+#b 6 | worried | excited | sure | proud
+#b 7 | instructions | gifts | answers | questions
+#b 8 | puzzles | dishes | problems | rooms
+#b 9 | patient | angry | bored | tired
+#b 10 | addition | problem | change | mistake
+
+== W1
+#title Lost Item on a Bus
+#info Yesterday, you left your bag on a city bus. It contained important items.
+#task Write an email to the city transit company in about 150-200 words. Your email should do the following things:
+#point Describe your trip.
+#point Describe the bag and what was inside.
+#point Say what you would like the company to do.
+#sample
+Dear Lost and Found Department,
+I am writing because I left my bag on one of your buses yesterday, Tuesday, May 14. I took the number 22 bus from the Main Street station at around 5:30 p.m. and got off at the Oak Avenue stop at about 5:50 p.m. I was sitting near the back of the bus, and I'm quite sure I left the bag on the seat next to me.
+The bag is a medium-sized black backpack with a small red logo on the front. Inside, there was a silver laptop in a grey case, a blue notebook, a water bottle and a small pouch with my house keys. The laptop is especially important, because it contains all my work files for an important project that I need to finish this week. My name and phone number are written on a tag inside the front pocket.
+I would be very grateful if you could check whether the bag has been found. If it has, please let me know when and where I can pick it up. If it hasn't been found yet, could you please contact me if it turns up? My phone number is 604-555-0178.
+Thank you very much for your help.
+Sincerely,
+Michael Chen
+== W2
+#title Choosing a School Trip
+#info Your child's school is planning a one-day trip for students. Parents are asked to choose between two options.
+#optA A trip to a science museum in the city.
+#optB A trip to a farm in the countryside.
+#sample
+I would choose Option B, a trip to a farm in the countryside.
+My main reason is that a farm visit would give students a unique, hands-on learning experience that they can't get in the city. Many children who live in urban areas have never seen where their food comes from. At a farm, they could see how vegetables are grown, feed animals, collect eggs and learn about the work farmers do every day. This would help them understand the importance of agriculture and healthy eating.
+Second, spending a day outdoors in nature is good for children's physical and mental health. Students spend most of their time indoors at school and at home. A day in the countryside would allow them to breathe fresh air, move around and enjoy open spaces.
+I understand that a science museum would also be educational, with interesting exhibits and interactive displays. However, families can visit a museum in the city on their own, at any time. Visiting a farm is more difficult for many families without a car. For these reasons, I believe the farm trip would be a more memorable and valuable experience for the students.
+
+== S1
+#text A friend of yours wants to start saving money but always spends too much. Give your friend some advice.
+#sample
+Saving money can be hard, but here are some tips that really helped me. First, make a budget. Write down how much money you earn each month and how much you spend on things like rent, food and transportation. This will show you where your money is going. Second, set a clear goal, like saving for a trip or an emergency fund. Having a goal makes it easier to stay motivated. Third, try to save automatically. You can set up your bank account to move a small amount, like fifty dollars, into a savings account every payday. That way, you won't be tempted to spend it. Fourth, cut back on small daily expenses, like buying coffee or eating out. They add up quickly. Fifth, before buying something you don't really need, wait twenty-four hours. Often, you'll realize you don't really want it. And finally, track your spending with an app.
+== S2
+#text Talk about a time when you got lost. Describe what happened.
+#sample
+A few years ago, I visited Tokyo with my friend, and we got completely lost on our second day. We wanted to visit a famous temple, so we took the subway. But the Tokyo subway system is huge and very complicated, and we accidentally got on a train going in the wrong direction. By the time we realized our mistake, we were in a neighbourhood far from the temple. To make things worse, my phone battery had died, and my friend's phone didn't have internet. We tried to ask people for directions, but we didn't speak Japanese, and many people didn't speak English. Finally, a kind elderly woman saw that we were confused. She used hand gestures to explain, and then she actually walked with us to the right train station. We were so grateful. In the end, we got to the temple a few hours late, but it was still a wonderful day.
+== S3
+#scene bg=park
+🧺 40 66 30
+👨‍👩‍👧 50 50 50
+🌳 20 40 50
+🐦 80 26 26
+☀️ 84 14 30
+#sample
+This picture shows a family having a picnic in the park. In the middle, there's a mother, a father and their young daughter sitting together, and at the bottom, there's a picnic basket. On the left side, there's a large tree, and at the top right, there's a bird and a bright sun, so it's a beautiful, sunny day. The family looks happy and relaxed. They're probably enjoying sandwiches and fruit from the basket. Overall, it looks like a peaceful weekend afternoon. I imagine that after eating, they might play games, like frisbee or tag, or go for a walk around the park.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🚗 30 60 40
+🦆 56 66 30
+🐥 66 70 22
+🐥 72 70 22
+👮 84 50 40
+#sample
+In this picture, a car is driving down the street, and there's a mother duck with her ducklings crossing the road in front of it. On the right side, there's a police officer. I think the police officer will step into the street and hold up his hand to stop the car. The driver will stop and wait while the ducks slowly cross the road. Other cars behind will also have to wait, and some people might get out of their cars to take pictures, because it's such a cute moment. The police officer might even walk with the ducks to make sure they safely reach the park or the pond on the other side. After they cross, the officer will let the traffic continue, and everyone will drive away smiling.
+== S5
+#scenario Your apartment building has some money to improve a shared space. Two options have been suggested. Choose the one you prefer.
+#a Rooftop Garden | Turn the empty rooftop into a garden with plants and seating.
+#b Fitness Room | Turn an empty storage room into a small gym with exercise equipment.
+#persuade Your neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a fitness room would be useful, but I believe a rooftop garden would benefit more residents in our building. First, a rooftop garden would be enjoyed by people of all ages and interests. Seniors, families with children, and people who don't exercise could all relax there, read a book, or chat with neighbours. A fitness room would mainly be used by a small group of people who like working out. Second, a garden would help build a sense of community. Residents could grow vegetables and flowers together, and we could even hold small gatherings or barbecues there in the summer. Third, a rooftop garden is good for the environment. Plants help keep the building cooler in summer, which could reduce our energy costs. Also, there are already two gyms within a five-minute walk of our building, but there's no green space nearby.
+== S6
+#situation Your co-worker often takes credit for ideas that you suggest during team meetings. You're frustrated and want to do something about it.
+#a Talk to your co-worker directly about the problem.
+#b Talk to your manager about the situation.
+#sample
+Hi, Jason. Do you have a few minutes? I wanted to talk to you about something that's been on my mind. I really enjoy working with you, and I think we make a good team. But I've noticed that a few times recently, ideas I shared with you before our team meetings were presented as your own. For example, last week, the idea of creating a customer feedback survey was something I suggested to you on Monday, but at the meeting, it sounded like it was your idea. I'm sure it wasn't intentional, but it made me feel a little frustrated, because I'd like to get credit for my contributions. In the future, could we make sure we mention who came up with each idea? Or maybe we could present our ideas together, as a team. I think that would be fair to both of us. What do you think?
+== S7
+#q Some people think that it is better to rent a home. Others think it is better to buy a home. What is your opinion? Explain your reasons.
+#sample
+In my opinion, buying a home is better in the long run, if you can afford it. My first reason is that when you buy a home, your monthly payments help you build ownership. When you rent, your money goes to the landlord, and you have nothing to show for it after many years. Second, owning a home gives you more stability and security. You don't have to worry about your landlord selling the building or raising the rent. Third, you have the freedom to make changes, like painting the walls, renovating the kitchen or getting a pet. However, I understand that renting also has advantages. It offers more flexibility for people who might move for work, and renters don't have to pay for repairs or property taxes. Also, buying a home requires a large down payment, which many people can't afford. But overall, I believe buying a home is a better investment for the future.
+== S8
+#text Your friend wants to buy a good coffee maker. You found the coffee maker below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+☕ 46 50 80
+⏰ 78 36 26
+#sample
+Hi, it's me! I'm at the appliance store, and I found a coffee maker that I think you'll love. It's a twelve-cup machine, so it's great for when you have guests. It's black with a stainless steel front, so it'll look nice in your kitchen. The best feature is that it has a programmable timer. You can set it the night before, and your coffee will be ready when you wake up. It also has a "strong brew" button, if you want your coffee to taste stronger. The coffee pot is made of thermal steel instead of glass, so it keeps the coffee hot for up to four hours without burning it. There's also a reusable filter, so you don't have to buy paper filters. And it turns off automatically after two hours for safety. It's one hundred and ten dollars, and it's on sale this week. What do you think?

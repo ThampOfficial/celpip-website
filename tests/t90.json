@@ -1,0 +1,1261 @@
+{
+ "id": "t90",
+ "title": "Practice Test 90",
+ "speakers": {
+  "Narrator": "N",
+  "Agent": "F",
+  "Marco": "M",
+  "Alice": "F",
+  "Tim": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Jade": "F",
+  "Ben": "M",
+  "Lucy": "F",
+  "Host": "M",
+  "Monica": "F",
+  "Steve": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and an agent at a car rental counter.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Agent",
+        "Good afternoon. Welcome to Coastline Car Rentals. Do you have a reservation?"
+       ],
+       [
+        "Marco",
+        "Yes, I booked a compact car online for five days. The name is Marco Silva."
+       ],
+       [
+        "Agent",
+        "Let me check. Yes, I see your reservation. A compact car from today until Sunday. Could I see your driver's licence and a credit card, please?"
+       ],
+       [
+        "Marco",
+        "Here you go."
+       ],
+       [
+        "Agent",
+        "Thank you. Would you like to add insurance? Our full coverage is twenty-five dollars a day."
+       ],
+       [
+        "Marco",
+        "My credit card already includes rental car insurance, so I don't think I need it."
+       ],
+       [
+        "Agent",
+        "That's fine. Just make sure your credit card covers the type of vehicle you're renting."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long did Marco book the car for?",
+        "opts": [
+         "Two days",
+         "Three days",
+         "One week",
+         "Five days"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What kind of car did Marco book?",
+        "opts": [
+         "A van",
+         "A compact car",
+         "A luxury car",
+         "An SUV"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why doesn't Marco want to buy insurance?",
+        "opts": [
+         "It's too expensive.",
+         "He's a very careful driver.",
+         "His credit card already includes rental car insurance.",
+         "He doesn't need a car for long."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Marco",
+        "Actually, I'm going to be driving in the mountains, and the weather forecast says it might snow. Is a compact car okay?"
+       ],
+       [
+        "Agent",
+        "For mountain driving in snow, I'd recommend upgrading to an SUV with all-wheel drive. It's an extra fifteen dollars a day."
+       ],
+       [
+        "Marco",
+        "That sounds safer. Does it have winter tires?"
+       ],
+       [
+        "Agent",
+        "Yes, all our vehicles have winter tires from October to April, as required on many mountain highways in British Columbia."
+       ],
+       [
+        "Marco",
+        "Great. I'll take the SUV."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where will Marco be driving?",
+        "opts": [
+         "In the city",
+         "In the desert",
+         "In the mountains",
+         "Along the coast"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much extra does the SUV cost?",
+        "opts": [
+         "Twenty-five dollars a day",
+         "Five dollars a day",
+         "Fifteen dollars a day",
+         "Fifty dollars a day"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When do the vehicles have winter tires?",
+        "opts": [
+         "All year",
+         "From November to March",
+         "Only in January",
+         "From October to April"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Agent",
+        "Your SUV has a full tank of gas. Please return it full, or we'll charge you for refuelling at a higher price."
+       ],
+       [
+        "Marco",
+        "Understood. And what time should I return it on Sunday?"
+       ],
+       [
+        "Agent",
+        "By five p.m. If you're late, there's an extra charge for each hour."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What should Marco do before returning the car?",
+        "opts": [
+         "Clean the inside",
+         "Fill up the gas tank",
+         "Check the tires",
+         "Wash the car"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When should Marco return the car on Sunday?",
+        "opts": [
+         "By nine a.m.",
+         "By noon",
+         "By five p.m.",
+         "By midnight"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Alice",
+        "Tim, are you okay? You look exhausted."
+       ],
+       [
+        "Tim",
+        "I am. My new baby daughter isn't sleeping well at night, so I'm only getting about four hours of sleep."
+       ],
+       [
+        "Alice",
+        "Oh, congratulations on your baby! But that sounds really tough."
+       ],
+       [
+        "Tim",
+        "Thanks. She's wonderful, but I'm struggling to concentrate at work."
+       ],
+       [
+        "Alice",
+        "Have you talked to our manager? The company has a parental leave policy."
+       ],
+       [
+        "Tim",
+        "I took two weeks off when she was born, but I didn't know I could take more."
+       ],
+       [
+        "Alice",
+        "You can take up to several months of parental leave, and the government provides benefits during that time. My husband took four months off when our son was born."
+       ],
+       [
+        "Tim",
+        "Really? That would be amazing. I'd love to spend more time with her."
+       ],
+       [
+        "Alice",
+        "You should also ask about flexible hours. Maybe you could start later in the morning for a few weeks."
+       ],
+       [
+        "Tim",
+        "Thanks, Alice. I'll talk to our manager this afternoon."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is Tim exhausted?",
+        "opts": [
+         "His baby daughter isn't sleeping well.",
+         "He's sick.",
+         "He works two jobs.",
+         "He moved to a new house."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much sleep is Tim getting?",
+        "opts": [
+         "About four hours",
+         "About two hours",
+         "About eight hours",
+         "About six hours"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much time off did Tim take when his daughter was born?",
+        "opts": [
+         "Two days",
+         "One month",
+         "Two weeks",
+         "Four months"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long did Alice's husband take off?",
+        "opts": [
+         "Two weeks",
+         "Four months",
+         "Six months",
+         "One year"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Tim do this afternoon?",
+        "opts": [
+         "Go home early",
+         "Call his wife",
+         "Talk to his manager",
+         "Take a nap"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking to visitors at a historic site.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good morning, and welcome to Fort Louisbourg in Nova Scotia! I'm Pierre, and I'll be your guide today. This is one of the largest historical reconstructions in North America."
+       ],
+       [
+        "Speaker",
+        "The original fortress was built by the French in the early 1700s. At its peak, it was a busy town with about five thousand people, including soldiers, merchants, fishermen, and their families."
+       ],
+       [
+        "Speaker",
+        "The fortress was attacked twice by the British, and it was finally destroyed in the 1760s. For almost two hundred years, it was mostly ruins."
+       ],
+       [
+        "Speaker",
+        "In the 1960s, the Canadian government began rebuilding about one quarter of the original town. Today, you can explore houses, shops, and military buildings that look just like they did in 1744."
+       ],
+       [
+        "Speaker",
+        "During your visit, you'll meet actors dressed in historical costumes. They'll show you how people cooked, made clothes, and lived in the 1700s. You can even taste bread baked using the same methods as back then."
+       ],
+       [
+        "Speaker",
+        "Please wear comfortable shoes, as there's a lot of walking, and the paths are made of stone."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who built the original fortress?",
+        "opts": [
+         "The French",
+         "The Dutch",
+         "The Spanish",
+         "The British"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many people lived there at its peak?",
+        "opts": [
+         "About five hundred",
+         "About one thousand",
+         "About fifty thousand",
+         "About five thousand"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What happened to the fortress in the 1760s?",
+        "opts": [
+         "It was expanded.",
+         "It was destroyed.",
+         "It became a museum.",
+         "It was sold."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much of the original town was rebuilt?",
+        "opts": [
+         "About half",
+         "About one quarter",
+         "About ten percent",
+         "All of it"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will visitors see actors doing?",
+        "opts": [
+         "Selling souvenirs",
+         "Leading a parade",
+         "Performing a play",
+         "Showing how people lived in the 1700s"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should visitors wear comfortable shoes?",
+        "opts": [
+         "There's a lot of walking on stone paths.",
+         "It's cold outside.",
+         "There's a hiking trail.",
+         "The fort is on a hill."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A town in northern Ontario is offering newcomers a unique deal to help grow its population: free land to build a home."
+       ],
+       [
+        "Reporter",
+        "The town of Kirkland Lake has struggled with a declining population for many years, as young people moved to larger cities. Now, the town is giving away twenty plots of land to people who agree to build a house and live there for at least five years."
+       ],
+       [
+        "Reporter",
+        "Applicants must have a plan to build within two years and prove that they can afford the construction costs. They must also agree to make the town their main residence."
+       ],
+       [
+        "Reporter",
+        "Town officials say they've already received over one thousand applications from across Canada and around the world. Many applicants say they're attracted by the lower cost of living, the peaceful lifestyle, and the beautiful natural surroundings."
+       ],
+       [
+        "Reporter",
+        "The town hopes the program will bring new families, workers, and businesses to the area."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the town offering newcomers?",
+        "opts": [
+         "Free land to build a home",
+         "Free rent for one year",
+         "Free job training",
+         "Free houses"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why has the town's population declined?",
+        "opts": [
+         "The weather is too cold.",
+         "Factories closed.",
+         "Houses are too expensive.",
+         "Young people moved to larger cities."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How long must people live in the town?",
+        "opts": [
+         "At least two years",
+         "At least five years",
+         "At least ten years",
+         "At least one year"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many applications has the town received?",
+        "opts": [
+         "About twenty",
+         "Over ten thousand",
+         "About five hundred",
+         "Over one thousand"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What attracts many applicants?",
+        "opts": [
+         "Big shopping malls",
+         "Lower cost of living and a peaceful lifestyle",
+         "High salaries",
+         "Warm weather"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a weekend at a cabin.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Jade",
+        "So, I booked the cabin by the lake for the long weekend in August. It sleeps up to six people."
+       ],
+       [
+        "Ben",
+        "That's awesome! Who else is coming?"
+       ],
+       [
+        "Jade",
+        "So far, it's just the three of us and my cousin Mia. We could invite two more people."
+       ],
+       [
+        "Lucy",
+        "What about Sam and his girlfriend? They love camping and the outdoors."
+       ],
+       [
+        "Ben",
+        "Good idea. Sam's also a great cook."
+       ],
+       [
+        "Jade",
+        "How much is it for the weekend?"
+       ],
+       [
+        "Lucy",
+        "You booked it, Jade. How much did it cost?"
+       ],
+       [
+        "Jade",
+        "Six hundred dollars for three nights. If there are six of us, that's one hundred dollars each."
+       ],
+       [
+        "Ben",
+        "Not bad. Does the cabin have a kitchen?"
+       ],
+       [
+        "Jade",
+        "Yes, it has a full kitchen and a barbecue. There's also a canoe and two kayaks we can use for free."
+       ],
+       [
+        "Lucy",
+        "Amazing! I'll bring my fishing rod. Maybe we can catch some fish for dinner."
+       ],
+       [
+        "Ben",
+        "I'll make a shopping list for food. Let's plan meals so we don't buy too much."
+       ],
+       [
+        "Jade",
+        "Great. And I'll send everyone the address and directions. It's about a three-hour drive."
+       ],
+       [
+        "Lucy",
+        "I can drive. My car fits five people."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many people can the cabin sleep?",
+        "opts": [
+         "Up to eight",
+         "Up to ten",
+         "Up to four",
+         "Up to six"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who does Lucy suggest inviting?",
+        "opts": [
+         "Jade's co-workers",
+         "Sam and his girlfriend",
+         "Mia and her brother",
+         "Ben's parents"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much will each person pay if there are six people?",
+        "opts": [
+         "Fifty dollars",
+         "One hundred dollars",
+         "Six hundred dollars",
+         "Two hundred dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many nights will they stay?",
+        "opts": [
+         "One",
+         "Two",
+         "Four",
+         "Three"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What can they use for free at the cabin?",
+        "opts": [
+         "Fishing rods",
+         "A canoe and two kayaks",
+         "Bicycles",
+         "A boat with a motor"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Lucy bring?",
+        "opts": [
+         "Her fishing rod",
+         "A tent",
+         "Food",
+         "A barbecue"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Ben do?",
+        "opts": [
+         "Drive",
+         "Send directions",
+         "Make a shopping list",
+         "Book the cabin"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How far is the cabin?",
+        "opts": [
+         "About thirty minutes",
+         "About a three-hour drive",
+         "About a five-hour drive",
+         "About a one-hour drive"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether university should be free in Canada.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "University tuition in Canada has increased a lot over the past few decades. Should university be free? I'm joined by Monica Hayes, a student leader, and Steve Graham, an economist."
+       ],
+       [
+        "Monica",
+        "Many students graduate with tens of thousands of dollars in student debt. This debt affects their lives for years. They delay buying homes, starting families, or starting businesses. Free tuition would give everyone an equal chance to get an education, regardless of their family's income."
+       ],
+       [
+        "Steve",
+        "I agree that education is important. But making university free would be very expensive for taxpayers. It would cost billions of dollars every year."
+       ],
+       [
+        "Monica",
+        "Other countries, like Germany and Norway, offer free or very low-cost university education. Their economies are strong, and they believe education is an investment in the future."
+       ],
+       [
+        "Steve",
+        "That's true, but those countries also have much higher taxes. Also, free tuition mostly benefits students from wealthier families, who are more likely to attend university anyway."
+       ],
+       [
+        "Monica",
+        "That's why it should be combined with more support for low-income students, like grants for living expenses."
+       ],
+       [
+        "Steve",
+        "I'd prefer a system where tuition is free for low- and middle-income students, while wealthier families still pay. That way, the money goes to those who need it most."
+       ],
+       [
+        "Monica",
+        "That would be a good start."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What problem does Monica mention?",
+        "opts": [
+         "Professors are paid too little.",
+         "Many students graduate with large student debt.",
+         "Classes are too large.",
+         "There are too few universities."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How does student debt affect graduates, according to Monica?",
+        "opts": [
+         "They travel more.",
+         "They move abroad.",
+         "They study longer.",
+         "They delay buying homes, starting families, or businesses."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Steve's main concern about free tuition?",
+        "opts": [
+         "Universities would close.",
+         "It would be very expensive for taxpayers.",
+         "Fewer people would go to university.",
+         "Students would not study hard."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Which countries does Monica mention?",
+        "opts": [
+         "Sweden and Italy",
+         "Japan and Korea",
+         "France and Spain",
+         "Germany and Norway"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who does Steve say mostly benefits from free tuition?",
+        "opts": [
+         "International students",
+         "Low-income students",
+         "Older students",
+         "Students from wealthier families"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What system does Steve prefer?",
+        "opts": [
+         "Free tuition for low- and middle-income students",
+         "Free tuition for everyone",
+         "No government funding",
+         "Higher tuition for everyone"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Parents,",
+    "We're excited to welcome your child to Sunny Days Summer Camp! Our camp runs from July 7 to August 15, Monday to Friday, from 9:00 a.m. to 4:00 p.m. Early drop-off starting at 7:30 a.m. and late pick-up until 6:00 p.m. are available for an extra fee of thirty dollars per week.",
+    "Each day, campers will enjoy a variety of activities, including swimming, arts and crafts, sports, and nature hikes. Every Friday, we'll have a special theme day, such as superhero day or beach day.",
+    "Please send your child with a backpack containing a packed lunch, two snacks, a refillable water bottle, sunscreen, a hat, and a swimsuit with a towel. Please label all items with your child's name. Note that our camp is nut-free, so please do not send any food containing nuts.",
+    "For safety reasons, only parents or guardians listed on the registration form can pick up children. If someone else will be picking up your child, please inform us in writing in advance. They will need to show photo ID.",
+    "If your child will be absent, please call the camp office before 9:00 a.m.",
+    "We look forward to a fun and safe summer!",
+    "Sunny Days Summer Camp"
+   ],
+   "resp": [
+    "Dear Sunny Days Summer Camp,",
+    "Thank you for the [7] about camp. My son, Ethan, is very excited to join.",
+    "I have a few questions. Ethan has a serious [8] to eggs, so I'm a little worried about lunchtime. Are the counsellors trained to [9] an allergic reaction? He carries an EpiPen in his backpack.",
+    "Also, my mother will be [10] Ethan up on Wednesdays, since I work late that day. I'll send a written note with her name, as you requested.",
+    "Finally, Ethan is a [11] swimmer. Will there be lifeguards at the pool during swimming time?",
+    "Thank you,",
+    "Grace Turner"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce camp is cancelled",
+      "To advertise a new school",
+      "To ask parents to volunteer",
+      "To give parents information about summer camp"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much is early drop-off and late pick-up?",
+     "opts": [
+      "Seven dollars per hour",
+      "Thirty dollars per day",
+      "Free",
+      "Thirty dollars per week"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happens every Friday?",
+     "opts": [
+      "A special theme day",
+      "A parents' visit",
+      "A field trip",
+      "No camp"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What food is not allowed at the camp?",
+     "opts": [
+      "Food containing nuts",
+      "Cookies",
+      "Sandwiches",
+      "Fruit"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What must someone not on the registration form do to pick up a child?",
+     "opts": [
+      "Sign a form only",
+      "Call the camp",
+      "Nothing",
+      "Show photo ID, with written notice from the parents"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should parents do if their child will be absent?",
+     "opts": [
+      "Send an email after camp",
+      "Nothing",
+      "Tell the counsellor the next day",
+      "Call the camp office before 9:00 a.m."
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "information",
+      "payment",
+      "invitation",
+      "complaint"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "fear",
+      "allergy",
+      "love",
+      "interest"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "respond to",
+      "cook",
+      "ignore",
+      "cause"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "calling",
+      "dropping",
+      "waking",
+      "picking"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "strong",
+      "professional",
+      "beginner",
+      "fast"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Ridgeview Ski Resort — Lift Tickets</h3>\n<table><tr><th>Ticket</th><th>Adult</th><th>Youth (13–18)</th><th>Child (6–12)</th></tr>\n<tr><td>Full day</td><td>$89</td><td>$69</td><td>$45</td></tr>\n<tr><td>Half day (from 12:30)</td><td>$65</td><td>$50</td><td>$32</td></tr>\n<tr><td>Night skiing (4–9 p.m.)</td><td>$39</td><td>$30</td><td>$22</td></tr>\n</table><p>Children 5 and under ski free. Equipment rental: $45/day (skis or snowboard).<br>Beginner lessons daily at 10 a.m. and 1 p.m. ($55, 90 minutes). Buy online and save 10%.</p></div>",
+   "email": [
+    "Hi Leo,",
+    "Let's take the kids skiing next Saturday! If we arrive in the afternoon, we can buy a [1] ticket, which starts at 12:30.",
+    "For adults, it's [2], and for Emma, who's ten, it's $32.",
+    "Since the kids have never skied, they could take a beginner lesson at [3].",
+    "Each lesson lasts [4].",
+    "And if we buy the tickets [5], we'll save 10%.",
+    "Talk soon,",
+    "Nina"
+   ],
+   "qs": [
+    {
+     "q": "How much does equipment rental cost?",
+     "opts": [
+      "$45 per day",
+      "Free",
+      "$55 per day",
+      "$89 per day"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What are the hours for night skiing?",
+     "opts": [
+      "5 to 10 p.m.",
+      "12:30 to 9 p.m.",
+      "4 to 9 p.m.",
+      "6 to 11 p.m."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who skis for free?",
+     "opts": [
+      "Youth",
+      "Children 6 to 12",
+      "Children 5 and under",
+      "Seniors"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "night skiing",
+      "full day",
+      "half day",
+      "season"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "$50",
+      "$39",
+      "$65",
+      "$89"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "noon",
+      "10 a.m.",
+      "4 p.m.",
+      "1 p.m."
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "90 minutes",
+      "two hours",
+      "60 minutes",
+      "45 minutes"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "at a store",
+      "online",
+      "at the resort",
+      "in advance by phone"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Maple syrup is one of Canada's most famous products, and Canada produces about seventy-five percent of the world's supply. Most of it comes from the province of Quebec.",
+    "B. In 2012, a large amount of maple syrup was stolen from a warehouse in Quebec. Thieves stole about three thousand tonnes of syrup, worth nearly nineteen million dollars. It became known as \"the great maple syrup heist.\"",
+    "C. Quebec keeps a strategic reserve of maple syrup, which is like a savings account for syrup. In years when the harvest is good, extra syrup is stored. In bad years, the reserve is used to make sure there's enough supply and to keep prices stable.",
+    "D. Maple syrup is graded by colour and taste. Lighter syrups, made early in the season, have a delicate flavour. Darker syrups, made later in the season, have a stronger taste and are often used for cooking and baking."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Quebec stores extra syrup in good years.",
+     "ans": "C"
+    },
+    {
+     "s": "Darker syrups have a stronger taste.",
+     "ans": "D"
+    },
+    {
+     "s": "Canada produces about seventy-five percent of the world's supply.",
+     "ans": "A"
+    },
+    {
+     "s": "Thieves stole about three thousand tonnes of syrup.",
+     "ans": "B"
+    },
+    {
+     "s": "The reserve helps keep prices stable.",
+     "ans": "C"
+    },
+    {
+     "s": "Syrup is graded by colour and taste.",
+     "ans": "D"
+    },
+    {
+     "s": "Most of Canada's syrup comes from Quebec.",
+     "ans": "A"
+    },
+    {
+     "s": "The theft became known as \"the great maple syrup heist.\"",
+     "ans": "B"
+    },
+    {
+     "s": "Maple syrup was first produced in Europe.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Grocery Stores Stop Using Self-Checkouts?",
+    "Self-checkout machines have become common in grocery stores across Canada. Customers scan and pay for their items themselves, without the help of a cashier. However, some stores have recently started removing them.",
+    "Supporters of self-checkouts say they save time, especially for customers buying only a few items. Many people also prefer them because they don't have to talk to anyone. For stores, self-checkouts can reduce labour costs, since one employee can supervise several machines at once.",
+    "However, self-checkouts have some disadvantages. Many customers find them frustrating, because the machines often stop working or show error messages. Seniors and people who aren't comfortable with technology may find them difficult to use.",
+    "Self-checkouts have also led to an increase in theft, as some people intentionally don't scan all their items. Some stores have reported that losses from theft are much higher at self-checkout machines than at regular cash registers.",
+    "\"Self-checkouts can be useful, but they shouldn't completely replace cashiers,\" says retail expert Dr. Karen Wells. \"Stores need to offer both options, so customers can choose what works best for them.\""
+   ],
+   "comment": [
+    "I'm seventy-two, and I really don't like self-checkout machines. Every time I try to use one, it gives me an error message, and I have to [6] for an employee to help me anyway. I also miss chatting with the cashiers. For many older people like me who live [7], talking to the cashier is one of the few social [8] we have during the day. I'm happy to hear that some stores are bringing back more cashiers. I [9] Dr. Wells that stores should give customers a [10]."
+   ],
+   "qs": [
+    {
+     "q": "What do customers do at self-checkouts?",
+     "opts": [
+      "Wait for a cashier",
+      "Scan and pay for their items themselves",
+      "Pay only in cash",
+      "Order items online"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why do some people prefer self-checkouts?",
+     "opts": [
+      "They don't have to talk to anyone.",
+      "They get discounts.",
+      "They get free bags.",
+      "The machines are faster for large orders."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How can self-checkouts help stores?",
+     "opts": [
+      "They can reduce labour costs.",
+      "They reduce electricity costs.",
+      "They attract more customers.",
+      "They increase prices."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What problem have self-checkouts led to?",
+     "opts": [
+      "Longer lines",
+      "An increase in theft",
+      "Higher prices",
+      "Fewer customers"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Dr. Karen Wells recommend?",
+     "opts": [
+      "Stores should remove all self-checkouts.",
+      "Stores should only use self-checkouts.",
+      "Stores should offer both options.",
+      "Stores should close earlier."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "pay",
+      "wait",
+      "look",
+      "run"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "nearby",
+      "together",
+      "alone",
+      "abroad"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "problems",
+      "rules",
+      "interactions",
+      "costs"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "worry about",
+      "argue with",
+      "agree with",
+      "disagree with"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "choice",
+      "discount",
+      "gift",
+      "machine"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Remind the teacher who you are.",
+    "Give details about the event.",
+    "Explain why you would like the teacher to attend."
+   ],
+   "title": "Invitation to a Former Teacher",
+   "info": "Your high school is celebrating its 50th anniversary, and you are organizing a reunion for your graduating class. You want to invite your favourite former teacher.",
+   "task": "Write an email to your former teacher in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Harrison,\nI hope this email finds you well. My name is Jessica Lam, and I was one of your students at Westside High School. I was in your Grade 11 and 12 English classes, and I graduated in 2010. You might remember me as the student who always asked for extra book recommendations, and who wrote a short story about a lighthouse for the school writing competition.\nI'm writing because our school is celebrating its 50th anniversary this year, and I'm organizing a reunion for my graduating class. The event will be held on Saturday, June 14, from 6:00 to 10:00 p.m. in the school gym. There will be dinner, music, a slideshow of old photos and a short tour of the renovated school.\nI would be truly honoured if you could attend. You were the teacher who inspired me to study literature in university, and today I work as an editor at a publishing company. Many of my classmates also say that your classes were their favourite. It would mean so much to all of us to see you again and thank you in person.\nPlease let me know if you can join us.\nWarm regards,\nJessica Lam"
+  },
+  "t2": {
+   "title": "Choosing a Workplace Lunch Option",
+   "info": "Your company wants to improve lunchtime for employees. Employees are asked to choose between two options.",
+   "options": [
+    "Build an outdoor seating area with tables and umbrellas.",
+    "Provide a free catered lunch once a week."
+   ],
+   "sample": "I would choose Option A, building an outdoor seating area with tables and umbrellas.\nMy main reason is that an outdoor seating area would benefit employees every day, not just once a week. Right now, many of us eat lunch at our desks while checking emails, which means we never really take a break. A pleasant outdoor space would encourage people to step away from their computers, get some fresh air and relax. This would help reduce stress and make us more productive in the afternoon.\nSecond, an outdoor seating area would help build stronger relationships between employees. People from different departments would have a place to meet, chat and get to know each other. This could improve teamwork and communication across the company.\nI understand that a free catered lunch would be popular, and everyone loves free food. However, it would only happen once a week, and it would be expensive for the company over time. Also, it might be difficult to meet everyone's dietary needs, such as allergies or vegetarian diets. An outdoor seating area is a one-time investment that would last for many years. For these reasons, I believe it is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is going to start working night shifts. Give your friend some advice on staying healthy.",
+   "sample": "Working night shifts can be challenging, but here's some advice to help you stay healthy. First, try to keep a regular sleep schedule, even on your days off. Your body will adjust more easily if you go to bed and wake up at the same times. Second, make your bedroom as dark and quiet as possible during the day. Use blackout curtains, an eye mask and earplugs. You could also turn off your phone notifications. Third, eat healthy meals and snacks during your shift. Avoid too much fast food and sugary snacks, because they'll make you feel tired later. Fourth, don't drink coffee in the last few hours of your shift, so you can fall asleep when you get home. Fifth, try to get some sunlight and exercise when you wake up, like a short walk. And finally, make time to see your friends and family, so you don't feel isolated."
+  },
+  "t2": {
+   "text": "Talk about a time when you celebrated an important holiday. Describe what happened.",
+   "sample": "Last year, I celebrated Lunar New Year with my family, and it was one of the best celebrations I've had in a long time. My grandparents came from Vietnam to visit us in Canada, which made it extra special, because we hadn't seen them for five years. A few days before the holiday, we cleaned the whole house from top to bottom, which is a tradition to remove bad luck. Then, my mother and grandmother spent two days cooking traditional dishes, like sticky rice cakes and braised pork with eggs. On New Year's Eve, the whole family gathered for a big dinner. The next morning, we wore new clothes, and the children received red envelopes with money from the adults. We also visited the temple to pray for good health and luck. It was so meaningful to celebrate our traditions together with my grandparents, and I'll always remember it."
+  },
+  "t3": {
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "👩‍🍳",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🥗",
+      "x": 50.0,
+      "y": 66.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🍷",
+      "x": 84.0,
+      "y": 66.0,
+      "s": 24.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows two people in a kitchen. On the left side, there's a woman wearing a chef's hat, and in the middle, there's a bowl of salad. On the right side, there's a man, and next to him, there's a glass of wine. It looks like the woman is preparing dinner, maybe for a special occasion, like an anniversary or a date night. The man seems to be keeping her company or helping her. They both look relaxed and happy. Overall, it seems like a cozy evening at home. I imagine they will soon sit down together to enjoy a delicious meal."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "☔",
+      "x": 30.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🌧️",
+      "x": 50.0,
+      "y": 20.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 40.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "🚗",
+      "x": 76.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "💦",
+      "x": 66.0,
+      "y": 76.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a woman is walking on the sidewalk with an umbrella on a rainy day. On the right side, there's a car driving on the road, and there's a big puddle of water next to the sidewalk. I think the car will drive through the puddle quickly and splash water all over the woman. She'll be completely wet and very upset, because her umbrella can't protect her from water coming from the side. She might shout at the driver, but the car will probably keep going. The woman will probably have to go home to change her clothes, or if she's on her way to work, she might be late. Next time, she'll probably walk further away from the road on rainy days."
+  },
+  "t5": {
+   "scenario": "Your company wants to reward employees for a successful year. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Holiday Party",
+    "desc": "A formal holiday party at a hotel with dinner and dancing."
+   },
+   "b": {
+    "name": "Charity Day",
+    "desc": "Employees spend a paid workday volunteering together at a local charity."
+   },
+   "persuade": "Your co-worker prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a holiday party sounds fun, but I think a charity day would be a more meaningful way to celebrate our successful year. First, volunteering together would allow us to give back to our community, which many employees care about. We could help at a food bank, build homes or plant trees, and we would see the positive impact of our work. Second, a charity day would be a great team-building experience. Working together on a shared goal outside the office helps people connect in a new way, more than just chatting at a party. Third, not everyone enjoys formal parties. Some employees don't drink alcohol, don't like dancing or have family responsibilities in the evening. A charity day happens during work hours, so everyone can participate. It would also improve our company's reputation in the community, and we could still have a small, casual celebration afterward."
+  },
+  "t6": {
+   "situation": "Your best friend has been offered a great job in another country, but they're not sure whether to accept it because they would miss their family and friends.",
+   "a": "Encourage your friend to accept the job.",
+   "b": "Encourage your friend to stay and look for opportunities here.",
+   "sample": "Hi, Lisa. I know this is a really hard decision, and I want you to know that whatever you choose, I'll support you. But honestly, I think you should accept the job. This is an amazing opportunity that doesn't come along very often. You've worked so hard for years to reach this level in your career, and this position would help you grow professionally and learn new skills. Living in another country would also be an incredible life experience. I know you'll miss your family and friends, and we'll miss you too. But these days, it's so easy to stay in touch with video calls and messages. We could talk every week, and I'd definitely come to visit you. Remember, you can always come back if it doesn't work out. I'd hate for you to look back years from now and regret not taking this chance. What do you think?"
+  },
+  "t7": {
+   "q": "Some people believe that people should spend money on experiences, like travel. Others believe it is better to spend money on things, like a car or furniture. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, spending money on experiences is better than spending money on things. My first reason is that experiences create lasting memories. Years after a trip or a concert, we still remember how we felt and the people we were with. In contrast, the excitement of buying a new item usually fades quickly. Second, experiences help us grow as people. Travelling, for example, teaches us about other cultures and makes us more open-minded. Taking a class or trying a new activity helps us learn new skills. Third, experiences are often shared with others, which strengthens our relationships. However, I understand that some things are necessary and can improve our lives, like a reliable car for work or a comfortable bed. Buying quality items can also be a good long-term investment. But overall, I believe that experiences bring more happiness and meaning to our lives."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good camera for taking travel photos. You found the camera below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "📷",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🧳",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the camera store, and I found a camera that would be great for your trip to Europe. It's a compact mirrorless camera, so it's much smaller and lighter than a big professional camera, but the photo quality is excellent. It's silver and black, with a classic retro design. It comes with a zoom lens that's good for both landscapes and close-up shots. The screen on the back flips up, which is great for taking selfies or shooting from different angles. It also has built-in Wi-Fi, so you can send photos directly to your phone and share them on social media right away. The battery lasts for about four hundred photos, and you can charge it with a USB cable. It also records 4K video. It's eight hundred and fifty dollars, including a carrying case and a memory card. What do you think?"
+  }
+ }
+}

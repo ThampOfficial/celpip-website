@@ -1,0 +1,1250 @@
+{
+ "id": "t87",
+ "title": "Practice Test 87",
+ "speakers": {
+  "Narrator": "N",
+  "Mover": "M",
+  "Hana": "F",
+  "Eric": "M",
+  "Maya": "F",
+  "Speaker": "F",
+  "Reporter": "M",
+  "Liam": "M",
+  "Sofia": "F",
+  "Ahmed": "M",
+  "Host": "F",
+  "Paula": "F",
+  "Derek": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a moving company representative.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Mover",
+        "Good morning, Easy Move. How can I help you?"
+       ],
+       [
+        "Hana",
+        "Hi. I'm moving from a two-bedroom apartment to a house next month, and I'd like to get a price."
+       ],
+       [
+        "Mover",
+        "Sure. What's the date of your move?"
+       ],
+       [
+        "Hana",
+        "Saturday, June 28."
+       ],
+       [
+        "Mover",
+        "Saturdays at the end of the month are our busiest days. We have availability in the afternoon, starting at one p.m. Would that work?"
+       ],
+       [
+        "Hana",
+        "Hmm, I was hoping for the morning. What about Friday the twenty-seventh?"
+       ],
+       [
+        "Mover",
+        "Friday morning is available, and it's actually cheaper, because weekday rates are lower."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the woman moving into?",
+        "opts": [
+         "A larger apartment",
+         "A house",
+         "A condo",
+         "A townhouse"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why are Saturdays at the end of the month difficult?",
+        "opts": [
+         "There are no trucks.",
+         "They are the busiest days.",
+         "The company is closed.",
+         "Prices are lower."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Which day does the woman consider instead?",
+        "opts": [
+         "Sunday the twenty-ninth",
+         "Friday the twenty-seventh",
+         "Thursday the twenty-sixth",
+         "Monday the thirtieth"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Hana",
+        "How much would it cost?"
+       ],
+       [
+        "Mover",
+        "For a two-bedroom apartment, we usually send three movers and one truck. Our weekday rate is one hundred and sixty dollars an hour, and most two-bedroom moves take about five hours."
+       ],
+       [
+        "Hana",
+        "So about eight hundred dollars?"
+       ],
+       [
+        "Mover",
+        "Yes, plus a one-time truck fee of seventy-five dollars. We also offer packing services if you'd like us to pack your things."
+       ],
+       [
+        "Hana",
+        "No, I'll pack everything myself. But do you sell boxes?"
+       ],
+       [
+        "Mover",
+        "Yes. We have a moving kit with thirty boxes, tape, and bubble wrap for ninety dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many movers would the company send?",
+        "opts": [
+         "Two",
+         "Five",
+         "Three",
+         "Four"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much is the weekday hourly rate?",
+        "opts": [
+         "One hundred and sixty dollars",
+         "Eight hundred dollars",
+         "Seventy-five dollars",
+         "Ninety dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the moving kit include?",
+        "opts": [
+         "Packing services",
+         "Thirty boxes, tape, and bubble wrap",
+         "A truck rental",
+         "Only boxes"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Hana",
+        "I'll take the moving kit. Can you deliver it to my apartment?"
+       ],
+       [
+        "Mover",
+        "Yes, we'll deliver it free of charge this Thursday. We'll also need a two-hundred-dollar deposit to reserve your moving date."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When will the moving kit be delivered?",
+        "opts": [
+         "Tomorrow",
+         "Next week",
+         "This Thursday",
+         "On moving day"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much is the deposit?",
+        "opts": [
+         "Ninety dollars",
+         "Seventy-five dollars",
+         "One hundred and sixty dollars",
+         "Two hundred dollars"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between a brother and sister.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Eric",
+        "Maya, Mom and Dad's thirty-fifth wedding anniversary is in two months. We should plan something special."
+       ],
+       [
+        "Maya",
+        "I was just thinking the same thing. What do you have in mind?"
+       ],
+       [
+        "Eric",
+        "Maybe we could send them on a trip. They've always talked about visiting Portugal."
+       ],
+       [
+        "Maya",
+        "That would be amazing, but it might be expensive. A week in Portugal for two people could cost about five thousand dollars."
+       ],
+       [
+        "Eric",
+        "If we ask our cousins and aunts to contribute, I think we could manage it."
+       ],
+       [
+        "Maya",
+        "That's true. Aunt Clara would definitely help. She loves planning surprises."
+       ],
+       [
+        "Eric",
+        "Should we tell them about the trip or keep it a surprise?"
+       ],
+       [
+        "Maya",
+        "We should tell them early. Dad needs to ask for time off work, and Mom will want to plan what to pack."
+       ],
+       [
+        "Eric",
+        "Good point. We could give them the tickets at a family dinner on their anniversary."
+       ],
+       [
+        "Maya",
+        "I love that idea. I'll make a photo album with pictures from their wedding to give them at the dinner too."
+       ],
+       [
+        "Eric",
+        "Perfect. I'll start calling our relatives this weekend."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What anniversary are their parents celebrating?",
+        "opts": [
+         "Twenty-fifth",
+         "Thirty-fifth",
+         "Fortieth",
+         "Fiftieth"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where have their parents always wanted to go?",
+        "opts": [
+         "Spain",
+         "Greece",
+         "Italy",
+         "Portugal"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much could a week in Portugal cost?",
+        "opts": [
+         "About five thousand dollars",
+         "About five hundred dollars",
+         "About two thousand dollars",
+         "About ten thousand dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why should they tell their parents early?",
+        "opts": [
+         "They need passports.",
+         "Dad needs time off work and Mom wants to plan.",
+         "The tickets might sell out.",
+         "Their parents don't like surprises."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Maya make?",
+        "opts": [
+         "A video",
+         "A cake",
+         "A card",
+         "A photo album"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at a community workshop about preparing for emergencies.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Thank you all for coming to tonight's emergency preparedness workshop. I'm Grace, and I volunteer with the Red Cross. Tonight, I'll explain how you can prepare your family for emergencies, like power outages, floods, and earthquakes."
+       ],
+       [
+        "Speaker",
+        "First, every home should have an emergency kit. It should contain enough supplies for at least seventy-two hours. That means water, about four litres per person per day, non-perishable food, a flashlight, batteries, a first-aid kit, and any important medications."
+       ],
+       [
+        "Speaker",
+        "Second, make a family emergency plan. Decide where your family will meet if you're separated, and choose an out-of-town contact person. During a disaster, it's often easier to make long-distance calls than local ones."
+       ],
+       [
+        "Speaker",
+        "Third, keep copies of important documents, like passports and insurance papers, in a waterproof bag or saved digitally."
+       ],
+       [
+        "Speaker",
+        "Fourth, learn how to turn off your home's water, gas, and electricity, in case you need to."
+       ],
+       [
+        "Speaker",
+        "Finally, don't forget about your pets. Include pet food, water, and a leash or carrier in your emergency kit."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long should an emergency kit last?",
+        "opts": [
+         "At least twenty-four hours",
+         "At least one month",
+         "At least one week",
+         "At least seventy-two hours"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much water should you have per person per day?",
+        "opts": [
+         "About ten litres",
+         "About four litres",
+         "About two litres",
+         "About one litre"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why should families choose an out-of-town contact?",
+        "opts": [
+         "Long-distance calls are often easier during a disaster.",
+         "They have more supplies.",
+         "They can drive to help.",
+         "They can send money."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where should important documents be kept?",
+        "opts": [
+         "In the car",
+         "In a waterproof bag or saved digitally",
+         "At work",
+         "In the kitchen drawer"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should people learn to turn off?",
+        "opts": [
+         "The heating only",
+         "Their cars",
+         "Their phones",
+         "Water, gas, and electricity"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should be included for pets?",
+        "opts": [
+         "Pet food, water, and a leash or carrier",
+         "Pet insurance papers",
+         "Nothing",
+         "Toys only"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A coffee shop in Edmonton is getting attention for a unique idea: it hires only people with disabilities and pays them above minimum wage."
+       ],
+       [
+        "Reporter",
+        "The café, called Common Grounds, opened two years ago. It now employs fifteen people with a range of disabilities, including autism, Down syndrome, and hearing loss. Staff receive training in making coffee, serving customers, and running the cash register."
+       ],
+       [
+        "Reporter",
+        "The owner, Laura Chen, started the café after seeing how difficult it was for her son, who has autism, to find a job after high school."
+       ],
+       [
+        "Reporter",
+        "Customers say they love the friendly atmosphere. The café has even introduced a simple sign language menu, so customers can learn a few signs to order their drinks from staff with hearing loss."
+       ],
+       [
+        "Reporter",
+        "Because of its success, the café is planning to open a second location next spring and hire ten more employees."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is unique about the café?",
+        "opts": [
+         "It hires only people with disabilities.",
+         "Customers pay what they want.",
+         "It is open twenty-four hours.",
+         "It serves only tea."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many people does the café employ?",
+        "opts": [
+         "Fifteen",
+         "Ten",
+         "Fifty",
+         "Five"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why did Laura Chen start the café?",
+        "opts": [
+         "She wanted to retire.",
+         "She won an award.",
+         "Her son with autism had trouble finding a job.",
+         "She lost her previous job."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What has the café introduced?",
+        "opts": [
+         "A loyalty card",
+         "A delivery service",
+         "A cooking class",
+         "A simple sign language menu"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the café planning to do next spring?",
+        "opts": [
+         "Open a second location",
+         "Close for renovations",
+         "Move to Calgary",
+         "Raise prices"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing how to organize their shared office kitchen.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Liam",
+        "Okay, everyone. We need to talk about the office kitchen. It's been a mess lately."
+       ],
+       [
+        "Sofia",
+        "I agree. The sink is always full of dirty dishes, and the fridge smells terrible."
+       ],
+       [
+        "Ahmed",
+        "Last week, I found a container of soup in the fridge that had been there for at least a month."
+       ],
+       [
+        "Liam",
+        "Gross. Maybe we need some rules."
+       ],
+       [
+        "Sofia",
+        "How about a cleaning schedule? Each week, a different team could be responsible for keeping the kitchen clean."
+       ],
+       [
+        "Ahmed",
+        "That could work. We have eight teams, so each team would only have to do it once every two months."
+       ],
+       [
+        "Liam",
+        "Good idea. And what about the fridge?"
+       ],
+       [
+        "Sofia",
+        "We could clean out the fridge every Friday afternoon. Anything without a name or date gets thrown away."
+       ],
+       [
+        "Ahmed",
+        "That's fair. We should put up a sign so everyone knows the rule."
+       ],
+       [
+        "Liam",
+        "Also, I think we need a dishwasher. It would save a lot of time."
+       ],
+       [
+        "Sofia",
+        "I'll ask the office manager if there's money in the budget for one."
+       ],
+       [
+        "Ahmed",
+        "I'll create the cleaning schedule and send it to everyone by email."
+       ],
+       [
+        "Liam",
+        "Great. I'll make the sign for the fridge."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What problem are they discussing?",
+        "opts": [
+         "The office kitchen is messy.",
+         "The kitchen is too small.",
+         "There's no fridge.",
+         "The coffee machine is broken."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What did Ahmed find in the fridge?",
+        "opts": [
+         "Spoiled milk",
+         "Someone's lunch box",
+         "Old soup",
+         "A broken bottle"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Sofia suggest first?",
+        "opts": [
+         "Hiring a cleaner",
+         "A cleaning schedule",
+         "Buying a new fridge",
+         "Closing the kitchen"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many teams are there?",
+        "opts": [
+         "Four",
+         "Ten",
+         "Eight",
+         "Six"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When will the fridge be cleaned out?",
+        "opts": [
+         "Once a month",
+         "Every day",
+         "Every Friday afternoon",
+         "Every Monday morning"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will happen to items without a name or date?",
+        "opts": [
+         "They will be kept for a week.",
+         "They will be moved to a shelf.",
+         "They will be given away.",
+         "They will be thrown away."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Sofia ask the office manager about?",
+        "opts": [
+         "A bigger kitchen",
+         "Money for a dishwasher",
+         "A new fridge",
+         "Free lunches"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Ahmed do?",
+        "opts": [
+         "Buy a dishwasher",
+         "Create the cleaning schedule",
+         "Make the sign",
+         "Clean the fridge"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether homework should be banned in elementary schools.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some schools have stopped giving homework to elementary students. Is this a good idea? I'm joined by Paula Ross, an elementary school teacher, and Derek Mills, a parent of two children."
+       ],
+       [
+        "Paula",
+        "At our school, we stopped giving homework to students in kindergarten to Grade 3 two years ago. Research shows that homework has very little academic benefit for young children. Instead, we encourage families to read together every night and let kids play and rest."
+       ],
+       [
+        "Derek",
+        "I understand that young children need time to play. But I like homework because it shows me what my kids are learning at school. Without it, I don't know how to help them."
+       ],
+       [
+        "Paula",
+        "That's a good point. Some schools now send home weekly newsletters explaining what students are learning, with ideas for activities families can do together."
+       ],
+       [
+        "Derek",
+        "That would help. My other concern is that without homework, kids won't learn study habits, like managing their time and working independently."
+       ],
+       [
+        "Paula",
+        "Those skills are important, but they can be taught gradually as children get older. In Grades 4 to 7, we give short assignments, about ten minutes per grade level, so Grade 5 students get about fifty minutes per night."
+       ],
+       [
+        "Derek",
+        "That sounds more reasonable. My main worry was that my kids would fall behind, but if they're still reading every night, I think that's fine."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did Paula's school stop two years ago?",
+        "opts": [
+         "Giving tests",
+         "Teaching math",
+         "Recess",
+         "Giving homework to students in kindergarten to Grade 3"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does research show, according to Paula?",
+        "opts": [
+         "Homework improves grades a lot.",
+         "Homework has little academic benefit for young children.",
+         "Children prefer more homework.",
+         "Parents want more homework."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Derek like homework?",
+        "opts": [
+         "His kids enjoy it.",
+         "It shows him what his kids are learning.",
+         "It's required by law.",
+         "It keeps his kids busy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do some schools send home instead?",
+        "opts": [
+         "Daily tests",
+         "Report cards",
+         "Weekly newsletters",
+         "Workbooks"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much homework do Grade 5 students get per night?",
+        "opts": [
+         "About five minutes",
+         "About ten minutes",
+         "About two hours",
+         "About fifty minutes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What was Derek's main worry?",
+        "opts": [
+         "Teachers would work less.",
+         "His kids would watch more TV.",
+         "His kids would fall behind.",
+         "His kids would be bored."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Members,",
+    "We are excited to announce that the Northside Community Centre will be reopening on Monday, September 8, after three months of renovations. Thank you for your patience while we were closed.",
+    "Here's what's new:",
+    "Our fitness room has been expanded and now includes new treadmills, bikes, and weight machines. The swimming pool has a new heating system, so the water will stay comfortable all year round. We have also added a children's play area with soft floors and climbing equipment for kids aged two to six.",
+    "To celebrate the reopening, we'll be holding an open house on Saturday, September 13, from 10:00 a.m. to 3:00 p.m. There will be free fitness classes, swimming, face painting for kids, and a barbecue lunch. Everyone is welcome, including non-members.",
+    "Please note that membership fees will increase by five dollars per month starting October 1, to help cover the cost of the renovations. However, members who renew before September 30 can keep the current price for one more year.",
+    "We look forward to welcoming you back!",
+    "Northside Community Centre"
+   ],
+   "resp": [
+    "Dear Northside Community Centre,",
+    "Thank you for your letter. I'm so happy that the centre is [7] soon! My family and I have really missed swimming there.",
+    "I'd like to [8] my family membership before September 30, so we can keep the current price. Can I do this online, or do I need to come to the front desk in person?",
+    "I also have a question about the new children's play area. My daughter is turning two in October. Will she be [9] to use it, or does she need to be two by September?",
+    "Finally, we're excited about the open house. Is it necessary to [10] in advance for the free fitness classes, or can we just [11] up on the day?",
+    "Thank you,",
+    "Robert Lee"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask for donations",
+      "To announce the reopening of the community centre",
+      "To advertise a new gym",
+      "To announce the closure of the centre"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How long was the community centre closed?",
+     "opts": [
+      "Six months",
+      "Three weeks",
+      "Three months",
+      "One year"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What has been added for children?",
+     "opts": [
+      "Art classes",
+      "A new swimming pool",
+      "A daycare",
+      "A play area with soft floors and climbing equipment"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Who can attend the open house?",
+     "opts": [
+      "Only children",
+      "Only seniors",
+      "Only members",
+      "Everyone, including non-members"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much will membership fees increase?",
+     "opts": [
+      "Ten dollars per month",
+      "Five dollars per month",
+      "Five dollars per year",
+      "Fifteen dollars per month"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How can members keep the current price?",
+     "opts": [
+      "By renewing before September 30",
+      "By paying in cash",
+      "By attending the open house",
+      "By volunteering"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "closing",
+      "reopening",
+      "moving",
+      "changing"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "pause",
+      "change",
+      "cancel",
+      "renew"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "forced",
+      "invited",
+      "asked",
+      "allowed"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "leave",
+      "arrive",
+      "register",
+      "pay"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "look",
+      "give",
+      "call",
+      "show"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Maple Valley Farmers' Market</h3>\n<table><tr><th>Stall</th><th>Products</th><th>Open</th></tr>\n<tr><td>Green Acres</td><td>Organic vegetables</td><td>Sat &amp; Sun</td></tr>\n<tr><td>Sweet Hive</td><td>Honey, beeswax candles</td><td>Saturday only</td></tr>\n<tr><td>River Bakery</td><td>Bread, pastries (gluten-free options)</td><td>Sat &amp; Sun</td></tr>\n<tr><td>Happy Hens</td><td>Free-range eggs, chicken</td><td>Sunday only</td></tr>\n</table><p>Market hours: 8 a.m.–1 p.m., May to October. Free parking behind the arena.<br>Bring your own bags: reusable bags sold for $2. Cash and card accepted at most stalls.</p></div>",
+   "email": [
+    "Hi Emma,",
+    "Want to go to the farmers' market this weekend? If we go on Saturday, we can buy honey from [1].",
+    "But if you want free-range eggs, we'll need to go on [2], because that stall is closed on Saturdays.",
+    "River Bakery has [3] options, so you can buy bread there too.",
+    "The market opens at [4], so let's go early before it gets busy.",
+    "There's free parking [5], and don't forget to bring our own bags.",
+    "See you,",
+    "Jen"
+   ],
+   "qs": [
+    {
+     "q": "When is the market open?",
+     "opts": [
+      "May to October",
+      "All year",
+      "April to December",
+      "June to August"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Green Acres sell?",
+     "opts": [
+      "Organic vegetables",
+      "Eggs",
+      "Bread",
+      "Honey"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much are reusable bags?",
+     "opts": [
+      "$5",
+      "$2",
+      "$1",
+      "Free"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Green Acres",
+      "Happy Hens",
+      "River Bakery",
+      "Sweet Hive"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "Sunday",
+      "Friday",
+      "Monday",
+      "Saturday"
+     ],
+     "ans": 0
+    },
+    "3": {
+     "opts": [
+      "dairy-free",
+      "sugar-free",
+      "gluten-free",
+      "vegan"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "10 a.m.",
+      "1 p.m.",
+      "9 a.m.",
+      "8 a.m."
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "at the mall",
+      "on the street",
+      "next to the bakery",
+      "behind the arena"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every year, thousands of people travel to Churchill, Manitoba, a small town on the shore of Hudson Bay, to see polar bears in the wild. Churchill is often called the \"Polar Bear Capital of the World.\"",
+    "B. In October and November, hundreds of polar bears gather near Churchill, waiting for the bay to freeze. Once the ice forms, the bears go out onto the ice to hunt seals, which are their main food.",
+    "C. Visitors usually see the bears from special vehicles called tundra buggies. These large vehicles have huge tires and high windows, allowing people to watch the bears safely from a close distance.",
+    "D. Living near polar bears requires special safety measures. Residents in Churchill don't lock their car doors, so that anyone who meets a bear can quickly find shelter. The town also has a \"polar bear jail,\" where bears that come too close to town are kept temporarily before being moved away safely."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Bears wait for Hudson Bay to freeze.",
+     "ans": "B"
+    },
+    {
+     "s": "Residents don't lock their car doors.",
+     "ans": "D"
+    },
+    {
+     "s": "Visitors watch bears from tundra buggies.",
+     "ans": "C"
+    },
+    {
+     "s": "Churchill is called the \"Polar Bear Capital of the World.\"",
+     "ans": "A"
+    },
+    {
+     "s": "Seals are the polar bears' main food.",
+     "ans": "B"
+    },
+    {
+     "s": "The town has a \"polar bear jail.\"",
+     "ans": "D"
+    },
+    {
+     "s": "Tundra buggies have huge tires and high windows.",
+     "ans": "C"
+    },
+    {
+     "s": "Thousands of people travel to Churchill every year.",
+     "ans": "A"
+    },
+    {
+     "s": "Visitors are allowed to feed the bears.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Are Electric Scooters Good for Cities?",
+    "Shared electric scooters, or e-scooters, have appeared in many Canadian cities in recent years. Users can find a scooter on the street, unlock it with an app, ride to their destination, and leave it there for the next person.",
+    "Supporters say e-scooters are a convenient and eco-friendly way to travel short distances. They can help people get from a bus or train station to their final destination, which is often called the \"last mile.\" E-scooters also produce no direct emissions, unlike cars.",
+    "However, e-scooters have caused some problems. Some riders leave scooters on sidewalks, where they can block the way for pedestrians, especially people using wheelchairs or those who are visually impaired. There have also been safety concerns, as some riders don't wear helmets and travel too fast.",
+    "To address these issues, many cities have introduced new rules. Some require scooters to be parked in specific areas, while others have set speed limits of twenty kilometres per hour. Riders who break the rules can be fined.",
+    "\"E-scooters can be a useful part of city transportation,\" says urban planner Dr. Mark Taylor. \"But they need clear rules and good parking infrastructure to work well for everyone.\""
+   ],
+   "comment": [
+    "I've been using e-scooters to get to work for about a year, and I [6] them. They're much faster than walking, and I no longer have to wait for the bus. However, I [7] with the concerns about safety. I've seen riders going way too fast on busy sidewalks, which is very dangerous. I always wear a helmet and try to [8] the rules. I think cities should create more parking [9] for scooters, so they don't block sidewalks. If everyone is [10], e-scooters can be great for our city."
+   ],
+   "qs": [
+    {
+     "q": "How do users unlock shared e-scooters?",
+     "opts": [
+      "With a code from a store",
+      "With a credit card at a machine",
+      "With an app",
+      "With a key"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is the \"last mile\"?",
+     "opts": [
+      "The end of a bus route",
+      "A long trip",
+      "The last part of a race",
+      "Getting from a station to the final destination"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What problem do e-scooters cause for pedestrians?",
+     "opts": [
+      "Scooters left on sidewalks block the way.",
+      "They are too expensive.",
+      "They are too noisy.",
+      "They produce pollution."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What speed limit have some cities set?",
+     "opts": [
+      "Thirty kilometres per hour",
+      "Ten kilometres per hour",
+      "Twenty kilometres per hour",
+      "Fifty kilometres per hour"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Dr. Mark Taylor say e-scooters need?",
+     "opts": [
+      "Better batteries",
+      "More riders",
+      "Higher prices",
+      "Clear rules and good parking infrastructure"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "hate",
+      "fear",
+      "avoid",
+      "love"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "disagree",
+      "complain",
+      "agree",
+      "argue"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "break",
+      "follow",
+      "forget",
+      "ignore"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "fines",
+      "rules",
+      "problems",
+      "areas"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "angry",
+      "responsible",
+      "careless",
+      "fast"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Introduce yourself.",
+    "Describe the problem.",
+    "Suggest a solution."
+   ],
+   "title": "Request to a Neighbour About Their Dog",
+   "info": "Your neighbour's dog barks loudly for several hours every day while your neighbour is at work.",
+   "task": "Write an email to your neighbour in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Robinson,\nMy name is Anna Kowalski, and I live in the house next to yours, at 45 Elm Street. We've said hello a few times, but I don't think we've had a chance to really talk yet. I hope you and your family are settling in well in the neighbourhood.\nI'm writing about your dog. I'm sure he's a lovely pet, but I've noticed that he barks very loudly for several hours every weekday while you're at work, usually from about 9 a.m. to 1 p.m. I work from home, and the barking makes it very difficult for me to concentrate or to have video calls with my clients. I also worry that he might be feeling lonely or anxious when he's alone.\nI wanted to let you know because you might not be aware of the problem. Perhaps a dog walker could visit him at midday, or you could leave him some toys to keep him busy. There's also a doggy daycare on Oak Street that some neighbours use. I'd be happy to share their contact information.\nThank you for understanding. Please feel free to knock on my door if you'd like to talk.\nBest regards,\nAnna Kowalski"
+  },
+  "t2": {
+   "title": "Choosing a Company Benefit",
+   "info": "Your company wants to offer employees a new benefit. Employees are asked to choose between two options.",
+   "options": [
+    "An extra week of paid vacation each year.",
+    "A yearly bonus of one thousand dollars."
+   ],
+   "sample": "I would choose Option A, an extra week of paid vacation each year.\nMy main reason is that time is something money can't buy. Many employees, including me, work long hours and feel tired and stressed by the end of the year. An extra week of vacation would give us more time to rest, travel, or spend time with family and friends. This would help us return to work feeling refreshed and more productive.\nSecond, more vacation time can improve employees' health. Studies show that people who take regular vacations have lower stress levels and a lower risk of health problems, such as heart disease. Healthy employees take fewer sick days, which also benefits the company.\nI understand that a one-thousand-dollar bonus would be useful, especially with the high cost of living. However, after taxes, the bonus would be much smaller, and many people would quickly spend it on everyday expenses. An extra week of vacation would have a longer-lasting positive effect on our happiness. For these reasons, I believe an extra week of paid vacation is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is nervous about giving a speech at a wedding. Give your friend some advice.",
+   "sample": "Don't worry. Lots of people feel nervous about giving speeches, but here are some tips that might help. First, write your speech in advance and keep it short, about three to five minutes. People appreciate a short, heartfelt speech more than a long one. Second, include a funny or sweet story about the couple, but avoid embarrassing stories or inside jokes that only a few people will understand. Third, practise your speech out loud many times, in front of a mirror or with a friend. The more you practise, the more confident you'll feel. Fourth, bring notes on small cards, but try not to read every word. Look up at the guests and smile. Fifth, speak slowly and take deep breaths before you start. And finally, don't drink too much before your speech. Remember, everyone at the wedding wants you to do well."
+  },
+  "t2": {
+   "text": "Talk about a time when you helped a stranger. Describe what happened.",
+   "sample": "Last winter, I was walking home from work on a very cold evening when I saw an elderly man standing at a bus stop, looking confused. It was snowing heavily, and he wasn't wearing gloves or a hat. I asked him if he was okay, and he said he was trying to get to his daughter's house, but he had taken the wrong bus and didn't know where he was. His phone had also died, so he couldn't call her. I let him use my phone to call his daughter, and she said she would come to pick him up in about twenty minutes. Since it was so cold, I invited him to wait with me in a nearby coffee shop, and I bought him a hot chocolate. We chatted, and he told me interesting stories about his life as a teacher. When his daughter arrived, she thanked me many times. It made me feel really good to help him."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "👩‍⚕️",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 60.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🩺",
+      "x": 46.0,
+      "y": 70.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "📋",
+      "x": 76.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a scene at a doctor's office. On the left side, there's a female doctor, and in the middle, there's a patient, a young man. At the bottom, there's a stethoscope, and on the right side, there's a clipboard, which the doctor probably uses for notes. It looks like the doctor is talking to the patient, maybe explaining the results of a check-up or giving advice about his health. The patient seems to be listening carefully. Overall, it looks like a routine medical appointment. I imagine the doctor will write a prescription or recommend some changes to his lifestyle."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🧑‍🦽",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚪",
+      "x": 60.0,
+      "y": 46.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🪜",
+      "x": 66.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 80.0,
+      "y": 54.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a person in a wheelchair is trying to enter a building, but there are steps in front of the door and no ramp. On the right side, there's a man who has noticed the situation. I think the man will walk over and ask if the person needs help. He might offer to go inside and ask the staff if there's another entrance with a ramp or an elevator. Many buildings have an accessible entrance at the side or back. A staff member will probably come out and show them the accessible entrance. Later, the person in the wheelchair might write a letter to the building owner, suggesting that they build a ramp at the main entrance, so everyone can enter easily."
+  },
+  "t5": {
+   "scenario": "Your community wants to celebrate Canada Day. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Fireworks Show",
+    "desc": "A fireworks show over the lake in the evening."
+   },
+   "b": {
+    "name": "Community Breakfast",
+    "desc": "A free pancake breakfast in the park in the morning."
+   },
+   "persuade": "Your neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand that fireworks are exciting, but I think a community breakfast would be a better way to celebrate Canada Day. First, a breakfast brings people together and gives them a chance to talk and get to know their neighbours. At a fireworks show, everyone just looks up at the sky, and there isn't much interaction. Second, a breakfast in the morning is more suitable for families with young children and seniors. Fireworks happen late at night, when many young kids are already asleep, and the loud noise can scare children and pets. Third, fireworks can be harmful to the environment. They create smoke and pollution, and they can increase the risk of fires during dry summers. A pancake breakfast is also less expensive, and local businesses could donate food and volunteer, which would strengthen our community even more."
+  },
+  "t6": {
+   "situation": "Your friend has asked to borrow a large amount of money from you. You're worried because they haven't paid back a smaller loan from last year.",
+   "a": "Talk to your friend about lending them the money.",
+   "b": "Talk to your friend about why you can't lend them the money.",
+   "sample": "Hi, Mark. Thanks for telling me about your situation. I can see that you're going through a hard time, and I really want to help you as a friend. But I have to be honest with you about something. Last year, I lent you five hundred dollars, and you haven't paid it back yet. I haven't mentioned it because I didn't want to make you feel uncomfortable. But now, two thousand dollars is a lot of money for me, and I'm also trying to save for my own expenses. I don't think I can lend you that much right now. However, I'd still like to help in other ways. I could help you make a budget, or look for financial assistance programs together. If you really need a smaller amount, maybe we could agree on a clear repayment plan in writing first. I hope you understand. Our friendship is important to me."
+  },
+  "t7": {
+   "q": "Some people think it is better to work for a large company. Others think it is better to work for a small company. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's better to work for a small company, especially early in your career. My first reason is that in a small company, you usually have more responsibilities and the chance to try different tasks. This helps you learn many skills quickly. In a large company, your job is often limited to one specific area. Second, in a small company, your work is more visible. Your boss can see your contributions, and you might get promoted faster. Third, small companies often have a friendly, family-like atmosphere, where everyone knows each other. However, I understand that large companies also have advantages. They usually offer higher salaries, better benefits, more training programs and more job security. They also look impressive on a resume. But overall, I believe small companies offer more valuable experience and personal growth."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good desk chair for working from home. You found the chair below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🪑",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "💻",
+      "x": 78.0,
+      "y": 36.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the office furniture store, and I found a chair that would be perfect for working from home. It's an ergonomic chair, which means it's designed to support your back properly. It's black with a breathable mesh back, so you won't get too hot when you sit for a long time. There's an adjustable lumbar support pillow for your lower back, which is great, since you mentioned you've been having back pain. You can also adjust the height of the seat, the armrests and the headrest. The seat cushion is thick and comfortable, and the chair can tilt back if you want to relax. It has five wheels that roll smoothly on carpet and hard floors. It's two hundred and twenty-nine dollars, and it comes with a ten-year warranty. What do you think? Should I buy it for you?"
+  }
+ }
+}
