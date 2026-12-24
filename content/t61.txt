@@ -1,0 +1,294 @@
+@title Practice Test 61
+@speakers Narrator:N Librarian:F Ethan:M Mia:F Carl:M Host1:F Reporter:M Jade:F Lucas:M Iris:F Host:M Fiona:F George:M
+
+== L1
+#ctx You will hear a conversation between a man and a librarian.
+#sec
+Librarian: Good afternoon. How can I help you?
+Ethan: Hi. I just moved to the neighbourhood, and I'd like to get a library card.
+Librarian: Welcome! Library cards are free for residents of the city. I'll need to see a piece of photo ID and proof of your address, like a utility bill or a lease.
+Ethan: I have my driver's licence, but it still has my old address. Here's my lease, though.
+Librarian: That's fine. The lease shows your new address. Let me set up your card.
+Ethan: How many books can I borrow at once?
+Librarian: You can borrow up to fifty items, including books, DVDs, and magazines. Books can be kept for three weeks, and you can renew them online up to three times if no one else has requested them.
+#q Why did the man come to the library? | To get a library card | To return books | To use a computer | To attend a class
+#q What can he use as proof of address? | His lease | His driver's licence | His passport | His bank card
+#q! How many times can he renew a book online? | Up to three times | Once | Up to five times | As many times as he wants
+#sec
+Ethan: Great. Do you have any programs for adults?
+Librarian: Yes, quite a few. We have a book club on the first Monday of each month, free computer classes on Wednesday mornings, and English conversation groups on Thursday evenings.
+Ethan: I might join the book club. Do I need to sign up?
+Librarian: Yes, please register online. This month, they're reading a mystery novel, and you can borrow a copy from the front desk.
+Ethan: Perfect. Can I also borrow e-books?
+Librarian: Yes. Just download our app and log in with your card number and PIN.
+#q When is the book club? | The first Monday of each month | Every Wednesday morning | Thursday evenings | Every Saturday
+#q What kind of book is the club reading this month? | A mystery novel | A biography | A science fiction novel | A cookbook
+#q How can he borrow e-books? | By downloading the library's app | By visiting the front desk | By email | By phone
+#sec
+Librarian: Here's your card. Your PIN is the last four digits of your phone number. You can change it in the app.
+Ethan: Thank you so much.
+Librarian: You're welcome. Enjoy the library!
+#q What is the man's PIN? | The last four digits of his phone number | His birth year | His house number | A random number
+#q Where can he change his PIN? | In the app | At the front desk | By phone | On a form
+
+== L2
+#ctx You will hear a conversation between two friends.
+Mia: Carl, I'm thinking of joining a gym, but I'm not sure which one to choose.
+Carl: There are two near your place, right? FitZone and Peak Fitness.
+Mia: Yes. FitZone is cheaper, only thirty dollars a month, but it's always crowded, and it doesn't have classes.
+Carl: What about Peak Fitness?
+Mia: It's sixty dollars a month, but it has a pool, yoga and spin classes, and it's open twenty-four hours.
+Carl: What do you want to do at the gym?
+Mia: Mostly swim and take yoga classes. I'm not really into weightlifting.
+Carl: Then Peak Fitness sounds better for you. FitZone wouldn't have what you need.
+Mia: True. But sixty dollars is a lot.
+Carl: Check if your work has a partnership with any gyms. My company pays half of my gym membership.
+Mia: Really? I didn't know that was possible. I'll ask HR tomorrow.
+Carl: Also, many gyms have a free trial week. Try it before you sign up.
+#q How much does FitZone cost per month? | Thirty dollars | Sixty dollars | Forty dollars | Fifty dollars
+#q What is one disadvantage of FitZone? | It is always crowded. | It is expensive. | It is far away. | It closes early.
+#q! What does Mia mainly want to do at the gym? | Swim and take yoga classes | Lift weights | Play basketball | Run on the treadmill
+#q What does Carl's company do? | Pays half of his gym membership | Has its own gym | Gives employees free classes | Pays for his yoga mat
+#q What will Mia do tomorrow? | Ask HR about a gym partnership | Join FitZone | Join Peak Fitness | Try a free class
+
+== L3
+#ctx You will hear a host speaking at the opening of a farmers' market.
+Host1: Good morning, everyone, and welcome to the first Riverside Farmers' Market of the season! I'm Laura, the market coordinator.
+Host1: This year, we have more than fifty vendors, including local farmers, bakers, and artisans. Everything sold here is grown or made within one hundred kilometres of the city.
+Host1: The market is open every Saturday from eight a.m. to one p.m., from May until October. We're also adding a new evening market on Wednesdays from four to eight p.m. in July and August.
+Host1: Most vendors accept cash and cards, but a few only take cash. There's an ATM near the entrance by the information booth.
+Host1: Please bring your own reusable bags, as many vendors don't provide plastic bags.
+Host1: Today, we have a special cooking demonstration at ten a.m. by Chef Antoine, who will show you how to make a fresh spring salad with local ingredients. And for children, there's face painting and a petting zoo near the playground.
+Host1: Dogs are welcome, but they must be on a leash.
+#q How many vendors are at the market this year? | More than fifty | About twenty | About one hundred | About thirty
+#q Where are the products from? | Within one hundred kilometres of the city | From all over Canada | From other countries | From the same street
+#q! When is the new evening market? | Wednesdays in July and August | Every Friday | Saturdays in October | Sundays in May
+#q Where is the ATM? | Near the entrance by the information booth | Near the playground | At the parking lot | There is no ATM
+#q What will Chef Antoine demonstrate? | How to make a fresh spring salad | How to bake bread | How to grow vegetables | How to make jam
+#q What must dogs be on? | A leash | A mat | A cart | A blanket
+
+== L4
+#ctx You will hear a news report.
+Reporter: A town in Alberta has become the first in the province to ban single-use plastic water bottles in all city buildings and events.
+Reporter: Starting next month, city facilities like arenas, libraries, and the town hall will no longer sell bottled water. Instead, the town is installing new water refill stations in all public buildings and parks.
+Reporter: The mayor says the goal is to reduce plastic waste. The town estimates that residents use about two million plastic water bottles each year, and only about forty percent are recycled.
+Reporter: Local businesses are not affected by the ban, but some restaurant owners say they may voluntarily stop selling bottled water too.
+Reporter: To support the program, the town will give a free reusable water bottle to every household. The bottles will be available for pickup at the town hall starting next week.
+#q What has the town banned? | Single-use plastic water bottles in city buildings | All plastic bags | Bottled water in restaurants | Soft drinks in schools
+#q What is the town installing instead? | Water refill stations | Recycling bins | Vending machines | Water filters for homes
+#q! How many plastic water bottles do residents use each year? | About two million | About forty thousand | About two hundred thousand | About twenty million
+#q Are local businesses affected by the ban? | No | Yes, all businesses | Only restaurants | Only grocery stores
+#q What will every household receive? | A free reusable water bottle | A recycling bin | A water filter | A discount coupon
+
+== L5
+#ctx You will hear three friends planning a camping trip.
+Jade: So, the long weekend is coming up. Do you still want to go camping?
+Lucas: Definitely! I've been looking forward to it. Where should we go?
+Iris: How about Golden Ears Provincial Park? It's only about an hour from Vancouver, and it has a beautiful lake.
+Jade: Good choice. But campsites fill up fast on long weekends. We should book today.
+Lucas: I'll check the reservation website right now. There are still a few sites available at Alouette Campground.
+Iris: Great. How much is it?
+Lucas: Thirty-five dollars per night. If we stay for three nights, that's one hundred and five dollars, so thirty-five dollars each.
+Jade: Perfect. What about equipment? I have a tent for three people.
+Iris: I have a camping stove and a cooler. Lucas, do you have sleeping bags?
+Lucas: I have one, but I'll need to borrow another one.
+Jade: My brother has extra sleeping bags. I'll ask him.
+Iris: Let's plan our meals too. I can make a shopping list.
+Lucas: Don't forget bug spray. The mosquitoes there are terrible in summer.
+#q When are they planning to go camping? | The long weekend | Next month | This weekend | In the fall
+#q Why does Iris suggest Golden Ears Provincial Park? | It is close and has a beautiful lake. | It is free. | It has cabins. | It is quiet.
+#q! Why should they book today? | Campsites fill up fast on long weekends. | Prices will increase. | The park closes soon. | They need to pay a deposit.
+#q How much is a campsite per night? | Thirty-five dollars | One hundred and five dollars | Twenty dollars | Fifty dollars
+#q How many nights will they stay? | Three | Two | Four | One
+#q Who has a tent? | Jade | Iris | Lucas | Jade's brother
+#q What will Jade ask her brother for? | Extra sleeping bags | A cooler | A camping stove | A car
+#q What does Lucas say they shouldn't forget? | Bug spray | Sunscreen | Flashlights | Rain jackets
+
+== L6
+#ctx You will hear a discussion on a radio program about whether there should be a four-day school week.
+Host: Some school districts in North America have switched to a four-day school week. Should Canadian schools consider this? I'm joined by Fiona Grant, an education researcher, and George Walsh, a parent of three children.
+Fiona: The four-day school week has been adopted by many rural school districts in the United States, mainly to save money on transportation and utilities. In some places, it has also helped schools attract and keep teachers, who appreciate having a longer weekend.
+George: I can see the benefits for teachers, but as a parent, I'm worried about childcare. Both my wife and I work full-time. If school were only four days a week, we'd need to find and pay for childcare on the fifth day.
+Fiona: That's a common concern. Some districts offer optional programs on the fifth day, like tutoring, sports, or field trips, for families who need them.
+George: That would help, but would students learn as much? A four-day week means longer school days, and young children may get tired.
+Fiona: Research is mixed. Some studies show little difference in student achievement, while others show small decreases, especially in math.
+George: That worries me. I think student learning should be the top priority.
+Fiona: I agree. Any school considering the change should carefully study its effects on students and families.
+#q Why have some U.S. districts adopted a four-day week? | To save money on transportation and utilities | To improve test scores | Because parents asked for it | To reduce homework
+#q What is one benefit for teachers? | A longer weekend | Higher salaries | Smaller classes | Less homework to grade
+#q! What is George's main concern? | Childcare on the fifth day | Longer summer holidays | Fewer sports teams | More homework
+#q What do some districts offer on the fifth day? | Optional programs like tutoring and sports | Online classes | Nothing | Extra exams
+#q What does research show about student achievement? | Results are mixed. | Students always do much better. | Students always do much worse. | There is no research.
+#q What do both speakers agree on? | Schools should carefully study the effects. | All schools should switch to four days. | The idea is terrible. | Teachers should decide.
+
+== R1
+#passage
+Dear Customer,
+Thank you for subscribing to Fresh Box, Canada's favourite meal kit delivery service. We are excited to send you your first box next Tuesday.
+Each week, you will receive fresh ingredients and easy-to-follow recipe cards for three meals, each serving two people. All recipes can be prepared in thirty minutes or less. You can choose your meals from our weekly menu, which includes vegetarian, gluten-free, and family-friendly options.
+To choose your meals, log in to your account by Thursday at midnight each week. If you don't choose your meals, we will select them for you based on your preferences.
+Your box will be delivered every Tuesday between 8:00 a.m. and 8:00 p.m. If you are not home, our driver will leave the box at your door. All ingredients are packed in insulated packaging with ice packs to keep them fresh for up to eight hours.
+You can skip a week or pause your subscription at any time, as long as you do it before the Thursday deadline. You can also cancel your subscription at any time with no extra fees.
+To help reduce waste, please recycle the packaging or return the ice packs and insulation to your driver on your next delivery.
+Enjoy your meals!
+The Fresh Box Team
+#q What is the main purpose of the letter? | To welcome a new customer to a meal kit service | To announce a price increase | To advertise a restaurant | To cancel a subscription
+#q How many meals are in each box? | Three | Two | Five | Seven
+#q By when must customers choose their meals? | Thursday at midnight | Tuesday at 8:00 a.m. | Sunday | Friday at noon
+#q What happens if customers don't choose their meals? | Meals will be chosen for them. | No box will be delivered. | They will be charged a fee. | Their subscription will be cancelled.
+#q How long do the ice packs keep the food fresh? | Up to eight hours | Up to two days | Up to one hour | Up to one week
+#q What are customers asked to do with the packaging? | Recycle it or return it to the driver | Throw it away | Keep it | Return it by mail
+#resp
+Dear Fresh Box Team,
+Thank you for the welcome message. I'm really [7] to try your meal kits.
+I have a question about [8]. I'm allergic to peanuts, and my partner is vegetarian. Is it possible to make sure that none of our meals contain peanuts, and that all meals are [9]?
+Also, I'll be away on vacation for two weeks next month. Can I [10] my subscription during that time?
+Finally, our building has a locked front door, so the driver might not be able to reach my apartment. Could the driver [11] the box with the building's concierge instead?
+Thank you,
+Hannah Lee
+#b 7 | excited | worried | bored | sorry
+#b 8 | allergies | prices | delivery | recipes
+#b 9 | vegetarian | spicy | expensive | frozen
+#b 10 | pause | cancel | double | share
+#b 11 | leave | sell | open | return
+
+== R2
+#diagram
+<div class="dg"><h3>Cedar Valley Golf Club — Green Fees</h3>
+<table><tr><th>Time</th><th>9 holes</th><th>18 holes</th></tr>
+<tr><td>Weekday morning</td><td>$35</td><td>$60</td></tr>
+<tr><td>Weekday afternoon (after 2 p.m.)</td><td>$28</td><td>$48</td></tr>
+<tr><td>Weekend</td><td>$45</td><td>$80</td></tr>
+</table><p>Cart rental: $20 per person. Club rental: $30.<br>Juniors (under 18) pay half price. Book tee times online up to 7 days in advance.</p></div>
+#email
+Hi Dad,
+Do you want to play golf on Wednesday afternoon? If we play after 2 p.m., it's only [1] each for 18 holes.
+I'm going to bring Ryan too. Since he's 15, he only pays [2] price.
+I don't have my own clubs anymore, so I'll need to rent some for [3].
+We could walk instead of renting a cart, which would save us [4] each.
+I can book our tee time online, but only up to [5] in advance.
+Talk soon,
+Kevin
+#b 1 | $48 | $60 | $80 | $28
+#b 2 | half | full | double | no
+#b 3 | $30 | $20 | $45 | $35
+#b 4 | $20 | $30 | $10 | $48
+#b 5 | 7 days | 1 day | 2 weeks | 1 month
+#q How much is 18 holes on a weekend? | $80 | $60 | $48 | $45
+#q How much is 9 holes on a weekday morning? | $35 | $28 | $45 | $60
+#q Who pays half price? | Juniors under 18 | Seniors | Members | Students
+
+== R3
+#passage
+A. The Northwest Passage is a sea route through the Arctic Ocean, along the northern coast of North America. For centuries, European explorers searched for this route because it could provide a shorter way to travel between Europe and Asia.
+B. Many expeditions failed because the passage was blocked by thick sea ice for most of the year. The most famous failure was the Franklin Expedition of 1845, in which two ships and all of the crew were lost. The wrecks of the ships were finally found in 2014 and 2016.
+C. The first person to successfully travel through the entire Northwest Passage by ship was the Norwegian explorer Roald Amundsen. His journey took three years, from 1903 to 1906, because his ship had to wait for the ice to melt.
+D. Today, climate change is causing Arctic sea ice to melt faster than ever. As a result, more ships are now able to travel through the Northwest Passage. This raises concerns about environmental protection and the rights of Inuit communities who live in the region.
+#s Roald Amundsen's journey took three years. | C
+#s Melting sea ice is allowing more ships through. | D
+#s Explorers wanted a shorter route to Asia. | A
+#s The Franklin Expedition's ships were found in 2014 and 2016. | B
+#s Thick sea ice blocked the passage for most of the year. | B
+#s There are concerns about the rights of Inuit communities. | D
+#s Amundsen was a Norwegian explorer. | C
+#s The passage runs along the northern coast of North America. | A
+#s The Northwest Passage is located in the Pacific Ocean near Hawaii. | E
+
+== R4
+#passage
+The Growing Trend of Pop-Up Shops
+Pop-up shops are temporary stores that appear for a short time, from a few days to a few months, before closing. They can be found in empty storefronts, shopping malls, markets, and even shipping containers. In recent years, pop-up shops have become increasingly popular in Canadian cities.
+For small businesses and new entrepreneurs, pop-up shops are a low-risk way to test their products and meet customers in person. Renting a space for a short time is much cheaper than signing a long-term lease, which can cost thousands of dollars a month.
+Large brands also use pop-up shops to create excitement around new products. Because pop-up shops are temporary, customers often feel a sense of urgency to visit before they disappear. Many pop-ups also offer special experiences, such as workshops, free samples, or unique decorations.
+Pop-up shops can also benefit cities. They bring life to empty storefronts and attract shoppers to neighbourhoods that may be struggling.
+However, some critics say pop-up shops make it harder for permanent local businesses to compete, especially during busy shopping seasons like the holidays. "Pop-ups are great, but cities should also support long-term businesses that are part of the community year-round," says urban planner Dr. Lisa Chen.
+#q What is a pop-up shop? | A temporary store | A store that sells only online | A large shopping mall | A store that is always open
+#q Why are pop-up shops good for small businesses? | They are a low-risk way to test products. | They are free to use. | They guarantee high sales. | They don't need staff.
+#q Why do large brands use pop-up shops? | To create excitement around new products | To save money on rent | To close old stores | To hire more workers
+#q How can pop-up shops benefit cities? | They bring life to empty storefronts. | They reduce traffic. | They lower taxes. | They create parks.
+#q What concern does Dr. Chen raise? | Pop-ups may make it harder for permanent businesses to compete. | Pop-ups are unsafe. | Pop-ups are too expensive. | Pop-ups attract too many tourists.
+#comment
+Last December, I opened a pop-up shop selling my handmade candles at a local market. Before that, I only sold my candles online, so I was [6] to meet customers in person. The pop-up was a great [7]. I sold almost all of my candles, and many customers gave me useful feedback about the scents they liked. Renting the space for one month was much [8] than signing a long-term lease. Because it was so [9], I'm now thinking about opening a permanent shop next year. But I'll [10] another pop-up first to make sure.
+#b 6 | excited | bored | sorry | angry
+#b 7 | success | failure | mistake | problem
+#b 8 | cheaper | harder | longer | slower
+#b 9 | successful | difficult | expensive | quiet
+#b 10 | try | avoid | close | forget
+
+== W1
+#title Complaint About a Delivery Driver
+#info You recently ordered an expensive item online. When it was delivered, the driver left it outside in the rain, and the box and the item inside were damaged.
+#task Write an email to the delivery company in about 150-200 words. Your email should do the following things:
+#point Give details about the delivery.
+#point Describe what happened and the damage.
+#point Say what you want the company to do.
+#sample
+Dear Customer Service,
+I am writing to complain about a delivery that your company made to my home at 87 Maple Avenue on Monday, October 7. The tracking number for the package is CX-4482159, and it contained a new laptop that I ordered from TechMart for $1,350.
+I was at home all day, and I had requested on the order that the driver ring the doorbell, because I live in a house with no covered porch. However, the driver did not ring the bell or knock. Instead, he left the package on my front steps while it was raining heavily. I only found it two hours later, when I went out to check the mail.
+By that time, the cardboard box was completely soaked, and water had leaked inside. When I opened it, the laptop's screen and keyboard were wet. Now, the laptop will not turn on.
+I have taken photos of the wet box and the damaged laptop, which I have attached to this email. I would like your company to take responsibility for the damage and pay for a replacement laptop or a full refund. I would also like you to remind your drivers to follow customers' delivery instructions.
+I look forward to your reply.
+Sincerely,
+Michael Brown
+== W2
+#title Public Art Project
+#info Your city has money for a public art project downtown. Residents are being asked to choose between two options.
+#optA A large mural painted by local artists on the side of a building.
+#optB A series of interactive light sculptures in a downtown park.
+#sample
+I would choose Option A, a large mural painted by local artists.
+My main reason is that a mural would support and celebrate local artists. Our city has many talented painters, and this project would give them a chance to share their work with the community. The mural could tell the story of our city's history and diverse cultures, which would make residents feel proud and connected to where they live.
+Second, a mural would be visible to everyone, day and night, all year round. Thousands of people walk or drive past downtown buildings every day. A beautiful mural would brighten up the area and could even become a popular spot for photos, attracting tourists and visitors.
+I understand that interactive light sculptures would be modern and fun, especially in the evening. However, they would need electricity, regular maintenance, and repairs, which could be expensive in the long term. A mural, on the other hand, can last for many years with little maintenance. For these reasons, I believe a mural would be the better choice for our city.
+
+== S1
+#text A friend of yours is going to study abroad for a year. Give your friend some advice.
+#sample
+That's so exciting! Studying abroad is an amazing experience. Here's some advice to help you prepare. First, make sure all your documents are ready, including your passport, student visa and health insurance. Make copies of them and keep them in a safe place. Second, learn some basic phrases in the local language before you go. Even if your classes are in English, it will help you in daily life and show respect for the local culture. Third, create a budget. Find out the cost of rent, food and transportation, and plan how much you can spend each month. Fourth, try to make friends with local students, not just other international students. Join clubs or sports teams. This will help you improve your language skills and understand the culture better. And finally, stay in touch with your family, but don't spend all your time online. Go out and enjoy every moment.
+== S2
+#text Talk about a skill you learned that you are proud of. Describe how you learned it.
+#sample
+One skill I'm really proud of is learning to swim as an adult. I grew up in a small village in Ethiopia, far from the ocean or any pools, so I never had the chance to learn. When I moved to Canada, I felt embarrassed when my friends invited me to the beach, because I couldn't swim. Two years ago, at the age of thirty, I decided to take adult swimming lessons at my local community centre. At first, I was very scared of putting my face in the water, and I felt nervous being in the deep end. But my instructor was very patient and encouraging. I practised twice a week for six months. Slowly, I learned to float, then to kick and finally to swim a full length of the pool. Last summer, I swam in a lake for the first time with my friends. I felt so proud and free.
+== S3
+#scene bg=park
+🧺 40 66 40
+👨‍👩‍👧‍👦 40 50 50
+🌳 80 30 60
+☀️ 14 10 30
+🐕 70 70 30
+#sample
+This picture shows a family having a picnic in a park on a sunny day. In the middle, there's a family, a father, a mother and two children, sitting on a blanket. In front of them, there's a picnic basket, so they're probably eating sandwiches and fruit. On the right side, there's a big tree that provides shade, and near the family, there's a dog, which seems to be waiting for some food. The sun is shining brightly in the top left corner, so it must be a beautiful summer day. Everyone looks relaxed and happy. I think after eating, the children will play with the dog, maybe throwing a ball or a frisbee.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+📦 50 60 40
+🧑 30 56 40
+🐕 70 66 30
+🚪 80 40 40
+#sample
+In this picture, a delivery driver is carrying a large box toward a house. The front door of the house is on the right side, and near the door, there's a dog that looks like it's barking at the driver. I think the dog is protecting its home, and the driver might feel nervous. He might stop and wait, unsure whether it's safe to go closer. The owner of the house will probably hear the dog barking and come to the door. They'll call the dog inside or hold its collar, so the driver can safely deliver the package. The driver will probably put the box down quickly and leave. The owner might apologize and thank the driver for the delivery.
+== S5
+#scenario Your book club is choosing what to read next month. Two options have been suggested. Choose the one you prefer.
+#a Classic Novel | A famous classic novel from the 1800s that many people have heard of but never read.
+#b New Bestseller | A popular new mystery novel that was published this year and is very easy to read.
+#persuade Another member prefers the other option. Persuade them that your choice is better.
+#sample
+I know a new bestseller would be easy and fun to read, but I think we should choose the classic novel. First, classic novels have stood the test of time for a reason. They often explore deep themes about human nature, society and relationships that are still important today. These themes would give us much more to discuss at our meeting than a fast-paced mystery. Second, many of us have said that we've always wanted to read more classics, but we never find the time. Reading it together as a book club would give us motivation and support. If some parts are difficult, we can help each other understand them. Third, mysteries are fun, but we can read those on our own anytime. A classic novel is a better choice for a group discussion. Maybe we could choose the bestseller next month.
+== S6
+#situation Your colleague often asks you to cover their shifts at the last minute. You have agreed several times, but it is starting to affect your personal life.
+#a Talk to your colleague about the situation.
+#b Talk to your manager about the situation.
+#sample
+Hi, Jessica, do you have a minute? I wanted to talk to you about something. Over the past two months, you've asked me to cover your shifts several times, often just a few hours before they start. I've been happy to help, because I know things come up, and we're a team. But it's starting to affect my personal life. Last week, I had to cancel dinner plans with my family, and the week before, I missed my son's soccer game. I'd still like to help when there's a real emergency. But could you try to give me more notice, maybe at least a few days, when possible? Also, maybe we could ask other co-workers to share the extra shifts, so it's not always me. I hope you understand. I really value working with you, and I want to keep a good relationship.
+== S7
+#q Some people think that the government should ban fast food advertising. Others think people should be free to make their own choices. What is your opinion? Explain your reasons.
+#sample
+In my opinion, the government should limit fast food advertising, especially advertising aimed at children, but not ban it completely. My first reason is that obesity and diet-related diseases, like diabetes, are serious public health problems that cost the healthcare system billions of dollars every year. Fast food ads are everywhere, and they often make unhealthy food look fun and exciting. Second, children are especially easy to influence. They see ads with cartoon characters and toys and then ask their parents for fast food. Limiting ads aimed at children would help protect them. Third, Quebec has banned advertising to children for many years, and studies show that it has reduced fast food spending in that province. However, I also believe that adults should be free to make their own choices. So I think the government should restrict ads during children's programs and online platforms for kids, while allowing other advertising.
+== S8
+#text Your friend wants to buy a new tablet for their elderly mother. You found the tablet below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+📱 46 50 80
+👵 78 40 26
+#sample
+Hi, it's me. I'm at the electronics store, and I found a tablet that I think would be perfect for your mom. It's a ten-inch tablet, so the screen is large enough for her to read easily, but it's still light, only about four hundred and fifty grams. It's silver, with a simple design. The best part is that it has a special "easy mode," which makes the icons and text bigger and shows only the most important apps, like video calls, photos and email. That would be great since she isn't very comfortable with technology. The battery lasts about twelve hours, and it comes with a protective case with a stand, so she can watch videos or video call you without holding it. It also has good speakers, which is helpful since she has some trouble hearing. It costs three hundred and twenty dollars, and it comes with a free one-hour setup session. What do you think?

@@ -1,0 +1,290 @@
+@title Practice Test 63
+@speakers Narrator:N Agent:F Victor:M Paula:F Ken:M Guide:F Reporter:M Rina:F Josh:M Tara:F Host:M Linda:F Omar:M
+
+== L1
+#ctx You will hear a conversation between a man and an agent at a home internet company.
+#sec
+Agent: Thanks for calling Northern Fibre. How can I help you today?
+Victor: Hi. I'm moving to a new apartment next month, and I'd like to transfer my internet service to the new address.
+Agent: Of course. Can I have your account number and the new address?
+Victor: Sure. My account number is 4471-20, and the new address is 88 Willow Crescent, unit 5.
+Agent: Thank you. Let me check that building. Good news, it already has fibre installed, so we won't need to run any new cables.
+Victor: That's great. I work from home, so I really can't be without internet for long.
+#q Why is the man calling? | To move his internet service to a new address | To cancel his internet | To report a slow connection | To pay a bill
+#q! What is good news about the new building? | Fibre is already installed. | Rent is cheaper there. | The internet is free. | It is close to his work.
+#q Why can't the man be without internet for long? | He works from home. | His children study online. | He runs an online store. | He is a gamer.
+#sec
+Agent: When are you moving?
+Victor: On the twenty-eighth. I'd like the internet to be working that same day.
+Agent: A technician needs to activate the line. The earliest appointment on the twenty-eighth is between noon and four.
+Victor: That works. Will I need to pay a transfer fee?
+Agent: Normally it's fifty dollars, but since you've been with us for more than three years, we'll waive it.
+Victor: Excellent. What should I do with my old modem?
+Agent: Bring it with you. The same modem will work at the new address.
+#q When is the technician appointment? | Between noon and four on the twenty-eighth | The morning of the twenty-seventh | Any time on the twenty-ninth | Next week
+#q Why won't the man pay the transfer fee? | He has been a customer for more than three years. | He is moving within the same building. | There is a promotion this month. | He complained about service.
+#q What should he do with his old modem? | Bring it to the new address | Return it to the store | Throw it away | Sell it
+#sec
+Victor: One more thing. Could I upgrade my speed at the same time?
+Agent: Yes. Our faster plan is fifteen dollars more per month, and it includes a second Wi-Fi extender for larger homes.
+Victor: My new place is bigger, so that sounds useful. Let's do it.
+#q How much more does the faster plan cost? | Fifteen dollars more per month | Fifty dollars more per month | Five dollars more per month | Nothing extra
+#q What does the faster plan include? | A second Wi-Fi extender | A free phone line | A new modem | A TV package
+
+== L2
+#ctx You will hear a conversation between two friends.
+Paula: Ken, you look tired. Is everything okay?
+Ken: I've been working late every night this week. My team is launching a new app on Monday.
+Paula: That sounds stressful. Are you at least eating properly?
+Ken: Not really. Mostly takeout at my desk.
+Paula: You know, I started doing meal prep on Sundays. I cook three or four big dishes and divide them into containers for the week.
+Ken: That sounds like a lot of work.
+Paula: It takes about two hours, but it saves so much time during the week. And I spend less money on takeout.
+Ken: I'm not a great cook, though.
+Paula: Start with simple things, like a chili or a stir-fry. I can send you some easy recipes.
+Ken: Okay, that would be helpful. After the launch, I'll try it.
+Paula: Good. And maybe go for a walk at lunch. Even fifteen minutes outside helps.
+#q Why has Ken been working late? | His team is launching a new app. | He has a second job. | He is studying for an exam. | His manager is on vacation.
+#q What has Ken been eating? | Takeout at his desk | Home-cooked meals | Nothing | Food from the cafeteria
+#q! What does Paula do on Sundays? | Meal prep | Volunteer | Go hiking | Visit her parents
+#q How long does Paula's meal prep take? | About two hours | About thirty minutes | All day | About five hours
+#q What will Paula send Ken? | Easy recipes | A cookbook | Containers | A gym schedule
+
+== L3
+#ctx You will hear a guide speaking at the start of a canoe trip.
+Guide: Good morning, everyone! I'm Emma, and I'll be guiding you on today's canoe trip down the Bow River. We'll paddle about twelve kilometres and stop for lunch on a sandbar halfway.
+Guide: First, safety. Everyone must wear a life jacket at all times while on the water, even if you're a strong swimmer. Make sure the straps are tight. If I can lift it off your shoulders, it's too loose.
+Guide: The person in the back of the canoe steers, and the person in the front sets the pace. Try to paddle on opposite sides and switch sides when your arms get tired.
+Guide: If your canoe tips over, stay with the canoe and float on your back with your feet pointing downstream. Don't try to stand up in fast water, because your foot could get stuck between rocks.
+Guide: Please put your phones and keys in the waterproof bags we've provided. Sunscreen and a hat are a good idea, because the sun reflects off the water.
+Guide: Finally, we'll pass a bald eagle nest around the second bend. Please keep your voices down there so we don't disturb the birds.
+#q How far will the group paddle? | About twelve kilometres | About two kilometres | About thirty kilometres | About six kilometres
+#q Where will the group have lunch? | On a sandbar | In a restaurant | On the bus | At the starting point
+#q! How can people check if their life jacket is too loose? | If the guide can lift it off their shoulders | If it covers their chin | If they can breathe easily | If it is a different colour
+#q What should people do if their canoe tips over? | Stay with the canoe and float on their back | Stand up immediately | Swim to shore quickly | Climb on a rock
+#q Where should people put their phones? | In waterproof bags | In their pockets | In the car | In the canoe
+#q Why should people keep their voices down near the second bend? | To avoid disturbing eagles | Because the water is fast | Because there are fishermen | Because of a rule about noise
+
+== L4
+#ctx You will hear a news report.
+Reporter: A small library in rural Nova Scotia is getting attention for an unusual idea: lending out fishing rods.
+Reporter: The Lunenburg County Library started the program last spring with twenty rods donated by a local hardware store. Library members can borrow a rod, a small tackle box, and a guide to local fishing spots for up to one week.
+Reporter: The program has been so popular that there is now a waiting list of more than sixty people. Librarians say many borrowers are families who want to try fishing before spending money on equipment.
+Reporter: The library has also teamed up with the provincial fisheries department to offer free workshops on fishing rules and how to release fish safely.
+Reporter: Other libraries in the region are now planning similar programs, and one is considering lending out camping gear.
+#q What is the library lending? | Fishing rods | Bicycles | Kayaks | Tools
+#q Where did the fishing rods come from? | A local hardware store donated them. | The government bought them. | Residents made them. | The library bought them online.
+#q How long can members borrow the equipment? | Up to one week | Up to one month | One day | Two weeks
+#q! How many people are on the waiting list? | More than sixty | About twenty | About ten | More than two hundred
+#q What is another library considering lending? | Camping gear | Fishing boats | Musical instruments | Sports equipment
+
+== L5
+#ctx You will hear three neighbours discussing a problem with parking on their street.
+Rina: Have you noticed how hard it's been to park on our street lately?
+Josh: Definitely. Since the new gym opened on the corner, people park here all evening.
+Tara: Yesterday someone blocked my driveway for almost an hour. I was late picking up my daughter.
+Rina: That's awful. I think we should ask the city for residential permit parking. Then only people who live here could park on the street in the evenings.
+Josh: That would help, but I read that permits cost about sixty dollars a year per car.
+Tara: I'd happily pay sixty dollars to be able to park near my house.
+Rina: Me too. But we'd also need permits for visitors, like when my parents come over.
+Josh: The city gives each household two visitor passes, I think.
+Tara: Should we talk to the gym owner too? Maybe they could ask members to use the parking lot behind the grocery store.
+Rina: Good idea. The grocery store closes at eight, so that lot is empty in the evenings.
+Josh: I'll write a petition and get signatures from everyone on the street. The city needs at least seventy percent of households to agree.
+Tara: And I'll go talk to the gym owner this week.
+#q What has caused the parking problem? | A new gym opened nearby. | The street is being repaired. | A new apartment building was built. | The city removed parking spots.
+#q What happened to Tara yesterday? | Someone blocked her driveway. | She got a parking ticket. | Her car was damaged. | She couldn't find her car.
+#q! What does Rina suggest asking the city for? | Residential permit parking | More streetlights | A new parking lot | Speed bumps
+#q How much do permits cost? | About sixty dollars a year per car | About sixty dollars a month | Nothing | About six dollars a year
+#q How many visitor passes does each household get? | Two | One | Four | None
+#q Where could gym members park instead? | In the lot behind the grocery store | On the next street | In the gym's basement | At the school
+#q What percentage of households must agree? | At least seventy percent | At least half | All of them | At least ninety percent
+#q What will Tara do this week? | Talk to the gym owner | Write a petition | Call the city | Buy a permit
+
+== L6
+#ctx You will hear a discussion on a radio program about whether restaurants should be allowed to charge a fee for cancelled reservations.
+Host: More restaurants are now asking customers for a credit card when they book a table, and charging a fee if they don't show up. Is that fair? I'm joined by Linda Park, who owns a restaurant in Toronto, and Omar Haddad, a consumer advocate.
+Linda: For small restaurants, no-shows are a serious problem. On a busy Saturday, if a table of eight doesn't come, we lose hundreds of dollars. We've already prepared food and scheduled staff. A no-show fee of twenty-five dollars per person helps protect us.
+Omar: I understand the problem, but these fees can feel unfair to customers. Sometimes people have real emergencies, like a sick child or a car accident.
+Linda: That's why our policy allows free cancellation up to twenty-four hours before the reservation. And if someone has a real emergency, we usually waive the fee.
+Omar: That's reasonable, but not all restaurants are so flexible. Some charge the full fee even if you cancel the same morning, and the rules are hidden in the small print.
+Linda: I agree that restaurants should be very clear about the policy. We send a reminder text the day before, with a link to cancel easily.
+Omar: Reminder texts are a great idea. Studies show they reduce no-shows by almost half, sometimes without needing any fee at all.
+Linda: They've definitely helped us. Our no-show rate dropped from about fifteen percent to six percent.
+#q Why does Linda charge a no-show fee? | Small restaurants lose a lot of money from no-shows. | She wants to make extra profit. | The law requires it. | Customers asked for it.
+#q How much is Linda's no-show fee? | Twenty-five dollars per person | Fifty dollars per table | Ten dollars per person | One hundred dollars
+#q What concern does Omar raise? | People sometimes have real emergencies. | Fees are too low. | Restaurants are too busy. | Credit cards are unsafe.
+#q! How late can customers cancel for free at Linda's restaurant? | Up to twenty-four hours before | Up to one hour before | Up to one week before | At any time
+#q According to Omar, how much can reminder texts reduce no-shows? | By almost half | By ten percent | Completely | By a little
+#q What happened to Linda's no-show rate? | It dropped from about fifteen to six percent. | It increased slightly. | It stayed the same. | It dropped to zero.
+
+== R1
+#passage
+Dear Parent or Guardian,
+Thank you for registering your child for the Riverside Summer Day Camp. Camp runs from Monday, July 7, to Friday, August 15, from 9:00 a.m. to 4:00 p.m. Before-care is available from 7:30 a.m., and after-care until 5:30 p.m., for an extra $40 per week.
+Each week has a different theme, such as Space Explorers, Ocean Adventures, and Inventors' Lab. Every Wednesday, campers will go on a field trip. Field trips are included in the camp fee, but you must sign a permission form for each trip.
+Please send your child with a packed lunch, two snacks, a refillable water bottle, sunscreen, and a hat. To protect children with allergies, our camp is completely nut-free. Please check all food labels carefully.
+Campers will swim at the community pool every Tuesday and Thursday. All children will take a short swim test on the first day so lifeguards can decide which area of the pool is safe for them.
+If your child will be absent, please call the camp office before 9:00 a.m. Children may only be picked up by adults listed on the registration form. Photo ID will be checked.
+We look forward to a fun summer!
+Riverside Camp Team
+#q What is the main purpose of the letter? | To give parents information about summer camp | To advertise a new camp | To ask for volunteers | To announce a price change
+#q How much does after-care cost? | $40 per week | $40 per day | It is free. | $7.50 per day
+#q What must parents do before each field trip? | Sign a permission form | Pay an extra fee | Pack extra money | Call the camp
+#q Why is the camp nut-free? | To protect children with allergies | Because nuts are expensive | Because of a city rule | Because children don't like nuts
+#q Why will children take a swim test? | So lifeguards know which area is safe for them | To join a swim team | To get a certificate | To learn new strokes
+#q What will staff check when someone picks up a child? | Photo ID | A pickup ticket | The child's lunch | A phone number
+#resp
+Dear Riverside Camp Team,
+Thank you for the information about the summer camp. My son, Leo, is very [7] about the Space Explorers week.
+I have a few questions. First, Leo is very [8] of the water and has never swum in a pool. Will he still be allowed to join the swimming days, and will someone stay close to him?
+Second, my sister will [9] Leo up on Fridays, but she isn't listed on the registration form. How can I [10] her name?
+Finally, Leo has a dairy allergy as well. Should I tell the [11] directly, or is the registration form enough?
+Thank you,
+Marta Silva
+#b 7 | excited | bored | angry | tired
+#b 8 | afraid | fond | proud | tired
+#b 9 | pick | give | look | send
+#b 10 | add | remove | hide | change
+#b 11 | counsellors | lifeguards | drivers | parents
+
+== R2
+#diagram
+<div class="dg"><h3>Maple Hill Bike Share — Plans</h3>
+<table><tr><th>Plan</th><th>Price</th><th>Ride time included</th><th>Extra time</th></tr>
+<tr><td>Single ride</td><td>$3.50</td><td>30 minutes</td><td>$0.20/min</td></tr>
+<tr><td>Day pass</td><td>$12</td><td>Unlimited 60-min rides for 24 h</td><td>$0.15/min</td></tr>
+<tr><td>Monthly</td><td>$25</td><td>Unlimited 45-min rides</td><td>$0.10/min</td></tr>
+<tr><td>Annual</td><td>$140</td><td>Unlimited 45-min rides</td><td>$0.10/min</td></tr>
+</table><p>E-bikes: add $0.15 per minute on any plan. Students save 25% on monthly and annual plans.<br>Return bikes to any dock. Lost bikes: $1,200 fee.</p></div>
+#email
+Hi Sam,
+I've decided to use the bike share to get to work instead of driving. Since I'll ride every weekday, the [1] plan seems best, at $25 a month.
+My ride is about 35 minutes, so I'll stay within the [2] limit.
+If I'm running late and use an e-bike, I'll pay an extra [3] per minute.
+My sister is a student, so she can get [4] off the same plan.
+I just have to remember to put the bike back in a [5], or I could be charged a lot.
+Talk soon,
+Andrea
+#b 1 | Monthly | Single ride | Day pass | Annual
+#b 2 | 45-minute | 30-minute | 60-minute | 24-hour
+#b 3 | $0.15 | $0.10 | $0.20 | $3.50
+#b 4 | 25% | 10% | 50% | 15%
+#b 5 | dock | garage | shop | car
+#q How much is a day pass? | $12 | $3.50 | $25 | $140
+#q How long is each ride on a day pass? | 60 minutes | 30 minutes | 45 minutes | Unlimited
+#q What is the fee for a lost bike? | $1,200 | $140 | $120 | $1,000
+
+== R3
+#passage
+A. Many Canadians spend more than ninety percent of their time indoors, especially in winter. Because of this, the quality of indoor air can have a big effect on health. Indoor air can sometimes be more polluted than outdoor air.
+B. Common sources of indoor pollution include cooking, cleaning products, scented candles, and new furniture, which can release chemicals for weeks. In some regions, a natural gas called radon can also rise from the ground into basements.
+C. Radon is invisible and has no smell, but long-term exposure is the second leading cause of lung cancer after smoking. Health Canada recommends that every home be tested. Test kits are inexpensive and can be bought at hardware stores or online.
+D. There are simple ways to improve indoor air. Opening windows for a few minutes each day, using the fan above the stove while cooking, and choosing unscented cleaning products can all help. Some people also use air purifiers, especially during wildfire season.
+#s Radon is the second leading cause of lung cancer. | C
+#s Using the stove fan while cooking helps. | D
+#s Indoor air can be more polluted than outdoor air. | A
+#s New furniture can release chemicals. | B
+#s Test kits can be bought at hardware stores. | C
+#s Radon can enter basements from the ground. | B
+#s Air purifiers can help during wildfire season. | D
+#s Canadians spend most of their time indoors. | A
+#s Indoor plants remove all pollution from a home. | E
+
+== R4
+#passage
+Should You Learn to Drive Stick Shift?
+Not long ago, most new drivers learned on cars with manual transmissions, also called "stick shift." Today, fewer than two percent of new cars sold in Canada have a manual transmission, and many young drivers have never driven one.
+Supporters of learning stick shift say it gives drivers more control and a better understanding of how a car works. Manual cars are also often cheaper to buy, and some drivers say they are more fun to drive.
+Another practical reason is travel. In many countries in Europe, Asia, and South America, manual cars are still common, and rental companies charge more for automatic cars. Drivers who can only drive automatics may have fewer choices or pay extra.
+However, learning stick shift takes time and practice, especially starting on hills. With electric cars becoming more popular, and since electric cars don't have gears in the same way, some experts believe manual transmissions will soon disappear completely.
+"Learning to drive stick isn't necessary for most Canadians," says driving instructor Mark Ellis. "But if you travel a lot or love cars, it's a useful skill, and it only takes a few lessons."
+#q What percentage of new cars sold in Canada are manual? | Fewer than two percent | About twenty percent | About half | Most of them
+#q What is one advantage of manual cars mentioned? | They are often cheaper to buy. | They are safer. | They use less fuel in all cases. | They are easier to drive.
+#q Why can stick shift be useful when travelling? | Manual cars are common in many countries. | Manual cars are free to rent. | Automatic cars are illegal abroad. | Planes require it.
+#q Why do some experts think manual cars will disappear? | Electric cars are becoming more popular. | They are too dangerous. | They are too expensive. | Governments are banning them.
+#q What does Mark Ellis say about learning stick shift? | It's useful for some people and takes only a few lessons. | Everyone must learn it. | It's impossible for most people. | It takes years to learn.
+#comment
+Before my trip to Italy last summer, I took three lessons to learn how to drive stick shift. I'm so glad I [6]! The rental company had only manual cars [7], and the automatic ones were twice the price. The first day was [8], especially on the steep hills in small villages, but by the end of the week, I felt [9]. I agree with the instructor in the article. If you plan to travel, it's definitely [10] learning.
+#b 6 | did | forgot | refused | failed
+#b 7 | available | broken | hidden | expensive
+#b 8 | stressful | relaxing | boring | cheap
+#b 9 | confident | nervous | lost | tired
+#b 10 | worth | against | about | without
+
+== W1
+#title A Problem with a Rental Car
+#info You recently rented a car for a weekend trip. When you returned it, the rental company charged you for damage that was already there when you picked up the car.
+#task Write an email to the rental company's customer service department in about 150-200 words. Your email should do the following things:
+#point Give details about your rental.
+#point Explain why the charge is unfair.
+#point Say what you want the company to do.
+#sample
+Dear Customer Service,
+I am writing about an incorrect charge on my recent car rental. I rented a grey Toyota Corolla from your downtown Calgary location from Friday, May 16, to Sunday, May 18. My reservation number is CR-55821.
+When I returned the car, the agent noticed a scratch on the rear bumper and told me I would be charged for it. Yesterday, I saw a charge of $350 for "damage repair" on my credit card. However, this scratch was already on the car when I picked it up. Before leaving the parking lot on Friday, I walked around the car and took photos with my phone, as your website recommends. The photos clearly show the scratch, and they include the date and time. I also pointed it out to the agent at the counter, but he said it was too small to record.
+I have attached the photos to this email. I would like you to remove the $350 charge and refund it to my credit card as soon as possible. I would also suggest that your staff record all existing damage carefully, so this does not happen to other customers.
+I look forward to your reply.
+Sincerely,
+Daniel Moreau
+== W2
+#title Neighbourhood Night Activities
+#info Your city has money to create a new evening activity in your neighbourhood during the summer. Residents are asked to choose between two options.
+#optA Free outdoor movie nights in the park every Friday.
+#optB A night market with local food and crafts every Saturday.
+#sample
+I would choose Option A, free outdoor movie nights in the park.
+My main reason is that movie nights would be completely free, so everyone in the neighbourhood could enjoy them, no matter how much money they have. Families could bring blankets and snacks, and children could play on the grass before the movie starts. At a night market, many people would feel pressure to spend money on food or crafts, and some families simply can't afford that every week.
+Second, movie nights would bring neighbours together in a relaxed way. People would sit near each other, chat before the film, and laugh together. It could become a summer tradition that people look forward to every week. The city could even let residents vote on which movies to show.
+I understand that a night market would support local businesses and artists, which is also important. However, there are already several markets in nearby neighbourhoods, while there are almost no free evening activities for families in our area. For these reasons, I believe outdoor movie nights are the better choice.
+
+== S1
+#text A friend of yours has just been promoted to manager and will now supervise people who used to be co-workers. Give your friend some advice.
+#sample
+Congratulations on the promotion! That's a big step, and it's normal to feel a little nervous. Here's my advice. First, talk to each person on your team individually during the first few weeks. Ask them what's working, what isn't, and how you can support them. This shows respect and helps them see you as a leader, not just a former co-worker. Second, be fair and consistent. Your friends on the team might expect special treatment, but you need to treat everyone the same way. Third, be clear about expectations, like deadlines and responsibilities, so there's no confusion. Fourth, don't try to change everything at once. Learn how things work first, then make improvements step by step. And finally, ask for help when you need it. Find a mentor, maybe another manager you trust, who can give you advice when difficult situations come up.
+== S2
+#text Talk about a time when you were proud of yourself. Describe what happened.
+#sample
+I felt really proud of myself last year when I passed my driving test in Canada. In my home country, I had never learned to drive because we used public transit everywhere. But when I moved to a small town in Alberta, I realized I really needed a car. At first, I was very nervous. I took lessons every Saturday for three months with an instructor named Gary, who was very patient. Driving in snow was the hardest part. The first time I took the road test, I failed because I didn't stop completely at a stop sign. I was very disappointed, but I kept practising. Two weeks later, I took the test again, and I passed. I remember calling my mother right away to tell her. I was proud because I had overcome my fear and didn't give up. Now I drive to work every day, and I feel much more independent.
+== S3
+#scene bg=park
+🎻 30 50 40
+🎸 50 50 40
+👥 70 70 50
+🎶 50 20 30
+🌳 88 30 50
+#sample
+This picture shows an outdoor concert in a park. In the middle of the picture, there are two musicians. On the left, one person is playing a violin, and next to them, another person is playing a guitar. At the top, there are music notes, so they're clearly playing a song together. In the bottom right, there's a group of people sitting on the grass and listening. They look relaxed and happy. On the right side, there's a large tree that gives some shade. Overall, it looks like a pleasant summer afternoon. I think this might be a free community concert, and the audience is enjoying the music while having a picnic or spending time with friends.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🛒 40 60 40
+🍎 50 72 20
+👵 30 50 46
+🚶 76 56 40
+#sample
+In this picture, an elderly woman is walking down the street with a shopping cart full of groceries. One of the wheels seems to have hit a bump, and an apple has fallen out and is rolling across the sidewalk. On the right side, there's a young man walking toward her. I think the woman's cart might tip over, and more fruit and groceries will fall onto the ground. The young man will notice and quickly come over to help her. He'll pick up the apples and other items and put them back in her cart. The woman will be very grateful and thank him. He might even offer to help her carry the groceries home or to her car, especially if she lives nearby. It will probably be a nice moment of kindness between strangers.
+== S5
+#scenario Your company wants to improve how employees learn new skills. Two options have been suggested. Choose the one you prefer.
+#a Online Courses | Each employee gets access to an online learning platform with thousands of courses.
+#b Mentorship Program | New employees are paired with experienced colleagues who meet with them every week.
+#persuade Your manager prefers the other option. Persuade your manager that your choice is better.
+#sample
+I know an online learning platform offers a lot of courses, but I believe a mentorship program would be much more valuable for our company. First, online courses are general, while a mentor can teach the specific skills and knowledge we need here, like our systems, our clients and how decisions are made. That's something no course can provide. Second, many employees sign up for online courses but never finish them. Research shows completion rates are often very low. A weekly meeting with a mentor creates accountability, so people actually keep learning. Third, mentorship builds relationships. New employees feel welcomed and supported, so they're more likely to stay with the company, which saves money on hiring. And for experienced employees, mentoring is a chance to develop leadership skills. We could still give a few licences for online courses to people who need specific technical training.
+== S6
+#situation You share an office with a co-worker who often eats strong-smelling food at their desk. It is starting to bother you and other people nearby.
+#a Talk to your co-worker about the problem.
+#b Talk to your manager about creating a rule for eating at desks.
+#sample
+Hi, Kevin, do you have a minute? I hope this doesn't sound rude, because I really like sharing an office with you. I wanted to mention something small. Sometimes when you eat lunch at your desk, the smell of the food stays in the office for the rest of the afternoon, especially with the windows closed in winter. A couple of other people have mentioned it too, and I find it a bit hard to concentrate sometimes. I completely understand that you're busy and want to eat quickly. But would you mind eating in the kitchen or the lunch room when you have something with a stronger smell, like fish or curry? The lunch room is usually pretty quiet around one o'clock. I'd be happy to join you sometimes, actually. It would be nice to take a real break together. I hope that's okay.
+== S7
+#q Some people think it is better to work for a large company. Others prefer working for a small company. Which do you prefer? Explain your reasons.
+#sample
+In my opinion, it's better to work for a small company, especially early in your career. My first reason is that in a small company, you usually get to do many different tasks. Instead of doing only one job, you learn about sales, customer service and operations, which helps you develop a wide range of skills. Second, your work is more visible. In a small team, managers notice your effort and ideas, so you might get promoted faster or be given more responsibility. Third, small companies often have a friendly, close atmosphere, and you can build strong relationships with everyone, including the owner. However, I understand that large companies have advantages too, such as higher salaries, better benefits and more job security. Some people prefer that stability. But for me, the learning opportunities and sense of community in a small company are more important.
+== S8
+#text Your friend wants to buy a good pair of headphones for working from home. You found the headphones below in a store. Call your friend and describe them in detail. Your friend cannot see them.
+#scene bg=plain
+🎧 46 50 80
+🔋 78 40 26
+#sample
+Hi! I'm at the electronics store, and I found some headphones that would be perfect for working from home. They're over-ear headphones, so they cover your ears completely, and they're matte black with soft grey cushions that feel really comfortable. The best feature is noise cancelling. When I tried them, I couldn't hear the music in the store at all, so they'd block out your neighbour's construction noise. They also have a built-in microphone that's very clear for video calls, and there's a button on the right ear cup to mute yourself quickly. They're wireless, and the battery lasts about thirty hours, but you can also plug them in with a cable. They fold flat and come with a hard case. They're two hundred and forty dollars, but they're on sale this week for one hundred and ninety. What do you think?

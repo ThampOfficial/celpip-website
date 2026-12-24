@@ -1,0 +1,290 @@
+@title Practice Test 62
+@speakers Narrator:N Dentist:F Adam:M Kelly:F Nick:M Coach:M Reporter:F Owen:M Lisa:F Max:M Host:F Helen:F Victor:M
+
+== L1
+#ctx You will hear a conversation between a man and a dentist.
+#sec
+Dentist: Hello, Adam. What brings you in today?
+Adam: I've had some pain in one of my back teeth for about a week. It hurts when I drink something cold or eat something sweet.
+Dentist: Let me take a look. Open wide, please. Hmm, I can see a small cavity in your lower left molar. That's probably what's causing the sensitivity.
+Adam: Is it serious?
+Dentist: No, it's quite small, so it's good that you came in early. I'll need to take an X-ray to make sure it hasn't reached the nerve. If not, a simple filling should fix it.
+Adam: Can you do the filling today?
+#q Why did the man come to the dentist? | He has pain in a back tooth. | He needs a cleaning. | He broke a tooth. | His gums are bleeding.
+#q When does his tooth hurt? | When he drinks something cold or eats something sweet | All the time | Only at night | When he brushes his teeth
+#q! What does the dentist find? | A small cavity | A broken tooth | An infection | A loose filling
+#sec
+Dentist: The X-ray looks fine. The cavity hasn't reached the nerve. I have time to do the filling now. It will take about thirty minutes, and I'll numb the area first, so you won't feel any pain.
+Adam: Great. How much will it cost?
+Dentist: A small filling is about one hundred and fifty dollars. Do you have dental insurance?
+Adam: Yes, through my work. I think it covers eighty percent.
+Dentist: Then you'd pay about thirty dollars. We'll send the claim directly to your insurance company.
+#q How long will the filling take? | About thirty minutes | About one hour | About ten minutes | About two hours
+#q How much does a small filling cost before insurance? | About one hundred and fifty dollars | About thirty dollars | About eighty dollars | About three hundred dollars
+#q How much will the man pay after insurance? | About thirty dollars | About one hundred and fifty dollars | Nothing | About eighty dollars
+#sec
+Dentist: After the filling, your mouth will feel numb for a few hours. Avoid eating until the numbness goes away, so you don't bite your tongue or cheek.
+Adam: Okay. Should I book my regular cleaning too?
+Dentist: Yes, you're due for one next month. The receptionist can book it for you.
+#q What should the man avoid after the filling? | Eating until the numbness goes away | Drinking water | Brushing his teeth for a week | Talking
+#q When is the man due for a cleaning? | Next month | Next week | In six months | Today
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Kelly: Nick, did you hear that the company is moving to a new office downtown next year?
+Nick: Yes, I saw the email. I'm not sure how I feel about it.
+Kelly: Why not? The new office looks amazing. It has a rooftop terrace, a gym, and a cafeteria.
+Nick: Those things sound great, but my commute will be much longer. Right now, I drive twenty minutes. Downtown, it would take at least an hour by car, plus expensive parking.
+Kelly: Could you take the train? The new office is right next to the train station.
+Nick: That's true. The train from my area takes about forty-five minutes. And I could read or work on the train instead of driving.
+Kelly: Exactly. And the company said it will pay for half of our monthly transit passes.
+Nick: Oh, I didn't know that. That makes it better.
+Kelly: Also, they're planning to allow two days of working from home each week.
+Nick: Really? Then I'd only have to commute three days a week. That's not so bad after all.
+#q What is the company planning? | Moving to a new office downtown | Closing the office | Hiring more employees | Reducing salaries
+#q What does the new office have? | A rooftop terrace, gym and cafeteria | A swimming pool | A daycare | Free parking
+#q! Why is Nick worried about the move? | His commute will be much longer. | He doesn't like downtown. | The office is too small. | He will lose his job.
+#q What will the company pay for? | Half of monthly transit passes | Parking | Gym memberships | Lunches
+#q How many days a week will employees be able to work from home? | Two | One | Three | Five
+
+== L3
+#ctx You will hear a coach speaking to parents at the start of a youth basketball season.
+Coach: Good evening, parents, and welcome to the Westside Youth Basketball League. I'm Coach Mike, and I'll be coaching the under-twelve team this season.
+Coach: Our season runs from October to March. Practices are on Tuesday and Thursday evenings from six to seven thirty, and games are on Saturday mornings. Please make sure your child arrives ten minutes early for practice to warm up.
+Coach: Every player should bring a water bottle, wear running shoes, and wear the team jersey for games. Jerseys will be handed out at the first practice.
+Coach: Our main goals are for the kids to have fun, learn basic skills, and develop teamwork. Every player will get equal playing time in games, regardless of skill level.
+Coach: We're also looking for parent volunteers to help with things like keeping score at games, organizing snacks, and driving to away games.
+Coach: Finally, I ask all parents to stay positive during games. Cheer for all the players, not just your own child, and please don't shout at the referees.
+#q When does the season run? | From October to March | From September to June | From January to April | All year
+#q When are games played? | Saturday mornings | Tuesday evenings | Sunday afternoons | Thursday evenings
+#q! When will jerseys be handed out? | At the first practice | At the first game | Before the season | By mail
+#q What are the coach's main goals? | Fun, basic skills and teamwork | Winning the championship | Finding the best players | Raising money
+#q How will playing time be shared? | Equally, regardless of skill level | Based on skill | Based on attendance | The coach decides each game
+#q What does the coach ask parents not to do? | Shout at the referees | Bring snacks | Take photos | Arrive early
+
+== L4
+#ctx You will hear a news report.
+Reporter: Montreal has become the latest Canadian city to introduce a program that allows residents to borrow tools for free, just like borrowing books from a library.
+Reporter: The new "Tool Library" has more than one thousand items, including power drills, ladders, lawnmowers, sewing machines, and camping equipment. Residents can borrow up to three items at a time for one week.
+Reporter: Organizers say the goal is to save people money and reduce waste. Many tools are used only a few times a year, so sharing them makes more sense than everyone buying their own.
+Reporter: The program also offers free workshops on topics like basic home repairs, woodworking, and bike maintenance.
+Reporter: To join, residents need a membership, which costs twenty dollars a year, or five dollars for students and seniors. The Tool Library is located in the basement of the main public library.
+#q What can residents borrow from the new program? | Tools | Books | Bicycles | Cars
+#q How many items does the Tool Library have? | More than one thousand | About one hundred | About ten thousand | About five hundred
+#q! How long can residents borrow items? | One week | One month | Three days | Two weeks
+#q What else does the program offer? | Free workshops | Free delivery | Repair services | Tool sales
+#q How much is a yearly membership for adults? | Twenty dollars | Five dollars | Free | Fifty dollars
+
+== L5
+#ctx You will hear three friends discussing how to celebrate a friend's graduation.
+Owen: So, Emma is graduating from university next month. We should do something special for her.
+Lisa: Definitely! She's worked so hard for four years. What should we do?
+Max: How about a surprise party? We could invite all her friends and family.
+Owen: She might not like a surprise. She's pretty shy. Maybe something smaller would be better.
+Lisa: What about taking her out for dinner at a nice restaurant? Just the four of us and her parents.
+Max: That's nice, but I think she'd also love to celebrate with her friends from university.
+Owen: Maybe we could do both. A dinner with her family on graduation day, and a casual party at my place on the weekend.
+Lisa: I like that idea. What about a gift?
+Max: She's moving to Toronto for her new job. Maybe something useful for her new apartment?
+Owen: Or a photo album with pictures from our university years. She'd love that.
+Lisa: Great idea! I have lots of photos. I'll put the album together.
+Max: I'll book the restaurant.
+Owen: And I'll plan the party and send the invitations.
+#q When is Emma graduating? | Next month | Next week | Next year | Tomorrow
+#q How long has Emma been at university? | Four years | Two years | Five years | Three years
+#q! Why might Emma not like a surprise party? | She's pretty shy. | She doesn't like parties. | She will be busy. | She is moving.
+#q What do they decide to do? | A family dinner and a casual party | Only a surprise party | Only a dinner | A trip
+#q Where is Emma moving? | Toronto | Montreal | Vancouver | Calgary
+#q What gift does Owen suggest? | A photo album | A gift card | Kitchen items | A plant
+#q Who will put the album together? | Lisa | Owen | Max | Emma's parents
+#q What will Max do? | Book the restaurant | Plan the party | Make the album | Buy a gift
+
+== L6
+#ctx You will hear a discussion on a radio program about whether tipping should be replaced with higher wages.
+Host: In Canada, it's common to tip servers in restaurants, usually between fifteen and twenty percent. But some people think tipping should be replaced with higher wages. I'm joined by Helen Park, a restaurant owner, and Victor Lopez, a server with ten years of experience.
+Helen: Two years ago, I stopped accepting tips at my restaurant. Instead, I raised menu prices by about eighteen percent and pay all my staff, including the kitchen staff, a higher hourly wage.
+Victor: I understand the idea, but as a server, tips make up most of my income. On a good night, I can earn much more in tips than I would with a fixed wage.
+Helen: That's true for some nights, but tips are unpredictable. Servers might earn a lot on Friday night but very little on a quiet Tuesday. A fixed wage gives them a stable income, which makes it easier to pay rent and plan their finances.
+Victor: That's a fair point. But tips also motivate servers to provide better service.
+Helen: Research shows that tips often depend more on things like the customer's mood or the weather than on the quality of service. And our customer reviews have actually improved since we stopped tipping.
+Victor: Interesting. I think it could work, but only if the wages are high enough.
+Helen: I agree. The key is paying staff fairly.
+#q How much do Canadians usually tip in restaurants? | Between fifteen and twenty percent | Between five and ten percent | About thirty percent | Nothing
+#q What did Helen do two years ago? | Stopped accepting tips | Opened a new restaurant | Lowered prices | Hired more servers
+#q! How much did Helen raise menu prices? | About eighteen percent | About five percent | About fifty percent | About ten percent
+#q Why does Victor like tips? | They make up most of his income. | His boss requires them. | Customers prefer them. | They are tax-free.
+#q What does Helen say about tips? | They are unpredictable. | They are always fair. | They are too high. | They are illegal.
+#q What does Victor think is necessary for the change to work? | Wages must be high enough. | Customers must agree. | Menus must be cheaper. | The government must decide.
+
+== R1
+#passage
+Dear Neighbours,
+The Hillside Community Association is excited to announce our first annual Neighbourhood Cleanup Day on Saturday, April 26, from 9:00 a.m. to 12:00 p.m. We invite all residents, including families and children, to join us in making our neighbourhood cleaner and greener.
+Volunteers will meet at Hillside Park, near the playground, at 8:45 a.m. We will provide gloves, garbage bags, and litter pickers. Volunteers will be divided into small groups, and each group will clean a different area, such as parks, streets, and the walking trail along the creek.
+Please wear comfortable clothes and closed-toe shoes, and bring a reusable water bottle. Children under twelve must be accompanied by an adult. For safety, please do not pick up needles, broken glass, or other dangerous items. Instead, report their location to a group leader.
+After the cleanup, all volunteers are invited to a free lunch at the park, provided by Green Leaf Café. There will also be a draw for prizes, including gift cards from local businesses.
+High school students can earn volunteer hours for participating.
+To register, please email us by April 20, so we know how many people to expect.
+Sincerely,
+Hillside Community Association
+#q What is the main purpose of the letter? | To invite residents to a cleanup day | To announce a new park | To ask for donations | To advertise a café
+#q What time should volunteers meet? | 8:45 a.m. | 9:00 a.m. | 12:00 p.m. | 8:00 a.m.
+#q What will be provided to volunteers? | Gloves, garbage bags and litter pickers | Shoes and clothing | Water bottles | Hats
+#q What should volunteers do if they find a needle? | Report its location to a group leader | Pick it up carefully | Ignore it | Call the police
+#q What will happen after the cleanup? | A free lunch and a prize draw | A meeting | A concert | A second cleanup
+#q Who can earn volunteer hours? | High school students | Children under twelve | Seniors | Group leaders only
+#resp
+Dear Hillside Community Association,
+Thank you for organizing the Neighbourhood Cleanup Day. My family and I would love to [7].
+There will be four of us: my husband, me, and our two children, who are nine and fifteen. My son is in Grade 10 and needs volunteer hours for school. Could you please give him a [8] confirming his participation?
+Also, I own a small bakery on Main Street. I'd be happy to [9] some muffins and cookies for the volunteers' lunch. Please let me know how many people you are [10], so I can bake enough.
+We look forward to helping make our neighbourhood [11].
+Best regards,
+Sandra Lee
+#b 7 | participate | complain | leave | refuse
+#b 8 | letter | prize | bag | ticket
+#b 9 | donate | sell | eat | order
+#b 10 | expecting | inviting | paying | calling
+#b 11 | cleaner | dirtier | noisier | busier
+
+== R2
+#diagram
+<div class="dg"><h3>Maple Cinema — Ticket Prices</h3>
+<table><tr><th>Ticket</th><th>Regular</th><th>Tuesday</th><th>3D (extra)</th></tr>
+<tr><td>Adult</td><td>$15.50</td><td>$8.50</td><td>+$3</td></tr>
+<tr><td>Child (3–12)</td><td>$10.00</td><td>$6.00</td><td>+$3</td></tr>
+<tr><td>Senior (65+)</td><td>$11.00</td><td>$6.50</td><td>+$3</td></tr>
+<tr><td>Student (with ID)</td><td>$12.00</td><td>$7.00</td><td>+$3</td></tr>
+</table><p>Children under 3 are free. Popcorn and drink combo: $12.<br>Members earn points: 10 tickets = 1 free movie.</p></div>
+#email
+Hi Jake,
+Do you want to see the new superhero movie on [1]? Tickets are much cheaper that day, only $8.50 for adults.
+I'd like to see it in 3D, which costs an extra [2].
+I'll bring my nephew, who's 8, so his ticket will be [3] on Tuesday.
+We'll probably also share a popcorn and drink combo, which costs [4].
+By the way, if you become a member, you can get a free movie after [5] tickets.
+See you soon,
+Sam
+#b 1 | Tuesday | Saturday | Friday | Sunday
+#b 2 | $3 | $8.50 | $12 | $6
+#b 3 | $6.00 | $10.00 | free | $8.50
+#b 4 | $12 | $15.50 | $3 | $6
+#b 5 | 10 | 5 | 20 | 3
+#q How much is a regular adult ticket? | $15.50 | $8.50 | $12.00 | $11.00
+#q How much is a student ticket on Tuesday? | $7.00 | $12.00 | $8.50 | $6.00
+#q Who can watch for free? | Children under 3 | Seniors | Members | Students
+
+== R3
+#passage
+A. Many people in Canada drink coffee every day. In fact, Canadians are among the world's biggest coffee drinkers, with about seventy percent of adults drinking at least one cup a day.
+B. Coffee contains caffeine, a natural stimulant that helps people feel more alert and less tired. Studies show that moderate coffee drinking, about three to four cups a day, may be linked to a lower risk of some diseases, such as type 2 diabetes and Parkinson's disease.
+C. However, too much caffeine can cause problems. It can make people feel anxious, cause headaches, and make it difficult to sleep. Health experts recommend that pregnant women limit their caffeine intake to about one or two cups a day.
+D. Coffee culture has grown a lot in Canada. Besides large coffee chains, many cities now have independent cafés that roast their own beans and offer specialty drinks. Some cafés also focus on fair trade coffee, which ensures that farmers receive a fair price.
+#s About seventy percent of Canadian adults drink coffee daily. | A
+#s Too much caffeine can make it hard to sleep. | C
+#s Some cafés roast their own beans. | D
+#s Moderate coffee drinking may lower the risk of some diseases. | B
+#s Pregnant women should limit caffeine. | C
+#s Caffeine helps people feel more alert. | B
+#s Fair trade coffee ensures farmers receive a fair price. | D
+#s Canadians are among the world's biggest coffee drinkers. | A
+#s Coffee is grown on many farms in northern Canada. | E
+
+== R4
+#passage
+Why Are More People Choosing to Rent Instead of Buy?
+For many years, owning a home was considered an important goal for most Canadians. However, a growing number of people, especially young adults, are now choosing to rent instead of buying a home.
+The most obvious reason is cost. Home prices in many Canadian cities have risen much faster than incomes. Saving enough for a down payment can take many years, and high interest rates have made monthly mortgage payments more expensive.
+But cost is not the only reason. Renting offers more flexibility. Renters can move more easily for a new job or a change in lifestyle, without the stress and cost of selling a home. Renters also don't have to pay for major repairs, like a new roof or furnace, since these are usually the landlord's responsibility.
+Some renters also prefer to invest their money in other ways, such as stocks or retirement savings, rather than putting it all into a home.
+However, renting has disadvantages too. Rent can increase over time, and renters may have to move if the landlord decides to sell the property. "Both renting and buying have benefits," says financial planner Robert Chen. "The right choice depends on each person's goals, finances, and lifestyle."
+#q What is the main reason more people are renting? | Cost | Better apartments | Fewer houses | Government rules
+#q What has made monthly mortgage payments more expensive? | High interest rates | Lower incomes | More taxes | Bigger homes
+#q What flexibility does renting offer? | Renters can move more easily. | Renters can paint walls. | Renters pay less tax. | Renters can have more pets.
+#q Who usually pays for major repairs in a rental? | The landlord | The renter | The city | The insurance company
+#q What does Robert Chen say? | The right choice depends on each person. | Everyone should buy a home. | Everyone should rent. | Renting is always cheaper.
+#comment
+My wife and I have been renting an apartment downtown for five years. Many of our friends have bought houses, and they sometimes ask why we don't [6] one too. The truth is, we like the [7] that renting gives us. When our dishwasher broke last year, the landlord [8] it, and we didn't have to pay anything. We also [9] the money we save in a retirement account. Of course, our rent has gone up a little every year, which is a [10]. But for now, renting is the right choice for us.
+#b 6 | buy | rent | sell | build
+#b 7 | flexibility | stress | noise | cost
+#b 8 | replaced | broke | sold | ignored
+#b 9 | invest | spend | lose | borrow
+#b 10 | disadvantage | benefit | gift | surprise
+
+== W1
+#title Problem with an Online Course
+#info You paid for an online professional course. However, many of the videos do not work, and the instructor has not responded to your questions.
+#task Write an email to the company that offers the course in about 150-200 words. Your email should do the following things:
+#point Give details about the course you purchased.
+#point Describe the problems.
+#point Say what you want the company to do.
+#sample
+Dear Customer Support,
+I am writing about the online course "Digital Marketing Certificate," which I purchased from your website, LearnPro, on January 10. I paid $450 for the course, and my order number is LP-77314. I chose this course because I need the certificate to apply for a promotion at work.
+Unfortunately, I have experienced several serious problems. First, many of the video lessons in Modules 3, 4, and 5 do not play. When I click on them, I see an error message saying "Video not available." I have tried using different browsers and devices, but the problem continues. Second, the course description says that students can ask the instructor questions through the discussion forum. I have posted four questions over the past three weeks, but I have not received any replies.
+Because of these problems, I have not been able to continue the course, and I am worried that I will not finish it in time for my promotion application in April.
+I would like you to fix the videos as soon as possible and ensure that the instructor answers my questions. If this cannot be done within one week, I would like a full refund.
+Thank you for your attention.
+Sincerely,
+Daniel Kim
+== W2
+#title Office Kitchen Improvement
+#info Your company plans to improve the kitchen area in your office. Employees are being asked to choose between two options.
+#optA Install a high-quality coffee machine that makes espresso, lattes, and cappuccinos.
+#optB Buy a larger fridge and more microwaves so employees can store and heat their lunches.
+#sample
+I would choose Option B, buying a larger fridge and more microwaves.
+My main reason is that our current kitchen is too small for the number of employees in our office. We have only one small fridge and one microwave for over forty people. Every day at lunchtime, there's a long line to use the microwave, and some people have to wait fifteen minutes or more to heat their food. The fridge is also always full, so many employees can't store their lunches properly, which can be unsafe.
+Second, a larger fridge and more microwaves would encourage employees to bring healthy, home-cooked lunches instead of buying expensive takeout every day. This would help employees save money and eat healthier.
+I understand that a high-quality coffee machine would be popular, and many people would enjoy having lattes at work. However, there are several good cafés near our office, and our current coffee machine still works. Being able to store and heat lunch is a basic need, while specialty coffee is a luxury. For these reasons, I believe a larger fridge and more microwaves would be the better choice.
+
+== S1
+#text A friend of yours wants to start running in the mornings but has trouble waking up early. Give your friend some advice.
+#sample
+I understand, waking up early can be really hard. Here are some tips that might help. First, go to bed earlier. If you want to wake up at six, try to go to bed by ten thirty, so you get enough sleep. Second, prepare everything the night before. Put your running clothes, shoes and water bottle next to your bed, so you're ready to go as soon as you wake up. Third, put your alarm across the room, so you have to get out of bed to turn it off. Fourth, find a running partner. If a friend is waiting for you, you'll be less likely to stay in bed. Fifth, start slowly. Maybe run two or three mornings a week at first, and gradually add more days. And finally, reward yourself, like having your favourite breakfast after your run.
+== S2
+#text Talk about a time when you had to deal with a difficult customer or person. Describe what happened.
+#sample
+A few years ago, I worked at a hotel front desk, and one evening, a guest came to the desk very angry. He had booked a room with a view of the lake, but he was given a room facing the parking lot. He was shouting and said he would write a bad review online. I stayed calm and listened to him without interrupting. Then I apologized and explained that I would do my best to help. I checked the system, but all the lake-view rooms were booked that night. So I offered him a free breakfast and promised to move him to a lake-view room the next morning. I also gave him a discount on his stay. He calmed down and thanked me. The next day, he moved to the new room, and before he left, he told my manager that I had handled the situation very professionally. I learned that staying calm and listening can solve most problems.
+== S3
+#scene bg=street
+🚓 60 50 60
+👮 40 60 40
+🚗 80 60 50
+🧑 30 66 40
+🚧 20 40 30
+#sample
+This picture shows a scene on a road. In the middle, there's a police car with its lights on. On the left side, there's a police officer who seems to be talking to a driver, who is standing next to the car. On the right side, there's another car, so maybe there's been a small accident, or the driver was stopped for speeding. In the top left corner, there are some construction barriers, so maybe it's a construction zone where drivers need to slow down. The driver looks a bit worried. I think the officer might give the driver a ticket for driving too fast in the construction zone, or they might be taking information about an accident.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+☕ 40 56 24
+💻 56 50 40
+🧑‍💼 70 60 40
+🧑 30 40 40
+#sample
+In this picture, two people are in an office. A man is sitting at his desk working on his laptop, and next to the laptop, there's a cup of coffee. Behind him, on the left side, another person is walking quickly past the desk, carrying something. I think the person walking will accidentally bump into the desk, and the coffee will spill onto the laptop. The man at the desk will quickly jump up and try to save his laptop by lifting it or wiping it with tissues. The person who bumped the desk will apologize many times. If the laptop stops working, they'll probably have to call the IT department. Hopefully, the man saved his work before the accident.
+== S5
+#scenario Your family wants to reduce screen time at home. Two ideas have been suggested. Choose the one you prefer.
+#a Screen-Free Evenings | No phones, tablets, or TV after 7 p.m. on weeknights. Family plays games or reads instead.
+#b Weekend Outings | Screens are allowed as usual on weekdays, but every Saturday the family does an outdoor activity without devices.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know weekend outings sound fun, but I think screen-free evenings would make a bigger difference for our family. First, the problem is that we use screens every single day, especially in the evenings. The kids spend hours on their tablets after school, and we're all on our phones at dinner and before bed. One outing a week wouldn't change these daily habits. Screen-free evenings would reduce our screen time by many hours every week. Second, it would help everyone sleep better. Experts say that screens before bed make it harder to fall asleep, and the kids have been having trouble waking up for school. Third, we'd spend more quality time together every day, playing board games, reading or just talking about our day. We could still go on outings on weekends when we have time.
+== S6
+#situation You borrowed your friend's camera for a trip, and it was accidentally damaged while you were using it.
+#a Talk to your friend about what happened.
+#b Talk to a camera repair shop about fixing it.
+#sample
+Hi, Sarah. Thanks again for lending me your camera for my trip. I took some amazing photos with it. But I have some bad news, and I feel really terrible about it. On the last day of the trip, I was taking photos at the beach, and a big wave came up suddenly. I tried to move away, but the camera got splashed with salt water. Now the screen isn't working properly, and the lens makes a strange noise. I'm so sorry. I know how much this camera means to you. I'd like to take full responsibility. I've already found a repair shop near my place that can look at it this week. If it can't be repaired, I'll pay for a new one, or at least help you buy one. Please let me know what you'd prefer. I hope you can forgive me.
+== S7
+#q Some people think that celebrities have a responsibility to be good role models. Others think celebrities should be free to live their lives as they wish. What is your opinion? Explain your reasons.
+#sample
+In my opinion, celebrities do have some responsibility to be good role models, but they should still be allowed to have private lives. My first reason is that celebrities have a huge influence, especially on young people. Millions of fans follow them on social media and often copy their behaviour, fashion and opinions. If a celebrity promotes harmful behaviour, like dangerous dieting or drug use, it could negatively affect young fans. Second, many celebrities earn a lot of money because of their fans, so I think they should use their platform responsibly, for example, by supporting charities or important causes. However, celebrities are also human beings, and they make mistakes like everyone else. They should be able to have privacy and make personal choices without being judged constantly. So I think celebrities should be careful about what they share publicly, especially with young audiences, but their private lives should be respected.
+== S8
+#text Your friend wants to buy a new coffee table for their living room. You found the table below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🪵 46 50 80
+📚 78 40 26
+#sample
+Hi, it's me. I'm at the furniture store, and I found a coffee table that would look great in your living room. It's a rectangular table, about one hundred and twenty centimetres long and sixty centimetres wide. The top is made of solid walnut wood, which is a rich dark brown colour, and the legs are thin black metal, so it has a modern, simple style that would match your grey sofa. The best part is that the top lifts up, so you could use it as a desk to work on your laptop from the couch. Underneath the top, there's hidden storage space, where you could keep magazines, remote controls or blankets. There's also an open shelf at the bottom for books or baskets. It's very sturdy and well-made. It costs three hundred and fifty dollars, and they offer free delivery this week. What do you think?

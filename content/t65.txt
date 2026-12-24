@@ -1,0 +1,286 @@
+@title Practice Test 65
+@speakers Narrator:N Teller:M Rosa:F Lucas:M Hana:F Coordinator:F Reporter:M Erin:F Sam:M Ali:M Host:M Julia:F Chris:M
+
+== L1
+#ctx You will hear a conversation between a woman and an employee at a currency exchange counter.
+#sec
+Teller: Good morning. How can I help you?
+Rosa: Hi. I'm travelling to Japan next week, and I'd like to exchange some Canadian dollars for yen.
+Teller: Sure. How much would you like to exchange?
+Rosa: About eight hundred dollars. What's the rate today?
+Teller: Today it's one hundred and six yen per dollar. There's no commission if you exchange more than five hundred dollars.
+Rosa: Great. Should I bring all my money in cash, or use my credit card in Japan?
+Teller: Many places in Japan accept cards now, but smaller restaurants and shops in rural areas often prefer cash. I'd suggest bringing some cash and using a card for bigger purchases.
+#q Where is the woman travelling? | Japan | China | Korea | Thailand
+#q How much does she want to exchange? | About eight hundred dollars | About five hundred dollars | About one hundred dollars | About eight thousand dollars
+#q! When is there no commission? | When exchanging more than five hundred dollars | On weekdays | When paying by card | For first-time customers
+#sec
+Rosa: That makes sense. Does my credit card charge a fee for foreign purchases?
+Teller: Most Canadian credit cards charge about two and a half percent on purchases in other currencies. Some travel cards have no foreign transaction fees, so you might want to check yours.
+Rosa: Good idea. I'll call my bank. Can I order the yen now and pick it up later?
+Teller: We need two business days to order that amount. You could pick it up on Thursday afternoon.
+Rosa: Perfect. I leave on Saturday.
+#q How much do most Canadian credit cards charge on foreign purchases? | About two and a half percent | About ten percent | Nothing | About five percent
+#q What will the woman do about her credit card? | Call her bank | Cancel it | Get a new one at the counter | Leave it at home
+#q When can she pick up the yen? | Thursday afternoon | Today | Saturday morning | Next week
+#sec
+Teller: Please bring your passport or driver's licence when you pick it up.
+Rosa: Will do. And could I get some smaller bills too?
+Teller: Of course. I'll include some thousand-yen notes, which are useful for trains and vending machines.
+#q What must she bring to pick up the money? | Her passport or driver's licence | Her credit card | Her plane ticket | Her bank statement
+#q Why are thousand-yen notes useful? | For trains and vending machines | For hotels | For airport taxes | For tips
+
+== L2
+#ctx You will hear a conversation between two friends.
+Lucas: Hana, how's your new apartment?
+Hana: I love it, but I have a problem. My upstairs neighbours walk very heavily, and I can hear every step, especially late at night.
+Lucas: That's annoying. Have you talked to them?
+Hana: Not yet. I don't want to start a conflict when I've just moved in.
+Lucas: I understand. But they might not realize how much noise they're making. Maybe you could leave a friendly note.
+Hana: A note might seem passive-aggressive, though.
+Lucas: True. What about knocking on their door and introducing yourself? You could mention it politely, like, "By the way, the floors here are quite thin."
+Hana: That's better. Maybe I could suggest they put rugs down.
+Lucas: Good idea. And if it doesn't improve, you can talk to your landlord. Some leases actually require tenants to cover a certain percentage of the floor with rugs.
+Hana: Really? I'll check my lease. Thanks, Lucas.
+#q What is Hana's problem? | Her upstairs neighbours walk heavily. | Her apartment is too cold. | Her rent increased. | Her neighbour's dog barks.
+#q Why hasn't Hana talked to her neighbours yet? | She doesn't want to start a conflict. | She doesn't know them. | They are away. | She is too busy.
+#q Why doesn't Hana like the idea of a note? | It might seem passive-aggressive. | Her handwriting is bad. | They might not read it. | It is against the rules.
+#q! What does Hana plan to suggest to her neighbours? | Putting rugs down | Moving out | Walking quietly after ten | Wearing slippers
+#q What will Hana check? | Her lease | Her neighbours' schedule | The building rules online | Her insurance
+
+== L3
+#ctx You will hear a volunteer coordinator speaking to new volunteers at a food bank.
+Coordinator: Welcome, everyone, and thank you for volunteering at the Eastside Food Bank. I'm Maria, the volunteer coordinator. Last year, we helped more than nine thousand families, and that's only possible because of people like you.
+Coordinator: Today, you'll be working in one of two areas. The first group will be sorting donations in the warehouse. You'll check expiry dates, remove anything damaged, and organize items on the shelves by category.
+Coordinator: The second group will help at the front, packing grocery boxes for clients. Each box is based on family size, so please check the number on the order sheet carefully.
+Coordinator: For safety, please wear closed-toe shoes at all times in the warehouse. If you need to lift anything heavier than twenty kilograms, ask a team member to help you. We have carts and dollies you can use.
+Coordinator: We treat all our clients with respect and privacy. Please don't take photos of clients or share information about who comes here.
+Coordinator: Your shift ends at four o'clock. Before you leave, please sign out on the tablet at the front desk, so your hours are recorded. Many of you need volunteer hours for school, and this is how we track them.
+#q How many families did the food bank help last year? | More than nine thousand | About nine hundred | About ninety thousand | About nineteen thousand
+#q What will the first group do? | Sort donations in the warehouse | Pack boxes for clients | Drive delivery trucks | Answer phones
+#q! What should volunteers check when packing boxes? | The family size on the order sheet | The client's name | The price of items | The client's address
+#q What should volunteers do before lifting something over twenty kilograms? | Ask a team member for help | Wear gloves | Use a ladder | Wait for the coordinator
+#q What are volunteers not allowed to do? | Take photos of clients | Eat lunch | Use carts | Ask questions
+#q Why should volunteers sign out on the tablet? | So their hours are recorded | To receive a gift | To book their next shift | To report problems
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new law in Quebec will require stores to repair electronic products, such as phones and appliances, or provide parts and repair information for a minimum number of years.
+Reporter: The law aims to fight what is called "planned obsolescence," when products are designed to break or become outdated quickly so that customers have to buy new ones.
+Reporter: Under the new rules, manufacturers must make spare parts available at a reasonable price, and they cannot design products in a way that prevents independent repair shops from fixing them.
+Reporter: Companies that break the rules could face fines of up to five million dollars.
+Reporter: Environmental groups say the law will reduce electronic waste, which is one of the fastest-growing types of garbage in Canada. Some retailers, however, worry that the rules could increase prices.
+#q What does the new law require? | Making repairs, parts, or information available | Lowering prices on electronics | Banning old phones | Selling only Canadian products
+#q What is "planned obsolescence"? | Designing products to break or become outdated quickly | Planning repairs in advance | Recycling old products | Building products that last forever
+#q What can't manufacturers do under the new rules? | Prevent independent shops from repairing products | Sell new products | Raise prices | Advertise online
+#q! What is the maximum fine for breaking the rules? | Five million dollars | Five hundred thousand dollars | Fifty million dollars | One million dollars
+#q What concern do some retailers have? | Prices could increase. | Customers will stop buying. | Repairs will be dangerous. | Stores will close.
+
+== L5
+#ctx You will hear three co-workers planning a fundraiser for a children's hospital.
+Erin: So, our company agreed to match whatever our team raises for the children's hospital, up to five thousand dollars. What should we do?
+Sam: A bake sale is easy, but we usually only raise a few hundred dollars.
+Ali: What about a charity run? People could get sponsors for each kilometre.
+Erin: That could work, but some people on our team don't run. I want everyone to be able to join.
+Sam: How about a walk-or-run event? People can choose to walk five kilometres or run ten.
+Ali: I like that. We could do it in Stanley Park on a Sunday morning and invite families.
+Erin: Great. What about registration? Should people pay to join?
+Sam: Maybe a twenty-dollar registration fee, and each participant gets a T-shirt. Then they can also collect donations from friends.
+Ali: T-shirts cost money, though. Maybe a local business would sponsor them, and we print their logo on the back.
+Erin: Good thinking. My brother owns a sporting goods store. I'll ask him.
+Sam: I'll set up the online donation page today.
+Ali: And I'll contact the park to book a date.
+#q How much will the company match? | Up to five thousand dollars | Up to five hundred dollars | Up to fifty thousand dollars | Up to one thousand dollars
+#q Why doesn't Sam want a bake sale? | It usually only raises a few hundred dollars. | Nobody bakes. | It's too much work. | It's not allowed at work.
+#q! Why does Erin worry about a charity run? | Some people on the team don't run. | It might rain. | It is too expensive. | The park is closed.
+#q What will participants be able to choose? | To walk five kilometres or run ten | To run or swim | To bike or walk | To run alone or in teams
+#q How much is the registration fee? | Twenty dollars | Ten dollars | Fifty dollars | Free
+#q How do they plan to pay for the T-shirts? | Ask a local business to sponsor them | Use the registration fees | Ask the company | Each person buys their own
+#q What will Sam do today? | Set up the online donation page | Book the park | Call a business | Design the T-shirts
+#q Who will Erin contact? | Her brother, who owns a sporting goods store | The hospital | The park | The newspaper
+
+== L6
+#ctx You will hear a discussion on a radio program about whether companies should allow employees to work four days a week.
+Host: Some companies are testing a four-day work week, where employees work four days but receive their full salary. Is this a good idea? I'm joined by Julia Fernandes, who runs a marketing agency that switched to a four-day week, and Chris Morgan, an economist.
+Julia: We switched last year, and the results have been excellent. Our employees are happier, sick days have dropped by about forty percent, and productivity has actually increased. People are more focused because they know they have a long weekend coming.
+Chris: Those results are impressive, but they may not apply to every industry. In a marketing agency, much of the work is creative and flexible. But in hospitals, retail stores, or factories, you need people there every day.
+Julia: That's true. Those businesses could use rotating schedules, so each employee works four days, but the business stays open five or six days.
+Chris: That could work, but it means hiring more staff, which increases costs. For small businesses with tight budgets, that's a real challenge.
+Julia: In our case, we didn't hire anyone new. We cut unnecessary meetings and used better tools, and we got the same work done in less time.
+Chris: That's a good point. Many workplaces do waste a lot of time. I think the four-day week is worth testing, but each company should run a trial first and measure the results carefully.
+Julia: I agree. We ran a six-month trial before making it permanent.
+#q What has happened to sick days at Julia's agency? | They have dropped by about forty percent. | They have increased. | They have stayed the same. | They have doubled.
+#q Why does Julia think productivity increased? | People are more focused. | People work longer hours. | The agency hired more staff. | Clients asked for less work.
+#q! What is Chris's concern? | The results may not apply to every industry. | Employees will be lazy. | It is illegal. | Salaries will fall.
+#q What solution does Julia suggest for businesses that must stay open? | Rotating schedules | Closing one day a week | Hiring only part-time staff | Paying overtime
+#q How did Julia's agency manage without hiring new staff? | They cut unnecessary meetings and used better tools. | They reduced the number of clients. | They worked on weekends. | They paid employees less.
+#q How long was the agency's trial? | Six months | One month | One year | Two years
+
+== R1
+#passage
+Dear Customer,
+Thank you for purchasing a SmartHeat programmable thermostat. To help you get the most out of your new device, please read the following information.
+Your thermostat can save you up to fifteen percent on heating and cooling costs when it is programmed correctly. We recommend setting a lower temperature at night and when no one is at home. The SmartHeat app makes it easy to create a weekly schedule and adjust the temperature from anywhere.
+Installation should take about thirty minutes. Before you start, turn off the power to your heating system at the breaker panel. If your home has older wiring or if you see more than six wires behind your old thermostat, we recommend hiring a certified electrician.
+Your thermostat comes with a three-year warranty. To activate the warranty, please register your product on our website within thirty days of purchase. You will need the serial number, which is printed on the back of the device and on the box.
+Many energy companies offer rebates for smart thermostats. Check with your local provider, as you may be able to receive up to $75 back.
+If you have any questions, our support team is available by phone or online chat seven days a week.
+SmartHeat Customer Care
+#q What is the main purpose of the letter? | To give information about a new thermostat | To advertise a new heater | To announce a product recall | To request payment
+#q How much can the thermostat save on heating and cooling? | Up to fifteen percent | Up to fifty percent | Up to five percent | Up to seventy-five dollars
+#q What should customers do before installing the thermostat? | Turn off the power to the heating system | Call their energy company | Register online | Download the app
+#q When should customers hire an electrician? | If they see more than six wires | If the box is damaged | If they don't have the app | If their home is new
+#q What must customers do to activate the warranty? | Register within thirty days | Keep the box for three years | Call customer care | Send a photo of the receipt
+#q How can customers get money back? | Through rebates from their energy company | By returning the box | By writing a review | By installing it themselves
+#resp
+Dear SmartHeat Customer Care,
+I recently bought your thermostat, and I'm very [7] with it so far. However, I have a question about the installation.
+When I removed my old thermostat, I found eight wires behind it. Because of this, I decided to [8] an electrician, as your letter suggested. He installed it last week, but now the heating doesn't [9] when I change the schedule in the app.
+Could this be a problem with the app or with the [10]? Also, I tried to register the product online, but the website didn't accept my serial number. Could you please help me [11] the warranty?
+Thank you,
+Kevin O'Brien
+#b 7 | pleased | angry | bored | worried
+#b 8 | hire | fire | pay | ask
+#b 9 | respond | stop | break | cost
+#b 10 | wiring | warranty | rebate | box
+#b 11 | activate | cancel | buy | sell
+
+== R2
+#diagram
+<div class="dg"><h3>Harbour Ferry Company — Summer Schedule</h3>
+<table><tr><th>Route</th><th>Departures</th><th>Crossing time</th><th>Adult fare</th></tr>
+<tr><td>Downtown → Island Park</td><td>Every 30 min, 7 a.m.–10 p.m.</td><td>15 min</td><td>$6</td></tr>
+<tr><td>Downtown → North Bay</td><td>Every hour, 8 a.m.–8 p.m.</td><td>40 min</td><td>$11</td></tr>
+<tr><td>Island Park → North Bay</td><td>9 a.m., 12 p.m., 3 p.m., 6 p.m.</td><td>25 min</td><td>$8</td></tr>
+</table><p>Children 5–12 pay half price; under 5 free. Bikes: $3 extra. Day pass (all routes): $20.<br>Last ferry leaves 15 min early on Sundays.</p></div>
+#email
+Hi Tara,
+This Saturday, let's take the ferry from downtown to Island Park for a picnic. The crossing only takes [1].
+The fare is $6 for adults, and your daughter, who is eight, pays [2] price.
+Later, we could go from Island Park to North Bay. The last ferry on that route leaves at [3].
+Since we're taking more than one ferry, it might be cheaper to buy a [4] for $20.
+If you bring your bike, it costs an extra [5].
+See you Saturday,
+Jen
+#b 1 | 15 minutes | 25 minutes | 40 minutes | 30 minutes
+#b 2 | half | full | no | double
+#b 3 | 6 p.m. | 3 p.m. | 8 p.m. | 10 p.m.
+#b 4 | day pass | single ticket | bike pass | monthly pass
+#b 5 | $3 | $6 | $8 | $11
+#q How often does the ferry go from Downtown to North Bay? | Every hour | Every 30 minutes | Four times a day | Every two hours
+#q What happens on Sundays? | The last ferry leaves 15 minutes early. | There are no ferries. | Fares are free. | Bikes are not allowed.
+#q How much does a child under 5 pay? | Nothing | $3 | Half price | $6
+
+== R3
+#passage
+A. The Canadian lynx is a medium-sized wild cat that lives in the boreal forests of Canada. It has thick grey fur, long tufts of black hair on its ears, and very large paws that work like snowshoes, helping it walk on deep snow.
+B. The lynx depends almost entirely on one type of prey: the snowshoe hare. A single lynx may eat about two hares every three days. Because of this, the lynx population rises and falls with the hare population in a cycle that repeats about every ten years.
+C. When hares are plentiful, lynx raise more kittens, and their numbers grow. But when the hare population crashes, many lynx kittens die of starvation, and adult lynx travel long distances, sometimes hundreds of kilometres, in search of food.
+D. Scientists first discovered this cycle by studying fur-trading records from the Hudson's Bay Company, which recorded how many lynx pelts were sold each year for nearly two centuries. These records are one of the longest wildlife data sets in the world.
+#s Lynx may travel hundreds of kilometres to find food. | C
+#s Fur-trading records revealed the cycle. | D
+#s The lynx has tufts of black hair on its ears. | A
+#s Lynx mainly eat snowshoe hares. | B
+#s The population cycle repeats about every ten years. | B
+#s Kittens die when hares are scarce. | C
+#s Large paws help the lynx walk on snow. | A
+#s The records cover nearly two centuries. | D
+#s Lynx usually hunt in large packs. | E
+
+== R4
+#passage
+Why Are More Young Canadians Living with Their Parents?
+In recent years, the number of young adults in Canada living with their parents has grown significantly. According to Statistics Canada, more than one-third of adults aged twenty to thirty-four now live in their parents' home, the highest level in decades.
+The main reason is the high cost of housing. In cities like Toronto and Vancouver, the average rent for a one-bedroom apartment can be more than half of a young person's monthly income. Many young adults choose to stay at home to save money for a down payment on a home of their own.
+Other factors include rising student debt and the time it takes to find stable, full-time work after graduation. Cultural traditions also play a role. In many families, especially those from Asia, Southern Europe, and the Middle East, it is normal for adult children to live with their parents until they marry.
+Living together can have benefits for both generations. Young adults save money, and parents may receive help with housework or care as they get older. However, it can also create tension, especially around privacy and household rules.
+"The key is clear communication," says family therapist Dr. Anna Lee. "Families should agree on expectations, such as sharing chores and contributing to bills, from the start."
+#q How many young adults aged 20 to 34 live with their parents? | More than one-third | About ten percent | More than half | Almost all
+#q What is the main reason for this trend? | The high cost of housing | Better relationships with parents | Lower salaries for parents | New government rules
+#q What is one cultural factor mentioned? | In some cultures, adult children live at home until they marry. | Young people prefer small towns. | Parents refuse to let them leave. | Many young people live abroad.
+#q What benefit for parents is mentioned? | Help with housework or care | Extra rental income | Lower taxes | More free time
+#q What does Dr. Lee recommend? | Agreeing on expectations from the start | Moving out as soon as possible | Avoiding discussions about money | Living in separate homes
+#comment
+I'm twenty-six and moved back in with my parents after university. At first, I felt a little [6], because most of my friends had their own apartments. But I've saved almost thirty thousand dollars in two years, which I'll [7] for a down payment. We had a family meeting at the start, as Dr. Lee [8], and agreed that I would cook dinner twice a week and pay a small amount toward groceries. Sometimes I [9] more privacy, but overall, it's been a great [10] for all of us.
+#b 6 | embarrassed | proud | rich | relaxed
+#b 7 | use | lose | spend | borrow
+#b 8 | suggests | refuses | forgets | complains
+#b 9 | miss | hate | sell | find
+#b 10 | arrangement | mistake | argument | expense
+
+== W1
+#title A Problem at a Child's Daycare
+#info Your child attends a daycare centre. Recently, you have noticed several problems, including staff changes and a lack of communication with parents.
+#task Write an email to the daycare director in about 150-200 words. Your email should do the following things:
+#point Explain who you are and how long your child has attended.
+#point Describe the problems you have noticed.
+#point Suggest what the daycare could do to improve.
+#sample
+Dear Ms. Roberts,
+My name is Sophie Tremblay, and my daughter, Ella, has attended the Sunshine Room at Little Steps Daycare for the past two years. We have always been very happy with the care she has received, but I am writing because I have noticed some problems over the last two months.
+First, there have been many staff changes in Ella's room. Since September, she has had four different caregivers, and she now cries when I drop her off because she doesn't know who will be there. Second, communication with parents has become much weaker. We used to receive a daily report about meals, naps and activities, but now we rarely get any information. Last week, Ella had a small fall, and I only found out when I saw a bruise at home.
+I understand that hiring staff is difficult right now. However, I would suggest that the daycare inform parents in advance about staff changes and introduce new caregivers personally. It would also help to restart the daily reports, even in a simple form, and to always inform parents of any injury on the same day.
+Thank you for your attention. I would be happy to meet to discuss this.
+Sincerely,
+Sophie Tremblay
+== W2
+#title Improving a Downtown Area
+#info Your city's downtown area has many empty stores. The city council is asking residents to choose between two options to bring more people downtown.
+#optA Lower parking fees and add more parking spaces downtown.
+#optB Close one main street to cars and turn it into a pedestrian area with patios and benches.
+#sample
+I would choose Option B, turning a main street into a pedestrian area.
+My main reason is that people don't go downtown just because parking is easy. They go because it's a pleasant place to spend time. A street with patios, benches, trees and space to walk would make downtown feel lively and welcoming. Families could stroll, people could meet friends for coffee outside, and the city could host events like street musicians or summer markets. This would attract more visitors, and the empty stores would become more attractive to new businesses.
+Second, many cities, such as Montreal and Copenhagen, have created pedestrian streets, and studies show that local businesses on those streets often see more customers and higher sales, not fewer.
+I understand that some people, especially older residents, prefer to drive and want easy parking. To help them, the city could keep parking available on nearby side streets and add a free shuttle bus on weekends. Overall, I believe a pedestrian street would do much more to bring life back to our downtown.
+
+== S1
+#text A friend of yours is starting university in another city and will live in a student residence. Give your friend some advice.
+#sample
+That's so exciting! Here are some tips for living in residence. First, get to know the people on your floor in the first week. Leave your door open when you're in your room, go to the welcome events, and eat with others in the dining hall. Everyone is new, so it's the easiest time to make friends. Second, talk to your roommate early about expectations, like quiet hours, guests and cleaning. It's much easier to agree on rules at the start than to solve problems later. Third, make a budget. It's easy to spend too much on takeout and going out. Fourth, find a balance between social life and studying. Go to all your classes, especially in the first few weeks, and use the library or study rooms. And finally, take care of yourself. Get enough sleep, eat properly, and call home if you feel homesick. That's completely normal.
+== S2
+#text Talk about a time when you had to work as part of a team. Describe what happened.
+#sample
+Last year at work, I was part of a team that organized our company's first charity fundraising event. There were five of us from different departments, and we had only six weeks to plan everything. At first, it was a bit chaotic because we didn't know each other well and had different ideas. So we decided to divide the tasks based on our strengths. I was responsible for finding sponsors, because I'm good at talking to people, while my colleague Ana handled the budget, and another colleague designed the posters. We met every Monday for thirty minutes to share updates. There were some challenges, like when a sponsor cancelled two weeks before the event, but we worked together to find another one. In the end, the event raised over eight thousand dollars for the children's hospital. I learned that good communication and trusting each other's skills make a team successful.
+== S3
+#scene bg=kitchen
+🧑‍🍳 30 50 50
+🍰 50 60 34
+👨‍👩‍👧 70 56 46
+🎂 50 40 26
+🕯️ 50 30 16
+#sample
+This picture shows a kitchen where people are preparing for a celebration. On the left side, there's a person in a chef's hat who seems to have just finished making a dessert. In the middle, there's a cake with candles on top, and below it, there's another slice of cake on a plate. On the right side, there's a family, parents and a child, who look excited to see the cake. I think it might be the child's birthday, and the family is about to sing "Happy Birthday" and blow out the candles. Overall, it's a warm and happy family moment. It looks like they've been looking forward to this celebration.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+⚽ 50 60 24
+🧒 30 60 36
+🪟 80 40 40
+🏠 80 30 60
+#sample
+In this picture, a boy is playing soccer in a park near some houses. He has just kicked the ball very hard, and it's flying toward a house on the right side. I can see a window on that house. I think the ball will hit the window and break the glass. The boy will probably feel scared and might want to run away, but I hope he'll do the right thing. The homeowner will probably come outside to see what happened. The boy will apologize and tell his parents. Then his parents will probably talk to the homeowner and offer to pay to repair the window. The boy might have to do extra chores or use his allowance to help pay. He'll also learn to play soccer farther away from houses next time.
+== S5
+#scenario Your city is choosing a new way to reduce traffic downtown. Two options have been suggested. Choose the one you prefer.
+#a Congestion Fee | Drivers pay $10 to enter downtown on weekdays. The money funds public transit.
+#b More Bike Lanes | Build 40 km of protected bike lanes connecting neighbourhoods to downtown.
+#persuade Your friend prefers the other option. Persuade your friend that your choice is better.
+#sample
+I know a congestion fee might reduce traffic quickly, but I think building more bike lanes is a better solution. First, a congestion fee would hurt people who have no other choice but to drive, like tradespeople carrying tools or parents dropping off children. It's basically a tax that affects lower-income workers the most. Bike lanes, on the other hand, give people a new choice without punishing anyone. Second, many people say they would cycle more if it felt safer. Protected bike lanes separate cyclists from cars, so even beginners and teenagers could ride downtown safely. Cities like Montreal have seen huge increases in cycling after building protected lanes. Third, cycling is good for health and the environment, and it's free for the user. Over time, as more people cycle, there will be fewer cars downtown. And bike lanes can be used year-round if the city clears them of snow.
+== S6
+#situation You recently lent your car to a close friend for a weekend. When it was returned, you noticed a new dent and the gas tank was almost empty. Your friend didn't mention anything.
+#a Talk to your friend about the situation.
+#b Talk to your partner about what to do.
+#sample
+Hey, Daniel, thanks for bringing the car back. I'm glad your trip went well. There's something I wanted to mention, though, and I hope you won't take it the wrong way. When I checked the car this morning, I noticed a dent on the back door on the passenger side, and I'm pretty sure it wasn't there before. Also, the gas tank was almost empty. I'm not upset, and I know accidents can happen, but I was a bit surprised you didn't mention it. Do you know what might have happened? Maybe someone hit it in a parking lot. I'm going to get a quote from the body shop to see how much the repair costs. Would you be okay with splitting the cost, or paying for it if it happened while you had the car? And next time, could you fill up the tank before returning it? I really value our friendship, so I wanted to talk about it openly.
+== S7
+#q Some people think that it is important to spend money on experiences, such as travel. Others think it is better to spend money on things, such as a car or furniture. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to spend money on experiences rather than things. My first reason is that experiences create memories that last forever. I still remember trips I took ten years ago, like hiking in the Rockies with my family, but I can't remember most of the things I bought. Second, research shows that experiences make people happier over time. When we buy a new phone or car, we feel excited at first, but we quickly get used to it, and the happiness fades. Third, experiences are often shared with other people, which strengthens relationships. Travelling with friends or going to a concert with family creates stories we talk about for years. Of course, some things are necessary, like a reliable car for work or a comfortable bed. But after we have the basics, I believe experiences are a much better investment in our happiness.
+== S8
+#text Your friend wants a good lunch box for bringing food to work. You found the product below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🍱 46 50 80
+🥗 78 40 26
+#sample
+Hi! I'm at the kitchen store, and I found a lunch box that's perfect for bringing food to work. It's a bento-style box made of stainless steel, so it won't hold smells like plastic containers do. It's rectangular, about the size of a hardcover book, and it has three separate compartments inside, so your salad won't get mixed with your rice or fruit. The lid has a silicone seal and four clips, so it's completely leak-proof, even with soup or sauces. It also comes with a small container for dressing and a set of foldable cutlery that fits inside the lid. It's dishwasher-safe, and it comes with an insulated bag that keeps food cold for about six hours. The box is light grey, and the bag is dark green. It costs forty-two dollars. What do you think?

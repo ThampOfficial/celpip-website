@@ -1,0 +1,287 @@
+@title Practice Test 64
+@speakers Narrator:N Clerk:F Andre:M Lena:F Marco:M Ranger:M Reporter:F Ivy:F Tom:M Grace:F Host:F Nadia:F Peter:M
+
+== L1
+#ctx You will hear a conversation between a man and a clerk at a furniture store.
+#sec
+Clerk: Hi, welcome to Home Comfort. Can I help you find something?
+Andre: Yes, I'm looking for a sofa bed. My parents are visiting from Brazil for a month, and I don't have a guest room.
+Clerk: We have a few good options. This grey one opens into a queen-size bed. It has a memory foam mattress, so it's much more comfortable than the old metal-bar kind.
+Andre: It looks nice. How wide is it when it's closed? My living room is quite small.
+Clerk: About two metres. When it's open, it needs about two and a half metres of floor space.
+Andre: Hmm, that should just fit if I move my coffee table.
+#q Why does the man want a sofa bed? | His parents are visiting for a month. | He is moving to a smaller apartment. | His old sofa broke. | He wants to rent a room.
+#q! What is special about the grey sofa bed? | It has a memory foam mattress. | It is the cheapest one. | It has a metal-bar mattress. | It folds into a chair.
+#q What will the man need to do to fit the bed? | Move his coffee table | Buy a smaller rug | Move his TV | Remove a door
+#sec
+Andre: How much is it?
+Clerk: It's normally one thousand four hundred dollars, but it's fifteen percent off this week.
+Andre: And how soon could it be delivered? My parents arrive in ten days.
+Clerk: This model is in stock, so we can deliver it within five business days. Delivery is seventy-five dollars, and that includes taking away your old sofa if you want.
+Andre: Yes, please. My old one is falling apart.
+#q How much is the discount this week? | Fifteen percent | Fifty percent | Ten percent | Twenty-five percent
+#q When can the sofa bed be delivered? | Within five business days | Within ten days | The next day | In three weeks
+#q What does the delivery fee include? | Taking away the old sofa | A free cushion | Assembly of a coffee table | A one-year warranty
+#sec
+Andre: Do you offer a warranty?
+Clerk: Yes, the frame has a ten-year warranty, and the mattress has two years. We also sell a fabric protection plan for one hundred and twenty dollars, which covers stains.
+Andre: I'll skip the fabric plan. I don't have pets or kids.
+#q How long is the warranty on the frame? | Ten years | Two years | Five years | One year
+#q Why does the man skip the fabric protection plan? | He doesn't have pets or kids. | It is too expensive. | The sofa is leather. | He already has insurance.
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Lena: Marco, are you going to the training session on the new accounting software tomorrow?
+Marco: I'm supposed to, but I have a client meeting at the same time. Is it recorded?
+Lena: I don't think so. It's an in-person workshop with hands-on practice.
+Marco: Oh no. I really need to learn the new system. We're switching over next month.
+Lena: There's a second session on Friday afternoon. Maybe you could go to that one instead.
+Marco: Friday works. Who should I talk to about changing?
+Lena: Send an email to Priya in IT. She's organizing the sessions. But do it today, because there are only fifteen spots in each group.
+Marco: Okay. Do we need to bring anything?
+Lena: Just your laptop, fully charged. And they asked everyone to install the program before the session, so we don't waste time.
+Marco: Good to know. I'll do it tonight.
+#q What is the training session about? | New accounting software | Customer service | Safety procedures | Leadership skills
+#q Why can't Marco go tomorrow? | He has a client meeting. | He is on vacation. | He is sick. | He has a dentist appointment.
+#q! When is the second session? | Friday afternoon | Monday morning | Tomorrow evening | Next month
+#q How many spots are in each group? | Fifteen | Fifty | Ten | Twenty-five
+#q What should participants do before the session? | Install the program | Read a manual | Watch a video | Take a quiz
+
+== L3
+#ctx You will hear a park ranger speaking to visitors at a provincial park visitor centre.
+Ranger: Good afternoon, and welcome to Cypress Falls Provincial Park. I'm Ranger Dave. Before you head out on the trails, I'd like to share a few important updates.
+Ranger: First, the lower falls trail is open, but the upper falls trail is closed this week because a bridge was damaged by heavy rain. Crews are repairing it, and we expect it to reopen next Monday.
+Ranger: The lake loop is the most popular trail. It's about six kilometres and mostly flat, so it's good for families. Dogs are allowed on that trail, but they must be on a leash at all times.
+Ranger: We've had several reports of cougars in the area recently. Cougar attacks are very rare, but if you see one, don't run. Make yourself look big, speak loudly, and back away slowly. Keep small children close to you.
+Ranger: Please don't feed the wildlife, including the squirrels and birds at the picnic area. Human food makes them sick and teaches them to approach people.
+Ranger: Lastly, the parking lot closes at sunset, which is around eight thirty this time of year. Cars left after that may be ticketed.
+#q Why is the upper falls trail closed? | A bridge was damaged by heavy rain. | There was a fire. | A cougar was seen there. | The trail is being widened.
+#q When will the upper falls trail likely reopen? | Next Monday | Tomorrow | Next month | At the end of summer
+#q! What does the ranger say about dogs on the lake loop? | They must be on a leash. | They are not allowed. | They can run freely. | Only small dogs are allowed.
+#q What should visitors do if they see a cougar? | Make themselves look big and back away slowly | Run to their car | Lie down quietly | Throw food at it
+#q Why shouldn't visitors feed wildlife? | It makes animals sick and teaches them to approach people. | It is expensive. | Animals don't like human food. | It attracts insects.
+#q What may happen to cars left after sunset? | They may be ticketed. | They will be towed immediately. | They will be locked in. | Nothing.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A community in northern Manitoba is celebrating after its first-ever greenhouse produced a record harvest this summer.
+Reporter: The greenhouse in Cross Lake was built last year with help from a provincial food security grant. It uses solar panels and a special insulated design that allows vegetables to grow even when outside temperatures drop below freezing.
+Reporter: This season, the greenhouse produced more than two thousand kilograms of vegetables, including tomatoes, cucumbers, lettuce, and peppers. Most of the food was shared free of charge with elders and families in the community.
+Reporter: Before the greenhouse, fresh vegetables had to be flown in, and a bag of lettuce could cost as much as twelve dollars.
+Reporter: Local high school students helped run the greenhouse as part of a science program. Organizers now hope to build a second greenhouse and start selling some produce to nearby communities.
+#q What is the community celebrating? | A record harvest from its first greenhouse | A new school | A new airport | A fishing season
+#q What allows vegetables to grow in cold weather? | Solar panels and an insulated design | Heaters powered by gas | Underground water | Indoor lights only
+#q! How much food did the greenhouse produce this season? | More than two thousand kilograms | About two hundred kilograms | About twelve thousand kilograms | About five hundred kilograms
+#q How was most of the food distributed? | Shared free with elders and families | Sold at a market | Sent to the city | Used in restaurants
+#q Who helped run the greenhouse? | Local high school students | University researchers | Government workers | Farmers from the south
+
+== L5
+#ctx You will hear three family members planning a birthday surprise for their mother.
+Ivy: Mom turns sixty next month. We have to do something special.
+Tom: Definitely. But she always says she doesn't want a big party.
+Grace: True. She gets nervous when she's the centre of attention. Maybe a small family dinner?
+Ivy: We've done that every year, though. What about a trip? She's always wanted to see the Rocky Mountains.
+Tom: That's a great idea. We could all go to Banff for a long weekend.
+Grace: I love it, but the hotels in Banff are really expensive in summer. Maybe around four hundred dollars a night.
+Ivy: What if we rent a cabin instead? A big cabin for six people might be cheaper if we split it.
+Tom: I found one in Canmore that's three hundred dollars a night, with a view of the mountains and a hot tub.
+Grace: Perfect. Split three ways, that's very reasonable. Should we tell her or keep it a surprise?
+Ivy: We should tell her a few weeks before, so she can take time off work and pack.
+Tom: Agreed. I'll book the cabin tonight.
+Grace: And I'll make a photo book of her sixty years to give her on the trip.
+#q How old will their mother turn? | Sixty | Fifty | Sixty-five | Seventy
+#q Why don't they want a big party? | Their mother gets nervous being the centre of attention. | It is too expensive. | There is no space. | Their mother is busy.
+#q Where has their mother always wanted to go? | The Rocky Mountains | The ocean | Quebec City | Europe
+#q! Why does Ivy suggest renting a cabin? | It might be cheaper than a hotel if they split it. | Hotels are fully booked. | Their mother doesn't like hotels. | Cabins are closer to the city.
+#q How much is the cabin per night? | Three hundred dollars | Four hundred dollars | Six hundred dollars | One hundred dollars
+#q What special feature does the cabin have? | A hot tub | A swimming pool | A games room | A private lake
+#q Why will they tell their mother a few weeks before? | So she can take time off work and pack | So she can invite friends | So she can choose the cabin | So she can buy gifts
+#q What will Grace make? | A photo book | A cake | A video | A card
+
+== L6
+#ctx You will hear a discussion on a radio program about whether cities should allow backyard chickens.
+Host: More Canadian cities are debating whether residents should be allowed to keep chickens in their backyards. I'm joined by Nadia Sharma, who keeps chickens in Vancouver, and Peter Grant, a city councillor in Calgary.
+Nadia: I've kept four hens for three years, and it's been wonderful. We get fresh eggs every day, the chickens eat our kitchen scraps, and my children have learned a lot about where food comes from.
+Peter: I can see the benefits. But many residents worry about noise, smells, and attracting predators like coyotes and rats to the neighbourhood.
+Nadia: Those concerns are understandable, but most cities only allow hens, not roosters, so the noise is minimal. Hens are quite quiet. And if the coop is cleaned regularly, there's really no smell.
+Peter: That depends on the owner, though. Not everyone will take good care of their chickens. We've seen cases where people lose interest and abandon the birds.
+Nadia: That's why rules and licences are important. In Vancouver, owners must register their chickens and follow guidelines about coop size and cleaning.
+Peter: Another concern is bird flu. Health officials worry that backyard flocks could spread the disease.
+Nadia: Owners can reduce that risk by keeping chickens in covered runs, away from wild birds.
+Peter: I'd support a small pilot program with strict rules, so we can see how it works before allowing chickens city-wide.
+#q How long has Nadia kept chickens? | Three years | One year | Four years | Ten years
+#q What benefit does Nadia mention? | Fresh eggs every day | Extra income | Less garden work | Fewer insects
+#q What concern does Peter mention first? | Noise, smells, and predators | Cost to the city | Traffic | Property values
+#q! Why does Nadia say noise is minimal? | Most cities allow only hens, not roosters. | Chickens are kept indoors. | Coops are soundproof. | Chickens sleep during the day.
+#q What health concern does Peter raise? | Bird flu | Allergies | Food poisoning | Dog bites
+#q What does Peter say he would support? | A small pilot program with strict rules | A complete ban | Allowing chickens everywhere | Allowing roosters
+
+== R1
+#passage
+Dear Tenants,
+Please be advised that the water in our building will be shut off on Thursday, March 20, from 9:00 a.m. to 3:00 p.m. The city is replacing the main water pipe on our street, and the work cannot be done while water is running.
+During this time, you will not be able to use taps, showers, toilets, dishwashers, or washing machines. We recommend that you fill a few large containers with water the night before for drinking, cooking, and flushing toilets.
+When the water is turned back on, it may look brown or cloudy for a short time. This is normal and is caused by air and minerals in the pipes. Please run your cold water tap for about five minutes until the water is clear before using it. Do not use hot water until the cold water is clear, as sediment could enter your hot water tank.
+The laundry room will be closed for the whole day. The gym and pool will also be closed, but the lobby washroom will remain open, since it will be connected to a temporary water supply.
+If the city's work causes any damage or flooding, please report it to the building office immediately. We apologize for the inconvenience.
+Sunrise Towers Management
+#q What is the main purpose of the notice? | To inform tenants about a water shutoff | To announce a rent increase | To ask tenants to save water | To announce new washing machines
+#q Why will the water be shut off? | The city is replacing the main water pipe. | The building is being painted. | There is a leak in the building. | The pool is being cleaned.
+#q What does management recommend doing the night before? | Filling containers with water | Doing laundry | Leaving taps open | Buying bottled water only
+#q What should tenants do if the water looks brown? | Run the cold tap until it is clear | Call the city | Use hot water first | Add filters
+#q Why shouldn't tenants use hot water right away? | Sediment could enter the hot water tank. | It will be too hot. | It costs more. | The heater will be off.
+#q What will remain open on Thursday? | The lobby washroom | The gym | The laundry room | The pool
+#resp
+Dear Sunrise Towers Management,
+Thank you for letting us know about the water shutoff. I have a small [7] that I hope you can help with.
+I work from home, and my elderly mother lives with me. She uses a special breathing machine at night that needs distilled water, which I can buy, so that is not a [8]. However, she has difficulty walking, and it would be hard for her to go down to the lobby washroom.
+Would it be possible to [9] a few buckets of water to our apartment, or could someone help me carry water up on Wednesday evening? We live on the eighteenth floor, and the elevator is often [10].
+Thank you very much for your help and [11].
+Sincerely,
+Amir Hassan, Unit 1804
+#b 7 | concern | gift | party | discount
+#b 8 | problem | solution | reason | question
+#b 9 | deliver | sell | remove | borrow
+#b 10 | busy | empty | free | quiet
+#b 11 | understanding | complaint | payment | water
+
+== R2
+#diagram
+<div class="dg"><h3>Green Valley Recreation Centre — Fitness Classes (Winter)</h3>
+<table><tr><th>Class</th><th>Day &amp; time</th><th>Level</th><th>Drop-in</th><th>10-class pass</th></tr>
+<tr><td>Spin</td><td>Mon &amp; Wed 6:30 a.m.</td><td>All levels</td><td>$12</td><td>$100</td></tr>
+<tr><td>Pilates</td><td>Tue 7 p.m.</td><td>Beginner</td><td>$14</td><td>$120</td></tr>
+<tr><td>Bootcamp</td><td>Sat 9 a.m.</td><td>Advanced</td><td>$15</td><td>$130</td></tr>
+<tr><td>Aqua Fit</td><td>Thu 10 a.m.</td><td>All levels, 55+ welcome</td><td>$10</td><td>$85</td></tr>
+</table><p>Passes expire 6 months after purchase. Residents of Green Valley save 10%.<br>Register online up to 7 days ahead. Arrive 10 minutes early for your first class.</p></div>
+#email
+Hi Dad,
+I think you'd enjoy the [1] class at the rec centre. It's on Thursday mornings in the pool, and it's good for people 55 and older.
+A drop-in is only [2], but if you buy a 10-class pass, it's $85.
+Since you live in Green Valley, you'll also save [3].
+You can register [4] up to a week before each class.
+For your first class, try to arrive [5] early.
+Love,
+Megan
+#b 1 | Aqua Fit | Spin | Pilates | Bootcamp
+#b 2 | $10 | $12 | $14 | $15
+#b 3 | 10% | 15% | 20% | $10
+#b 4 | online | by phone | in person | by mail
+#b 5 | 10 minutes | 30 minutes | 5 minutes | one hour
+#q Which class is for advanced participants? | Bootcamp | Spin | Pilates | Aqua Fit
+#q When do passes expire? | 6 months after purchase | At the end of winter | 1 year after purchase | Never
+#q How much is a 10-class Pilates pass? | $120 | $100 | $130 | $85
+
+== R3
+#passage
+A. Canada has one of the longest coastlines in the world, and its oceans are home to thousands of species. However, plastic pollution has become a serious threat. Every year, an estimated eight million tonnes of plastic enter the world's oceans.
+B. Much of this plastic breaks down into tiny pieces called microplastics, which are smaller than five millimetres. Scientists have found microplastics in fish, shellfish, and even in the deep sea. Researchers are still studying how these particles affect human health.
+C. One surprising source of microplastics is clothing. When synthetic fabrics such as polyester are washed, thousands of tiny fibres are released and can pass through water treatment plants into rivers and oceans.
+D. People can help reduce microplastics by washing clothes in cold water, using full loads, and choosing natural fabrics like cotton and wool when possible. Some companies now sell special laundry bags and filters that catch fibres before they go down the drain.
+#s Washing synthetic clothes releases tiny fibres. | C
+#s Special laundry bags can catch fibres. | D
+#s Millions of tonnes of plastic enter oceans each year. | A
+#s Microplastics are smaller than five millimetres. | B
+#s Natural fabrics are a better choice. | D
+#s Microplastics have been found in shellfish. | B
+#s Fibres can pass through water treatment plants. | C
+#s Canada has a very long coastline. | A
+#s Canada has banned all synthetic clothing. | E
+
+== R4
+#passage
+The Benefits of Volunteering in Retirement
+Many people look forward to retirement as a time to relax. But after a few months without work, some retirees begin to feel bored, lonely, or without purpose. Experts say volunteering can be one of the best ways to stay happy and healthy in retirement.
+Research has found that older adults who volunteer regularly tend to have lower blood pressure, better memory, and lower rates of depression than those who don't. Volunteering keeps people physically active and gives them a reason to get out of the house.
+It also helps people stay socially connected. Retirees often lose daily contact with co-workers, and volunteering offers a natural way to meet new people with similar interests.
+Organizations benefit too. Retirees bring decades of experience and skills, from accounting to carpentry to teaching. Many charities say retired volunteers are among their most reliable helpers.
+However, experts warn against taking on too much. "Choose something you genuinely enjoy, and start with a few hours a week," says gerontologist Dr. Helen Brooks. "Volunteering should add joy to your life, not become another stressful job."
+#q Why do some retirees feel bored or lonely? | They no longer have work. | They have too many hobbies. | They travel too much. | Their families visit too often.
+#q What health benefit of volunteering is mentioned? | Lower blood pressure | Better eyesight | Stronger bones | Faster healing
+#q How does volunteering help retirees socially? | It helps them meet new people. | It helps them find new jobs. | It helps them move to a new city. | It helps them earn money.
+#q What do charities say about retired volunteers? | They are among the most reliable helpers. | They are hard to train. | They don't stay long. | They prefer office work.
+#q What does Dr. Brooks recommend? | Starting with a few hours a week | Volunteering every day | Choosing difficult tasks | Volunteering only in winter
+#comment
+After I retired from teaching last year, I felt a bit [6] at first. I missed seeing my students and colleagues every day. A friend [7] that I volunteer at the local library, helping children with reading. I started with just two mornings a week, and now I really [8] those days. The children are so enthusiastic, and I've made some wonderful new friends among the other volunteers. I agree with Dr. Brooks that it's important not to take on too much. I said no when they asked me to [9] the whole summer program, because I want to travel too. Volunteering has given me a new [10] in life.
+#b 6 | lost | excited | busy | rich
+#b 7 | suggested | refused | forgot | complained
+#b 8 | look forward to | worry about | avoid | complain about
+#b 9 | organize | cancel | attend | forget
+#b 10 | purpose | problem | job | worry
+
+== W1
+#title A Problem with a Contractor
+#info You hired a contractor to build a new deck in your backyard. The work was supposed to be finished three weeks ago, but it is still not complete, and the contractor has stopped answering your calls.
+#task Write an email to the contractor's company manager in about 150-200 words. Your email should do the following things:
+#point Give details about the work you hired them to do.
+#point Describe the problems you have experienced.
+#point Say what you want the company to do.
+#sample
+Dear Mr. Patel,
+I am writing to express my concern about the deck construction at my home at 2215 Birch Avenue. On April 3, I signed a contract with your company, Westline Builders, to build a cedar deck in my backyard for $12,500. I paid a deposit of $5,000, and the contract stated that the work would be completed by May 15.
+Unfortunately, it is now June 6, and the deck is still only half built. The workers have not come to my house for more than two weeks, and they left a pile of wood and tools on my lawn, which is now damaging the grass. In addition, there is an open hole near the stairs, which is dangerous for my young children. I have called your project leader, Ryan, six times and sent three text messages, but he has not replied.
+I would like a written schedule showing when the deck will be finished, and I expect the work to resume within one week. If the work does not continue by June 13, I will hire another contractor and ask for a refund of part of my deposit.
+I look forward to your prompt reply.
+Sincerely,
+Laura Chen
+== W2
+#title Supporting New Residents
+#info Your town wants to help newcomers who move there from other countries. The town council is asking residents to choose between two options.
+#optA A free "welcome buddy" program that pairs newcomers with local volunteers.
+#optB Free English classes held three evenings a week at the library.
+#sample
+I would choose Option A, a free welcome buddy program.
+My main reason is that newcomers often feel very lonely when they first arrive. When I moved to Canada, I didn't know anyone, and the hardest part was not the language, but understanding how everyday life works here. A local buddy could help newcomers with practical things, such as opening a bank account, finding a family doctor, or understanding the bus system. Even more importantly, a buddy would be a friend who makes them feel welcome.
+Second, a buddy program would benefit the whole town, not just the newcomers. Local residents would learn about other cultures, and friendships between newcomers and long-time residents would make the community stronger and more connected.
+I understand that English classes are also very important, because language is key to finding a job. However, there are already free English classes available online and at the community college. In addition, newcomers would practise English naturally with their buddies in real situations. For these reasons, I believe the welcome buddy program is the better choice.
+
+== S1
+#text A friend of yours is going to adopt a dog for the first time. Give your friend some advice.
+#sample
+That's wonderful news! Here's some advice to help you get started. First, think carefully about which dog fits your lifestyle. You live in an apartment and work long hours, so an older, calm dog might be better than a very energetic puppy. Second, get everything ready before the dog arrives, like a bed, food and water bowls, a leash and some toys. Third, find a vet right away and book a check-up in the first week. Fourth, be patient. Rescue dogs often need a few weeks to feel safe in a new home, so give your dog time and a quiet space. Fifth, sign up for a basic training class. It's a great way to learn how to communicate with your dog, and it helps you bond. And finally, make a routine for walks and meals. Dogs feel more secure when they know what to expect each day.
+== S2
+#text Talk about a time when you helped a friend through a difficult situation. Describe what happened.
+#sample
+A few years ago, my best friend Mia lost her job unexpectedly. Her company closed its office in our city, and she was very worried because she had just signed a lease for a new apartment. She called me that night, crying. I went to her place and brought some dinner, and we talked for hours. Over the next few weeks, I tried to help in practical ways. I helped her update her resume and practise for interviews. I also introduced her to a friend who worked in recruiting. Sometimes we just went for long walks, because I knew she needed a break from thinking about money. After about two months, she found a new job that was actually better than the old one. She told me later that my support made a big difference. For me, it showed how important it is to be there for friends during hard times.
+== S3
+#scene bg=beach
+🏄 40 40 40
+🌊 50 54 70
+🧑‍🦱 70 70 40
+☀️ 86 10 30
+🏖️ 20 76 40
+#sample
+This picture shows a beach on a sunny day. In the middle of the picture, there are big waves, and on the left side, there's a surfer riding a wave. He looks skilled and confident. In the bottom right corner, there's a young person standing on the sand, probably watching the surfer, maybe a friend or a student. In the top right corner, the sun is shining brightly, and on the bottom left, there's a beach umbrella. Overall, it looks like a perfect day for surfing. I think the person on the sand might be waiting for their turn to surf or maybe learning by watching. It looks like an exciting and active scene.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+🖨️ 40 50 50
+📄 50 66 30
+😠 70 50 40
+👩 24 56 40
+#sample
+In this picture, there's a printer in an office, and it looks like it's jammed, because paper is sticking out of it in a messy way. On the right side, there's a man who looks frustrated, maybe because he needs his documents urgently for a meeting. On the left, there's a woman who's coming over to help. I think the woman will open the side of the printer and carefully pull out the jammed paper. She might know the trick to fixing it because she's had the same problem before. After that, the printer will start working again, and the man will finally get his documents. He'll probably thank her and rush to his meeting. Or, if they can't fix it, they might call the IT department or use a printer on another floor.
+== S5
+#scenario Your apartment building's tenant committee has money for one improvement. Two options have been suggested. Choose the one you prefer.
+#a Bike Storage Room | A secure indoor room with racks for 40 bikes and a repair stand.
+#b Package Lockers | Electronic lockers in the lobby so deliveries are not stolen.
+#persuade A committee member prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why package lockers sound useful, but I think a secure bike storage room would benefit our building more. First, bike theft is a serious problem here. In the last year, at least six bikes have been stolen from the outside racks, and some of them were worth over a thousand dollars. Package theft has happened too, but much less often, and most online stores now let people choose pickup locations or delivery times. Second, more and more residents are cycling to work and school to save money and stay healthy. A safe storage room would encourage even more people to cycle. Third, a repair stand would let residents fix flat tires and small problems themselves, which saves money. And bikes stored inside won't rust in the rain and snow. If package theft continues, we could ask management to keep packages in the office as a simple solution.
+== S6
+#situation Your teenage son has been spending many hours a day playing video games, and his grades are getting worse.
+#a Talk to your son about the problem.
+#b Talk to your partner about setting family rules.
+#sample
+Hey, Liam, can we talk for a few minutes? I'm not angry, I just want to have an honest conversation. I know you really enjoy playing video games, and I understand they're fun and a way to relax and talk with your friends. But I've noticed you've been playing for five or six hours a day, sometimes late at night. And your teacher emailed me that your math and science grades have dropped this term. I'm worried, because I know you want to get into a good college program. I'd like us to find a balance together. What if we agree that on school nights, you finish your homework first, and then you can play for up to two hours? On weekends, you can play more. And let's keep phones and games out of your room after eleven, so you get enough sleep. What do you think is fair?
+== S7
+#q Some people think that students should be required to learn a second language in school. Others think it should be optional. What is your opinion? Explain your reasons.
+#sample
+In my opinion, students should be required to learn a second language in school, at least until the end of middle school. My first reason is that learning a language is much easier for children than for adults. Young learners can develop better pronunciation and learn grammar more naturally. If they wait until they're adults, it's often much harder. Second, knowing a second language creates more opportunities. In Canada, being bilingual in English and French is very useful for jobs, especially in government. Third, learning a language helps students understand other cultures and become more open-minded. Research also shows that it can improve memory and problem-solving skills. However, I think students should be able to choose which language to learn, depending on their interests and background, such as French, Spanish, Mandarin or an Indigenous language. That way, they'll be more motivated.
+== S8
+#text Your friend wants to buy a good umbrella for the rainy Vancouver winter. You found the umbrella below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+☂️ 46 50 80
+🌧️ 78 30 26
+#sample
+Hi, it's me. I'm at the department store, and I found an umbrella that I think would be perfect for you. It's a compact folding umbrella, so it fits easily in your backpack, only about thirty centimetres long when closed. But when it's open, it's quite big, about one metre across, so it'll keep you and your bag dry. The canopy is navy blue with a reflective strip around the edge, which is great for walking at night. The best part is that it's wind-resistant. It has a double layer and flexible frame, so if a strong wind flips it inside out, it doesn't break. You just turn it back. It also opens and closes automatically with one button. The handle is rubber, so it doesn't slip. It comes with a lifetime warranty. It's forty-five dollars. What do you think? Should I get it?
