@@ -1,0 +1,1260 @@
+{
+ "id": "t79",
+ "title": "Practice Test 79",
+ "speakers": {
+  "Narrator": "N",
+  "Receptionist": "F",
+  "Ray": "M",
+  "Eva": "F",
+  "Joel": "M",
+  "Guide": "M",
+  "Reporter": "F",
+  "Pia": "F",
+  "Theo": "M",
+  "Uma": "F",
+  "Host": "F",
+  "Carl": "M",
+  "Dana": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a receptionist at a hair salon.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Receptionist",
+        "Good afternoon, Style Studio. How can I help you?"
+       ],
+       [
+        "Ray",
+        "Hi, I'd like to book a haircut for myself and my son."
+       ],
+       [
+        "Receptionist",
+        "Sure. How old is your son?"
+       ],
+       [
+        "Ray",
+        "He's nine. He's a bit nervous about haircuts, actually. Last time, he cried because the clippers were too loud."
+       ],
+       [
+        "Receptionist",
+        "That happens a lot with kids. One of our stylists, Megan, is great with nervous children. She uses scissors instead of clippers if they prefer, and she lets them watch a show on a tablet during the cut."
+       ],
+       [
+        "Ray",
+        "That sounds perfect. When is she available?"
+       ],
+       [
+        "Receptionist",
+        "Megan has an opening this Saturday at ten thirty. Would you like your appointment at the same time with another stylist?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who does the man want to book haircuts for?",
+        "opts": [
+         "His whole family",
+         "His son only",
+         "Himself and his son",
+         "His wife and daughter"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is the son nervous about haircuts?",
+        "opts": [
+         "He doesn't like waiting.",
+         "He is afraid of the stylist.",
+         "The clippers were too loud last time.",
+         "He doesn't like his hair short."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Megan do for nervous children?",
+        "opts": [
+         "Gives them candy",
+         "Plays music loudly",
+         "Uses scissors and lets them watch a show",
+         "Lets parents cut their hair"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Ray",
+        "Yes, please. That way we'll be done together."
+       ],
+       [
+        "Receptionist",
+        "Great. Jason is available at ten thirty too. A men's cut is thirty-five dollars, and a children's cut is twenty-two dollars."
+       ],
+       [
+        "Ray",
+        "That's fine. Is there parking nearby?"
+       ],
+       [
+        "Receptionist",
+        "There's free two-hour parking behind the building. Just enter from Maple Street."
+       ],
+       [
+        "Ray",
+        "Perfect. What if we need to cancel?"
+       ],
+       [
+        "Receptionist",
+        "Please let us know at least twenty-four hours in advance. Otherwise, there's a fifteen-dollar late cancellation fee."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is a children's cut?",
+        "opts": [
+         "Thirty-five dollars",
+         "Fifteen dollars",
+         "Twenty-five dollars",
+         "Twenty-two dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where is the free parking?",
+        "opts": [
+         "Across the street",
+         "In front of the salon",
+         "Behind the building",
+         "On Main Street"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is the late cancellation fee?",
+        "opts": [
+         "Ten dollars",
+         "Fifteen dollars",
+         "Thirty-five dollars",
+         "Twenty-two dollars"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Receptionist",
+        "Can I have a phone number for the booking?"
+       ],
+       [
+        "Ray",
+        "Sure, it's 604-555-0147."
+       ],
+       [
+        "Receptionist",
+        "Thanks. You'll get a reminder text the day before."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When is the appointment?",
+        "opts": [
+         "Friday at three",
+         "Saturday at two",
+         "Sunday at noon",
+         "Saturday at ten thirty"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When will the man get a reminder?",
+        "opts": [
+         "The day before",
+         "One hour before",
+         "The same morning",
+         "One week before"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Eva",
+        "Joel, are you going to the company's holiday party next Friday?"
+       ],
+       [
+        "Joel",
+        "I'm not sure. I don't really know many people outside our team."
+       ],
+       [
+        "Eva",
+        "That's exactly why you should go! It's a great way to meet people from other departments."
+       ],
+       [
+        "Joel",
+        "I guess. But I'm not very good at small talk."
+       ],
+       [
+        "Eva",
+        "You could ask people about their holiday plans. Everyone likes talking about that."
+       ],
+       [
+        "Joel",
+        "That's a good idea. What's the dress code?"
+       ],
+       [
+        "Eva",
+        "The email said business casual. Not too formal."
+       ],
+       [
+        "Joel",
+        "Okay. And is it at the office?"
+       ],
+       [
+        "Eva",
+        "No, it's at the Lakeview Hotel downtown. There's dinner and a band, and they're giving out awards for the best team projects."
+       ],
+       [
+        "Joel",
+        "Oh, our team might win something for the website project."
+       ],
+       [
+        "Eva",
+        "Exactly! All the more reason to go. We could take the train together after work."
+       ],
+       [
+        "Joel",
+        "Okay, you've convinced me. I'll go."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is Joel unsure about going to the party?",
+        "opts": [
+         "He doesn't know many people outside his team.",
+         "He doesn't like parties.",
+         "He has other plans.",
+         "He has to work late."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Eva suggest Joel talk about?",
+        "opts": [
+         "Work projects",
+         "The weather",
+         "Holiday plans",
+         "Sports"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is the dress code?",
+        "opts": [
+         "Costume",
+         "Formal",
+         "Casual",
+         "Business casual"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where is the party?",
+        "opts": [
+         "At Eva's house",
+         "At the Lakeview Hotel downtown",
+         "At a restaurant",
+         "At the office"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How will they get there?",
+        "opts": [
+         "By car",
+         "By train together",
+         "By bus",
+         "By taxi"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking at the start of a wine tour in the Okanagan Valley.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Guide",
+        "Welcome, everyone, to our Okanagan Valley wine tour! I'm Pierre, and I'll be your guide for the day. The Okanagan is one of Canada's most famous wine regions, with more than two hundred wineries. The hot, dry summers and cool nights are perfect for growing grapes."
+       ],
+       [
+        "Guide",
+        "Today, we'll visit four wineries. At each one, you'll taste three or four different wines and learn about how they're made. We'll also stop for lunch at a vineyard restaurant with a beautiful view of Okanagan Lake."
+       ],
+       [
+        "Guide",
+        "A few reminders. Our bus will pick you up and drop you off at your hotel, so nobody needs to drive. Please drink plenty of water throughout the day. There are water bottles at the front of the bus."
+       ],
+       [
+        "Guide",
+        "If you'd like to buy wine, most wineries can ship bottles to your home anywhere in Canada. That's easier than carrying them on a plane."
+       ],
+       [
+        "Guide",
+        "Finally, one of the wineries we'll visit is famous for its ice wine, a sweet dessert wine made from grapes that freeze on the vine in winter. Canada is one of the world's largest producers of ice wine."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many wineries are in the Okanagan?",
+        "opts": [
+         "More than one thousand",
+         "About fifty",
+         "More than two hundred",
+         "About twenty"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is the Okanagan good for growing grapes?",
+        "opts": [
+         "Lots of rain",
+         "Cold summers",
+         "Rich, wet soil",
+         "Hot, dry summers and cool nights"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many wineries will the tour visit?",
+        "opts": [
+         "Three",
+         "Four",
+         "Six",
+         "Two"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where will they have lunch?",
+        "opts": [
+         "At a vineyard restaurant with a lake view",
+         "At a picnic area",
+         "On the bus",
+         "At the hotel"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can most wineries do for visitors?",
+        "opts": [
+         "Offer discounts",
+         "Give free bottles",
+         "Ship bottles to their home",
+         "Store wine for them"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How is ice wine made?",
+        "opts": [
+         "From grapes that freeze on the vine",
+         "From grapes picked in summer",
+         "From frozen apples",
+         "By adding ice to wine"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A city in Alberta has introduced a new program to help people experiencing homelessness by giving them free cell phones."
+       ],
+       [
+        "Reporter",
+        "The program, launched by the City of Edmonton and a local telecommunications company, has provided more than five hundred phones with free service for one year."
+       ],
+       [
+        "Reporter",
+        "Social workers say having a phone makes it much easier for people to find housing and jobs, stay in touch with doctors, and contact family members. Without a phone number, many people miss important calls from landlords or employers."
+       ],
+       [
+        "Reporter",
+        "Early results show that about sixty percent of participants have found stable housing within six months, compared to about thirty percent before the program."
+       ],
+       [
+        "Reporter",
+        "The city plans to expand the program and is asking residents to donate their old smartphones, which will be cleaned and given to people in need."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the new program provide?",
+        "opts": [
+         "Free cell phones",
+         "Free bus passes",
+         "Free housing",
+         "Free meals"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many phones have been provided?",
+        "opts": [
+         "About five thousand",
+         "More than five hundred",
+         "About two hundred",
+         "About fifty"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why is having a phone important?",
+        "opts": [
+         "It keeps people safe at night.",
+         "It helps people play games.",
+         "It is required by law.",
+         "It helps people find housing and jobs."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What percentage of participants found stable housing within six months?",
+        "opts": [
+         "About ninety percent",
+         "About ten percent",
+         "About thirty percent",
+         "About sixty percent"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the city asking residents to do?",
+        "opts": [
+         "Rent rooms",
+         "Donate their old smartphones",
+         "Pay higher taxes",
+         "Volunteer at shelters"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing how to celebrate a friend's retirement.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Pia",
+        "So, Mr. Harris, our old soccer coach, is retiring from teaching next month after thirty-five years!"
+       ],
+       [
+        "Theo",
+        "Wow, thirty-five years! He coached all of us when we were in high school. We have to do something special."
+       ],
+       [
+        "Uma",
+        "Definitely. He's the reason I became a teacher myself. What does he like?"
+       ],
+       [
+        "Pia",
+        "He loves soccer, of course, and gardening. He's always talking about his tomatoes."
+       ],
+       [
+        "Theo",
+        "What if we organized a friendly soccer game with all his former players? Then we could have a barbecue afterward."
+       ],
+       [
+        "Uma",
+        "I love that idea! We could invite players from all the different years. There must be hundreds of them."
+       ],
+       [
+        "Pia",
+        "That might be too many. Maybe we could post it on social media and see who's interested. We could limit it to fifty people."
+       ],
+       [
+        "Theo",
+        "Good idea. And for a gift, maybe something for his garden? Like a nice wooden bench?"
+       ],
+       [
+        "Uma",
+        "That's perfect. He could sit in his garden and relax during his retirement."
+       ],
+       [
+        "Pia",
+        "We could also make a memory book, with photos and messages from former players."
+       ],
+       [
+        "Theo",
+        "I'll create a social media post and an online form for people to sign up."
+       ],
+       [
+        "Uma",
+        "And I'll contact the school to book the soccer field for a Saturday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long has Mr. Harris been teaching?",
+        "opts": [
+         "Twenty-five years",
+         "Forty years",
+         "Fifteen years",
+         "Thirty-five years"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Mr. Harris enjoy?",
+        "opts": [
+         "Cooking and travel",
+         "Fishing and golf",
+         "Music and reading",
+         "Soccer and gardening"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Theo suggest?",
+        "opts": [
+         "A surprise party at school",
+         "A trip",
+         "A friendly soccer game and a barbecue",
+         "A dinner party"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many people do they plan to limit the event to?",
+        "opts": [
+         "Fifty",
+         "Twenty",
+         "One hundred",
+         "Hundreds"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What gift do they choose?",
+        "opts": [
+         "Tomato plants",
+         "A soccer ball",
+         "A wooden garden bench",
+         "A watch"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What else will they make?",
+        "opts": [
+         "A video",
+         "A trophy",
+         "A cake",
+         "A memory book with photos and messages"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Theo create?",
+        "opts": [
+         "A memory book",
+         "A menu",
+         "A poster",
+         "A social media post and an online sign-up form"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Uma do?",
+        "opts": [
+         "Cook for the barbecue",
+         "Make the memory book",
+         "Contact the school to book the field",
+         "Buy the bench"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether homework should be banned in elementary school.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some schools have decided to stop giving homework to elementary school students. Is this a good idea? I'm joined by Carl Jensen, an elementary school principal, and Dana Morris, a parent of two young children."
+       ],
+       [
+        "Carl",
+        "At our school, we eliminated homework for students in kindergarten to Grade 4 last year. Research shows that homework has very little effect on learning for young children. Instead, we encourage families to read together every evening, play outside, and spend quality time together."
+       ],
+       [
+        "Dana",
+        "I understand the reasoning, but I actually like homework. It helps me see what my children are learning in class and where they might need extra help."
+       ],
+       [
+        "Carl",
+        "That's a good point. To keep parents informed, our teachers now send a weekly email explaining what the class is learning and suggesting fun activities families can do together."
+       ],
+       [
+        "Dana",
+        "That sounds helpful. But I also worry that without homework, children won't develop good study habits for later grades."
+       ],
+       [
+        "Carl",
+        "Students start getting small amounts of homework in Grade 5, so they still develop those habits before high school. And young children can build responsibility in other ways, like doing chores at home."
+       ],
+       [
+        "Dana",
+        "I suppose that makes sense. My kids are so tired after school that homework often becomes a fight anyway."
+       ],
+       [
+        "Carl",
+        "That's exactly what many parents told us. Since the change, families say evenings are much less stressful."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Which grades no longer receive homework at Carl's school?",
+        "opts": [
+         "All grades",
+         "Grades 5 to 8",
+         "Grade 1 only",
+         "Kindergarten to Grade 4"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does research show about homework for young children?",
+        "opts": [
+         "It greatly improves grades.",
+         "It improves sleep.",
+         "It has very little effect on learning.",
+         "It causes stress for teachers."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Dana like homework?",
+        "opts": [
+         "Her children enjoy it.",
+         "It improves their grades.",
+         "It helps her see what her children are learning.",
+         "It keeps her children busy."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How do teachers keep parents informed now?",
+        "opts": [
+         "Report cards only",
+         "A weekly email",
+         "Daily phone calls",
+         "Monthly meetings"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When do students start getting homework?",
+        "opts": [
+         "In Grade 1",
+         "In Grade 5",
+         "In kindergarten",
+         "In high school"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do families say has happened since the change?",
+        "opts": [
+         "Children watch more TV.",
+         "Children have lower grades.",
+         "Evenings are much less stressful.",
+         "Parents are more worried."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Library Patron,",
+    "We are excited to announce a new service at all branches of the Northview Public Library: the Library of Things! Starting March 1, library members will be able to borrow useful items, not just books.",
+    "The collection includes tools, such as drills and stud finders; kitchen equipment, such as bread makers and ice cream machines; outdoor gear, such as tents and snowshoes; and technology, such as laptops, Wi-Fi hotspots, and digital cameras.",
+    "Most items can be borrowed for one week and cannot be renewed, so that other members have a chance to use them. Laptops and Wi-Fi hotspots can be borrowed for two weeks. Members can place holds on items through our website or app.",
+    "Members must be at least eighteen years old to borrow items from the Library of Things, and they must have a library card in good standing with no overdue fines.",
+    "Items must be returned clean and in the same condition. Late fees are $2 per day, and members will be charged for the full replacement cost if an item is lost or damaged.",
+    "If you have items you no longer use that might be useful for others, you can donate them to the Library of Things. Please contact your local branch first to check if the item is needed.",
+    "Northview Public Library"
+   ],
+   "resp": [
+    "Dear Northview Public Library,",
+    "I think the Library of Things is a [7] idea. I just moved into a house, and I need to hang some shelves, but I don't want to [8] a drill that I'll only use a few times.",
+    "I'd like to place a hold on a drill and a stud finder. However, I'm a little [9] that I might not finish my project in one week, because I work long hours. Is it possible to [10] the drill if no one else is waiting for it?",
+    "Also, I have a camping stove and a sleeping bag that I no longer use. They are in excellent condition. Would you be interested in [11] them?",
+    "Thank you,",
+    "Lucas Martin"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask for book donations",
+      "To announce new library hours",
+      "To announce a new service for borrowing items",
+      "To close some branches"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Which item can be borrowed for two weeks?",
+     "opts": [
+      "Laptops",
+      "Bread makers",
+      "Drills",
+      "Tents"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why can't most items be renewed?",
+     "opts": [
+      "So other members have a chance to use them",
+      "Because the library is closing",
+      "Because they break easily",
+      "Because they are expensive"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is required to borrow items?",
+     "opts": [
+      "Living in the city for one year",
+      "Paying a deposit",
+      "Being at least eighteen with a card in good standing",
+      "Taking a training course"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much are late fees?",
+     "opts": [
+      "No late fees",
+      "$5 per day",
+      "$2 per day",
+      "$1 per week"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What should people do before donating an item?",
+     "opts": [
+      "Contact their local branch",
+      "Fill out an online form",
+      "Clean it",
+      "Bring a receipt"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "wonderful",
+      "terrible",
+      "boring",
+      "strange"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "return",
+      "buy",
+      "borrow",
+      "lose"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "angry",
+      "worried",
+      "happy",
+      "sure"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "break",
+      "sell",
+      "keep",
+      "clean"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "receiving",
+      "buying",
+      "selling",
+      "repairing"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Pacific Spa — Treatment Menu</h3>\n<table><tr><th>Treatment</th><th>Length</th><th>Price</th><th>Notes</th></tr>\n<tr><td>Relaxation massage</td><td>60 min</td><td>$120</td><td>Most popular</td></tr>\n<tr><td>Deep tissue massage</td><td>60 min</td><td>$140</td><td>For muscle pain</td></tr>\n<tr><td>Facial</td><td>45 min</td><td>$95</td><td>Includes skin analysis</td></tr>\n<tr><td>Couples massage</td><td>60 min</td><td>$250</td><td>Side by side</td></tr>\n</table><p>Tuesday special: 20% off all facials. Free access to the steam room with any treatment.<br>Gift cards available. Cancel 24 hours ahead or pay 50% of the treatment price.</p></div>",
+   "email": [
+    "Hi Lauren,",
+    "For your birthday, I'd like to take you to Pacific Spa! I'm thinking of the [1] massage, so we can enjoy it together side by side.",
+    "It costs [2] for both of us.",
+    "With any treatment, we also get free access to the [3].",
+    "If you'd prefer a facial, we should go on a [4], because facials are 20% off that day.",
+    "If we need to cancel, we must do it 24 hours ahead, or we'll pay [5] of the price.",
+    "Love,",
+    "Megan"
+   ],
+   "qs": [
+    {
+     "q": "Which treatment is best for muscle pain?",
+     "opts": [
+      "Couples massage",
+      "Relaxation massage",
+      "Deep tissue massage",
+      "Facial"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How long is a facial?",
+     "opts": [
+      "90 minutes",
+      "45 minutes",
+      "30 minutes",
+      "60 minutes"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does the facial include?",
+     "opts": [
+      "Steam room only",
+      "Skin analysis",
+      "A gift card",
+      "A massage"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "couples",
+      "deep tissue",
+      "relaxation",
+      "facial"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$95",
+      "$250",
+      "$120",
+      "$140"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "restaurant",
+      "gym",
+      "pool",
+      "steam room"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "Tuesday",
+      "Monday",
+      "weekend",
+      "Friday"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "50%",
+      "25%",
+      "20%",
+      "100%"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Bay of Fundy, located between New Brunswick and Nova Scotia, has the highest tides in the world. In some places, the difference between high and low tide can reach sixteen metres, about the height of a five-storey building.",
+    "B. These extreme tides are caused by the shape of the bay. The bay is long and narrow, and it gets shallower toward its end. As water flows in, it is pushed higher and higher, similar to water sloshing in a bathtub.",
+    "C. At low tide, visitors can walk on the ocean floor at places like the Hopewell Rocks, where giant rock formations shaped like flowerpots stand on the beach. A few hours later, the same rocks are surrounded by water, and visitors can explore them by kayak.",
+    "D. The tides also bring huge amounts of nutrients into the bay, attracting many whales, including the rare North Atlantic right whale. In summer, whale-watching tours are one of the region's most popular activities."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Visitors can walk on the ocean floor at low tide.",
+     "ans": "C"
+    },
+    {
+     "s": "The tides attract many whales.",
+     "ans": "D"
+    },
+    {
+     "s": "The bay has the highest tides in the world.",
+     "ans": "A"
+    },
+    {
+     "s": "The bay's shape causes extreme tides.",
+     "ans": "B"
+    },
+    {
+     "s": "The tide difference can reach sixteen metres.",
+     "ans": "A"
+    },
+    {
+     "s": "The bay gets shallower toward its end.",
+     "ans": "B"
+    },
+    {
+     "s": "Rocks can be explored by kayak at high tide.",
+     "ans": "C"
+    },
+    {
+     "s": "Whale-watching tours are popular in summer.",
+     "ans": "D"
+    },
+    {
+     "s": "The bay freezes completely every winter.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Benefits of Learning a Musical Instrument",
+    "Many parents sign their children up for music lessons, hoping they will develop a lifelong love of music. But research suggests that learning to play an instrument offers benefits that go far beyond music itself.",
+    "Studies have found that children who learn an instrument often show improvements in memory, attention, and language skills. Reading music and coordinating both hands at the same time exercises many different parts of the brain. Some research also suggests that music training may help with math skills, because music involves counting, patterns, and fractions.",
+    "Learning an instrument also teaches discipline and patience. Progress requires regular practice over months and years, and students learn that hard work leads to improvement. Performing in front of others can also build confidence.",
+    "However, music lessons can be expensive, and not every child enjoys them. Forcing a child to continue lessons they dislike may cause stress and lead them to stop playing completely later.",
+    "\"The key is to let children choose an instrument they're excited about,\" says music teacher Laura Bennett. \"When children enjoy the music they're playing, practice doesn't feel like a chore.\""
+   ],
+   "comment": [
+    "When I was a child, my parents made me take piano lessons, but I [6] every minute of practice. I finally quit when I was eleven. Then, at fifteen, I [7] my friend's guitar and fell in love with it. Nobody had to tell me to practise. I played for hours every day because I [8] it. Now I'm thirty, and I still play guitar in a small band on weekends. I [9] with Laura Bennett completely. The most important thing is that children [10] the instrument they're learning."
+   ],
+   "qs": [
+    {
+     "q": "What benefits have studies found for children who learn an instrument?",
+     "opts": [
+      "Improvements in memory, attention, and language skills",
+      "Better eyesight",
+      "Higher income",
+      "Better physical fitness"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why might music help with math?",
+     "opts": [
+      "Music involves counting, patterns, and fractions.",
+      "Instruments use numbers.",
+      "Students practise math songs.",
+      "Music teachers also teach math."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does learning an instrument teach?",
+     "opts": [
+      "Cooking skills",
+      "Discipline and patience",
+      "Computer skills",
+      "Driving skills"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one problem mentioned?",
+     "opts": [
+      "Music lessons can be expensive.",
+      "Lessons are too short.",
+      "Children practise too much.",
+      "Instruments are dangerous."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Laura Bennett recommend?",
+     "opts": [
+      "Starting lessons as early as possible",
+      "Practising for hours every day",
+      "Letting children choose an instrument they're excited about",
+      "Choosing the cheapest instrument"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "missed",
+      "enjoyed",
+      "loved",
+      "hated"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "sold",
+      "lost",
+      "tried",
+      "broke"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "avoided",
+      "ignored",
+      "enjoyed",
+      "feared"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "agree",
+      "compete",
+      "argue",
+      "disagree"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "avoid",
+      "break",
+      "sell",
+      "enjoy"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your stay.",
+    "Describe what you enjoyed.",
+    "Describe the problems and suggest improvements."
+   ],
+   "title": "Feedback on a Hotel Stay",
+   "info": "You recently stayed at a hotel for a family vacation. Some parts of your stay were excellent, but there were also some problems.",
+   "task": "Write an email to the hotel manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Hotel Manager,\nI am writing to share some feedback about my family's recent stay at the Seaside Resort. We stayed in a family suite, room 512, from July 10 to July 15, and our reservation number was SR-48291.\nOverall, we enjoyed our vacation. The location was beautiful, and our room had an amazing view of the ocean. The staff at the front desk were very friendly and helpful, especially a young man named Kevin, who recommended a wonderful local restaurant. My children also loved the pool and the kids' club activities.\nHowever, there were a few problems. First, the air conditioning in our room did not work properly, and it was very hot at night. We reported it twice, but it was never fixed. Second, the breakfast buffet was very crowded every morning, and we often had to wait twenty minutes for a table. Finally, the hotel's Wi-Fi was very slow in our room.\nI would suggest that the hotel respond more quickly to maintenance requests and consider extending breakfast hours to reduce crowding. Despite these problems, we would consider staying with you again.\nSincerely,\nLaura Martinez"
+  },
+  "t2": {
+   "title": "Improving Public Transportation",
+   "info": "Your city wants to improve public transportation. Residents are asked to choose between two options.",
+   "options": [
+    "Add more buses to existing routes so buses come more often.",
+    "Create new bus routes to areas of the city that currently have no service."
+   ],
+   "sample": "I would choose Option B, creating new bus routes to areas without service.\nMy main reason is fairness. Right now, several neighbourhoods in our city, especially new developments on the edge of the city, have no bus service at all. People who live there and don't have a car, such as seniors, students and low-income families, have no way to get to work, school or medical appointments without paying for expensive taxis. Everyone in the city pays taxes, so everyone deserves access to public transportation.\nSecond, new routes would encourage more people to use transit instead of driving, which would reduce traffic and pollution. Many residents in these areas say they would gladly take the bus if it were available.\nI understand that more frequent buses on existing routes would make transit more convenient for current riders, and long waits can be frustrating. However, people who already have bus service can still get where they need to go, even if they have to wait a little longer. For people with no service at all, the need is much more urgent. For these reasons, I believe creating new bus routes is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to become a better public speaker. Give your friend some advice.",
+   "sample": "That's a great goal! Public speaking is a skill that anyone can improve with practice. Here's some advice. First, prepare well. Know your topic and organize your ideas into a clear beginning, middle and end. Second, practise out loud many times, not just in your head. Try practising in front of a mirror or recording yourself on your phone, so you can see your body language and hear your voice. Third, don't try to memorize every word. Instead, use short notes with key points, so you sound more natural. Fourth, make eye contact with your audience and speak slowly. When people are nervous, they often talk too fast. Fifth, consider joining a group like Toastmasters, where you can practise speaking regularly in a supportive environment. And finally, remember that it's normal to feel nervous. Take a few deep breaths before you start, and focus on your message."
+  },
+  "t2": {
+   "text": "Talk about a time when you learned something important from a child. Describe what happened.",
+   "sample": "I learned an important lesson from my six-year-old niece, Lily, last summer. We were at the beach, and she was trying to build a big sandcastle. Every time she finished a tower, a wave came and destroyed it. I expected her to get upset and cry, but instead, she just laughed and started building again, a little farther from the water. After the third time, I asked her if she was frustrated. She looked at me and said, \"No, it's fun to build it again. Maybe the next one will be even better.\" Her answer really surprised me. At that time, I was feeling very stressed because a project at work had failed, and I was thinking about giving up. Lily reminded me that failure is part of the process, and that each attempt is a chance to do better. Now I think about her sandcastle whenever I face a setback."
+  },
+  "t3": {
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "👩‍🍳",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🥧",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🍎",
+      "x": 70.0,
+      "y": 70.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👵",
+      "x": 70.0,
+      "y": 50.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 20.0,
+      "y": 70.0,
+      "s": 36.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a family baking together in the kitchen. On the left side, there's a woman wearing a chef's hat, and on the right side, there's an older woman, probably a grandmother, who seems to be helping or giving advice. In the middle, there's a pie, and on the right, there are some apples, so they're probably making an apple pie. In the bottom left corner, there's a young person, maybe a grandchild, watching them. Overall, it looks like a warm family moment. I imagine the grandmother is sharing a family recipe that's been passed down for generations, and they'll all enjoy the pie together later."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚲",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚪",
+      "x": 70.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚗",
+      "x": 70.0,
+      "y": 70.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 80.0,
+      "y": 46.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a cyclist is riding along the side of the street, next to some parked cars. On the right, a man is sitting in a parked car and is about to open the car door without looking behind him. I think the man will open the door suddenly, right in front of the cyclist. The cyclist might not have time to stop and could crash into the door. Hopefully, the cyclist will brake quickly or swerve to avoid it. If there's a collision, the cyclist might fall and get hurt. The man will probably get out of the car to help and apologize. They might need to call an ambulance if the injury is serious. This kind of accident is called \"dooring,\" and it's why drivers should always check their mirrors before opening their doors."
+  },
+  "t5": {
+   "scenario": "Your apartment building is deciding how to spend money from the maintenance budget. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "New Laundry Machines",
+    "desc": "Replace the old washers and dryers with new energy-efficient ones."
+   },
+   "b": {
+    "name": "Security Cameras",
+    "desc": "Install cameras at the entrances and in the parking garage."
+   },
+   "persuade": "Your neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why security cameras might seem important, but I think new laundry machines would be a better use of the budget. First, everyone in the building uses the laundry room every week, so new machines would benefit all residents directly. Right now, two of the four washers are often broken, and we usually have to wait a long time or come back later. Some people even go to a laundromat down the street, which costs extra money and time. Second, the new machines would be energy-efficient, which means they would use less water and electricity. This would save the building money on utility bills over time, and that money could be used for other improvements later. Third, our building has had very few security problems. We already have locked doors and a buzzer system. If security becomes a bigger concern in the future, we can install cameras then."
+  },
+  "t6": {
+   "situation": "A good friend has asked you to be a business partner in a new restaurant they want to open. You have some savings, but you are not sure it's a good investment.",
+   "a": "Talk to your friend about your concerns.",
+   "b": "Talk to a financial advisor about the investment.",
+   "sample": "Hey, Daniel. Thanks for asking me to be your business partner. I'm really honoured that you trust me, and I know how much you've always dreamed of opening a restaurant. You're an amazing cook, and I'm sure people would love your food. But before I make a decision, I want to be honest about my concerns. Restaurants can be risky businesses, and many close within the first few years. The money I have saved is for a down payment on a home, so I need to be careful. Could you share your business plan with me? I'd like to understand the costs, how much money you expect to make, and how long it would take to become profitable. I'd also like to talk to a financial advisor before I decide. Whatever happens, I want to support you, even if I don't invest. I could help with marketing or setting up your website."
+  },
+  "t7": {
+   "q": "Some people think that children should learn to use computers at a very young age. Others think they should wait until they are older. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should learn basic computer skills from a young age, but screen time should be limited and supervised. My first reason is that technology is part of almost every aspect of modern life. Children will need computer skills for school, work and everyday tasks. Learning early helps them become comfortable and confident with technology. Second, there are many excellent educational programs and games that can help young children learn to read, count and solve problems in a fun way. However, I also believe that too much screen time can be harmful. Young children need plenty of time to play outside, use their imagination and interact with other people face to face. Too much time on screens can affect their sleep, attention and physical health. So I think the best approach is to introduce computers gradually, with clear limits and educational content, while making sure children still have plenty of time for other activities."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a new coffee table for their living room. You found the table below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🪵",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "📚",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi! I'm at the furniture store, and I found a coffee table that I think would look great in your living room. It's made of light oak wood, which would match your bookshelf perfectly. It's rectangular, about one metre long and half a metre wide, so it's not too big for your space. The best feature is that the top lifts up, so you can raise it to the height of a dining table. That means you could eat dinner or use your laptop while sitting on the sofa. Inside, there's a hidden storage compartment where you could keep magazines, remote controls or blankets. It also has a lower shelf underneath for books or baskets. The corners are rounded, which is safer for your little boy. It's two hundred and sixty dollars, but there's free delivery this weekend. What do you think?"
+  }
+ }
+}

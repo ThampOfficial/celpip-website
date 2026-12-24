@@ -1,0 +1,289 @@
+@title Practice Test 77
+@speakers Narrator:N Agent:F Felix:M Rita:F Hugo:M Instructor:F Reporter:M Jade:F Noah:M Ivy:F Host:F Martin:M Sophie:F
+
+== L1
+#ctx You will hear a conversation between a man and an agent at a gym membership desk.
+#sec
+Agent: Hi there! Welcome to Peak Fitness. Are you interested in joining?
+Felix: Yes, I just moved to the area, and I'm looking for a gym close to my apartment.
+Agent: Great. We have two membership options. The basic membership is thirty-nine dollars a month and gives you access to the gym equipment during regular hours, from six a.m. to ten p.m.
+Felix: And the other option?
+Agent: The premium membership is sixty-nine dollars a month. It includes twenty-four-hour access, all group fitness classes, and use of the sauna and pool.
+Felix: I usually work out early in the morning, around five thirty, before work.
+Agent: In that case, you'd need the premium membership, since the basic one only starts at six.
+#q Why is the man looking for a gym? | He just moved to the area. | His old gym closed. | His doctor told him to. | He wants to lose weight for a wedding.
+#q How much is the basic membership? | Thirty-nine dollars a month | Sixty-nine dollars a month | Twenty-four dollars a month | Ninety-nine dollars a month
+#q! Why would the man need the premium membership? | He works out before six a.m. | He wants to use the pool. | He likes group classes. | He wants a personal trainer.
+#sec
+Felix: Is there a sign-up fee?
+Agent: Normally there's a one-hundred-dollar sign-up fee, but this month it's waived for new members. You do need to sign a twelve-month contract, though.
+Felix: Hmm, twelve months. What if I need to cancel?
+Agent: You can cancel early with thirty days' notice, but there's a cancellation fee of one hundred and fifty dollars. However, if you move more than fifty kilometres away, you can cancel for free with proof of your new address.
+Felix: That's fair. Do you offer a free trial?
+Agent: Yes, you can try the gym for one week for free before deciding.
+#q What is special about this month? | The sign-up fee is waived. | Membership is half price. | Classes are free. | There's no contract.
+#q How much is the cancellation fee? | One hundred and fifty dollars | One hundred dollars | Fifty dollars | Nothing
+#q When can members cancel for free? | If they move more than fifty kilometres away | After six months | If they are sick | Any time in the first month
+#sec
+Felix: I'll take the free trial first. Can I start tomorrow morning?
+Agent: Absolutely. I'll just need a photo ID, and I'll give you a temporary access card that works twenty-four hours.
+#q What does the man decide to do? | Take the free trial first | Sign up for premium today | Sign up for basic | Look at another gym
+#q What does the agent need from him? | A photo ID | A credit card | A doctor's note | Proof of address
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Rita: Hugo, have you finished the quarterly report? It's due tomorrow at noon.
+Hugo: Almost. I'm still waiting for the sales numbers from the Toronto office.
+Rita: I thought they sent them on Monday.
+Hugo: They sent the numbers for September, but I'm still missing August. I've emailed them twice.
+Rita: Have you tried calling? Sometimes emails get lost in their inbox.
+Hugo: Good idea. I'll call Maria directly. She's usually quick to respond on the phone.
+Rita: If they don't send it today, maybe you could use last year's numbers as an estimate and add a note explaining that the final numbers are coming.
+Hugo: That could work, but I'd rather have the real numbers. The director will be presenting this report to the board.
+Rita: True. Do you need help with anything else?
+Hugo: Actually, could you check the charts? I always worry about making mistakes with the formatting.
+Rita: Sure. Send it to me when it's ready, and I'll look at it tonight.
+#q When is the quarterly report due? | Tomorrow at noon | Today | Next week | Friday morning
+#q! What is Hugo still missing? | The August sales numbers | The September numbers | The charts | The director's comments
+#q What does Rita suggest first? | Calling instead of emailing | Using estimated numbers | Asking the director | Delaying the report
+#q Who will present the report to the board? | The director | Hugo | Rita | Maria
+#q What will Rita check? | The charts | The sales numbers | The spelling | The email
+
+== L3
+#ctx You will hear an instructor speaking at the beginning of a photography workshop.
+Instructor: Good morning, everyone, and welcome to Smartphone Photography for Beginners! I'm Natalie, and I've been a professional photographer for fifteen years. Today, you'll learn how to take much better photos using only your phone.
+Instructor: First, let's talk about light. Light is the most important part of any photo. The best natural light is usually during the "golden hour," which is the hour after sunrise and the hour before sunset. The light is soft and warm, and it makes people and landscapes look beautiful.
+Instructor: Second, composition. Most phones have a grid you can turn on in the camera settings. Try placing your subject along the lines or where the lines meet, instead of right in the centre. This is called the rule of thirds, and it makes photos more interesting.
+Instructor: Third, avoid using the zoom. Digital zoom reduces the quality of your photo. It's better to walk closer to your subject.
+Instructor: In the second half of the workshop, we'll go outside to the waterfront and practise. Please make sure your phone is charged and that you have enough storage space.
+Instructor: At the end of the day, each of you will share your three best photos with the group.
+#q What is the workshop about? | Smartphone photography for beginners | Professional camera skills | Video editing | Painting
+#q! When is the "golden hour"? | The hour after sunrise and the hour before sunset | Noon | Midnight | All day in summer
+#q What is the rule of thirds? | Placing the subject along grid lines instead of the centre | Taking three photos of everything | Using three colours | Standing three metres away
+#q Why should people avoid using the zoom? | It reduces photo quality. | It uses too much battery. | It is difficult to use. | It makes photos too bright.
+#q Where will the group practise? | At the waterfront | In the classroom | At a museum | In a park
+#q What will each person share at the end? | Their three best photos | One photo | A short video | Their camera settings
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new program in British Columbia is giving free public transit to children under thirteen, and the results after the first year are encouraging.
+Reporter: Since the program started, transit ridership among children has increased by about thirty percent. Families say the program has saved them money and made it easier for children to get to school, sports, and other activities.
+Reporter: Parents of older children have also noticed benefits. Many say their children have become more independent, learning how to read bus schedules and plan their own trips.
+Reporter: However, some transit drivers have reported challenges, such as more crowded buses during school hours. The transit company says it has added extra buses on the busiest routes.
+Reporter: The province is now considering expanding the program to include teenagers up to age eighteen.
+#q What is the program offering? | Free public transit for children under thirteen | Free school lunches | Free bikes | Discounted taxis
+#q! How much has transit ridership among children increased? | About thirty percent | About ten percent | About fifty percent | About three percent
+#q What benefit have parents of older children noticed? | Their children have become more independent. | Their children sleep more. | Their children get better grades. | Their children make more friends.
+#q What challenge have drivers reported? | More crowded buses during school hours | Children being too noisy | Late buses | Damaged seats
+#q What is the province considering? | Expanding the program to teenagers | Ending the program | Charging a small fee | Adding school buses
+
+== L5
+#ctx You will hear three friends planning a weekend trip to Victoria.
+Jade: So, are we still going to Victoria next weekend?
+Noah: Yes! I booked the ferry for Saturday morning at nine. It's about an hour and a half.
+Ivy: Great. Are we taking the car on the ferry?
+Noah: I thought about it, but it's more expensive, and parking in downtown Victoria is hard. Let's walk on and use buses or bikes there.
+Jade: Good idea. Where are we staying?
+Ivy: I found an Airbnb near the Inner Harbour. It's one hundred and eighty dollars a night, and it has two bedrooms.
+Noah: That's perfect, if we split it three ways. What do you want to do there?
+Jade: I'd love to visit Butchart Gardens. I've heard they're beautiful.
+Ivy: Me too, but it's about forty minutes from downtown. Maybe we can take the bus there on Sunday morning.
+Noah: I'd like to go whale watching. There are tours from the harbour that are about three hours long.
+Jade: That sounds amazing, but it's a bit expensive. How much is it?
+Noah: About one hundred and thirty dollars per person.
+Ivy: Let's do it on Saturday afternoon, then the gardens on Sunday.
+Jade: Okay. I'll book the whale watching tour tonight.
+#q What time is the ferry on Saturday? | Nine o'clock | Eight o'clock | Ten o'clock | Noon
+#q! Why won't they take the car on the ferry? | It's more expensive and parking is hard. | The car is broken. | Cars aren't allowed. | None of them can drive.
+#q Where is the Airbnb? | Near the Inner Harbour | Near Butchart Gardens | At the ferry terminal | Outside the city
+#q How much is the Airbnb per night? | One hundred and eighty dollars | One hundred and thirty dollars | Two hundred and fifty dollars | Ninety dollars
+#q How far is Butchart Gardens from downtown? | About forty minutes | About ten minutes | About two hours | About one hour and a half
+#q How much is the whale watching tour? | About one hundred and thirty dollars per person | About eighty dollars per person | About two hundred dollars per person | About fifty dollars per person
+#q When will they go whale watching? | Saturday afternoon | Sunday morning | Friday evening | Sunday afternoon
+#q What will Jade do tonight? | Book the whale watching tour | Book the ferry | Book the Airbnb | Pack her bag
+
+== L6
+#ctx You will hear a discussion on a radio program about whether companies should allow employees to choose their own working hours.
+Host: Flexible working hours are becoming more common. Some companies now let employees choose when they start and finish work, as long as they complete their hours. Is this a good idea? I'm joined by Martin Dubois, a human resources director, and Sophie Clarke, an office manager.
+Martin: At our company, we introduced flexible hours two years ago. Employees can start anytime between seven and ten a.m. and finish whenever they've worked their eight hours. The results have been excellent. Employees are happier, and we've seen fewer late arrivals and sick days.
+Sophie: I can see the benefits, but in my office, flexible hours have created some challenges. It's sometimes hard to schedule meetings when people are working at different times, and clients expect someone to answer the phone from eight to five.
+Martin: That's why we have "core hours," from ten a.m. to three p.m., when everyone must be available. That's when we hold all our meetings.
+Sophie: Core hours make sense. But some jobs simply require fixed hours, like reception or customer service.
+Martin: Absolutely. Flexibility won't work for every role. But even for those jobs, people can sometimes swap shifts or choose between a few different schedules.
+Sophie: I think it depends on the type of business. For us, a mix of fixed and flexible roles might be the best solution.
+#q When can employees start work at Martin's company? | Anytime between seven and ten a.m. | Only at nine a.m. | Anytime they want | Between six and eight a.m.
+#q What results has Martin's company seen? | Happier employees and fewer sick days | Lower profits | More meetings | More late arrivals
+#q! What challenge does Sophie mention? | It is hard to schedule meetings. | Employees work fewer hours. | Salaries have increased. | Employees are less happy.
+#q What are "core hours" at Martin's company? | Ten a.m. to three p.m., when everyone must be available | The busiest hours | Lunch hours | Overtime hours
+#q Which jobs does Sophie say require fixed hours? | Reception and customer service | Management | Sales | IT
+#q What does Sophie think might be the best solution for her business? | A mix of fixed and flexible roles | Fully flexible hours | No changes | Working from home
+
+== R1
+#passage
+Dear Participant,
+Thank you for registering for the Harbour Run, which will take place on Sunday, April 27. This year, more than three thousand runners and walkers will take part in the 5K and 10K events, raising money for the Children's Hospital Foundation.
+Race kits, which include your bib number, timing chip, and event T-shirt, can be picked up at the Harbour Community Centre on Friday, April 25, from 12:00 to 8:00 p.m., or on Saturday, April 26, from 10:00 a.m. to 5:00 p.m. There will be no race kit pickup on race day. You must bring photo ID to pick up your kit. If someone else is picking up your kit, they must bring a signed note from you and a copy of your ID.
+The 10K will start at 8:00 a.m., and the 5K will start at 8:30 a.m. Please arrive at least forty-five minutes early, as roads near the start line will be closed from 6:00 a.m.
+Water stations will be located every two kilometres. After the race, all participants will receive a medal and a free breakfast.
+Headphones are allowed, but please keep the volume low so you can hear instructions from race volunteers.
+Good luck, and thank you for your support!
+Harbour Run Organizing Committee
+#q What is the main purpose of the letter? | To give information to people registered for a run | To ask for donations | To announce a cancelled event | To recruit volunteers
+#q What is included in the race kit? | A bib number, timing chip, and T-shirt | A medal and breakfast | Shoes and water | A map and headphones
+#q When can participants NOT pick up their race kits? | On race day | On Friday | On Saturday | In the evening
+#q What must someone bring to pick up another person's kit? | A signed note and a copy of their ID | Only their own ID | The participant's credit card | A registration number
+#q Why should participants arrive early? | Roads near the start line will be closed. | Breakfast is served first. | Race kits are given out. | The race may start early.
+#q What will all participants receive after the race? | A medal and a free breakfast | A T-shirt | Prize money | A gift card
+#resp
+Dear Harbour Run Organizing Committee,
+I am very [7] to participate in the 10K this year. It will be my first race!
+Unfortunately, I will be [8] out of town for work on Friday and Saturday, and I won't be back until late Saturday night. My roommate has [9] to pick up my race kit for me. I will give her a signed note and a [10] of my ID, as you requested. Could you please confirm that this is enough?
+Also, I use a wheelchair in daily life, but I run with a special racing chair. Is the course [11] for racing wheelchairs?
+Thank you,
+Jordan Lee
+#b 7 | excited | sorry | bored | angry
+#b 8 | travelling | running | resting | moving
+#b 9 | offered | refused | forgotten | failed
+#b 10 | copy | photo | picture | list
+#b 11 | suitable | closed | expensive | dangerous
+
+== R2
+#diagram
+<div class="dg"><h3>Blue Lake Cottages — Summer Rates</h3>
+<table><tr><th>Cottage</th><th>Bedrooms</th><th>Nightly rate</th><th>Weekly rate</th><th>Pets</th></tr>
+<tr><td>Loon</td><td>1</td><td>$140</td><td>$850</td><td>No</td></tr>
+<tr><td>Heron</td><td>2</td><td>$190</td><td>$1,150</td><td>Yes</td></tr>
+<tr><td>Eagle</td><td>3</td><td>$260</td><td>$1,600</td><td>Yes</td></tr>
+<tr><td>Bear Lodge</td><td>5</td><td>$420</td><td>$2,600</td><td>No</td></tr>
+</table><p>Minimum stay: 2 nights. Pet fee: $25 per stay. Canoes and kayaks free for guests.<br>Check-in 4 p.m., check-out 11 a.m. 50% deposit at booking.</p></div>
+#email
+Hi everyone,
+For our family trip, I found a cottage at Blue Lake. Since there are six of us and we're bringing our dog, the [1] cottage would be best, with three bedrooms.
+For a week, it costs [2].
+Because we're bringing the dog, there's a pet fee of [3] for our stay.
+The good news is that canoes and kayaks are [4] for guests.
+We need to pay a [5] deposit when we book, so please send me your share soon.
+Love,
+Megan
+#b 1 | Eagle | Loon | Heron | Bear Lodge
+#b 2 | $1,600 | $1,150 | $2,600 | $850
+#b 3 | $25 | $50 | $10 | $100
+#b 4 | free | expensive | not available | $25
+#b 5 | 50% | 25% | full | $100
+#q Which cottage is the largest? | Bear Lodge | Eagle | Heron | Loon
+#q What is the minimum stay? | 2 nights | 1 night | 1 week | 3 nights
+#q What time is check-out? | 11 a.m. | 4 p.m. | Noon | 10 a.m.
+
+== R3
+#passage
+A. Many people enjoy the sound of birds singing in the morning, but few realize how important birds are to the environment. Birds help control insect populations, spread seeds, and pollinate plants. Some species also clean up the environment by eating dead animals.
+B. Unfortunately, bird populations in North America have declined dramatically. A major study found that there are about three billion fewer birds in Canada and the United States than there were in 1970, a loss of almost thirty percent.
+C. One of the biggest threats to birds is collisions with windows. Birds often can't see glass and fly into it, especially when windows reflect trees or the sky. Scientists estimate that millions of birds die this way in Canada every year.
+D. Homeowners can help by placing stickers or patterns on windows to make glass visible to birds. Keeping cats indoors, planting native plants, and avoiding pesticides can also help protect birds.
+#s Birds help control insect populations. | A
+#s Keeping cats indoors helps protect birds. | D
+#s Birds often can't see glass. | C
+#s There are about three billion fewer birds than in 1970. | B
+#s Stickers on windows make glass visible. | D
+#s Millions of birds die from window collisions in Canada each year. | C
+#s Bird populations have declined by almost thirty percent. | B
+#s Birds help pollinate plants. | A
+#s Bird populations have increased since 1970. | E
+
+== R4
+#passage
+The Rise of Remote Villages for Digital Nomads
+As more people work remotely, a new type of traveller has appeared: the digital nomad. These workers use laptops and internet connections to do their jobs from anywhere in the world, often moving from one country to another every few months.
+To attract these workers, some small towns and villages are now offering special programs. In parts of Europe, rural villages with shrinking populations provide free coworking spaces, discounted housing, and fast internet. In return, the towns hope the new residents will spend money locally and bring new energy to their communities.
+Supporters say these programs can help revive villages where young people have moved away to cities. Local cafés, shops, and restaurants benefit from new customers, and some digital nomads end up staying permanently.
+However, critics point out some problems. In popular destinations, digital nomads can drive up rents, making housing less affordable for local residents. There are also concerns that short-term visitors don't fully integrate into the community.
+"Digital nomads can bring real benefits," says tourism researcher Dr. Ana Silva. "But towns need to plan carefully, so that local people aren't pushed out of their own communities."
+#q What is a digital nomad? | Someone who works remotely and moves between countries | Someone who designs websites | A tourist who doesn't use technology | A person who lives in a village
+#q What do some villages offer digital nomads? | Free coworking spaces and discounted housing | Free flights | Jobs in local farms | Free cars
+#q What do towns hope digital nomads will do? | Spend money locally and bring new energy | Buy houses | Start factories | Teach at schools
+#q What problem do critics mention? | Digital nomads can drive up rents. | They don't use the internet. | They bring diseases. | They are too noisy.
+#q What does Dr. Silva say? | Towns need to plan carefully to protect local residents. | Digital nomads should be banned. | Villages should not change. | All towns should attract digital nomads.
+#comment
+Last year, I spent three months working remotely from a small village in Portugal that had a digital nomad program. The village [6] me a small apartment at half the normal price and free access to a coworking space. I really [7] the slower pace of life and the friendly locals. I made an effort to [8] some Portuguese and shop at local markets. But I also noticed that rents in the village had [9], and some young locals told me they couldn't afford to live there anymore. I agree with Dr. Silva that towns need to find a [10] between welcoming visitors and protecting residents.
+#b 6 | offered | refused | sold | took
+#b 7 | enjoyed | hated | missed | ignored
+#b 8 | learn | forget | teach | avoid
+#b 9 | increased | decreased | disappeared | stopped
+#b 10 | balance | problem | reason | price
+
+== W1
+#title Request for Help with a Community Garden
+#info You are part of a group of residents who want to start a community garden on an empty lot owned by the city.
+#task Write an email to your city councillor in about 150-200 words. Your email should do the following things:
+#point Explain who you are and describe the empty lot.
+#point Explain why a community garden would benefit the neighbourhood.
+#point Ask for specific help from the city.
+#sample
+Dear Councillor Martinez,
+My name is Lina Haddad, and I live on Oak Street in the Riverside neighbourhood. I am writing on behalf of a group of about twenty residents who would like to start a community garden on the empty lot at the corner of Oak Street and 5th Avenue. The lot, which belongs to the city, has been empty for over three years and is now covered with weeds and garbage.
+We believe a community garden would greatly benefit our neighbourhood. Many residents live in apartments and don't have space to grow their own food. A garden would provide fresh vegetables, especially for families with low incomes. It would also give neighbours a place to meet and work together, and it would turn an unattractive lot into a green, beautiful space. Local schools could also use it to teach children about growing food.
+We would like to ask the city for permission to use the lot for at least three years. We would also appreciate help with installing a water connection and delivering soil to build raised garden beds. Our group would take responsibility for organizing and maintaining the garden.
+Thank you for your consideration.
+Sincerely,
+Lina Haddad
+== W2
+#title Improving the Local Library
+#info Your local library has received money to improve its services. Library members are asked to choose between two options.
+#optA Stay open until 10 p.m. every weekday.
+#optB Offer free tutoring for students after school.
+#sample
+I would choose Option B, offering free tutoring for students after school.
+My main reason is that many students in our community need extra help with their schoolwork but can't afford private tutors, which can cost fifty dollars an hour or more. Free tutoring at the library would give every student, regardless of their family's income, the chance to succeed in school. It could help them improve their grades, build confidence, and even prepare for university.
+Second, the library is a safe and quiet place where students can study after school. Many parents work until five or six o'clock, and a tutoring program would give their children a productive place to spend their afternoons instead of being home alone.
+I understand that longer opening hours would be convenient, especially for adults who work during the day and can only visit in the evening. However, the library is already open until 8 p.m. on weekdays, which is enough for most people. Tutoring would make a much bigger difference in students' lives. For these reasons, I believe free tutoring is the better choice.
+
+== S1
+#text A friend of yours is planning to travel alone for the first time. Give your friend some advice.
+#sample
+That's exciting! Travelling alone can be an amazing experience. Here's some advice to stay safe and have fun. First, research your destination before you go. Learn about local customs, safe neighbourhoods and how to get around. Second, share your travel plans with family or a friend at home, including where you're staying, and check in with them regularly. Third, keep copies of your important documents, like your passport and travel insurance, in your email or phone. Fourth, stay in places with good reviews, like hostels or small hotels, where it's easy to meet other travellers. Fifth, be careful with your belongings, especially in crowded places, and don't carry too much cash. And finally, be open to new experiences. Join a walking tour, take a cooking class, or talk to locals. Travelling alone is a great way to grow and become more confident.
+== S2
+#text Talk about a time when you had to adapt to a new situation. Describe what happened.
+#sample
+The biggest adjustment I've ever had to make was when I started working from home during the pandemic. Before that, I had always worked in an office with my team, and I loved the social atmosphere. Suddenly, I had to work alone in my small apartment, with only my laptop at the kitchen table. At first, it was really hard. I felt lonely, I had trouble concentrating, and I often worked late into the evening because there was no clear end to my workday. After a few weeks, I decided to make some changes. I set up a small desk in the corner of my bedroom and created a schedule with regular breaks. I also started having virtual coffee breaks with my co-workers every morning. Slowly, I got used to it, and I actually started to enjoy not having to commute. It taught me that I'm more adaptable than I thought.
+== S3
+#scene bg=beach
+🏐 50 30 30
+👫 40 60 40
+👬 70 60 40
+🌊 50 80 50
+☀️ 86 10 26
+#sample
+This picture shows a group of friends playing beach volleyball on a sunny day. At the top, there's a volleyball in the air, so someone has just hit it. On the left side, there's a couple, a man and a woman, who seem to be on one team. On the right side, there are two other people, probably on the other team. At the bottom, I can see the ocean, and in the top right corner, the sun is shining brightly. Everyone looks like they're having fun and enjoying the warm weather. I imagine they'll play a few games, then go swimming to cool off, and maybe have a picnic on the beach afterward.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+☕ 30 50 30
+👨‍💼 50 56 46
+📄 70 66 30
+🧑‍💼 80 46 40
+#sample
+In this picture, a man is walking through an office carrying a cup of coffee and some papers. He seems to be in a hurry, maybe on his way to a meeting. On the right side, there's another person who's coming around the corner from the opposite direction. I think they won't see each other in time, and they'll bump into each other. The coffee will spill all over the man's shirt and the important papers. Both of them will probably apologize. The man will have to go to the washroom to try to clean his shirt, and he might have to print his documents again. He'll probably arrive late to his meeting and explain what happened. His colleagues might laugh, and it will be a funny story later.
+== S5
+#scenario Your city is choosing how to use an old railway line that is no longer used. Two options have been suggested. Choose the one you prefer.
+#a Walking and Cycling Trail | Convert it into a 15-kilometre path for walking, running, and cycling.
+#b Light Rail Transit | Use it for a new light rail line connecting suburbs to downtown.
+#persuade A neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a light rail line sounds useful, but I think a walking and cycling trail would be a better choice for our city. First, a trail could be built much more quickly and at a fraction of the cost. A light rail line would cost hundreds of millions of dollars and take many years to build, while a trail could be ready in one or two years. Second, a trail would benefit people of all ages. Families could ride bikes together, seniors could take safe walks, and commuters could cycle to work without worrying about traffic. Third, cities like Calgary and Toronto have converted old railways into popular trails, and these have increased property values and attracted local businesses like cafés and bike shops. Trails also encourage people to exercise and spend time outdoors, which improves public health. We could still improve bus service from the suburbs to downtown.
+== S6
+#situation Your manager has asked you to work overtime every evening this week to finish a project, but you have important family commitments.
+#a Talk to your manager about the situation.
+#b Talk to your partner about how to manage the week.
+#sample
+Hi, Sarah. Do you have a minute to talk about the project deadline? I understand how important this project is, and I want to help the team finish it on time. But I have some family commitments this week that make it difficult for me to work late every evening. My mother is having surgery on Wednesday, and I need to be at the hospital that evening. On Thursday, I'm the only one who can pick up my kids after school. I'd like to suggest a few options. I could come in early, around seven a.m., every day this week, which would give me extra hours. I could also work late on Monday, Tuesday and Friday. And if needed, I could work a few hours from home on Saturday morning. I really want to do my part, and I hope we can find a solution that works for both of us.
+== S7
+#q Some people believe that it is better to buy products made locally, even if they are more expensive. Others prefer to buy cheaper products, no matter where they are made. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to buy local products when possible, even if they cost a little more. My first reason is that buying local supports businesses in our community. When we buy from local farmers, bakers and shops, the money stays in our community and helps create jobs for our neighbours. Second, local products are often fresher and better quality, especially food. Vegetables from a local farm are usually picked just a day or two before they're sold, while imported food may travel thousands of kilometres. Third, buying local reduces pollution from transportation, which is better for the environment. However, I understand that not everyone can afford to always buy local, especially with the high cost of living. That's why I think people should do what they can, like buying local fruits and vegetables during the summer, or choosing local products for special occasions.
+== S8
+#text Your friend wants to buy a good tent for camping. You found the tent below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+⛺ 46 50 80
+🌲 78 30 26
+#sample
+Hi, it's me! I'm at the outdoor store, and I found a tent that I think would be perfect for your family camping trips. It's a four-person dome tent, so there's enough room for you, your partner and the two kids. It's green and grey, and it's made of waterproof material, with a separate rainfly that covers the whole tent, so you'll stay dry even in heavy rain. It has two doors, one on each side, so nobody has to climb over each other at night. Inside, there are small pockets on the walls for phones and flashlights. The salesperson said it only takes about ten minutes to set up, because the poles are colour-coded. It packs into a carrying bag and weighs about five kilograms. It's two hundred and forty dollars, but it's twenty percent off this week. What do you think? Should I buy it?

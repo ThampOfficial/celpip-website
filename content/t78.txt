@@ -1,0 +1,290 @@
+@title Practice Test 78
+@speakers Narrator:N Tech:F Gordon:M Nina:F Adam:M Docent:M Reporter:F Lara:F Sam:M Tess:F Host:M Isabel:F Kyle:M
+
+== L1
+#ctx You will hear a conversation between a man and a technician at a computer repair shop.
+#sec
+Tech: Hi, how can I help you today?
+Gordon: Hi. My laptop has become really slow. It takes about five minutes to start, and programs freeze all the time.
+Tech: How old is the laptop?
+Gordon: About four years old. I use it for work and for editing family photos.
+Tech: Okay. There are a few possible reasons. It could be that the hard drive is almost full, or there could be a virus. It's also possible that the hard drive is starting to fail, especially if it's an older type.
+Gordon: That sounds serious. Will I lose my photos?
+Tech: Not if we act now. The first thing I'd recommend is backing up all your files. We can do that for you for forty dollars.
+#q What is the problem with the laptop? | It has become really slow. | The screen is broken. | The battery won't charge. | It won't turn on.
+#q How old is the laptop? | About four years old | About one year old | About ten years old | Brand new
+#q! What does the technician recommend first? | Backing up all the files | Buying a new laptop | Deleting the photos | Restarting it
+#sec
+Gordon: Okay. What else can you do?
+Tech: After the backup, I'll run a full diagnostic test. That's fifty dollars, and it'll tell us exactly what's wrong. If the hard drive is failing, I'd recommend replacing it with a solid-state drive, or SSD. It's much faster, and your laptop will probably start in less than thirty seconds.
+Gordon: How much would that cost?
+Tech: The SSD and installation would be about one hundred and eighty dollars. That's much cheaper than a new laptop.
+Gordon: That sounds like a good option. How long will it take?
+Tech: About three business days.
+#q How much is the diagnostic test? | Fifty dollars | Forty dollars | One hundred and eighty dollars | Thirty dollars
+#q What is the advantage of an SSD? | It is much faster. | It is cheaper than a hard drive. | It stores more photos. | It never needs backup.
+#q How long will the repair take? | About three business days | One day | Two weeks | One hour
+#sec
+Tech: One more thing. I'd recommend setting up an automatic cloud backup for your photos in the future. That way, you won't lose them if something happens.
+Gordon: Good idea. My kids keep telling me to do that.
+#q What does the technician recommend for the future? | Automatic cloud backup | Buying a second laptop | Printing all photos | Using a USB stick
+#q Who has been telling the man to back up his photos? | His kids | His boss | His wife | His friend
+
+== L2
+#ctx You will hear a conversation between two friends.
+Nina: Adam, I'm thinking about volunteering, but I'm not sure where.
+Adam: That's great. What kind of things are you interested in?
+Nina: I love animals, and I also enjoy working with children.
+Adam: What about the animal shelter? They always need help walking dogs and socializing cats.
+Nina: I thought about that, but I'm allergic to cats.
+Adam: Oh, right. What about a reading program for kids? The library has one where volunteers read with children who are struggling.
+Nina: That sounds perfect. How much time does it take?
+Adam: I think it's one hour a week, usually on Saturday mornings. You'd work with the same child for the whole school year, so they can get to know you.
+Nina: I like that. Do I need any special training?
+Adam: You'll need a criminal record check, since you're working with children, and there's a two-hour training session.
+Nina: That's reasonable. I'll sign up this week.
+#q What two things is Nina interested in? | Animals and children | Cooking and gardening | Sports and music | Art and travel
+#q! Why doesn't Nina want to volunteer at the animal shelter? | She's allergic to cats. | She doesn't have time. | It's too far. | She doesn't like dogs.
+#q What does the library program involve? | Reading with children who are struggling | Teaching adults | Organizing books | Running a summer camp
+#q How much time does the program take? | One hour a week | Three hours a week | One day a month | Every weekday
+#q What does Nina need before she starts? | A criminal record check and training | A teaching certificate | A university degree | A first-aid course
+
+== L3
+#ctx You will hear a museum docent speaking to a group of visitors.
+Docent: Good afternoon, and welcome to the Canadian Museum of Nature in Ottawa! I'm Samuel, and I'll be your guide for the next hour.
+Docent: We'll start in our Fossil Gallery, where you'll see the skeleton of a huge dinosaur called an Albertosaurus, which lived in what is now Alberta about seventy million years ago. Alberta is one of the best places in the world to find dinosaur fossils.
+Docent: Next, we'll visit the Water Gallery, where the highlight is the skeleton of a blue whale. At about twenty metres long, it's one of the largest animal skeletons on display in Canada. Blue whales are the largest animals that have ever lived on Earth, even bigger than any dinosaur.
+Docent: Then we'll go to the Mammal Gallery, where you can see Canadian animals like bears, moose, and wolves in their natural habitats.
+Docent: Please don't touch the specimens, but there are several touch stations where you can feel real fossils, furs, and bones.
+Docent: Finally, the gift shop is on the ground floor, and the café is open until four o'clock.
+#q How long will the tour last? | About one hour | About two hours | About thirty minutes | All afternoon
+#q! Where did the Albertosaurus live? | In what is now Alberta | In Ontario | In the ocean | In South America
+#q How long is the blue whale skeleton? | About twenty metres | About ten metres | About fifty metres | About five metres
+#q What is true about blue whales? | They are the largest animals that have ever lived. | They are a type of dinosaur. | They live only in Canada. | They are extinct.
+#q Where can visitors touch real fossils and bones? | At the touch stations | In the Fossil Gallery | In the gift shop | Anywhere in the museum
+#q When does the café close? | At four o'clock | At five o'clock | At six o'clock | At noon
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new program in Ontario is training retired teachers to become tutors for students who fell behind during the pandemic.
+Reporter: The program, called Learning Bridges, pairs retired teachers with students in Grades 3 to 8 who need extra help with reading and math. The tutoring sessions take place twice a week, either in person at schools or online.
+Reporter: So far, more than eight hundred retired teachers have joined the program, and they are paid a small hourly fee. Many say they joined because they missed working with children and wanted to help.
+Reporter: Early results show that students in the program improved their reading and math scores by an average of fifteen percent over one school year.
+Reporter: The province plans to expand the program to high school students next year and hopes to recruit another five hundred retired teachers.
+#q Who does the program train as tutors? | Retired teachers | University students | Parents | High school students
+#q Which students does the program help? | Students in Grades 3 to 8 | Students in Grades 9 to 12 | Kindergarten students | University students
+#q! How many retired teachers have joined so far? | More than eight hundred | About five hundred | About fifteen hundred | About eighty
+#q How much did students' scores improve on average? | By fifteen percent | By fifty percent | By five percent | By twenty-five percent
+#q What does the province plan to do next year? | Expand the program to high school students | End the program | Hire full-time teachers | Reduce sessions to once a week
+
+== L5
+#ctx You will hear three colleagues discussing a new office recycling program.
+Lara: Did you see the email about the new recycling program at work?
+Sam: Yes. We're getting separate bins for paper, plastic, and food waste.
+Tess: That's great, but I'm worried people won't use them properly. Last time we tried recycling, people threw everything in the same bin.
+Lara: Maybe we need clearer signs. Pictures of what goes in each bin would help.
+Sam: Good idea. We could also put the bins in a central place, like next to the kitchen, instead of having small bins at every desk.
+Tess: That might encourage people to think before they throw something away.
+Lara: What about coffee cups? Most of them can't actually be recycled because of the plastic lining.
+Sam: That's true. Maybe the company could give everyone a reusable mug.
+Tess: I love that. We could even put our company logo on them.
+Lara: And we should track our progress. Maybe post a monthly update showing how much waste we've reduced.
+Sam: A little competition between departments could help too.
+Tess: I'll talk to our manager about ordering the mugs.
+Lara: And I'll design the signs for the bins.
+#q What will the new recycling program include? | Separate bins for paper, plastic, and food waste | A new garbage company | Fines for not recycling | Recycling training
+#q! What problem happened last time? | People threw everything in the same bin. | The bins were too small. | Nobody emptied the bins. | The bins were stolen.
+#q What does Lara suggest to help people? | Clearer signs with pictures | Removing all bins | Giving rewards | Hiring a recycling manager
+#q Where does Sam suggest putting the bins? | Next to the kitchen | At every desk | Outside the building | In the parking lot
+#q Why can't most coffee cups be recycled? | They have a plastic lining. | They are too small. | They are made of glass. | They are dirty.
+#q What does Sam suggest the company give employees? | Reusable mugs | Water bottles | Lunch boxes | Recycling bags
+#q What will Lara do? | Design the signs for the bins | Order the mugs | Talk to the manager | Track the progress
+#q What will Tess do? | Talk to the manager about ordering mugs | Design the signs | Buy the bins | Write the monthly update
+
+== L6
+#ctx You will hear a discussion on a radio program about whether employers should provide free meals for employees.
+Host: Some tech companies offer their employees free breakfast, lunch, and snacks every day. Should more companies do this? I'm joined by Isabel Martinez, a workplace wellness consultant, and Kyle Anderson, the owner of a mid-sized manufacturing company.
+Isabel: Free meals can bring many benefits. Employees save money and time, and they're more likely to eat healthy food if it's provided. Eating together also helps employees from different departments connect and share ideas.
+Kyle: I understand the benefits, but for a company like mine, providing free meals for two hundred employees every day would be extremely expensive. It could cost hundreds of thousands of dollars a year.
+Isabel: That's true, but companies don't have to offer full meals every day. Even something smaller, like free fruit, coffee, or a weekly team lunch, can make a difference.
+Kyle: We already have free coffee and tea. A weekly team lunch might be possible.
+Isabel: Another option is to subsidize meals in the company cafeteria, so employees pay a lower price.
+Kyle: That's an interesting idea. Some of my employees work night shifts, and the cafeteria is closed at night. Maybe we could provide healthy snacks for them.
+Isabel: That would be a great way to support night-shift workers, who often have difficulty eating healthy meals.
+#q What benefit does Isabel mention first? | Employees save money and time. | Employees work longer hours. | Companies pay less tax. | Employees stay home more.
+#q! Why does Kyle think free meals would be difficult for his company? | It would be extremely expensive. | Employees don't want them. | There's no kitchen. | It's against company rules.
+#q How many employees does Kyle's company have? | Two hundred | Two thousand | Twenty | Five hundred
+#q What does Kyle's company already provide? | Free coffee and tea | Free lunch | Free breakfast | Free snacks
+#q What is another option Isabel suggests? | Subsidizing meals in the cafeteria | Closing the cafeteria | Giving employees cash | Ordering takeout
+#q Who does Kyle want to provide healthy snacks for? | Night-shift workers | Managers | New employees | Visitors
+
+== R1
+#passage
+Dear Resident,
+The City of Greenwood is pleased to announce the opening of the new Riverside Aquatic Centre on Saturday, June 14. The centre includes a 25-metre lap pool, a children's leisure pool with water slides, a hot tub, and a steam room.
+To celebrate the opening, admission will be free for everyone on June 14 and 15. After that, regular admission prices will apply: $8 for adults, $5 for seniors and youth, and $4 for children aged 3 to 12. Children under 3 are free.
+Swimming lessons for all ages will begin on July 2. Registration opens online on June 1 at 9:00 a.m. Lessons are very popular, so we recommend registering early.
+Please note that children under 8 must be accompanied in the water by an adult at all times. Children aged 8 to 12 may swim without an adult only if they pass a swim test.
+The centre is open Monday to Friday from 6:00 a.m. to 9:00 p.m., and Saturday and Sunday from 8:00 a.m. to 8:00 p.m. Free parking is available, and the centre is accessible to people with disabilities.
+We look forward to seeing you at the pool!
+City of Greenwood Parks and Recreation
+#q What is the main purpose of the letter? | To announce the opening of a new aquatic centre | To announce swimming competitions | To close an old pool | To ask for volunteers
+#q What is special about June 14 and 15? | Admission is free for everyone. | The pool is closed. | Lessons begin. | Only children can swim.
+#q How much is admission for a child aged 6? | $4 | $5 | $8 | Free
+#q When does registration for swimming lessons open? | June 1 at 9:00 a.m. | July 2 | June 14 | June 15
+#q When can children aged 8 to 12 swim without an adult? | If they pass a swim test | Always | Never | Only on weekends
+#q What time does the centre open on Saturdays? | 8:00 a.m. | 6:00 a.m. | 9:00 a.m. | 10:00 a.m.
+#resp
+Dear Parks and Recreation Department,
+I'm very [7] about the new aquatic centre! My family and I can't wait to visit.
+I have a question about swimming lessons. My son is seven, and he is [8] of the water. Last summer, he started lessons at another pool but stopped because he was too nervous. Do you offer any lessons for children who need extra [9] and attention?
+Also, I use a wheelchair. I saw that the centre is accessible, but I wanted to [10] if there is a lift to help people get into the pool.
+Finally, could you tell me if there are any [11] for families who buy several visits at once?
+Thank you,
+Anna Kowalski
+#b 7 | excited | worried | sorry | bored
+#b 8 | afraid | proud | tired | fond
+#b 9 | support | money | time | food
+#b 10 | check | forget | complain | sell
+#b 11 | discounts | rules | classes | problems
+
+== R2
+#diagram
+<div class="dg"><h3>Maple Valley Farm — U-Pick Season</h3>
+<table><tr><th>Fruit</th><th>Season</th><th>Price per kg</th><th>Notes</th></tr>
+<tr><td>Strawberries</td><td>Mid-June to early July</td><td>$6</td><td>Containers provided</td></tr>
+<tr><td>Raspberries</td><td>July</td><td>$9</td><td>Bring small containers</td></tr>
+<tr><td>Blueberries</td><td>Mid-July to August</td><td>$7</td><td>Most popular</td></tr>
+<tr><td>Apples</td><td>September to October</td><td>$4</td><td>Weekends: hayrides $5</td></tr>
+</table><p>Entry: $3 per person (children under 4 free). Open daily 8 a.m.–6 p.m. Cash and card accepted.<br>Check our website before visiting — fields close when picked out.</p></div>
+#email
+Hi Sophie,
+Let's go fruit picking at Maple Valley Farm! Since it's the end of July, we can pick [1], which are their most popular fruit.
+They cost [2] per kilogram.
+Entry is $3 each, but your little brother is 3, so he gets in [3].
+In September, we could go back to pick apples and take a [4] on the weekend.
+We should [5] the website before we go, because the fields sometimes close.
+Love,
+Jess
+#b 1 | blueberries | strawberries | raspberries | apples
+#b 2 | $7 | $6 | $9 | $4
+#b 3 | free | for $3 | for half price | for $5
+#b 4 | hayride | tour | class | picnic
+#b 5 | check | close | update | ignore
+#q When is strawberry season? | Mid-June to early July | July | August | September
+#q What should visitors bring for raspberries? | Small containers | Gloves | Cash only | Buckets
+#q How much is a hayride? | $5 | $3 | $4 | Free
+
+== R3
+#passage
+A. The Rideau Hall in Ottawa is the official residence of the Governor General of Canada, who represents the King in Canada. The building, which has about one hundred and seventy-five rooms, has been the home of every Governor General since 1867.
+B. Rideau Hall is not only a home but also a working building. It is where new prime ministers are sworn in, foreign leaders are welcomed, and Canadians are presented with national honours, such as the Order of Canada.
+C. The grounds of Rideau Hall cover about thirty-five hectares and include gardens, forests, and a skating rink. Visitors can explore the grounds for free all year round, and many people enjoy walking there in every season.
+D. Free guided tours of the residence are offered, especially in the summer. Visitors can see the ballroom, the state dining room, and a large collection of Canadian art. Many visitors are surprised to learn that the public can enter such an important building.
+#s New prime ministers are sworn in at Rideau Hall. | B
+#s Visitors can explore the grounds for free. | C
+#s The building has about one hundred and seventy-five rooms. | A
+#s Free guided tours are offered. | D
+#s The Order of Canada is presented there. | B
+#s The grounds include a skating rink. | C
+#s Visitors can see a collection of Canadian art. | D
+#s Every Governor General has lived there since 1867. | A
+#s Rideau Hall is closed to the public all year. | E
+
+== R4
+#passage
+Why Do People Love Watching Cooking Shows?
+Cooking shows have been popular on television for decades, and today they are more popular than ever, especially on streaming services and social media. From competitions to relaxing home-cooking videos, millions of people watch others cook every day.
+Interestingly, many viewers rarely try the recipes themselves. Researchers say that watching cooking shows can be relaxing and entertaining, similar to watching a sport. Viewers enjoy the drama of competitions, the creativity of chefs, and the satisfaction of seeing a dish come together.
+Cooking shows can also inspire people to try new foods and cuisines from around the world. Some viewers say they became more confident in the kitchen after watching simple recipes demonstrated step by step.
+However, some nutrition experts warn that cooking shows often feature unhealthy dishes full of butter, sugar, and salt. They also point out that the dishes often look easier to make than they really are, because the shows are carefully edited.
+"Cooking shows are a great source of inspiration," says chef Maria Lopez. "But don't feel bad if your dish doesn't look like the one on TV. Cooking takes practice, and the most important thing is to enjoy the process."
+#q How popular are cooking shows today? | More popular than ever | Less popular than before | Only popular among chefs | Only popular on TV
+#q What do many viewers rarely do? | Try the recipes themselves | Watch the whole show | Eat while watching | Share the shows
+#q Why do people enjoy competitions? | They enjoy the drama. | They win prizes. | They learn to cook quickly. | They can vote for chefs.
+#q What concern do nutrition experts have? | Shows often feature unhealthy dishes. | Shows are too long. | Shows are too expensive to watch. | Shows encourage eating out.
+#q What does chef Maria Lopez say? | Enjoy the process and don't worry if your dish looks different | Never try recipes from TV | Only watch competitions | Cooking is easy for everyone
+#comment
+I've always loved watching cooking shows, but until last year, I [6] actually cooked anything I saw. Then I decided to try one simple recipe each week. My first attempt, a Thai curry, was a [7]. It was too spicy, and the rice was burnt! But I kept [8], and now I can make about twenty different dishes. My family is very [9], and they even ask me to cook for special occasions. I agree with Maria Lopez that the most important thing is to [10] the process.
+#b 6 | never | always | often | usually
+#b 7 | disaster | success | surprise | gift
+#b 8 | practising | complaining | sleeping | buying
+#b 9 | impressed | angry | worried | bored
+#b 10 | enjoy | avoid | stop | rush
+
+== W1
+#title A Problem with Online Classes
+#info You are taking an online course from a local college. Several problems with the course are making it difficult for you to learn.
+#task Write an email to the course coordinator in about 150-200 words. Your email should do the following things:
+#point Give details about the course.
+#point Describe the problems.
+#point Suggest how the course could be improved.
+#sample
+Dear Ms. Bennett,
+I am writing about the online course "Introduction to Accounting" (ACC 101), which I am taking this fall at Valley Community College. The course started on September 8, and I paid $650 in tuition.
+Unfortunately, I have experienced several problems that are making it difficult for me to learn. First, many of the recorded lectures have very poor sound quality, and in some videos, I can barely hear the instructor. Second, the course materials are often posted late. For example, the readings for week four were only available two days before the quiz. Third, the instructor has not replied to my emails, and I have sent three questions over the past two weeks.
+I understand that online courses can be challenging to organize. However, I would suggest that the college check the sound quality of the videos before posting them and make sure that course materials are available at least one week in advance. It would also be helpful to offer weekly online office hours, so students can ask questions directly.
+Thank you for considering my concerns. I hope the course can be improved for the rest of the term.
+Sincerely,
+David Kim
+== W2
+#title Reducing Food Waste
+#info Your city wants to reduce the amount of food that is thrown away. The city council is asking residents to choose between two options.
+#optA Provide every household with a free compost bin and weekly food waste pickup.
+#optB Create a program to collect unsold food from grocery stores and restaurants and give it to food banks.
+#sample
+I would choose Option B, collecting unsold food and giving it to food banks.
+My main reason is that this program would solve two problems at the same time. It would reduce food waste and help people in need. Every day, grocery stores and restaurants throw away large amounts of food that is still perfectly safe to eat, such as bread, fruit, vegetables and prepared meals. At the same time, many families in our city are struggling to afford groceries, and food bank use has increased dramatically. Giving this food to people who need it is a much better use than throwing it away or even composting it.
+Second, this program would strengthen our community by connecting local businesses with charities. Businesses would feel proud to help, and customers would appreciate companies that support the community.
+I understand that compost bins would also reduce waste, and they are good for the environment. However, composting is the last step, used for food that can no longer be eaten. It's better to first make sure that edible food reaches people's plates. For these reasons, I believe the food donation program is the better choice.
+
+== S1
+#text A friend of yours wants to reduce their stress at work. Give your friend some advice.
+#sample
+I'm sorry you've been feeling stressed at work. Here are some things that might help. First, try to organize your tasks. At the beginning of each day, make a list and decide which tasks are most important. Focus on one task at a time instead of trying to do everything at once. Second, take short breaks during the day. Even a five-minute walk or some deep breathing can help you feel calmer. Third, learn to say no. If your workload is too heavy, talk to your manager honestly about what's realistic. Fourth, try to leave work at work. Turn off email notifications after hours, so you can relax in the evening. Fifth, take care of your body. Get enough sleep, exercise regularly and eat healthy meals. And finally, talk to someone. Sharing your feelings with friends, family, or even a counsellor can make a big difference.
+== S2
+#text Talk about your favourite season and explain why you enjoy it.
+#sample
+My favourite season is autumn, especially here in Canada. I love the cool, fresh air after the hot summer, and the beautiful colours of the leaves. When I go for walks in the park in October, the trees are bright red, orange and yellow, and the leaves crunch under my feet. It feels peaceful and magical. Autumn is also a time for cozy activities. I love drinking hot apple cider, wearing warm sweaters and baking pumpkin bread. Another reason I enjoy autumn is Thanksgiving. My family gets together for a big dinner, and we share what we're thankful for. It's one of my favourite traditions. I also like going apple picking at a farm outside the city, which I do with my friends every year. Even though the days get shorter, autumn always makes me feel calm and grateful.
+== S3
+#scene bg=street
+🚒 40 50 60
+🐈 70 20 30
+🌳 70 40 60
+👨‍🚒 50 66 40
+👧 80 70 36
+#sample
+This picture shows a firefighter rescuing a cat from a tree. In the middle, there's a fire truck parked on the street, and in front of it, there's a firefighter. On the right side, there's a tall tree, and at the top of the tree, there's a cat that seems to be stuck. In the bottom right corner, there's a little girl, probably the cat's owner, who looks worried. I think the firefighter is going to use the ladder on the truck to climb up and bring the cat down safely. The little girl will probably be very happy and thank the firefighter. It's a kind and heartwarming scene.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🧺 40 60 40
+🐿️ 60 60 30
+🥪 50 70 20
+👫 24 50 40
+#sample
+In this picture, a couple is having a picnic in the park. On the blanket, there's a picnic basket and a sandwich. But they're not paying attention to the food, because they seem to be talking or looking at something else. On the right side, there's a squirrel that's very close to the sandwich. I think the squirrel will quickly grab the sandwich and run away up a tree. The couple will probably be surprised, and they might chase the squirrel, but it will be too fast for them. They'll probably laugh about it, because it's a funny situation. After that, they'll keep their food inside the basket and close the lid. They might also move to a different spot in the park, away from the trees.
+== S5
+#scenario Your company is choosing how to reward employees for meeting their annual goals. Two options have been suggested. Choose the one you prefer.
+#a Cash Bonus | Every employee receives a cash bonus of $500.
+#b Team Trip | The whole team goes on a weekend trip to a resort, all expenses paid.
+#persuade Your colleague prefers the other option. Persuade them that your choice is better.
+#sample
+I know a team trip sounds fun, but I think a cash bonus would be a better reward for everyone. First, a cash bonus gives each person the freedom to use the money in the way that's most meaningful to them. Some people might use it to pay bills, save for a home, or take a vacation with their own family. A trip is a one-size-fits-all reward that might not suit everyone. Second, not everyone can easily go away for a weekend. Some of our colleagues have young children, care for elderly parents, or have health issues, and they might not be able to attend the trip. A cash bonus would be fair to everyone. Third, with the high cost of living, many employees would really appreciate extra money. If we still want to celebrate together as a team, we could organize a simple dinner or team lunch.
+== S6
+#situation Your neighbour often parks in your assigned parking spot in your apartment building. This has happened several times, and you sometimes have nowhere to park.
+#a Talk to your neighbour about the problem.
+#b Talk to the building manager about the problem.
+#sample
+Hi, I'm Rachel from unit 204. I hope you don't mind me stopping by. I wanted to talk to you about the parking spot. I've noticed that your car has been parked in spot number twelve a few times over the past couple of weeks. That's actually my assigned spot. Last Thursday, I came home late from work and couldn't find anywhere to park, so I had to park on the street several blocks away. I'm sure it was just a mistake, because the numbers on the spots are a bit faded. Maybe your spot is number thirteen, right next to mine? If you're having trouble with parking, maybe we could talk to the building manager together about repainting the numbers. I'd really appreciate it if you could check before parking in the future. Thanks so much for understanding.
+== S7
+#q Some people believe that young people should take a year off between high school and university. Others think they should go straight to university. What is your opinion? Explain your reasons.
+#sample
+In my opinion, taking a year off between high school and university can be very valuable, as long as it's well planned. My first reason is that many young people don't know what they want to study when they finish high school. A gap year gives them time to explore their interests, through work, volunteering or travel, so they can make a better decision about their future. Second, a gap year can help students develop maturity and independence. Working a job teaches responsibility and financial skills, and travelling teaches people how to solve problems and understand other cultures. Third, students who take a year off often return to school more motivated and focused. However, I think a gap year needs a clear plan. If students spend the year doing nothing, they might lose motivation and not return to school. So a structured gap year is the best approach.
+== S8
+#text Your friend wants to buy a good camera for taking photos while travelling. You found the camera below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+📷 46 50 80
+🗺️ 78 40 26
+#sample
+Hi, it's me! I'm at the electronics store, and I found a camera that I think would be perfect for your trip to Japan. It's a compact mirrorless camera, so it's much smaller and lighter than a big DSLR, but the photo quality is excellent. It's black with a silver top, and it looks a bit like a classic film camera. It comes with a zoom lens that can take wide landscape photos and also zoom in on things far away. The screen on the back flips up, so you can take selfies easily. It can also record 4K video, which is great for travel videos. It has Wi-Fi, so you can send photos directly to your phone and share them on social media. The battery lasts for about four hundred photos. It costs nine hundred dollars, but it comes with a free bag and a memory card. What do you think?

@@ -1,0 +1,1245 @@
+{
+ "id": "t80",
+ "title": "Practice Test 80",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "M",
+  "Wendy": "F",
+  "Rachel": "F",
+  "Ivan": "M",
+  "Captain": "F",
+  "Reporter": "M",
+  "Gwen": "F",
+  "Ali": "M",
+  "Lou": "F",
+  "Host": "M",
+  "Hannah": "F",
+  "Dev": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a clerk at a cell phone store.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Hi there. How can I help you today?"
+       ],
+       [
+        "Wendy",
+        "Hi. My contract ends next month, and I'm thinking about switching plans. My bill is about ninety dollars a month, which seems too high."
+       ],
+       [
+        "Clerk",
+        "Let me take a look. How much data do you usually use?"
+       ],
+       [
+        "Wendy",
+        "Not much. I'm on Wi-Fi at home and at work, so maybe three or four gigabytes a month."
+       ],
+       [
+        "Clerk",
+        "You're on our unlimited plan, so you're paying for a lot of data you don't use. Our basic plan includes ten gigabytes for forty-five dollars a month. That would save you about forty-five dollars every month."
+       ],
+       [
+        "Wendy",
+        "Wow, that's a big difference. Would I have to sign a new contract?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman thinking about switching plans?",
+        "opts": [
+         "She needs more data.",
+         "She is moving abroad.",
+         "Her phone is broken.",
+         "Her bill seems too high."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much data does she usually use?",
+        "opts": [
+         "Three or four gigabytes a month",
+         "Less than one gigabyte",
+         "Ten gigabytes a month",
+         "Unlimited"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much would she save every month?",
+        "opts": [
+         "About forty-five dollars",
+         "About ninety dollars",
+         "About ten dollars",
+         "About twenty dollars"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "No. The basic plan is month to month, so you can cancel any time."
+       ],
+       [
+        "Wendy",
+        "Great. What about my phone? It's about three years old, and the battery dies quickly."
+       ],
+       [
+        "Clerk",
+        "If you want a new phone, you'd need a two-year contract to get a discount on it. But if you like your current phone, you could just replace the battery. Our repair centre can do it for about eighty dollars."
+       ],
+       [
+        "Wendy",
+        "I think I'll replace the battery. I like my phone, and I don't want another contract."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Does the basic plan require a contract?",
+        "opts": [
+         "No, it's month to month.",
+         "Yes, two years.",
+         "Yes, one year.",
+         "Only for new customers."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is the problem with her phone?",
+        "opts": [
+         "It is too slow.",
+         "The screen is cracked.",
+         "The battery dies quickly.",
+         "The camera doesn't work."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much would a battery replacement cost?",
+        "opts": [
+         "About thirty dollars",
+         "About one hundred and fifty dollars",
+         "About eighty dollars",
+         "About forty-five dollars"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Good choice. I'll switch your plan once your contract ends on the fifteenth, so you won't pay any early cancellation fees."
+       ],
+       [
+        "Wendy",
+        "Perfect. And how long does the battery replacement take?"
+       ],
+       [
+        "Clerk",
+        "About one hour. You can drop it off and pick it up later today."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When will the plan be switched?",
+        "opts": [
+         "Today",
+         "When her contract ends on the fifteenth",
+         "Next year",
+         "Immediately"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long does the battery replacement take?",
+        "opts": [
+         "About ten minutes",
+         "About one hour",
+         "About one day",
+         "About one week"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Rachel",
+        "Ivan, I've decided to learn to drive. I'm thirty-two, and I've never had a licence."
+       ],
+       [
+        "Ivan",
+        "Good for you! It's never too late. Have you booked lessons?"
+       ],
+       [
+        "Rachel",
+        "Not yet. I'm a bit nervous. I've heard the road test in this city is really difficult."
+       ],
+       [
+        "Ivan",
+        "It can be, but if you take professional lessons, they'll prepare you well. I took ten lessons before my test, and I passed on the first try."
+       ],
+       [
+        "Rachel",
+        "Ten lessons? How much did that cost?"
+       ],
+       [
+        "Ivan",
+        "About six hundred dollars. It's not cheap, but it's worth it. They also teach you things your friends or family might not know, like the rules for highway driving."
+       ],
+       [
+        "Rachel",
+        "My brother offered to teach me for free."
+       ],
+       [
+        "Ivan",
+        "That's great for extra practice, but I'd still recommend a few professional lessons. Family members sometimes get stressed, and that can make you more nervous."
+       ],
+       [
+        "Rachel",
+        "That's true. My brother gets impatient quickly."
+       ],
+       [
+        "Ivan",
+        "Ha! Maybe use him for practice in empty parking lots first."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How old is Rachel?",
+        "opts": [
+         "Thirty-two",
+         "Forty",
+         "Eighteen",
+         "Twenty-three"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is Rachel nervous?",
+        "opts": [
+         "The road test is said to be difficult.",
+         "She doesn't have a car.",
+         "She had an accident before.",
+         "She failed before."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many lessons did Ivan take?",
+        "opts": [
+         "Twenty",
+         "Five",
+         "Ten",
+         "Fifteen"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much did Ivan's lessons cost?",
+        "opts": [
+         "About six hundred dollars",
+         "About three hundred dollars",
+         "About one hundred dollars",
+         "About one thousand dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Ivan recommend professional lessons?",
+        "opts": [
+         "Family members sometimes get stressed.",
+         "They are cheaper than practising with family.",
+         "Brothers are bad drivers.",
+         "They are required by law."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a captain speaking to passengers on a sightseeing cruise.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Captain",
+        "Good afternoon, ladies and gentlemen, and welcome aboard the Harbour Queen! I'm Captain Sarah, and on behalf of our crew, thank you for joining us for this ninety-minute tour of Vancouver Harbour."
+       ],
+       [
+        "Captain",
+        "Today, the weather is clear, so we should have amazing views of the North Shore Mountains. On our right, you'll see Stanley Park, a large park of about four hundred hectares, which is even bigger than New York's Central Park."
+       ],
+       [
+        "Captain",
+        "In about twenty minutes, we'll pass under the Lions Gate Bridge, which opened in 1938. It's one of the most famous landmarks in the city."
+       ],
+       [
+        "Captain",
+        "For your safety, please stay seated when the boat is moving quickly, and hold the railings when walking on the outdoor deck. Life jackets are located under every seat."
+       ],
+       [
+        "Captain",
+        "Our snack bar on the lower deck is open throughout the cruise, selling drinks, snacks, and souvenirs."
+       ],
+       [
+        "Captain",
+        "Keep an eye out for seals and bald eagles, which are often seen near the shoreline. Our guide, Michael, will be pointing out wildlife and interesting sights during the trip."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long is the tour?",
+        "opts": [
+         "Thirty minutes",
+         "Ninety minutes",
+         "Two hours",
+         "Three hours"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is special about Stanley Park?",
+        "opts": [
+         "It's bigger than New York's Central Park.",
+         "It's on an island.",
+         "It's the oldest park in Canada.",
+         "It has a zoo."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When did the Lions Gate Bridge open?",
+        "opts": [
+         "In 1968",
+         "In 1908",
+         "In 1838",
+         "In 1938"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where are the life jackets?",
+        "opts": [
+         "At the snack bar",
+         "On the outdoor deck",
+         "Under every seat",
+         "In the captain's room"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Where is the snack bar?",
+        "opts": [
+         "At the front of the boat",
+         "Outside",
+         "On the lower deck",
+         "On the upper deck"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What animals might passengers see?",
+        "opts": [
+         "Bears and deer",
+         "Whales and dolphins",
+         "Otters and penguins",
+         "Seals and bald eagles"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A new law in Manitoba will require all new homes to be built with charging stations for electric vehicles."
+       ],
+       [
+        "Reporter",
+        "Starting next year, every new house and townhouse built in the province must include the wiring needed to install an electric vehicle charger in the garage or driveway. New apartment buildings will need to provide charging for at least twenty percent of their parking spaces."
+       ],
+       [
+        "Reporter",
+        "The government says the law will make it easier for residents to switch to electric vehicles. Installing the wiring while a home is being built costs about one thousand dollars, compared to up to five thousand dollars to add it later."
+       ],
+       [
+        "Reporter",
+        "Home builders have mixed feelings. Some say the extra cost will make new homes less affordable, while others say buyers increasingly expect charging options."
+       ],
+       [
+        "Reporter",
+        "Electric vehicle sales in Manitoba have tripled over the past three years."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will the new law require?",
+        "opts": [
+         "Garages must be larger.",
+         "All cars must be electric.",
+         "Homes must have solar panels.",
+         "New homes must be built with EV charging wiring."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What percentage of parking spaces in new apartment buildings must have charging?",
+        "opts": [
+         "All of them",
+         "At least twenty percent",
+         "At least fifty percent",
+         "At least ten percent"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much does it cost to install wiring during construction?",
+        "opts": [
+         "About five thousand dollars",
+         "About five hundred dollars",
+         "About one thousand dollars",
+         "About ten thousand dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What concern do some builders have?",
+        "opts": [
+         "There aren't enough workers.",
+         "Buyers don't want electric cars.",
+         "The wiring is dangerous.",
+         "The extra cost will make homes less affordable."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What has happened to EV sales in Manitoba?",
+        "opts": [
+         "They have stayed the same.",
+         "They have tripled over three years.",
+         "They have doubled in one year.",
+         "They have decreased."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three co-workers discussing a team-building activity.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Gwen",
+        "Our manager asked us to plan a team-building activity for next month. Any ideas?"
+       ],
+       [
+        "Ali",
+        "How about an escape room? I did one with my friends last month, and it was so much fun. You have to work together to solve puzzles in one hour."
+       ],
+       [
+        "Lou",
+        "That sounds fun, but there are twelve people on our team. Most escape rooms only fit six people."
+       ],
+       [
+        "Ali",
+        "We could book two rooms and split into two teams. It might even be fun to compete."
+       ],
+       [
+        "Gwen",
+        "I like that. What about the cost?"
+       ],
+       [
+        "Ali",
+        "It's about thirty-five dollars per person. Our budget is fifty dollars each, so we'd still have some money left."
+       ],
+       [
+        "Lou",
+        "We could use the rest for lunch or drinks afterward. There's a nice restaurant right next to the escape room place."
+       ],
+       [
+        "Gwen",
+        "Great idea. When should we do it?"
+       ],
+       [
+        "Ali",
+        "Maybe a Friday afternoon? People will be more relaxed at the end of the week."
+       ],
+       [
+        "Lou",
+        "But two people on our team work remotely on Fridays. Thursday might be better."
+       ],
+       [
+        "Gwen",
+        "Good point. Let's do Thursday afternoon. I'll book the escape rooms."
+       ],
+       [
+        "Ali",
+        "And I'll make a reservation at the restaurant."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did the manager ask them to plan?",
+        "opts": [
+         "A client meeting",
+         "A training session",
+         "A holiday party",
+         "A team-building activity"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the problem with an escape room for their team?",
+        "opts": [
+         "It's too expensive.",
+         "It takes too long.",
+         "It's too far away.",
+         "Most rooms only fit six people."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many people are on their team?",
+        "opts": [
+         "Ten",
+         "Six",
+         "Fifteen",
+         "Twelve"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much does the escape room cost per person?",
+        "opts": [
+         "About fifty dollars",
+         "About thirty-five dollars",
+         "About twenty dollars",
+         "About fifteen dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will they do with the leftover money?",
+        "opts": [
+         "Buy team T-shirts",
+         "Return it to the manager",
+         "Donate it",
+         "Have lunch or drinks afterward"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why is Friday not a good day?",
+        "opts": [
+         "It's too busy.",
+         "The manager is away.",
+         "The escape room is closed.",
+         "Two people work remotely on Fridays."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What day do they choose?",
+        "opts": [
+         "Saturday",
+         "Thursday afternoon",
+         "Friday afternoon",
+         "Monday morning"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who will book the escape rooms?",
+        "opts": [
+         "The manager",
+         "Lou",
+         "Gwen",
+         "Ali"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether people should be allowed to have backyard pools in cities with water shortages.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some cities facing drought conditions have restricted filling private swimming pools. Is this fair? I'm joined by Hannah Price, a water conservation expert, and Dev Patel, a homeowner who recently installed a pool."
+       ],
+       [
+        "Hannah",
+        "During droughts, water is a limited resource, and we need to prioritize essential uses like drinking, cooking, and firefighting. A typical backyard pool uses about fifty thousand litres of water to fill, which is about the amount a family uses in four months."
+       ],
+       [
+        "Dev",
+        "I understand the importance of saving water, but I spent thirty thousand dollars installing my pool. If I can't fill it, that's a huge loss. And pools don't need to be refilled often. Once filled, I only add a little water each week."
+       ],
+       [
+        "Hannah",
+        "That's true, but evaporation can be significant in hot weather. Using a pool cover when the pool isn't in use can reduce evaporation by up to ninety percent."
+       ],
+       [
+        "Dev",
+        "I already use a cover. I'd be happy to follow rules like that, as long as I'm allowed to use my pool."
+       ],
+       [
+        "Hannah",
+        "Many cities are taking that approach. Instead of banning pools completely, they require covers and limit filling to certain times of the year."
+       ],
+       [
+        "Dev",
+        "That seems much more reasonable. Homeowners need clear rules before they invest in a pool."
+       ],
+       [
+        "Hannah",
+        "I agree. Clear communication from the city is important."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Hannah say should be prioritized during droughts?",
+        "opts": [
+         "Lawns",
+         "Car washing",
+         "Essential uses like drinking and firefighting",
+         "Pools and gardens"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much water does a typical pool use to fill?",
+        "opts": [
+         "About one million litres",
+         "About five hundred litres",
+         "About fifty thousand litres",
+         "About five thousand litres"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much did Dev spend installing his pool?",
+        "opts": [
+         "Ten thousand dollars",
+         "Three thousand dollars",
+         "Thirty thousand dollars",
+         "Fifty thousand dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much can a pool cover reduce evaporation?",
+        "opts": [
+         "Completely",
+         "By about ten percent",
+         "By half",
+         "By up to ninety percent"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What approach are many cities taking?",
+        "opts": [
+         "Requiring covers and limiting filling times",
+         "Allowing unlimited use",
+         "Charging pool owners more taxes",
+         "Banning all pools"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Dev think homeowners need?",
+        "opts": [
+         "Clear rules before investing in a pool",
+         "Free water",
+         "Government money",
+         "Lower taxes"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Neighbour,",
+    "The Oakwood Neighbourhood Association is organizing a community clean-up day on Saturday, April 19, from 9:00 a.m. to 12:00 p.m. We invite all residents, including families with children, to join us in making our neighbourhood cleaner and greener.",
+    "Volunteers will meet at Oakwood Park, near the playground. We will divide into small groups to pick up litter in the park, along the creek, and on nearby streets. Gloves, garbage bags, and litter pickers will be provided, but please wear closed-toe shoes and clothes that can get dirty.",
+    "For safety reasons, children under twelve must be accompanied by an adult. Please do not pick up sharp objects, such as needles or broken glass. Instead, report their location to a group leader, who will handle them safely.",
+    "After the clean-up, we will have a free barbecue lunch for all volunteers, provided by Oakwood Bakery and Fresh Foods Market. There will also be a free plant giveaway, where each household can take home one native plant for their garden.",
+    "If it rains, the event will be moved to Sunday, April 20, at the same time. Please check our website or Facebook page for updates.",
+    "We hope to see you there!",
+    "Oakwood Neighbourhood Association"
+   ],
+   "resp": [
+    "Dear Oakwood Neighbourhood Association,",
+    "Thank you for organizing the community clean-up day. I think it's a great [7], and my family would love to participate.",
+    "I have two children, aged eight and fourteen. My fourteen-year-old son needs volunteer hours for school. Could you please [8] a form confirming how many hours he volunteered?",
+    "Also, my younger daughter is [9] about the plant giveaway. She's been asking to start a small garden. Could we choose which plant to take home, or will they be [10] randomly?",
+    "Finally, I have a [11] with lots of space. If you need help transporting garbage bags after the event, I'd be happy to help.",
+    "Thank you,",
+    "Mark Thompson"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce a park closure",
+      "To sell native plants",
+      "To invite residents to a community clean-up day",
+      "To ask for donations"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Where will volunteers meet?",
+     "opts": [
+      "At the creek",
+      "At the community centre",
+      "At the bakery",
+      "At Oakwood Park, near the playground"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should volunteers wear?",
+     "opts": [
+      "Closed-toe shoes and clothes that can get dirty",
+      "Uniforms",
+      "Swimwear",
+      "Their best clothes"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What should volunteers do if they find a needle?",
+     "opts": [
+      "Pick it up carefully",
+      "Ignore it",
+      "Report its location to a group leader",
+      "Put it in a garbage bag"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What will each household receive?",
+     "opts": [
+      "One native plant",
+      "A garbage bin",
+      "A free T-shirt",
+      "A gift card"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What will happen if it rains?",
+     "opts": [
+      "The event will be cancelled.",
+      "The event will be moved to Sunday.",
+      "The event will be indoors.",
+      "The event will start later."
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "initiative",
+      "problem",
+      "mistake",
+      "expense"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "sell",
+      "lose",
+      "sign",
+      "write"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "bored",
+      "angry",
+      "excited",
+      "worried"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "planted",
+      "grown",
+      "sold",
+      "given"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "dog",
+      "truck",
+      "house",
+      "garden"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Lakeshore Hospital — Visiting Hours</h3>\n<table><tr><th>Unit</th><th>Visiting hours</th><th>Visitors per patient</th><th>Notes</th></tr>\n<tr><td>General wards</td><td>11 a.m.–8 p.m.</td><td>2 at a time</td><td>Children under 12 with adult</td></tr>\n<tr><td>Maternity</td><td>10 a.m.–9 p.m.</td><td>2 at a time</td><td>Partner may stay overnight</td></tr>\n<tr><td>Intensive Care</td><td>1 p.m.–7 p.m.</td><td>1 at a time</td><td>Family only</td></tr>\n<tr><td>Children's ward</td><td>24 hours (parents)</td><td>2 at a time</td><td>Siblings welcome until 7 p.m.</td></tr>\n</table><p>Parking: $4/hour, $18/day maximum. Flowers not allowed in Intensive Care.<br>Please clean your hands when entering and leaving.</p></div>",
+   "email": [
+    "Hi Aunt Sue,",
+    "Grandpa was moved from Intensive Care to a [1] ward yesterday, so more people can visit him now.",
+    "Visiting hours are from 11 a.m. to [2].",
+    "Only [3] visitors can be in his room at a time, so let's take turns.",
+    "Since he's not in Intensive Care anymore, we're allowed to bring [4].",
+    "Parking is $4 an hour, but the daily maximum is [5], so I'll stay for the afternoon.",
+    "Love,",
+    "Jenna"
+   ],
+   "qs": [
+    {
+     "q": "Who can visit in Intensive Care?",
+     "opts": [
+      "Children under 12",
+      "Friends only",
+      "Family only",
+      "Anyone"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who may stay overnight in the maternity unit?",
+     "opts": [
+      "The partner",
+      "Grandparents",
+      "Siblings",
+      "Nobody"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Until when can siblings visit the children's ward?",
+     "opts": [
+      "8 p.m.",
+      "24 hours",
+      "7 p.m.",
+      "9 p.m."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "general",
+      "children's",
+      "private",
+      "maternity"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "7 p.m.",
+      "6 p.m.",
+      "9 p.m.",
+      "8 p.m."
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "flowers",
+      "children",
+      "food",
+      "pets"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "$18",
+      "$10",
+      "$4",
+      "$24"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Canadian Shield is a huge area of ancient rock that covers about half of Canada, stretching from the Great Lakes to the Arctic. Some of the rocks are more than four billion years old, making them among the oldest on Earth.",
+    "B. During the last ice age, enormous glaciers moved across the Shield, scraping away soil and leaving behind thousands of lakes, rivers, and rocky hills. Today, the region is known for its beautiful lakes and forests, which attract many campers and canoeists.",
+    "C. The Shield is also rich in minerals, such as gold, nickel, copper, and iron. Mining has been an important part of the economy in towns like Sudbury, Ontario, and Yellowknife, Northwest Territories, for more than a century.",
+    "D. Because the soil is thin and rocky, farming is difficult in most of the Shield. As a result, the region has a small population compared to southern Canada, and many communities depend on mining, forestry, and tourism."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Glaciers left behind thousands of lakes.",
+     "ans": "B"
+    },
+    {
+     "s": "Farming is difficult because of thin soil.",
+     "ans": "D"
+    },
+    {
+     "s": "Some rocks are more than four billion years old.",
+     "ans": "A"
+    },
+    {
+     "s": "Mining has been important in Sudbury.",
+     "ans": "C"
+    },
+    {
+     "s": "The Shield covers about half of Canada.",
+     "ans": "A"
+    },
+    {
+     "s": "The region attracts campers and canoeists.",
+     "ans": "B"
+    },
+    {
+     "s": "The Shield is rich in gold and nickel.",
+     "ans": "C"
+    },
+    {
+     "s": "The region has a small population.",
+     "ans": "D"
+    },
+    {
+     "s": "The Canadian Shield is mostly desert.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Growing Trend of Plant-Based Eating",
+    "More Canadians are choosing to eat less meat. According to recent surveys, about one in four Canadians say they are trying to reduce the amount of meat they eat, and the number of vegetarians and vegans continues to grow, especially among young people.",
+    "People choose plant-based diets for different reasons. Some are concerned about their health, since diets high in vegetables, fruits, beans, and whole grains are linked to lower rates of heart disease and diabetes. Others are motivated by environmental concerns, as producing meat, especially beef, uses large amounts of land and water and creates greenhouse gases.",
+    "The food industry has responded quickly. Grocery stores now sell many plant-based products, such as burgers, sausages, and milk made from plants. Many restaurants, including fast-food chains, now offer vegetarian options.",
+    "However, nutrition experts warn that not all plant-based products are healthy. Some processed meat substitutes contain a lot of salt and additives. Experts also recommend that people who stop eating meat make sure they get enough protein, iron, and vitamin B12.",
+    "\"Eating more plants is a great choice,\" says dietitian Karen Lewis. \"But focus on whole foods, like lentils, beans, and vegetables, rather than highly processed products.\""
+   ],
+   "comment": [
+    "About a year ago, I decided to [6] eating meat on weekdays. At first, I was worried that I wouldn't feel full, but I learned to cook delicious meals with lentils, chickpeas, and tofu. I've [7] about ten pounds, and I feel more energetic. My grocery bill has also gone [8], because beans and vegetables are much cheaper than meat. I agree with Karen Lewis about processed products. I tried some plant-based burgers, but they were very [9]. Now I mostly [10] whole foods."
+   ],
+   "qs": [
+    {
+     "q": "How many Canadians are trying to reduce the meat they eat?",
+     "opts": [
+      "About one in four",
+      "Almost all",
+      "About one in ten",
+      "About half"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What health benefit is linked to plant-based diets?",
+     "opts": [
+      "Better sleep",
+      "Better eyesight",
+      "Stronger bones",
+      "Lower rates of heart disease and diabetes"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What environmental concern is mentioned?",
+     "opts": [
+      "Plant-based food is imported.",
+      "Producing meat uses lots of land and water.",
+      "Farms create noise pollution.",
+      "Vegetables require pesticides."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What do experts warn about?",
+     "opts": [
+      "Some processed meat substitutes contain a lot of salt.",
+      "Restaurants don't offer options.",
+      "Plant-based diets cause weight gain.",
+      "Vegetables are expensive."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Karen Lewis recommend?",
+     "opts": [
+      "Eating meat every day",
+      "Focusing on whole foods like lentils and beans",
+      "Eating only processed substitutes",
+      "Avoiding all protein"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "finish",
+      "enjoy",
+      "stop",
+      "start"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "eaten",
+      "found",
+      "lost",
+      "gained"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "away",
+      "up",
+      "down",
+      "out"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "salty",
+      "healthy",
+      "sweet",
+      "cheap"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "choose",
+      "throw",
+      "sell",
+      "avoid"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain who you and your child are.",
+    "Describe the problem with the bus.",
+    "Say what you would like the school to do."
+   ],
+   "title": "A Problem with Your Child's School Bus",
+   "info": "Your child takes the school bus every day. Recently, the bus has often been late, and your child has missed part of their first class several times.",
+   "task": "Write an email to the school's transportation coordinator in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Robinson,\nMy name is Grace Liu, and my son, Ethan, is in Grade 6 at Meadowbrook Elementary School. He takes school bus number 14 every morning from the stop at Elm Street and Park Avenue.\nI am writing because the bus has been late very often over the past month. The bus is supposed to arrive at our stop at 7:55 a.m., but on at least eight mornings, it did not arrive until after 8:20 a.m. As a result, Ethan has arrived at school late and has missed the beginning of his math class several times. His teacher told me that he has missed important instructions, and Ethan has been feeling stressed and embarrassed about arriving late. Also, the children have to wait outside in the cold, and parents receive no notice about the delays.\nI would appreciate it if the school could look into the cause of the delays and find a solution, such as changing the route or schedule. It would also be very helpful if parents could receive a text message when the bus is running more than ten minutes late.\nThank you for your attention to this matter.\nSincerely,\nGrace Liu"
+  },
+  "t2": {
+   "title": "Celebrating a Town Anniversary",
+   "info": "Your town is celebrating its 100th anniversary next year. Residents are asked to choose between two ways to celebrate.",
+   "options": [
+    "A large summer festival with concerts, fireworks, and food trucks.",
+    "A permanent public art project, such as a mural or sculpture, that tells the town's history."
+   ],
+   "sample": "I would choose Option B, a permanent public art project that tells the town's history.\nMy main reason is that a festival would only last for a few days, but a public art project would remain for many years. Future generations would be able to learn about our town's history and feel proud of where they come from. A mural or sculpture could show important moments, such as the town's founding, the Indigenous history of the land, and the contributions of immigrants who helped build our community.\nSecond, a public art project could involve many residents in its creation. Local artists could lead the project, and schools and community groups could contribute ideas and stories. This would bring the community together throughout the year, not just during a short festival.\nI understand that a summer festival would be fun and exciting, and it would bring people together for a big celebration. However, festivals are expensive and leave nothing behind. We could still have a small unveiling party when the artwork is finished. For these reasons, I believe a permanent art project is the better way to celebrate our town's anniversary."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is going to take care of a neighbour's pets for a week. Give your friend some advice.",
+   "sample": "That's very kind of you to help your neighbour! Here's some advice to make the week go smoothly. First, before your neighbour leaves, ask them to write down all the important information, like how much food to give the pets, when to feed them, and any medications they need. Second, ask for the vet's phone number and an emergency contact, just in case something goes wrong. Third, spend some time with the pets before your neighbour leaves, so they can get used to you. Fourth, try to follow the pets' usual routine as closely as possible. Animals feel more comfortable when things stay the same. Fifth, if you're looking after a dog, take it for regular walks, and make sure the doors and gates are closed so it can't escape. And finally, send your neighbour a few photos during the week. They'll appreciate knowing their pets are happy and healthy."
+  },
+  "t2": {
+   "text": "Talk about your favourite place in your city or town. Describe it and explain why you like it.",
+   "sample": "My favourite place in Vancouver is the seawall in Stanley Park. It's a path that goes all the way around the park, right beside the ocean, and it's about nine kilometres long. I usually go there on Sunday mornings to walk or ride my bike. On one side, you can see the ocean, the mountains, and the boats in the harbour, and on the other side, there are tall trees and big rocks. There's always something interesting to see, like seals swimming, people doing yoga or artists painting the view. I especially love going at sunset, when the sky turns orange and pink over the water. I like this place because it helps me relax and forget about work. It's also free, so anyone can enjoy it. Whenever friends visit me from other countries, I always take them there, and they always love it."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🐕",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🦮",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🐩",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 40.0,
+      "y": 40.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 88.0,
+      "y": 30.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a dog park on a sunny day. In the middle of the picture, there are three dogs of different breeds playing together. On the left side, there's a dog that looks like a labrador, in the middle there's another large dog, and on the right, there's a small poodle. At the top, there's a person, probably one of the owners, watching the dogs play. In the top right corner, there's a big tree. Overall, it looks like a happy, relaxed scene. The dogs seem to be having a great time running and playing together, and their owners are probably chatting with each other while they watch."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "🧑‍💻",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🔌",
+      "x": 30.0,
+      "y": 70.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "☕",
+      "x": 70.0,
+      "y": 50.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🌧️",
+      "x": 80.0,
+      "y": 20.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is working hard at his computer in an office. On the floor, there's a power cord stretched across the walkway, and there's a cup of coffee on the desk. On the right side, outside the window, it's raining, and the man might be getting up soon to go somewhere. I think when he gets up, he'll trip over the power cord. This might unplug his computer, and he could lose all of the work he hasn't saved. He might also knock over his coffee onto the desk. He'll probably be very frustrated. After this, he'll probably ask the office manager to move the cord or use a cord cover, so nobody else trips. He'll also remember to save his work more often."
+  },
+  "t5": {
+   "scenario": "Your family wants to make your home more energy-efficient. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "New Windows",
+    "desc": "Replace all the old windows with energy-efficient ones. $12,000."
+   },
+   "b": {
+    "name": "Attic Insulation",
+    "desc": "Add more insulation in the attic and seal air leaks. $4,000."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know new windows would look nice, but I think adding attic insulation is the smarter choice for us right now. First, it's much cheaper, only four thousand dollars compared to twelve thousand. That's a big difference, especially since we're also saving for the kids' education. Second, according to the energy advisor who visited, most of our heat is lost through the attic and small air leaks, not through the windows. Adding insulation and sealing leaks would probably reduce our heating bills more than new windows would. Third, there are government rebates for insulation, which could cover up to a third of the cost. The work would also be done in just one or two days, while replacing all the windows would take much longer and be more disruptive. Our windows are old, but they still work. We could replace them in a few years, when we have more savings."
+  },
+  "t6": {
+   "situation": "Your co-worker often takes your food from the shared office fridge without asking. You have noticed this several times.",
+   "a": "Talk to your co-worker about the problem.",
+   "b": "Talk to your manager about the problem.",
+   "sample": "Hi, Lisa. Do you have a minute? This is a little awkward, but I wanted to talk to you about something. I've noticed that a few times over the past couple of weeks, some of my food has gone missing from the office fridge, like my yogurt and the leftovers I brought for lunch. Yesterday, I saw you taking my container of pasta. I'm sure it was just a mistake, and maybe you thought it was yours or that it was free for everyone. But I bring my lunch every day to save money, so when it's gone, I have to buy something, which gets expensive. Would you mind checking before taking food from the fridge? Maybe we could all start labelling our food with our names, so there's no confusion. If you ever forget your lunch, just let me know, and I'd be happy to share sometimes."
+  },
+  "t7": {
+   "q": "Some people think that it is better to work for one company for many years. Others think it is better to change jobs often. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's better to change jobs a few times during your career, especially when you're young. My first reason is that changing jobs helps you learn new skills and gain different experiences. Every company works differently, and working in different places makes you more flexible and knowledgeable. Second, changing jobs is often the fastest way to increase your salary. Many people get bigger raises when they move to a new company than when they stay in the same one. Third, it helps you discover what you really enjoy and what kind of work environment suits you best. However, I also think it's important not to change jobs too often. Staying at least two or three years shows employers that you're reliable, and it gives you time to make a real contribution. Later in your career, staying longer with one company can bring stability and leadership opportunities."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good vacuum cleaner. You found the vacuum below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧹",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🐈",
+      "x": 78.0,
+      "y": 60.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the appliance store, and I found a vacuum cleaner that I think would be perfect for your apartment. It's a cordless stick vacuum, so you won't have to plug it in or deal with a long cord. It's very light, only about two and a half kilograms, so it's easy to carry around and even use on stairs. It's purple and grey. The battery lasts about forty minutes, which is enough for your whole apartment. The best part is that it has a special brush for pet hair, which is great because your cat sheds so much. It also comes with a small handheld attachment for cleaning the sofa and your car. You can empty the dust container with one button, without touching the dirt. It also has a washable filter. It's three hundred and twenty dollars, but it's twenty-five percent off this week. What do you think?"
+  }
+ }
+}

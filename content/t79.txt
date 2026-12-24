@@ -1,0 +1,289 @@
+@title Practice Test 79
+@speakers Narrator:N Receptionist:F Ray:M Eva:F Joel:M Guide:M Reporter:F Pia:F Theo:M Uma:F Host:F Carl:M Dana:F
+
+== L1
+#ctx You will hear a conversation between a man and a receptionist at a hair salon.
+#sec
+Receptionist: Good afternoon, Style Studio. How can I help you?
+Ray: Hi, I'd like to book a haircut for myself and my son.
+Receptionist: Sure. How old is your son?
+Ray: He's nine. He's a bit nervous about haircuts, actually. Last time, he cried because the clippers were too loud.
+Receptionist: That happens a lot with kids. One of our stylists, Megan, is great with nervous children. She uses scissors instead of clippers if they prefer, and she lets them watch a show on a tablet during the cut.
+Ray: That sounds perfect. When is she available?
+Receptionist: Megan has an opening this Saturday at ten thirty. Would you like your appointment at the same time with another stylist?
+#q Who does the man want to book haircuts for? | Himself and his son | His wife and daughter | His son only | His whole family
+#q! Why is the son nervous about haircuts? | The clippers were too loud last time. | He doesn't like his hair short. | He is afraid of the stylist. | He doesn't like waiting.
+#q What does Megan do for nervous children? | Uses scissors and lets them watch a show | Gives them candy | Lets parents cut their hair | Plays music loudly
+#sec
+Ray: Yes, please. That way we'll be done together.
+Receptionist: Great. Jason is available at ten thirty too. A men's cut is thirty-five dollars, and a children's cut is twenty-two dollars.
+Ray: That's fine. Is there parking nearby?
+Receptionist: There's free two-hour parking behind the building. Just enter from Maple Street.
+Ray: Perfect. What if we need to cancel?
+Receptionist: Please let us know at least twenty-four hours in advance. Otherwise, there's a fifteen-dollar late cancellation fee.
+#q How much is a children's cut? | Twenty-two dollars | Thirty-five dollars | Fifteen dollars | Twenty-five dollars
+#q Where is the free parking? | Behind the building | In front of the salon | Across the street | On Main Street
+#q What is the late cancellation fee? | Fifteen dollars | Twenty-two dollars | Thirty-five dollars | Ten dollars
+#sec
+Receptionist: Can I have a phone number for the booking?
+Ray: Sure, it's 604-555-0147.
+Receptionist: Thanks. You'll get a reminder text the day before.
+#q When is the appointment? | Saturday at ten thirty | Friday at three | Sunday at noon | Saturday at two
+#q When will the man get a reminder? | The day before | One hour before | One week before | The same morning
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Eva: Joel, are you going to the company's holiday party next Friday?
+Joel: I'm not sure. I don't really know many people outside our team.
+Eva: That's exactly why you should go! It's a great way to meet people from other departments.
+Joel: I guess. But I'm not very good at small talk.
+Eva: You could ask people about their holiday plans. Everyone likes talking about that.
+Joel: That's a good idea. What's the dress code?
+Eva: The email said business casual. Not too formal.
+Joel: Okay. And is it at the office?
+Eva: No, it's at the Lakeview Hotel downtown. There's dinner and a band, and they're giving out awards for the best team projects.
+Joel: Oh, our team might win something for the website project.
+Eva: Exactly! All the more reason to go. We could take the train together after work.
+Joel: Okay, you've convinced me. I'll go.
+#q Why is Joel unsure about going to the party? | He doesn't know many people outside his team. | He has other plans. | He doesn't like parties. | He has to work late.
+#q! What does Eva suggest Joel talk about? | Holiday plans | Work projects | The weather | Sports
+#q What is the dress code? | Business casual | Formal | Casual | Costume
+#q Where is the party? | At the Lakeview Hotel downtown | At the office | At a restaurant | At Eva's house
+#q How will they get there? | By train together | By car | By taxi | By bus
+
+== L3
+#ctx You will hear a guide speaking at the start of a wine tour in the Okanagan Valley.
+Guide: Welcome, everyone, to our Okanagan Valley wine tour! I'm Pierre, and I'll be your guide for the day. The Okanagan is one of Canada's most famous wine regions, with more than two hundred wineries. The hot, dry summers and cool nights are perfect for growing grapes.
+Guide: Today, we'll visit four wineries. At each one, you'll taste three or four different wines and learn about how they're made. We'll also stop for lunch at a vineyard restaurant with a beautiful view of Okanagan Lake.
+Guide: A few reminders. Our bus will pick you up and drop you off at your hotel, so nobody needs to drive. Please drink plenty of water throughout the day. There are water bottles at the front of the bus.
+Guide: If you'd like to buy wine, most wineries can ship bottles to your home anywhere in Canada. That's easier than carrying them on a plane.
+Guide: Finally, one of the wineries we'll visit is famous for its ice wine, a sweet dessert wine made from grapes that freeze on the vine in winter. Canada is one of the world's largest producers of ice wine.
+#q How many wineries are in the Okanagan? | More than two hundred | About twenty | About fifty | More than one thousand
+#q! Why is the Okanagan good for growing grapes? | Hot, dry summers and cool nights | Lots of rain | Cold summers | Rich, wet soil
+#q How many wineries will the tour visit? | Four | Three | Two | Six
+#q Where will they have lunch? | At a vineyard restaurant with a lake view | At the hotel | On the bus | At a picnic area
+#q What can most wineries do for visitors? | Ship bottles to their home | Give free bottles | Offer discounts | Store wine for them
+#q How is ice wine made? | From grapes that freeze on the vine | From frozen apples | By adding ice to wine | From grapes picked in summer
+
+== L4
+#ctx You will hear a news report.
+Reporter: A city in Alberta has introduced a new program to help people experiencing homelessness by giving them free cell phones.
+Reporter: The program, launched by the City of Edmonton and a local telecommunications company, has provided more than five hundred phones with free service for one year.
+Reporter: Social workers say having a phone makes it much easier for people to find housing and jobs, stay in touch with doctors, and contact family members. Without a phone number, many people miss important calls from landlords or employers.
+Reporter: Early results show that about sixty percent of participants have found stable housing within six months, compared to about thirty percent before the program.
+Reporter: The city plans to expand the program and is asking residents to donate their old smartphones, which will be cleaned and given to people in need.
+#q What does the new program provide? | Free cell phones | Free housing | Free bus passes | Free meals
+#q How many phones have been provided? | More than five hundred | About fifty | About five thousand | About two hundred
+#q Why is having a phone important? | It helps people find housing and jobs. | It helps people play games. | It is required by law. | It keeps people safe at night.
+#q! What percentage of participants found stable housing within six months? | About sixty percent | About thirty percent | About ninety percent | About ten percent
+#q What is the city asking residents to do? | Donate their old smartphones | Volunteer at shelters | Pay higher taxes | Rent rooms
+
+== L5
+#ctx You will hear three friends discussing how to celebrate a friend's retirement.
+Pia: So, Mr. Harris, our old soccer coach, is retiring from teaching next month after thirty-five years!
+Theo: Wow, thirty-five years! He coached all of us when we were in high school. We have to do something special.
+Uma: Definitely. He's the reason I became a teacher myself. What does he like?
+Pia: He loves soccer, of course, and gardening. He's always talking about his tomatoes.
+Theo: What if we organized a friendly soccer game with all his former players? Then we could have a barbecue afterward.
+Uma: I love that idea! We could invite players from all the different years. There must be hundreds of them.
+Pia: That might be too many. Maybe we could post it on social media and see who's interested. We could limit it to fifty people.
+Theo: Good idea. And for a gift, maybe something for his garden? Like a nice wooden bench?
+Uma: That's perfect. He could sit in his garden and relax during his retirement.
+Pia: We could also make a memory book, with photos and messages from former players.
+Theo: I'll create a social media post and an online form for people to sign up.
+Uma: And I'll contact the school to book the soccer field for a Saturday.
+#q How long has Mr. Harris been teaching? | Thirty-five years | Twenty-five years | Fifteen years | Forty years
+#q What does Mr. Harris enjoy? | Soccer and gardening | Fishing and golf | Cooking and travel | Music and reading
+#q! What does Theo suggest? | A friendly soccer game and a barbecue | A dinner party | A trip | A surprise party at school
+#q How many people do they plan to limit the event to? | Fifty | Hundreds | Twenty | One hundred
+#q What gift do they choose? | A wooden garden bench | A soccer ball | A watch | Tomato plants
+#q What else will they make? | A memory book with photos and messages | A video | A trophy | A cake
+#q What will Theo create? | A social media post and an online sign-up form | A memory book | A poster | A menu
+#q What will Uma do? | Contact the school to book the field | Buy the bench | Make the memory book | Cook for the barbecue
+
+== L6
+#ctx You will hear a discussion on a radio program about whether homework should be banned in elementary school.
+Host: Some schools have decided to stop giving homework to elementary school students. Is this a good idea? I'm joined by Carl Jensen, an elementary school principal, and Dana Morris, a parent of two young children.
+Carl: At our school, we eliminated homework for students in kindergarten to Grade 4 last year. Research shows that homework has very little effect on learning for young children. Instead, we encourage families to read together every evening, play outside, and spend quality time together.
+Dana: I understand the reasoning, but I actually like homework. It helps me see what my children are learning in class and where they might need extra help.
+Carl: That's a good point. To keep parents informed, our teachers now send a weekly email explaining what the class is learning and suggesting fun activities families can do together.
+Dana: That sounds helpful. But I also worry that without homework, children won't develop good study habits for later grades.
+Carl: Students start getting small amounts of homework in Grade 5, so they still develop those habits before high school. And young children can build responsibility in other ways, like doing chores at home.
+Dana: I suppose that makes sense. My kids are so tired after school that homework often becomes a fight anyway.
+Carl: That's exactly what many parents told us. Since the change, families say evenings are much less stressful.
+#q Which grades no longer receive homework at Carl's school? | Kindergarten to Grade 4 | All grades | Grades 5 to 8 | Grade 1 only
+#q What does research show about homework for young children? | It has very little effect on learning. | It greatly improves grades. | It causes stress for teachers. | It improves sleep.
+#q! Why does Dana like homework? | It helps her see what her children are learning. | It keeps her children busy. | Her children enjoy it. | It improves their grades.
+#q How do teachers keep parents informed now? | A weekly email | Daily phone calls | Monthly meetings | Report cards only
+#q When do students start getting homework? | In Grade 5 | In Grade 1 | In high school | In kindergarten
+#q What do families say has happened since the change? | Evenings are much less stressful. | Children have lower grades. | Children watch more TV. | Parents are more worried.
+
+== R1
+#passage
+Dear Library Patron,
+We are excited to announce a new service at all branches of the Northview Public Library: the Library of Things! Starting March 1, library members will be able to borrow useful items, not just books.
+The collection includes tools, such as drills and stud finders; kitchen equipment, such as bread makers and ice cream machines; outdoor gear, such as tents and snowshoes; and technology, such as laptops, Wi-Fi hotspots, and digital cameras.
+Most items can be borrowed for one week and cannot be renewed, so that other members have a chance to use them. Laptops and Wi-Fi hotspots can be borrowed for two weeks. Members can place holds on items through our website or app.
+Members must be at least eighteen years old to borrow items from the Library of Things, and they must have a library card in good standing with no overdue fines.
+Items must be returned clean and in the same condition. Late fees are $2 per day, and members will be charged for the full replacement cost if an item is lost or damaged.
+If you have items you no longer use that might be useful for others, you can donate them to the Library of Things. Please contact your local branch first to check if the item is needed.
+Northview Public Library
+#q What is the main purpose of the letter? | To announce a new service for borrowing items | To announce new library hours | To ask for book donations | To close some branches
+#q Which item can be borrowed for two weeks? | Laptops | Drills | Tents | Bread makers
+#q Why can't most items be renewed? | So other members have a chance to use them | Because they are expensive | Because they break easily | Because the library is closing
+#q What is required to borrow items? | Being at least eighteen with a card in good standing | Paying a deposit | Living in the city for one year | Taking a training course
+#q How much are late fees? | $2 per day | $5 per day | $1 per week | No late fees
+#q What should people do before donating an item? | Contact their local branch | Clean it | Bring a receipt | Fill out an online form
+#resp
+Dear Northview Public Library,
+I think the Library of Things is a [7] idea. I just moved into a house, and I need to hang some shelves, but I don't want to [8] a drill that I'll only use a few times.
+I'd like to place a hold on a drill and a stud finder. However, I'm a little [9] that I might not finish my project in one week, because I work long hours. Is it possible to [10] the drill if no one else is waiting for it?
+Also, I have a camping stove and a sleeping bag that I no longer use. They are in excellent condition. Would you be interested in [11] them?
+Thank you,
+Lucas Martin
+#b 7 | wonderful | terrible | strange | boring
+#b 8 | buy | borrow | return | lose
+#b 9 | worried | happy | angry | sure
+#b 10 | keep | sell | break | clean
+#b 11 | receiving | buying | selling | repairing
+
+== R2
+#diagram
+<div class="dg"><h3>Pacific Spa — Treatment Menu</h3>
+<table><tr><th>Treatment</th><th>Length</th><th>Price</th><th>Notes</th></tr>
+<tr><td>Relaxation massage</td><td>60 min</td><td>$120</td><td>Most popular</td></tr>
+<tr><td>Deep tissue massage</td><td>60 min</td><td>$140</td><td>For muscle pain</td></tr>
+<tr><td>Facial</td><td>45 min</td><td>$95</td><td>Includes skin analysis</td></tr>
+<tr><td>Couples massage</td><td>60 min</td><td>$250</td><td>Side by side</td></tr>
+</table><p>Tuesday special: 20% off all facials. Free access to the steam room with any treatment.<br>Gift cards available. Cancel 24 hours ahead or pay 50% of the treatment price.</p></div>
+#email
+Hi Lauren,
+For your birthday, I'd like to take you to Pacific Spa! I'm thinking of the [1] massage, so we can enjoy it together side by side.
+It costs [2] for both of us.
+With any treatment, we also get free access to the [3].
+If you'd prefer a facial, we should go on a [4], because facials are 20% off that day.
+If we need to cancel, we must do it 24 hours ahead, or we'll pay [5] of the price.
+Love,
+Megan
+#b 1 | couples | relaxation | deep tissue | facial
+#b 2 | $250 | $120 | $140 | $95
+#b 3 | steam room | pool | gym | restaurant
+#b 4 | Tuesday | Monday | weekend | Friday
+#b 5 | 50% | 20% | 100% | 25%
+#q Which treatment is best for muscle pain? | Deep tissue massage | Relaxation massage | Facial | Couples massage
+#q How long is a facial? | 45 minutes | 60 minutes | 30 minutes | 90 minutes
+#q What does the facial include? | Skin analysis | A massage | Steam room only | A gift card
+
+== R3
+#passage
+A. The Bay of Fundy, located between New Brunswick and Nova Scotia, has the highest tides in the world. In some places, the difference between high and low tide can reach sixteen metres, about the height of a five-storey building.
+B. These extreme tides are caused by the shape of the bay. The bay is long and narrow, and it gets shallower toward its end. As water flows in, it is pushed higher and higher, similar to water sloshing in a bathtub.
+C. At low tide, visitors can walk on the ocean floor at places like the Hopewell Rocks, where giant rock formations shaped like flowerpots stand on the beach. A few hours later, the same rocks are surrounded by water, and visitors can explore them by kayak.
+D. The tides also bring huge amounts of nutrients into the bay, attracting many whales, including the rare North Atlantic right whale. In summer, whale-watching tours are one of the region's most popular activities.
+#s Visitors can walk on the ocean floor at low tide. | C
+#s The tides attract many whales. | D
+#s The bay has the highest tides in the world. | A
+#s The bay's shape causes extreme tides. | B
+#s The tide difference can reach sixteen metres. | A
+#s The bay gets shallower toward its end. | B
+#s Rocks can be explored by kayak at high tide. | C
+#s Whale-watching tours are popular in summer. | D
+#s The bay freezes completely every winter. | E
+
+== R4
+#passage
+The Benefits of Learning a Musical Instrument
+Many parents sign their children up for music lessons, hoping they will develop a lifelong love of music. But research suggests that learning to play an instrument offers benefits that go far beyond music itself.
+Studies have found that children who learn an instrument often show improvements in memory, attention, and language skills. Reading music and coordinating both hands at the same time exercises many different parts of the brain. Some research also suggests that music training may help with math skills, because music involves counting, patterns, and fractions.
+Learning an instrument also teaches discipline and patience. Progress requires regular practice over months and years, and students learn that hard work leads to improvement. Performing in front of others can also build confidence.
+However, music lessons can be expensive, and not every child enjoys them. Forcing a child to continue lessons they dislike may cause stress and lead them to stop playing completely later.
+"The key is to let children choose an instrument they're excited about," says music teacher Laura Bennett. "When children enjoy the music they're playing, practice doesn't feel like a chore."
+#q What benefits have studies found for children who learn an instrument? | Improvements in memory, attention, and language skills | Better physical fitness | Higher income | Better eyesight
+#q Why might music help with math? | Music involves counting, patterns, and fractions. | Music teachers also teach math. | Students practise math songs. | Instruments use numbers.
+#q What does learning an instrument teach? | Discipline and patience | Cooking skills | Driving skills | Computer skills
+#q What is one problem mentioned? | Music lessons can be expensive. | Instruments are dangerous. | Lessons are too short. | Children practise too much.
+#q What does Laura Bennett recommend? | Letting children choose an instrument they're excited about | Starting lessons as early as possible | Choosing the cheapest instrument | Practising for hours every day
+#comment
+When I was a child, my parents made me take piano lessons, but I [6] every minute of practice. I finally quit when I was eleven. Then, at fifteen, I [7] my friend's guitar and fell in love with it. Nobody had to tell me to practise. I played for hours every day because I [8] it. Now I'm thirty, and I still play guitar in a small band on weekends. I [9] with Laura Bennett completely. The most important thing is that children [10] the instrument they're learning.
+#b 6 | hated | loved | enjoyed | missed
+#b 7 | tried | sold | broke | lost
+#b 8 | enjoyed | avoided | feared | ignored
+#b 9 | agree | argue | disagree | compete
+#b 10 | enjoy | sell | break | avoid
+
+== W1
+#title Feedback on a Hotel Stay
+#info You recently stayed at a hotel for a family vacation. Some parts of your stay were excellent, but there were also some problems.
+#task Write an email to the hotel manager in about 150-200 words. Your email should do the following things:
+#point Give details about your stay.
+#point Describe what you enjoyed.
+#point Describe the problems and suggest improvements.
+#sample
+Dear Hotel Manager,
+I am writing to share some feedback about my family's recent stay at the Seaside Resort. We stayed in a family suite, room 512, from July 10 to July 15, and our reservation number was SR-48291.
+Overall, we enjoyed our vacation. The location was beautiful, and our room had an amazing view of the ocean. The staff at the front desk were very friendly and helpful, especially a young man named Kevin, who recommended a wonderful local restaurant. My children also loved the pool and the kids' club activities.
+However, there were a few problems. First, the air conditioning in our room did not work properly, and it was very hot at night. We reported it twice, but it was never fixed. Second, the breakfast buffet was very crowded every morning, and we often had to wait twenty minutes for a table. Finally, the hotel's Wi-Fi was very slow in our room.
+I would suggest that the hotel respond more quickly to maintenance requests and consider extending breakfast hours to reduce crowding. Despite these problems, we would consider staying with you again.
+Sincerely,
+Laura Martinez
+== W2
+#title Improving Public Transportation
+#info Your city wants to improve public transportation. Residents are asked to choose between two options.
+#optA Add more buses to existing routes so buses come more often.
+#optB Create new bus routes to areas of the city that currently have no service.
+#sample
+I would choose Option B, creating new bus routes to areas without service.
+My main reason is fairness. Right now, several neighbourhoods in our city, especially new developments on the edge of the city, have no bus service at all. People who live there and don't have a car, such as seniors, students and low-income families, have no way to get to work, school or medical appointments without paying for expensive taxis. Everyone in the city pays taxes, so everyone deserves access to public transportation.
+Second, new routes would encourage more people to use transit instead of driving, which would reduce traffic and pollution. Many residents in these areas say they would gladly take the bus if it were available.
+I understand that more frequent buses on existing routes would make transit more convenient for current riders, and long waits can be frustrating. However, people who already have bus service can still get where they need to go, even if they have to wait a little longer. For people with no service at all, the need is much more urgent. For these reasons, I believe creating new bus routes is the better choice.
+
+== S1
+#text A friend of yours wants to become a better public speaker. Give your friend some advice.
+#sample
+That's a great goal! Public speaking is a skill that anyone can improve with practice. Here's some advice. First, prepare well. Know your topic and organize your ideas into a clear beginning, middle and end. Second, practise out loud many times, not just in your head. Try practising in front of a mirror or recording yourself on your phone, so you can see your body language and hear your voice. Third, don't try to memorize every word. Instead, use short notes with key points, so you sound more natural. Fourth, make eye contact with your audience and speak slowly. When people are nervous, they often talk too fast. Fifth, consider joining a group like Toastmasters, where you can practise speaking regularly in a supportive environment. And finally, remember that it's normal to feel nervous. Take a few deep breaths before you start, and focus on your message.
+== S2
+#text Talk about a time when you learned something important from a child. Describe what happened.
+#sample
+I learned an important lesson from my six-year-old niece, Lily, last summer. We were at the beach, and she was trying to build a big sandcastle. Every time she finished a tower, a wave came and destroyed it. I expected her to get upset and cry, but instead, she just laughed and started building again, a little farther from the water. After the third time, I asked her if she was frustrated. She looked at me and said, "No, it's fun to build it again. Maybe the next one will be even better." Her answer really surprised me. At that time, I was feeling very stressed because a project at work had failed, and I was thinking about giving up. Lily reminded me that failure is part of the process, and that each attempt is a chance to do better. Now I think about her sandcastle whenever I face a setback.
+== S3
+#scene bg=kitchen
+👩‍🍳 30 50 50
+🥧 50 60 34
+🍎 70 70 26
+👵 70 50 46
+🧑 20 70 36
+#sample
+This picture shows a family baking together in the kitchen. On the left side, there's a woman wearing a chef's hat, and on the right side, there's an older woman, probably a grandmother, who seems to be helping or giving advice. In the middle, there's a pie, and on the right, there are some apples, so they're probably making an apple pie. In the bottom left corner, there's a young person, maybe a grandchild, watching them. Overall, it looks like a warm family moment. I imagine the grandmother is sharing a family recipe that's been passed down for generations, and they'll all enjoy the pie together later.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🚲 40 60 40
+🚪 70 50 40
+🚗 70 70 50
+👨 80 46 40
+#sample
+In this picture, a cyclist is riding along the side of the street, next to some parked cars. On the right, a man is sitting in a parked car and is about to open the car door without looking behind him. I think the man will open the door suddenly, right in front of the cyclist. The cyclist might not have time to stop and could crash into the door. Hopefully, the cyclist will brake quickly or swerve to avoid it. If there's a collision, the cyclist might fall and get hurt. The man will probably get out of the car to help and apologize. They might need to call an ambulance if the injury is serious. This kind of accident is called "dooring," and it's why drivers should always check their mirrors before opening their doors.
+== S5
+#scenario Your apartment building is deciding how to spend money from the maintenance budget. Two options have been suggested. Choose the one you prefer.
+#a New Laundry Machines | Replace the old washers and dryers with new energy-efficient ones.
+#b Security Cameras | Install cameras at the entrances and in the parking garage.
+#persuade Your neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why security cameras might seem important, but I think new laundry machines would be a better use of the budget. First, everyone in the building uses the laundry room every week, so new machines would benefit all residents directly. Right now, two of the four washers are often broken, and we usually have to wait a long time or come back later. Some people even go to a laundromat down the street, which costs extra money and time. Second, the new machines would be energy-efficient, which means they would use less water and electricity. This would save the building money on utility bills over time, and that money could be used for other improvements later. Third, our building has had very few security problems. We already have locked doors and a buzzer system. If security becomes a bigger concern in the future, we can install cameras then.
+== S6
+#situation A good friend has asked you to be a business partner in a new restaurant they want to open. You have some savings, but you are not sure it's a good investment.
+#a Talk to your friend about your concerns.
+#b Talk to a financial advisor about the investment.
+#sample
+Hey, Daniel. Thanks for asking me to be your business partner. I'm really honoured that you trust me, and I know how much you've always dreamed of opening a restaurant. You're an amazing cook, and I'm sure people would love your food. But before I make a decision, I want to be honest about my concerns. Restaurants can be risky businesses, and many close within the first few years. The money I have saved is for a down payment on a home, so I need to be careful. Could you share your business plan with me? I'd like to understand the costs, how much money you expect to make, and how long it would take to become profitable. I'd also like to talk to a financial advisor before I decide. Whatever happens, I want to support you, even if I don't invest. I could help with marketing or setting up your website.
+== S7
+#q Some people think that children should learn to use computers at a very young age. Others think they should wait until they are older. What is your opinion? Explain your reasons.
+#sample
+In my opinion, children should learn basic computer skills from a young age, but screen time should be limited and supervised. My first reason is that technology is part of almost every aspect of modern life. Children will need computer skills for school, work and everyday tasks. Learning early helps them become comfortable and confident with technology. Second, there are many excellent educational programs and games that can help young children learn to read, count and solve problems in a fun way. However, I also believe that too much screen time can be harmful. Young children need plenty of time to play outside, use their imagination and interact with other people face to face. Too much time on screens can affect their sleep, attention and physical health. So I think the best approach is to introduce computers gradually, with clear limits and educational content, while making sure children still have plenty of time for other activities.
+== S8
+#text Your friend wants to buy a new coffee table for their living room. You found the table below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🪵 46 50 80
+📚 78 40 26
+#sample
+Hi! I'm at the furniture store, and I found a coffee table that I think would look great in your living room. It's made of light oak wood, which would match your bookshelf perfectly. It's rectangular, about one metre long and half a metre wide, so it's not too big for your space. The best feature is that the top lifts up, so you can raise it to the height of a dining table. That means you could eat dinner or use your laptop while sitting on the sofa. Inside, there's a hidden storage compartment where you could keep magazines, remote controls or blankets. It also has a lower shelf underneath for books or baskets. The corners are rounded, which is safer for your little boy. It's two hundred and sixty dollars, but there's free delivery this weekend. What do you think?

@@ -1,0 +1,286 @@
+@title Practice Test 76
+@speakers Narrator:N Banker:F Moses:M Clara:F Owen:M Guide:F Reporter:M Rosa:F Liam:M Ada:F Host:M Fiona:F Raymond:M
+
+== L1
+#ctx You will hear a conversation between a man and a banker about a car loan.
+#sec
+Banker: Hi, Moses. Have a seat. You mentioned you're interested in a car loan?
+Moses: Yes. I found a used SUV for twenty-two thousand dollars. I have about five thousand saved for a down payment.
+Banker: That's a good start. So you'd need to borrow about seventeen thousand. How long would you like to take to pay it back?
+Moses: I'm not sure. What do you recommend?
+Banker: Most people choose between four and six years. A shorter loan means higher monthly payments but less interest overall. For a used car, I'd suggest five years at most, so you're not still paying when the car needs major repairs.
+Moses: That makes sense. What would five years look like?
+#q How much does the SUV cost? | Twenty-two thousand dollars | Seventeen thousand dollars | Five thousand dollars | Twenty-seven thousand dollars
+#q How much does the man need to borrow? | About seventeen thousand dollars | About twenty-two thousand dollars | About five thousand dollars | About twelve thousand dollars
+#q! Why does the banker suggest five years at most for a used car? | So he's not still paying when the car needs major repairs | Because interest rates will rise | Because the bank requires it | Because used cars are cheap
+#sec
+Banker: With your credit score, our rate would be about seven percent. Over five years, your monthly payment would be around three hundred and thirty-seven dollars.
+Moses: That's manageable. Is there a penalty if I pay it off early?
+Banker: No. You can make extra payments any time without a penalty. That would reduce the interest you pay.
+Moses: Great. My bonus comes in December, so I could make a bigger payment then.
+Banker: Perfect. Before we finalize anything, I'd strongly recommend getting the car inspected by an independent mechanic.
+#q What would the monthly payment be? | Around three hundred and thirty-seven dollars | Around seven hundred dollars | Around two hundred dollars | Around five hundred dollars
+#q Is there a penalty for paying off the loan early? | No | Yes, a large fee | Only in the first year | Only for used cars
+#q When does the man expect a bonus? | In December | In June | Next month | At the end of the loan
+#sec
+Moses: The dealer offered a free inspection. Isn't that enough?
+Banker: An independent mechanic has no reason to hide problems. It's usually about one hundred and fifty dollars, and it's worth it.
+Moses: You're right. I'll book one this week.
+#q What does the banker recommend before finalizing? | An inspection by an independent mechanic | Buying a new car | Getting insurance first | Waiting six months
+#q Why does the banker prefer an independent mechanic? | They have no reason to hide problems. | They are cheaper. | They are faster. | They work at the bank.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Clara: Owen, I've been thinking about getting solar panels for my house.
+Owen: Interesting! Have you looked into the costs?
+Clara: A company gave me a quote of about eighteen thousand dollars for my roof.
+Owen: That's a lot of money up front. How long would it take to pay for itself?
+Clara: They said around twelve to fifteen years, based on my current electricity bills.
+Owen: Hmm. Are you planning to stay in the house that long?
+Clara: Probably. We just renovated the kitchen, and we love the neighbourhood.
+Owen: Then it could make sense. Have you checked for government rebates? Some provinces offer grants or low-interest loans for solar.
+Clara: I saw something about a federal loan with no interest. I need to read more about it.
+Owen: Also, get at least two more quotes. Prices can vary a lot between companies.
+Clara: Good advice. And I should check the condition of my roof first. If it needs replacing in a few years, I should do that before installing panels.
+#q What is Clara thinking about getting? | Solar panels | A new roof | A heat pump | An electric car
+#q How much was the quote? | About eighteen thousand dollars | About eight thousand dollars | About twelve thousand dollars | About fifteen thousand dollars
+#q! How long would the panels take to pay for themselves? | About twelve to fifteen years | About five years | About twenty-five years | About two years
+#q What did Clara see about government support? | A federal loan with no interest | A free installation program | A tax on solar panels | A ban on rooftop panels
+#q Why should Clara check her roof first? | If it needs replacing soon, she should do that before installing panels. | Solar panels are too heavy. | Her insurance requires it. | The company asked her to.
+
+== L3
+#ctx You will hear a guide speaking at the start of a tour of a historic site.
+Guide: Good morning, everyone, and welcome to Fort Langley National Historic Site. I'm Emily, and I'll be your guide today. Fort Langley was built in 1827 by the Hudson's Bay Company as a fur-trading post, and it's often called the birthplace of British Columbia, because the colony of British Columbia was officially declared here in 1858.
+Guide: Our tour will last about one hour. We'll start in the storehouse, which is the only original building still standing from the 1840s. Then we'll visit the blacksmith's shop, where you'll see a live demonstration of how tools and nails were made.
+Guide: Later, you can try your hand at panning for gold, just like the miners did during the Fraser River Gold Rush. If you find any gold flakes, you can keep them in a small bottle!
+Guide: Please don't touch the artifacts in the storehouse, as many of them are fragile and very old.
+Guide: The site also has a café that serves traditional bannock, a type of bread that was an important food for fur traders and Indigenous peoples.
+#q When was Fort Langley built? | In 1827 | In 1858 | In 1840 | In 1900
+#q! Why is Fort Langley called the birthplace of British Columbia? | The colony was officially declared there. | The first premier was born there. | It was the first city in BC. | The first school was built there.
+#q How long will the tour last? | About one hour | About three hours | About thirty minutes | All day
+#q What is special about the storehouse? | It is the only original building still standing. | It is the newest building. | It is a museum shop. | It was rebuilt last year.
+#q What can visitors do if they find gold flakes? | Keep them in a small bottle | Sell them | Give them to the guide | Take a photo
+#q What does the café serve? | Traditional bannock | Fish and chips | Maple pie | Pancakes
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new survey has found that more Canadians are choosing to work past the age of sixty-five.
+Reporter: According to the survey of two thousand Canadians aged fifty-five and older, about forty percent say they plan to continue working, at least part-time, after sixty-five. Ten years ago, that number was only about twenty-five percent.
+Reporter: The most common reason given was financial. Many people said they need extra income because of the rising cost of living and concerns that their savings won't last. However, nearly a third said they want to keep working because they enjoy their jobs and want to stay active and connected.
+Reporter: Employers are also showing more interest in hiring older workers, especially in industries facing labour shortages, such as health care and retail.
+Reporter: Experts say flexible schedules and part-time options are key to helping older workers stay in the workforce.
+#q What has the survey found? | More Canadians plan to work past sixty-five. | Fewer Canadians are working. | Most people retire at fifty-five. | Older workers are losing jobs.
+#q! What percentage of people plan to keep working after sixty-five? | About forty percent | About twenty-five percent | About ten percent | About seventy percent
+#q What was the most common reason? | Financial reasons | Boredom | Family pressure | Health
+#q Which industries are especially interested in older workers? | Health care and retail | Technology and finance | Construction and mining | Education and law
+#q What do experts say is key? | Flexible schedules and part-time options | Higher salaries | Early retirement | Training programs
+
+== L5
+#ctx You will hear three neighbours discussing a new neighbourhood tool library.
+Rosa: Did you hear? The community centre wants to start a tool library in our neighbourhood.
+Liam: A tool library? Like a regular library, but for tools?
+Rosa: Exactly. Members can borrow things like drills, ladders, lawnmowers, and even pressure washers for a week at a time.
+Ada: That's a great idea. I bought a drill last year just to hang a few pictures, and I've barely used it since.
+Liam: Me too. Most of us only need certain tools once or twice a year. How much would it cost?
+Rosa: They're thinking about a membership fee of forty dollars a year. Low-income residents could join for free.
+Ada: That's very reasonable. Where would they get the tools?
+Rosa: Mostly from donations. They're asking people to donate tools they don't use anymore. A hardware store has also offered to donate some new tools.
+Liam: I have a lot of my dad's old tools in my garage. They're in good condition. I could donate some.
+Ada: They'll also need volunteers to check tools in and out and do basic repairs.
+Rosa: I'd love to volunteer on Saturday mornings. I'll sign up at the community centre this week.
+Liam: And I'll bring my tools there next weekend.
+#q What is a tool library? | A place where members can borrow tools | A shop that sells tools | A class about using tools | A storage space for tools
+#q How long can members borrow tools? | A week at a time | One day | One month | As long as they want
+#q! Why does Ada like the idea? | She bought a drill and has barely used it. | She needs tools for her job. | She doesn't have a car. | She likes building furniture.
+#q How much would a yearly membership cost? | Forty dollars | Four dollars | Four hundred dollars | It's free for everyone
+#q Who could join for free? | Low-income residents | Seniors | Children | Volunteers
+#q Where will most of the tools come from? | Donations | The city budget | A grant | A loan
+#q What will Liam donate? | His dad's old tools | Money | A lawnmower | A ladder only
+#q When does Rosa want to volunteer? | Saturday mornings | Weekday evenings | Sundays | Every day
+
+== L6
+#ctx You will hear a discussion on a radio program about whether cities should ban gas-powered vehicles from downtown areas.
+Host: Some cities in Europe have announced plans to ban gas and diesel vehicles from their downtown areas. Should Canadian cities do the same? I'm joined by Fiona Grant, an urban planner, and Raymond Lee, who runs a delivery company.
+Fiona: Banning gas-powered vehicles from downtown would dramatically improve air quality and reduce noise. Cities like Oslo have already done this, and their downtown areas are now quieter, healthier, and more pleasant for walking and shopping.
+Raymond: I understand the environmental benefits, but for businesses like mine, it would be a huge challenge. Most of our delivery vans run on diesel. Replacing our whole fleet with electric vans would cost hundreds of thousands of dollars.
+Fiona: That's a fair concern, which is why any ban should be introduced gradually, over several years, with financial help for small businesses to switch to electric vehicles.
+Raymond: Financial help would certainly make a difference. But there's also the charging problem. Electric vans need many charging stations, and there aren't enough in our city yet.
+Fiona: That's true. Cities need to invest in charging infrastructure before introducing a ban. Some cities also allow exceptions for deliveries during certain hours.
+Raymond: Delivery exceptions would help a lot, especially early in the morning, before traffic gets busy.
+Fiona: I think a careful plan, with input from businesses, could work for everyone.
+#q What would banning gas vehicles from downtown improve, according to Fiona? | Air quality and noise | Traffic speed | Parking availability | Public transit
+#q Which city does Fiona mention as an example? | Oslo | Paris | London | Tokyo
+#q! What is Raymond's main concern? | Replacing his fleet with electric vans would be very expensive. | His customers would complain. | Electric vans are too slow. | He would lose drivers.
+#q What does Fiona suggest to help businesses? | Introducing the ban gradually with financial help | Exempting all businesses | Banning only private cars | Raising taxes
+#q What other problem does Raymond mention? | There aren't enough charging stations. | Electric vans can't carry heavy loads. | Drivers don't know how to drive them. | Batteries are dangerous.
+#q When would delivery exceptions be most helpful? | Early in the morning | Late at night | On weekends | At lunchtime
+
+== R1
+#passage
+Dear Parent or Guardian,
+We are pleased to inform you that your child has been accepted into the Junior Robotics Club at Lakeview Middle School. The club will meet every Tuesday and Thursday from 3:30 to 5:00 p.m. in Room 214, starting on October 7.
+In the club, students will work in small teams to design, build, and program robots using kits provided by the school. In March, teams will compete in the regional robotics competition, which will be held at the University of Northern Alberta.
+The club fee is $60 for the year, which covers materials and the competition registration. If the fee is a financial challenge for your family, please contact the school office confidentially. Financial support is available.
+Students who take the school bus home should know that the late bus leaves at 5:15 p.m. from the main entrance. Parents who pick up their children must sign them out at the front desk.
+Because space in the club is limited, students who miss more than three meetings without a valid reason may lose their place so another student can join.
+If you have any questions, please contact Mr. Daniel Ortiz, the club advisor.
+Lakeview Middle School
+#q What is the main purpose of the letter? | To inform parents about the Junior Robotics Club | To announce a school holiday | To ask for volunteers | To describe a new bus route
+#q When does the club meet? | Tuesdays and Thursdays from 3:30 to 5:00 p.m. | Every weekday after school | Mondays and Wednesdays | Saturdays
+#q What will happen in March? | Teams will compete in a regional competition. | The club will end. | There will be a parent meeting. | Students will visit a factory.
+#q What does the $60 fee cover? | Materials and competition registration | Bus transportation | Snacks | A trip
+#q When does the late bus leave? | At 5:15 p.m. | At 5:00 p.m. | At 3:30 p.m. | At 6:00 p.m.
+#q What may happen if a student misses more than three meetings? | They may lose their place. | They will pay a fee. | They will get a warning letter. | Nothing.
+#resp
+Dear Mr. Ortiz,
+My daughter, Ava, is very [7] to be accepted into the Junior Robotics Club. She has been interested in robots since she was little.
+I have one question. Ava takes swimming lessons every Thursday from 4:00 to 5:00 p.m., so she won't be able to [8] the Thursday meetings until December, when her lessons end. I know that missing meetings may [9] in losing her place. Would it be possible for her to attend only on Tuesdays until then?
+Also, I work as an engineer, and I would be happy to [10] the club if you need adult helpers. I could also help the teams [11] for the competition.
+Thank you,
+Helen Park
+#b 7 | excited | nervous | sorry | bored
+#b 8 | attend | cancel | teach | skip
+#b 9 | result | end | begin | stop
+#b 10 | volunteer for | complain about | pay for | leave
+#b 11 | prepare | pay | apply | wait
+
+== R2
+#diagram
+<div class="dg"><h3>Summit Indoor Climbing Gym — Prices</h3>
+<table><tr><th>Option</th><th>Adult</th><th>Youth (under 18)</th><th>Notes</th></tr>
+<tr><td>Day pass</td><td>$25</td><td>$18</td><td>Gear rental $10</td></tr>
+<tr><td>10-visit punch card</td><td>$210</td><td>$150</td><td>Valid 1 year</td></tr>
+<tr><td>Monthly membership</td><td>$95</td><td>$70</td><td>Includes yoga classes</td></tr>
+<tr><td>Intro to Climbing class</td><td>$60</td><td>$45</td><td>2 hours, gear included</td></tr>
+</table><p>First-time climbers must complete a 15-minute safety orientation (free). Children under 12 must be with an adult.<br>Open Mon–Fri 10 a.m.–10 p.m., Sat–Sun 9 a.m.–8 p.m.</p></div>
+#email
+Hi Mark,
+I'm taking my nephew, who is 14, to the climbing gym on Saturday. Since neither of us has climbed before, we'll do the [1] class.
+It costs $60 for me and [2] for him, and the gear is included.
+Before we start, we need to do a free [3] orientation.
+If we like it, I might buy the [4], which is $210 for 10 visits and is valid for a year.
+On Saturdays, the gym opens at [5], so we'll go early.
+Talk soon,
+Dan
+#b 1 | Intro to Climbing | day pass | monthly | punch card
+#b 2 | $45 | $18 | $60 | $70
+#b 3 | safety | yoga | climbing | free
+#b 4 | punch card | monthly membership | day pass | gear rental
+#b 5 | 9 a.m. | 10 a.m. | 8 a.m. | noon
+#q How much is gear rental with a day pass? | $10 | $25 | $18 | Free
+#q What does the monthly membership include? | Yoga classes | Free gear | Guest passes | Private lessons
+#q Who must be with an adult? | Children under 12 | All youth | First-time climbers | Everyone
+
+== R3
+#passage
+A. Maple syrup is not the only sweet product made from trees in Canada. Birch syrup, made from the sap of birch trees, is a growing specialty product, especially in Quebec, Ontario, and the Yukon. It has a darker colour and a stronger, slightly spicy flavour compared to maple syrup.
+B. Birch syrup is much more difficult to make than maple syrup. Birch sap contains less sugar, so producers must boil about one hundred litres of sap to make one litre of syrup, compared to about forty litres for maple syrup. This is one reason why birch syrup is more expensive.
+C. Birch trees are tapped in the spring, usually a few weeks after the maple season ends. The sap only flows for about three weeks, so producers must work quickly.
+D. Chefs have started using birch syrup in creative ways, such as in salad dressings, meat glazes, and desserts. Some producers also sell birch sap as a refreshing drink, which is popular in Northern Europe.
+#s Birch sap can be sold as a drink. | D
+#s Birch trees are tapped after the maple season. | C
+#s Birch syrup has a stronger, slightly spicy flavour. | A
+#s About one hundred litres of sap make one litre of syrup. | B
+#s Chefs use birch syrup in salad dressings. | D
+#s Birch sap contains less sugar. | B
+#s The sap only flows for about three weeks. | C
+#s Birch syrup is made in the Yukon. | A
+#s Birch syrup is cheaper than maple syrup. | E
+
+== R4
+#passage
+Should Children Learn to Cook at School?
+In many Canadian schools, home economics classes, where students learned to cook and sew, were removed from the curriculum decades ago. Now, some educators and health experts are calling for cooking classes to return.
+Supporters say cooking is an essential life skill. Many young adults leave home without knowing how to prepare simple, healthy meals, which leads them to rely on fast food and processed meals. Learning to cook at a young age can help students develop healthy eating habits that last a lifetime.
+Cooking classes can also teach other subjects in practical ways. Measuring ingredients involves math, understanding how food changes when heated involves science, and following recipes builds reading skills. Students can also learn about different cultures through their food.
+However, there are challenges. Many schools don't have kitchens, and building them is expensive. Teachers would also need training, and schools would need to handle food allergies carefully.
+"Cooking is one of the most practical things we can teach," says nutrition educator Sarah Kim. "Even a few lessons on preparing basic meals, like soups and stir-fries, can make a big difference in students' lives."
+#q What happened to home economics classes in many schools? | They were removed decades ago. | They became mandatory. | They moved online. | They became more popular.
+#q Why do supporters say cooking is essential? | Many young adults don't know how to prepare healthy meals. | It helps students get jobs in restaurants. | It is required for university. | It is easier than other subjects.
+#q How can cooking classes teach math? | By measuring ingredients | By counting money | By reading recipes | By heating food
+#q What is one challenge mentioned? | Many schools don't have kitchens. | Students don't like cooking. | Parents are against it. | It takes too long.
+#q What does Sarah Kim say? | Even a few lessons can make a big difference. | Every school must build a kitchen. | Cooking should replace math classes. | Only older students should cook.
+#comment
+When I was in Grade 8, our school started a weekly cooking class, and it's one of the most [6] things I learned in school. We learned to make simple dishes like pasta, omelettes, and vegetable soup. At first, I [7] almost everything, but our teacher was very patient. Now that I'm at university and living on my own, I cook most of my meals instead of [8] takeout. I save a lot of money, and I feel much [9]. I really hope more schools [10] cooking classes for all students.
+#b 6 | useful | boring | difficult | expensive
+#b 7 | burned | sold | loved | finished
+#b 8 | ordering | cooking | making | growing
+#b 9 | healthier | hungrier | busier | poorer
+#b 10 | offer | cancel | ban | ignore
+
+== W1
+#title Problems with a New Apartment
+#info You recently moved into a new apartment. Several things in the apartment are not working properly, and your landlord has not responded to your phone calls.
+#task Write an email to your landlord in about 150-200 words. Your email should do the following things:
+#point Explain when you moved in.
+#point Describe the problems.
+#point Say what you want your landlord to do.
+#sample
+Dear Mr. Kowalski,
+I am writing about several problems in my apartment, unit 3B at 450 Pine Street. I moved in on September 1, two weeks ago, and I have been trying to contact you by phone since September 4, but I have not received a reply.
+Since moving in, I have discovered several issues. First, the bathroom sink drains very slowly, and water sometimes stays in the sink for an hour. Second, the window in the bedroom does not close completely, so cold air comes in at night, and I am worried this will become a bigger problem when winter comes. Third, two burners on the stove do not work at all, which makes it very difficult to cook meals. When I viewed the apartment in August, you told me that everything was in good working condition.
+I would appreciate it if you could arrange for these problems to be repaired within the next week. I am available most weekday evenings and all day on Saturdays, so the repair person can come at any of those times. Please reply to this email or call me at 778-555-0192 to arrange a time.
+Thank you for your attention.
+Sincerely,
+Ana Ruiz
+== W2
+#title Encouraging Healthy Lifestyles
+#info Your city wants to encourage residents to live healthier lives. The city council is asking residents to choose between two options.
+#optA Offer free fitness classes in parks during the summer.
+#optB Give discounts on healthy food at local farmers' markets.
+#sample
+I would choose Option A, offering free fitness classes in parks during the summer.
+My main reason is that cost is one of the biggest barriers to exercise for many people. Gym memberships and fitness classes can cost more than a hundred dollars a month, which many families can't afford. Free classes in the park, such as yoga, Zumba, or boot camp, would allow everyone to exercise regardless of their income. Being outdoors in nature also improves mental health and reduces stress.
+Second, group classes are a great way to stay motivated and meet new people. Many people find it hard to exercise alone, but when they join a group, they're more likely to keep going and build a healthy habit. Free classes would also bring the community together.
+I understand that discounts on healthy food would also be helpful, because healthy eating is important. However, farmers' markets are only open on certain days and are not accessible to everyone, especially people who work on weekends. In contrast, fitness classes could be held at different times and in many parks across the city. For these reasons, I believe free fitness classes are the better choice.
+
+== S1
+#text A friend of yours wants to start a vegetable garden but has never gardened before. Give your friend some advice.
+#sample
+That's a great idea! Gardening is relaxing, and fresh vegetables taste amazing. Here's some advice for beginners. First, choose a sunny spot. Most vegetables need at least six hours of sunlight a day. Second, start small. A small garden bed or a few containers is enough for your first year, so you don't feel overwhelmed. Third, choose easy vegetables, like lettuce, radishes, zucchini, cherry tomatoes and herbs. These grow quickly and don't need much care. Fourth, use good soil. You can buy garden soil mixed with compost at a garden centre. Fifth, water regularly, especially during hot weather. It's better to water deeply a few times a week than a little bit every day. And finally, ask for advice at the garden centre or join a local gardening group. Experienced gardeners love to share tips, and they can help you solve problems.
+== S2
+#text Talk about a time when you were surprised by something. Describe what happened.
+#sample
+I was really surprised on my thirtieth birthday. I had just moved to a new city for work, and I didn't know many people yet. I thought I would spend my birthday alone, so I planned to just order pizza and watch a movie. That evening, my co-worker, Sophie, asked me to help her pick up something from her apartment after work. When we arrived and she opened the door, the lights turned on, and about fifteen people shouted, "Surprise!" There were people from my office, some neighbours I had only met a few times, and even my best friend from my hometown, who had flown in for the weekend. I was so shocked that I couldn't speak at first, and then I started laughing and crying at the same time. It made me realize that I had already built a support network in my new city.
+== S3
+#scene bg=park
+🎨 30 50 40
+🖼️ 50 40 40
+👩‍🎨 50 60 40
+👨 76 60 40
+🌳 88 30 50
+#sample
+This picture shows an outdoor art fair or a painting class in a park. In the middle, there's a woman who seems to be an artist, painting on a canvas on an easel. On the left side, there's a colour palette with paints. On the right side, there's a man who seems to be watching her paint, maybe a visitor or a student. There's a big tree in the top right corner, giving some shade. Overall, it looks like a calm and creative scene. I imagine the woman might be painting the landscape around her, and the man might be interested in buying her painting or learning from her.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=kitchen
+🎂 50 50 40
+👧 30 56 40
+🐶 70 66 30
+🕯️ 50 36 20
+#sample
+In this picture, there's a birthday cake with candles on the kitchen table. A little girl is standing near the table, and she seems very excited, maybe because it's her birthday. On the right side, there's a dog that's looking at the cake very closely. I think while the family is getting ready to sing "Happy Birthday," the dog will jump up and try to eat the cake. It might knock the cake off the table or put its face right in the frosting. The little girl will probably scream, either because she's upset or because she thinks it's funny. Her parents will rush over to pull the dog away. Hopefully, part of the cake will still be okay to eat. If not, they might have to go to the bakery to get a new one, or have ice cream instead.
+== S5
+#scenario Your company is choosing a new location for its office. Two options have been suggested. Choose the one you prefer.
+#a Downtown Office | Close to public transit, restaurants, and shops. Higher rent.
+#b Suburban Office | Free parking, larger space, and lower rent. Farther from transit.
+#persuade Your manager prefers the other option. Persuade your manager that your choice is better.
+#sample
+I understand why the suburban office is attractive, with free parking and lower rent, but I believe the downtown office would be better for our company. First, most of our employees take public transit, and many don't own cars. A suburban office would make their commute much longer and more expensive, and some might even leave the company. Downtown, they could easily take the SkyTrain or bus. Second, a downtown location would help us attract new talent. Young professionals prefer working in central areas with restaurants, cafés and shops nearby. Third, our clients often visit our office, and being downtown would make it easier for them to meet us and show that we're a successful company. The rent is higher, but we could save money by choosing a slightly smaller space and allowing some employees to work from home a few days a week. In the long run, I believe it's worth it.
+== S6
+#situation You recently lent a significant amount of money to a family member. They promised to pay it back within three months, but it has been six months, and they haven't mentioned it.
+#a Talk to your family member about the money.
+#b Talk to another family member for advice.
+#sample
+Hi, Kevin. Do you have a few minutes? I wanted to talk to you about something a little awkward. Six months ago, I lent you three thousand dollars to help with your car repairs, and you said you'd pay me back in three months. I know things might be difficult right now, and I'm not trying to pressure you. But I was planning to use that money for my own expenses, and I'd really appreciate it if we could make a plan. Maybe you could pay it back in smaller amounts, like three or four hundred dollars a month? That way, it won't be too hard for you, and I'll know when to expect it. I value our relationship a lot, and I don't want money to come between us. I just think it's better to talk about it openly. What do you think would work for you?
+== S7
+#q Some people think that it is better to live close to work, even if housing is more expensive. Others prefer cheaper housing farther away, even if it means a longer commute. Which do you prefer? Explain your reasons.
+#sample
+I prefer living close to work, even if housing is more expensive. My first reason is time. A long commute can take one or two hours a day, which adds up to many hours each week. I'd rather spend that time with my family, exercising or relaxing. Second, long commutes can be stressful and tiring, especially in heavy traffic or on crowded buses. When I lived far from work, I often arrived home exhausted and in a bad mood. Third, living close to work saves money on transportation, like gas, parking or transit passes, which can partly make up for the higher rent. However, I understand that for families who need more space, a cheaper home farther away might be the only option. In that case, it's helpful if they can work from home a few days a week. But for me, a short commute is worth paying more.
+== S8
+#text Your friend is looking for a new pillow because they have trouble sleeping. You found the pillow below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🛏️ 46 50 80
+😴 78 30 26
+#sample
+Hi, it's me! I'm at the home store, and I found a pillow that I think could help you sleep better. It's a memory foam pillow, and it has a special shape with a curved section that supports your neck. The salesperson said it's great for people who sleep on their back or their side, and since you mentioned neck pain, I think it would really help. The cover is soft and white, and it's made of bamboo fabric, which stays cool at night, so you won't get too hot. You can also remove the cover and wash it in the washing machine. The pillow has an adjustable height, because it comes with an extra foam layer that you can take out if it feels too high. It has a one-hundred-night trial, so you can return it if you don't like it. It's seventy-nine dollars. What do you think?
