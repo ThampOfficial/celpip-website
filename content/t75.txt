@@ -1,0 +1,288 @@
+@title Practice Test 75
+@speakers Narrator:N Clerk:F Arjun:M Holly:F Sean:M Leader:F Reporter:M Kim:F Will:M Emma:F Host:M Joanne:F Tom:M
+
+== L1
+#ctx You will hear a conversation between a man and a clerk at a post office.
+#sec
+Clerk: Good morning. How can I help you?
+Arjun: Hi. I'd like to send this package to my mother in India. It's a birthday present.
+Clerk: Sure. Let me weigh it. It's two point three kilograms. What's inside?
+Arjun: Some clothes, a scarf, and a box of maple cookies.
+Clerk: Okay. You'll need to fill out this customs form and list each item with its value. Food is allowed, as long as it's commercially packaged and sealed.
+Arjun: Yes, the cookies are still in their original box.
+Clerk: Great. Now, there are two options. Standard airmail takes about two to three weeks and costs fifty-two dollars. Express takes five to seven business days and costs ninety-eight dollars.
+#q Where is the man sending the package? | India | England | China | The United States
+#q! What does the clerk say about food? | It must be commercially packaged and sealed. | It is not allowed. | It must be declared as a gift only. | It must be frozen.
+#q How long does standard airmail take? | About two to three weeks | Five to seven business days | One month | Two days
+#sec
+Arjun: Her birthday is in twelve days. Will express get there on time?
+Clerk: It should, yes. Express also includes tracking and insurance up to one hundred dollars.
+Arjun: The total value of the items is about one hundred and fifty dollars. Can I buy extra insurance?
+Clerk: Yes, it's two dollars for every additional hundred dollars of coverage.
+Arjun: Okay, I'll do that. Will my mother have to pay anything when it arrives?
+Clerk: She might have to pay import duties. That depends on India's rules and the value of the package.
+#q Why does the man consider express? | His mother's birthday is in twelve days. | It is cheaper. | It is the only option. | The package is fragile.
+#q What does express include? | Tracking and insurance up to one hundred dollars | Free packaging | Delivery to the door in two days | A birthday card
+#q How much does extra insurance cost? | Two dollars for every additional hundred dollars | Ten dollars | Twenty percent of the value | It is free.
+#sec
+Arjun: Okay, I'll go with express. Do you sell boxes? This one is a bit damaged on the corner.
+Clerk: Yes, a medium box is four dollars and fifty cents. I'd recommend repacking it so nothing gets damaged.
+#q What might his mother have to pay? | Import duties | Shipping costs | A storage fee | Nothing
+#q Why does the clerk recommend a new box? | The current box is damaged on the corner. | The box is too small. | The box is too heavy. | The box isn't allowed.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Holly: Sean, I've decided to train for a half marathon in the spring.
+Sean: That's awesome! Have you done any running before?
+Holly: Just a few 5K runs. Twenty-one kilometres is a big step.
+Sean: You have plenty of time if the race is in May. Most training plans are about twelve to sixteen weeks.
+Holly: I downloaded a plan, but it says I should run four days a week. I'm not sure I have time with work.
+Sean: You could do three days of running and one day of cross-training, like cycling or swimming. That's easier on your body too.
+Holly: Good idea. What about running in winter? It's so dark and icy in the mornings.
+Sean: Get some ice grips for your shoes and a reflective vest. Or use a treadmill on the worst days.
+Holly: My gym has treadmills. I could do that.
+Sean: And join a running group. There's one that meets Saturday mornings at the community centre. Running with others makes long runs much easier.
+Holly: That's a great idea. I'll check it out this Saturday.
+#q What is Holly training for? | A half marathon | A full marathon | A triathlon | A 5K race
+#q What running experience does Holly have? | A few 5K runs | Several marathons | None | One half marathon
+#q! What does Sean suggest instead of four running days? | Three days of running and one day of cross-training | Running every day | Two days of running | Only running on weekends
+#q What does Sean suggest for icy mornings? | Ice grips and a reflective vest | Running at night | Not running in winter | Wearing heavy boots
+#q When does the running group meet? | Saturday mornings | Weekday evenings | Sunday afternoons | Every morning
+
+== L3
+#ctx You will hear a leader speaking at the start of a kayak tour.
+Leader: Good morning, everyone, and welcome to Deep Cove Kayak Tours! I'm Megan, and I'll be your guide this morning. We'll be paddling for about two and a half hours through Indian Arm, one of the most beautiful fjords near Vancouver.
+Leader: First, let's talk about safety. Everyone must wear a life jacket, and please keep it on the whole time we're on the water. Today, the water is about twelve degrees, which is cold enough to be dangerous if you fall in.
+Leader: You'll be paddling in two-person kayaks. The person in the back steers using the foot pedals, which control the rudder. The person in the front sets the paddling rhythm.
+Leader: Please stay close to the group. If you need to stop or need help, raise your paddle in the air, and I'll come to you.
+Leader: Along the way, keep an eye out for harbour seals. They often rest on the rocks. Please stay at least one hundred metres away, as getting too close can stress them.
+Leader: Halfway through, we'll stop on a small beach for a snack and a short break. There are no washrooms there, so use the ones at the shop before we leave.
+#q How long will the group paddle? | About two and a half hours | About one hour | About five hours | All day
+#q! Why must everyone keep their life jacket on? | The water is cold enough to be dangerous. | It is required by the shop. | The water is very deep. | There are strong waves.
+#q Who steers the kayak? | The person in the back | The person in the front | The guide | Both people equally
+#q What should people do if they need help? | Raise their paddle in the air | Shout loudly | Blow a whistle | Paddle back to shore
+#q How far should people stay from the seals? | At least one hundred metres | At least ten metres | At least one kilometre | At least fifty metres
+#q Why should people use the washrooms at the shop? | There are no washrooms at the beach stop. | The beach washrooms are closed. | The tour is long. | It's a rule.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A small town in Quebec has become the first in the province to ban single-use plastic water bottles in all public buildings.
+Reporter: Starting next month, city hall, the library, community centres, and sports arenas in the town of Saint-Lambert will no longer sell plastic water bottles. Instead, the town has installed thirty new water refill stations.
+Reporter: The mayor says the decision will reduce plastic waste by an estimated two hundred thousand bottles per year. Residents are encouraged to bring their own reusable bottles, and the town is giving away free stainless steel bottles to the first five hundred people who visit city hall.
+Reporter: Local businesses are not affected by the ban, but several cafés have already said they will offer discounts to customers who bring their own cups or bottles.
+Reporter: Environmental groups have praised the decision and hope other towns will follow.
+#q What has the town banned in public buildings? | Single-use plastic water bottles | Plastic bags | Coffee cups | Paper straws
+#q How many water refill stations have been installed? | Thirty | Three hundred | Thirteen | Five hundred
+#q! How many bottles will the ban save per year? | About two hundred thousand | About twenty thousand | About two million | About two thousand
+#q What is the town giving away? | Free stainless steel bottles | Free coffee | Discounts at cafés | Free bus passes
+#q How have some cafés responded? | They will offer discounts for reusable cups or bottles. | They will close. | They will raise prices. | They are against the ban.
+
+== L5
+#ctx You will hear three colleagues discussing a plan to make their office more environmentally friendly.
+Kim: Our company wants each team to suggest one way to make the office greener. Any ideas?
+Will: Well, the lights are on all night, even when nobody's here. We could ask for motion sensors that turn them off automatically.
+Emma: That's a good one. Lighting uses a lot of energy. I also notice people use disposable cups for coffee every day.
+Kim: We could ask everyone to bring their own mug, or the company could buy ceramic mugs for the kitchen.
+Will: Ceramic mugs would be easier. People forget to bring things from home.
+Emma: What about the printers? People still print a lot, and most of it goes straight into the recycling bin.
+Kim: The printers already print double-sided. But maybe we could require people to tap their ID card at the printer before it prints. That way, nothing prints by accident.
+Will: Smart. That stops all the forgotten printouts.
+Emma: So which one should we submit? We can only choose one.
+Kim: I think the motion sensors would save the most energy and money.
+Will: Agreed. It's also the easiest because nobody has to change their habits.
+Emma: Okay. I'll write the proposal and send it to the facilities team by Friday.
+#q What does the company want each team to suggest? | One way to make the office greener | A new team leader | A new product idea | A holiday party theme
+#q! What does Will suggest first? | Motion sensors to turn off lights | Solar panels | Working from home | Electric cars
+#q Why does Will prefer ceramic mugs from the company? | People forget to bring things from home. | They are cheaper. | They look better. | They keep coffee warm.
+#q What do the printers already do? | Print double-sided | Print only in black and white | Print smaller pages | Print slowly
+#q What does Kim suggest for printers? | Requiring an ID card tap before printing | Removing all printers | Charging for printing | Printing only once a day
+#q Which idea do they choose? | Motion sensors | Ceramic mugs | ID card printing | Recycling bins
+#q Why is their chosen idea easiest? | Nobody has to change their habits. | It is free. | It is quick to install. | Everyone suggested it.
+#q When will Emma send the proposal? | By Friday | Today | Next week | By Monday
+
+== L6
+#ctx You will hear a discussion on a radio program about whether high schools should start later in the morning.
+Host: Some school districts in North America have moved high school start times later, to around nine or nine thirty. Should Canadian schools do the same? I'm joined by Joanne Wu, a sleep researcher, and Tom Lambert, a high school principal.
+Joanne: The science is clear. During adolescence, the body's internal clock changes, so teenagers naturally feel sleepy later at night and need to sleep later in the morning. When school starts at eight, many teens get only six or seven hours of sleep, but they need about nine.
+Tom: I don't disagree with the science. But changing start times affects many things. Bus schedules are shared with elementary schools, after-school sports and jobs would end later, and some parents rely on older students to take younger siblings to school.
+Joanne: Those are real challenges, but schools that have made the change found solutions. In Seattle, for example, schools swapped bus schedules between elementary and high schools. And the results were impressive. Students slept about thirty-four minutes more per night, and attendance and grades improved.
+Tom: Thirty-four minutes is significant. My main concern is sports. If school ends later, students might miss classes to travel to games in other towns.
+Joanne: That's understandable. But healthier, well-rested students also perform better in sports and have fewer injuries.
+Tom: I'd be open to a pilot project at a few schools, so we can see how it works here.
+#q Why do teenagers feel sleepy later at night? | Their internal clock changes during adolescence. | They use phones too much. | They drink too much coffee. | They have too much homework.
+#q How much sleep do teenagers need? | About nine hours | About six hours | About seven hours | About eleven hours
+#q! What challenge does Tom mention first? | Bus schedules are shared with elementary schools. | Teachers would be unhappy. | It would cost too much. | Students would stay up later.
+#q How did Seattle solve the bus problem? | They swapped bus schedules between schools. | They bought more buses. | They stopped bus service. | They asked parents to drive.
+#q How much more sleep did Seattle students get? | About thirty-four minutes per night | About two hours | About ten minutes | About one hour
+#q What is Tom open to? | A pilot project at a few schools | Changing all schools immediately | Making school start earlier | Cancelling sports
+
+== R1
+#passage
+Dear Member,
+Thank you for joining the Coastal Hiking Club! We're excited to have you with us, and we look forward to exploring the trails together.
+Our club organizes hikes every Saturday and Sunday, as well as some weekday evening hikes in the summer. Hikes are rated from Level 1 (easy) to Level 4 (very difficult). If you are new to hiking or new to our club, we ask that you start with a Level 1 or Level 2 hike, so our leaders can get to know your abilities.
+To join a hike, please sign up on our website at least two days in advance. Group size is limited to twelve people for safety. If you sign up and can't attend, please remove your name so someone on the waiting list can join.
+All members must bring the "Ten Essentials" on every hike, including water, food, extra clothing, a first-aid kit, a flashlight, and a map. Hikes may be cancelled in bad weather, and you will be notified by email by 7:00 a.m. on the day of the hike.
+Carpooling is encouraged. Riders are expected to give their driver ten cents per kilometre to help with gas costs.
+Happy hiking!
+Coastal Hiking Club Executive
+#q What is the main purpose of the letter? | To welcome a new member and explain the club's rules | To cancel a hike | To advertise hiking boots | To ask for donations
+#q Which hikes should new members start with? | Level 1 or Level 2 | Level 3 | Level 4 | Any level
+#q How far in advance must members sign up for a hike? | At least two days | At least one week | The same day | At least one month
+#q What is the maximum group size? | Twelve people | Ten people | Twenty people | Eight people
+#q How will members know if a hike is cancelled? | By email by 7:00 a.m. | By phone the night before | On social media | At the meeting point
+#q How much should riders give their driver? | Ten cents per kilometre | Ten dollars | Nothing | Half the gas cost
+#resp
+Dear Coastal Hiking Club,
+Thank you for the [7] message. I'm very excited to start hiking with the club.
+I have some hiking experience. Last summer, I [8] several difficult trails in the Rockies, including a twenty-kilometre hike with a lot of elevation gain. Would it be possible to join a Level 3 hike [9], or do I still need to start with an easier one?
+Also, I don't have a car, so I'd need to [10] with another member. Is there a way to find drivers on the website?
+Finally, I don't have a first-aid kit yet. Could you [11] a good one for hiking?
+Thank you,
+Lucas Martin
+#b 7 | welcome | warning | short | angry
+#b 8 | completed | avoided | missed | cancelled
+#b 9 | right away | never | instead | later
+#b 10 | carpool | argue | walk | wait
+#b 11 | recommend | sell | borrow | return
+
+== R2
+#diagram
+<div class="dg"><h3>Pacific Language Centre — Evening Courses</h3>
+<table><tr><th>Language</th><th>Level</th><th>Day</th><th>Fee (10 weeks)</th></tr>
+<tr><td>French</td><td>Beginner</td><td>Mon &amp; Wed</td><td>$320</td></tr>
+<tr><td>Spanish</td><td>Beginner</td><td>Tue &amp; Thu</td><td>$320</td></tr>
+<tr><td>Mandarin</td><td>Beginner</td><td>Mon &amp; Wed</td><td>$360</td></tr>
+<tr><td>Japanese</td><td>Intermediate</td><td>Tue &amp; Thu</td><td>$380</td></tr>
+</table><p>Classes 6:30–8:30 p.m. Textbook not included ($45). Free placement test for intermediate levels.<br>Register before Aug 31 for 10% off. Full refund if cancelled before the second class.</p></div>
+#email
+Hi Kara,
+I'm finally going to learn Spanish! The beginner class is on [1], from 6:30 to 8:30 p.m.
+The course costs $320 for 10 weeks, but the [2] costs an extra $45.
+If I register before [3], I'll save 10%.
+You studied Japanese in high school, right? You could take the [4] Japanese class, but you'd need to do a free placement test first.
+And if we don't like it, we can get a full refund if we cancel before the [5] class.
+Let me know!
+Mira
+#b 1 | Tuesdays and Thursdays | Mondays and Wednesdays | weekends | Fridays
+#b 2 | textbook | registration | placement test | exam
+#b 3 | August 31 | September 1 | July 31 | August 1
+#b 4 | intermediate | beginner | advanced | private
+#b 5 | second | first | third | last
+#q Which beginner course is the most expensive? | Mandarin | French | Spanish | Japanese
+#q How long does each course last? | 10 weeks | 8 weeks | 12 weeks | 6 weeks
+#q Who needs a placement test? | Students in intermediate levels | All students | Beginners | Nobody
+
+== R3
+#passage
+A. Bubble tea, also known as boba, originated in Taiwan in the 1980s. It is a sweet drink made with tea, milk or fruit flavours, and chewy balls made from tapioca starch. Over the past twenty years, bubble tea shops have spread around the world, including in almost every Canadian city.
+B. The tapioca pearls are made from cassava, a root vegetable native to South America. The pearls are boiled and then soaked in sugar syrup, which gives them their sweet flavour and chewy texture. Customers drink them through extra-wide straws.
+C. One reason for bubble tea's popularity is the wide variety of choices. Customers can usually choose the tea base, flavour, sweetness level, amount of ice, and toppings, such as jelly, pudding, or fruit. Some shops offer more than one hundred combinations.
+D. However, nutrition experts warn that bubble tea can contain a lot of sugar. A large cup can have more than fifty grams of sugar, about the same as two cans of soda. They recommend choosing lower sugar levels and enjoying it as an occasional treat.
+#s A large cup can contain more than fifty grams of sugar. | D
+#s Tapioca pearls are made from cassava. | B
+#s Bubble tea originated in Taiwan. | A
+#s Customers can choose their sweetness level. | C
+#s Pearls are soaked in sugar syrup. | B
+#s Some shops offer over one hundred combinations. | C
+#s Experts recommend enjoying it occasionally. | D
+#s Bubble tea shops have spread around the world. | A
+#s Bubble tea was invented in Canada. | E
+
+== R4
+#passage
+Why Are Board Game Cafés Popular?
+In recent years, board game cafés have been opening in cities across Canada. At these cafés, customers pay a small fee to play from a library of hundreds of board games while enjoying food and drinks.
+One reason for their popularity is the desire for real social interaction. Many people spend much of their day looking at screens, whether at work or at home. Board games offer a chance to sit around a table, talk, laugh, and interact face to face. Some people even say that playing games together helps them get to know new friends or coworkers better than a regular dinner would.
+Board game cafés also make it easy to try new games without buying them. Many modern games cost fifty to one hundred dollars, so customers can test a game before deciding to purchase it. Staff members, often called "game gurus," can recommend games and explain the rules, which is helpful for beginners.
+However, running a board game café can be challenging. Games must be replaced when pieces go missing, and some customers stay for many hours while only buying one drink.
+"Our goal is to create a welcoming space where people can disconnect from technology and connect with each other," says café owner Lisa Nguyen.
+#q How do board game cafés usually charge customers? | A small fee to play games | A monthly membership only | A fee for each game | Free entry
+#q What is one reason for their popularity? | People want real social interaction. | Games are free to take home. | They are open all night. | They sell cheap food.
+#q What benefit is mentioned for trying games at a café? | Customers can test games before buying them. | Games are cheaper at cafés. | Customers can design their own games. | Customers can win prizes.
+#q What do "game gurus" do? | Recommend games and explain rules | Sell games online | Cook food | Clean tables
+#q What challenge do café owners face? | Customers may stay a long time while buying little. | There are too few games. | Games are too easy. | Customers don't like the food.
+#comment
+My friends and I started going to a board game café near my office every Thursday after work. Before that, we usually [6] out at a restaurant, but we spent most of the time looking at our phones. At the café, we're completely [7] in the games, and we laugh so much. The staff are really helpful too. Last week, a game guru [8] a cooperative game where we all worked together to win, and it was amazing. I liked it so much that I [9] my own copy for my family. I'd definitely [10] a board game café to anyone who wants to spend quality time with friends.
+#b 6 | went | stayed | gave | took
+#b 7 | focused | bored | tired | confused
+#b 8 | recommended | refused | broke | sold
+#b 9 | bought | lost | built | borrowed
+#b 10 | recommend | avoid | close | open
+
+== W1
+#title Complaint About a Gym Class
+#info You signed up for a twelve-week fitness class at a local gym. The instructor has cancelled several classes without notice, and the class is often overcrowded.
+#task Write an email to the gym manager in about 150-200 words. Your email should do the following things:
+#point Give details about the class you signed up for.
+#point Describe the problems.
+#point Say what you want the gym to do.
+#sample
+Dear Mr. Lopez,
+I am writing about the "Strong and Fit" class I signed up for at your downtown location. The class runs for twelve weeks, every Tuesday and Thursday from 6:00 to 7:00 p.m., and I paid $240 for the full program in January.
+Unfortunately, I have experienced several problems. First, the instructor has cancelled four classes in the past six weeks, and each time, we were not informed until we arrived at the gym. This has been very frustrating, especially since I often leave work early to attend. Second, the class is usually overcrowded. Although the website says the class is limited to fifteen people, there are often more than twenty-five participants. There isn't enough space or equipment, and it feels unsafe when people are lifting weights so close to each other.
+I would like the gym to offer make-up sessions for the cancelled classes or a partial refund of $80. I would also suggest that the gym send text messages when a class is cancelled and limit the number of participants, as promised.
+I hope you will address these issues soon.
+Sincerely,
+Natalie Brooks
+== W2
+#title Reducing Traffic Near Schools
+#info There is a lot of traffic near elementary schools in your city in the morning and afternoon. The city council is asking residents to choose between two options.
+#optA Create "school streets," where roads directly in front of schools are closed to cars for 30 minutes at drop-off and pick-up times.
+#optB Hire more crossing guards to help children cross busy streets safely.
+#sample
+I would choose Option A, creating "school streets."
+My main reason is that closing the roads in front of schools would reduce traffic, pollution and danger at the source. Right now, many parents drive their children right to the school entrance, which creates traffic jams, honking and unsafe situations as cars try to turn around. With school streets, parents would park a few blocks away and walk the rest of the way, or children would walk or bike to school. This would make the area much safer and calmer.
+Second, school streets would encourage healthy habits. Children who walk or bike to school arrive more alert and ready to learn, and they get daily physical activity. Parents would also have a chance to talk with other families while they walk.
+I understand that crossing guards are very helpful, and they do an important job keeping children safe. However, crossing guards cannot reduce the number of cars or the pollution near schools. Perhaps the city could do both, by hiring crossing guards for the streets around the closed areas. For these reasons, I believe school streets are the better choice.
+
+== S1
+#text A friend of yours is going to live with roommates for the first time. Give your friend some advice.
+#sample
+That's exciting! Living with roommates can be a lot of fun, but it's important to start well. First, have a meeting in the first week to agree on some basic rules, like quiet hours, guests and how to share chores. It's much easier to talk about these things at the start than after a problem happens. Second, make a cleaning schedule, so everyone knows who's responsible for the kitchen, bathroom and garbage each week. Third, decide how you'll share costs, like rent, utilities, internet and groceries. Some people use apps to keep track of shared expenses, which avoids confusion. Fourth, respect each other's privacy and belongings. Always ask before borrowing something. And finally, communicate openly. If something bothers you, talk about it politely and early, instead of keeping it inside until you get angry. Good communication is the key to a happy home.
+== S2
+#text Talk about a time when you received a compliment that meant a lot to you. Describe what happened.
+#sample
+A compliment that meant a lot to me happened about two years ago, when I was working as a server in a busy restaurant. I had only been in Canada for six months, and I was still nervous about my English. One evening, an older couple came in for dinner. They were celebrating their anniversary, so I tried hard to make their evening special. I recommended some dishes, brought them a free dessert with a candle, and chatted with them a bit. At the end of the night, the woman gave me a handwritten note. It said that I had made their anniversary wonderful and that my English was excellent. She also wrote that I should be proud of myself for starting a new life in a new country. I almost cried. It gave me a lot of confidence, and I still keep that note in my wallet today.
+== S3
+#scene bg=office
+🎂 50 50 30
+🎈 30 30 30
+👩 70 56 40
+👨 30 60 40
+🎁 70 74 26
+#sample
+This picture shows an office party, probably a birthday celebration for a co-worker. In the middle of the picture, there's a birthday cake on the table. On the left side, there are some balloons, and there's a man who seems to be celebrating. On the right side, there's a woman, maybe the birthday person, and in front of her, there's a wrapped gift. Everyone looks happy and relaxed. I imagine the team decided to surprise their colleague with a cake and a present during their lunch break. It looks like a friendly and supportive workplace where people care about each other.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🚚 40 50 60
+📦 60 70 30
+🏠 80 40 50
+🧑‍💼 60 56 36
+#sample
+In this picture, a delivery truck has stopped in front of a house, and a delivery person is carrying a large box toward the door. The box looks heavy and might be blocking his view. I think he might trip on the steps leading up to the front door, because he can't see where he's walking. The box could fall and land on the ground, and whatever is inside might break. The homeowner might hear the noise and come outside to see what happened. The delivery person will probably apologize, and they'll open the box together to check if anything is damaged. If it is, the homeowner will need to contact the company for a replacement. Next time, the delivery person will probably use a hand truck to carry heavy boxes.
+== S5
+#scenario Your community wants to improve an empty area near the library. Two options have been suggested. Choose the one you prefer.
+#a Outdoor Reading Garden | Benches, shade trees, and flowers where people can read and relax.
+#b Outdoor Fitness Equipment | Free outdoor exercise machines for adults and seniors.
+#persuade A neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I know outdoor fitness equipment would be useful, but I think a reading garden would be a better choice for the area next to the library. First, it would fit naturally with the library. People could borrow a book and then read outside on a sunny day, or parents could read to their children under the trees. It would extend the library's space and make it more welcoming. Second, a quiet garden would provide a peaceful place for everyone, including seniors, students and people who work nearby, to relax and get away from the noise of the city. Studies show that spending time in green spaces reduces stress. Third, the trees and flowers would make the neighbourhood more beautiful and provide shade on hot days. There are already two parks with fitness equipment within walking distance, but there's no quiet green space in this part of town. The garden would be used every day.
+== S6
+#situation Your elderly parent has been having trouble living alone, but they don't want to move to a seniors' residence.
+#a Talk to your parent about your concerns.
+#b Talk to your siblings about how to help.
+#sample
+Mom, can we talk about something important? I love you very much, and I want you to be safe and happy. I've noticed that it's been harder for you to manage on your own lately. Last month, you fell in the kitchen, and you've told me that climbing the stairs is getting painful. I understand that you don't want to move to a seniors' residence. This is your home, and it has so many memories. So I'd like to find a solution together. What if we arranged for a home care worker to visit a few times a week to help with cleaning and shopping? We could also install grab bars in the bathroom and move your bedroom downstairs. And maybe you could wear a medical alert button, so you can call for help if you fall. I just want to make sure you're okay. What do you think?
+== S7
+#q Some people think that it is better to save money for the future. Others think it is better to enjoy money now. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's important to find a balance, but saving money for the future should come first. My first reason is that life is unpredictable. People can lose their jobs, get sick or face unexpected expenses, like car repairs. Having savings provides security and reduces stress during difficult times. Second, saving early allows money to grow over time through interest and investments. Even small amounts saved in your twenties can grow into a large amount by retirement. Third, saving helps people reach big goals, like buying a home, starting a business or travelling. However, I also believe we should enjoy life now. Spending some money on experiences, like trips with family or dinners with friends, creates memories and happiness. So my approach is to save a fixed percentage of my income every month, and then enjoy the rest without feeling guilty.
+== S8
+#text Your friend wants to buy a good alarm clock because they have trouble waking up. You found the clock below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+⏰ 46 50 80
+🌅 78 30 26
+#sample
+Hi, it's me! I'm at the electronics store, and I found an alarm clock that I think will really help you wake up. It's a sunrise alarm clock. About thirty minutes before your alarm time, the light slowly gets brighter, like a real sunrise, so your body starts waking up naturally. It's round, about the size of a small plate, and it's white with a soft glowing light in the middle. You can choose from several natural sounds for the alarm, like birds singing or ocean waves, or you can use the FM radio. It also has a snooze button on top that's easy to press. In the evening, it can do the opposite, with a sunset mode that slowly dims the light to help you fall asleep. It also has a USB port for charging your phone. It's eighty-nine dollars, but it's fifteen percent off today. What do you think?

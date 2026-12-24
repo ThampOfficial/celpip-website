@@ -1,0 +1,288 @@
+@title Practice Test 72
+@speakers Narrator:N Tech:M Irene:F Paul:M Gina:F Speaker:F Reporter:M Nadia:F Ben:M Leah:F Host:M Rachel:F Victor:M
+
+== L1
+#ctx You will hear a conversation between a woman and a technician at an appliance repair company.
+#sec
+Tech: Good morning, QuickFix Appliances. How can I help you?
+Irene: Hi. My dishwasher isn't draining. There's a lot of dirty water at the bottom after every cycle.
+Tech: I'm sorry to hear that. How old is the dishwasher?
+Irene: About six years old.
+Tech: Okay. In many cases, the problem is a blocked filter. Have you checked the filter at the bottom of the dishwasher?
+Irene: No, I didn't know there was one.
+Tech: Most dishwashers have a round filter under the bottom rack. You can twist it out and rinse it under the tap. If it's full of food, that might solve the problem.
+#q What is wrong with the dishwasher? | It isn't draining. | It won't turn on. | It is leaking onto the floor. | It is making loud noises.
+#q How old is the dishwasher? | About six years old | About two years old | About ten years old | Brand new
+#q! What does the technician suggest checking first? | The filter | The power cord | The door seal | The water pipe
+#sec
+Irene: I'll try that. And if it doesn't work?
+Tech: Then a technician would need to come and check the drain pump. The service call fee is ninety dollars, and that includes the first half hour of work.
+Irene: And if the pump needs to be replaced?
+Tech: A new pump is usually between one hundred and fifty and two hundred dollars, plus labour. For a six-year-old dishwasher, that's usually still worth repairing.
+Irene: Okay. Let me try the filter first, and I'll call back if it doesn't work.
+#q How much is the service call fee? | Ninety dollars | One hundred and fifty dollars | Two hundred dollars | Thirty dollars
+#q What does the service call fee include? | The first half hour of work | All repairs | The new pump | Delivery of parts
+#q What does the technician say about repairing a six-year-old dishwasher? | It's usually still worth repairing. | It should be replaced. | It's too old to fix. | It needs a new motor.
+#sec
+Tech: One more tip: run hot water in your kitchen sink before you start the dishwasher. It helps the dishwasher clean better.
+Irene: Great, thanks. I didn't know that either.
+#q What extra tip does the technician give? | Run hot water in the sink before starting the dishwasher | Use less detergent | Open the door during the cycle | Run the dishwasher at night
+#q What will the woman do next? | Try cleaning the filter | Book a technician | Buy a new dishwasher | Call her landlord
+
+== L2
+#ctx You will hear a conversation between two friends.
+Paul: Gina, I'm thinking of quitting my job and starting my own bakery.
+Gina: Wow, that's a big step! You've always loved baking.
+Paul: I know. My friends always ask me to make cakes for their parties, and some people have even offered to pay.
+Gina: Have you thought about starting small first? Like selling at the farmers' market on weekends while you keep your job?
+Paul: That's a good idea. I could see if people would actually buy my products before taking a big risk.
+Gina: Exactly. And you'd learn what sells best. Opening a full bakery is expensive. You'd have rent, equipment, staff.
+Paul: True. I also need to get a food handling certificate and use a licensed commercial kitchen.
+Gina: There's a community kitchen near my place that rents space by the hour. A friend of mine uses it for her catering business.
+Paul: That would be perfect. Could you send me the details?
+Gina: Sure. I'll send them tonight.
+#q What does Paul want to do? | Start his own bakery | Become a chef at a restaurant | Write a cookbook | Open a coffee shop
+#q! What does Gina suggest? | Selling at the farmers' market on weekends first | Quitting his job immediately | Taking a cooking class | Getting a loan
+#q Why is opening a full bakery expensive? | Rent, equipment, and staff | Ingredients are costly | Licences are expensive | Advertising costs
+#q What does Paul need to get? | A food handling certificate | A university degree | A business partner | A delivery van
+#q What will Gina send Paul? | Details about a community kitchen | Recipes | A list of customers | A business plan
+
+== L3
+#ctx You will hear a speaker at a workshop for first-time homebuyers.
+Speaker: Good evening, everyone, and welcome to our workshop for first-time homebuyers. I'm Sandra, a mortgage advisor with Prairie Credit Union. Tonight, I'll explain the steps to buying your first home.
+Speaker: The first step is getting pre-approved for a mortgage. A pre-approval tells you how much you can borrow, so you know your budget before you start looking. It also shows sellers that you're a serious buyer.
+Speaker: In Canada, the minimum down payment is five percent for homes under five hundred thousand dollars. However, if your down payment is less than twenty percent, you'll need to pay for mortgage insurance, which adds to your costs.
+Speaker: Don't forget about closing costs, like legal fees, home inspection, and land transfer tax. These usually add up to between one and a half and four percent of the purchase price.
+Speaker: First-time buyers may qualify for several government programs. For example, the First Home Savings Account lets you save up to forty thousand dollars tax-free for your first home.
+Speaker: Finally, always get a professional home inspection before you buy. It might cost about five hundred dollars, but it can reveal problems that would cost thousands to fix.
+#q What does a mortgage pre-approval tell you? | How much you can borrow | The price of homes | Which neighbourhood to choose | Your credit score
+#q What is the minimum down payment for homes under five hundred thousand dollars? | Five percent | Twenty percent | Ten percent | Fifteen percent
+#q! When do buyers need mortgage insurance? | When the down payment is less than twenty percent | When buying a condo | When the home is new | When they have a low income
+#q How much do closing costs usually add up to? | Between one and a half and four percent of the price | About ten percent | About five hundred dollars | Nothing
+#q How much can people save tax-free in the First Home Savings Account? | Up to forty thousand dollars | Up to five thousand dollars | Up to one hundred thousand dollars | Up to four thousand dollars
+#q Why should buyers get a home inspection? | It can reveal problems that would cost thousands to fix. | It is required by law. | It lowers the price. | It speeds up the purchase.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new program in Toronto is helping seniors who live alone stay connected by pairing them with university students who need affordable housing.
+Reporter: Under the Home Share program, seniors with a spare room rent it to a student for about four hundred dollars a month, much less than the average rent in the city. In exchange, students agree to help with tasks such as grocery shopping, cooking, and yard work for about seven hours a week.
+Reporter: The program carefully matches participants based on their interests, schedules, and personalities. Both sides sign an agreement about house rules.
+Reporter: Since the program started three years ago, more than two hundred matches have been made. Organizers say many seniors report feeling less lonely, and students say they've gained valuable life lessons.
+Reporter: The program is now expanding to Ottawa and Hamilton.
+#q Who does the Home Share program pair together? | Seniors and university students | Families and newcomers | Students and employers | Seniors and nurses
+#q How much do students pay per month? | About four hundred dollars | About one thousand dollars | Nothing | About two hundred dollars
+#q! How many hours a week do students help? | About seven | About twenty | About two | About fourteen
+#q How are participants matched? | Based on interests, schedules, and personalities | Randomly | By age only | By location only
+#q Where is the program expanding? | Ottawa and Hamilton | Vancouver and Calgary | Montreal and Quebec City | Halifax and Winnipeg
+
+== L5
+#ctx You will hear three colleagues discussing how to improve their team's weekly meetings.
+Nadia: I feel like our Monday meetings have become a waste of time. They're supposed to take thirty minutes, but they always run over an hour.
+Ben: I agree. And half the time, we're discussing things that only affect two or three people.
+Leah: Maybe we need a clear agenda. Whoever wants to discuss something has to add it to a shared document by Friday afternoon.
+Nadia: Good idea. If something isn't on the agenda, we don't talk about it in the meeting.
+Ben: We could also put a time limit on each topic. Like five minutes each, and if it needs more time, the people involved can meet separately.
+Leah: I like that. Someone could be the timekeeper. We could rotate that role every week.
+Nadia: What about the updates everyone gives at the start? Those take forever.
+Ben: We could write short updates in the team chat before the meeting instead. Then we only discuss problems or decisions.
+Leah: That would save so much time. Should we try it starting next Monday?
+Nadia: Yes. I'll create the agenda document today and share it with everyone.
+Ben: And I'll be the first timekeeper.
+#q What is the problem with Monday meetings? | They always run over an hour. | They are too short. | People don't attend. | They start too early.
+#q! What does Leah suggest? | A clear agenda in a shared document | Cancelling the meetings | Meeting every day | Meeting online only
+#q When must topics be added to the agenda? | By Friday afternoon | By Monday morning | By Wednesday | Any time
+#q How long would each topic be limited to? | Five minutes | Fifteen minutes | Thirty minutes | One minute
+#q How will the timekeeper role work? | It will rotate every week. | The manager will always do it. | Nadia will do it permanently. | There will be no timekeeper.
+#q Where will people share their updates? | In the team chat before the meeting | At the end of the meeting | By email on Friday | In a separate meeting
+#q When will they start the new approach? | Next Monday | Today | Next month | Tomorrow
+#q What will Ben do? | Be the first timekeeper | Create the agenda document | Lead the meeting | Write the updates
+
+== L6
+#ctx You will hear a discussion on a radio program about whether cities should provide free menstrual products in public washrooms.
+Host: Several Canadian cities and schools now offer free menstrual products, like pads and tampons, in public washrooms. Is this a good use of public money? I'm joined by Rachel Owens, a public health researcher, and Victor Blake, a city councillor.
+Rachel: I strongly support this. Menstrual products are a basic need, just like toilet paper. Yet surveys show that about one in six Canadians who menstruate have had to skip school, work, or social activities because they couldn't afford these products.
+Victor: I agree that it's an important issue. My concern is the cost to taxpayers. Some people may take large amounts of products, which could make the program very expensive.
+Rachel: That's a common worry, but studies from schools and cities that have tried it show that misuse is actually quite rare. After an initial period, usage becomes stable and predictable.
+Victor: That's reassuring. Another option is to provide products only in certain places, like schools, libraries, and community centres, rather than all public washrooms.
+Rachel: That would be a good start. Schools are especially important, because students shouldn't miss class for this reason.
+Victor: I also think we should work with local businesses and charities to share the costs.
+Rachel: Partnerships could definitely help the program grow.
+#q How does Rachel describe menstrual products? | As a basic need like toilet paper | As a luxury | As a medical product | As a personal choice
+#q! According to surveys, how many Canadians who menstruate have skipped activities because of cost? | About one in six | About half | About one in twenty | Almost all
+#q What is Victor's main concern? | The cost to taxpayers | Health risks | Lack of space | Product quality
+#q What do studies show about misuse? | It is quite rare. | It is very common. | It increases over time. | It has never been studied.
+#q Where does Victor suggest providing products first? | Schools, libraries, and community centres | Airports | Shopping malls | All public washrooms
+#q How does Victor suggest sharing costs? | By working with businesses and charities | By charging a small fee | By raising taxes | By asking schools to pay
+
+== R1
+#passage
+Dear Member,
+Thank you for being a valued member of the Greenfield Credit Union. We are writing to inform you about important changes to our online banking system.
+On Saturday, May 10, we will launch a new online banking platform and mobile app. The new system will offer improved security, a simpler design, and new features, such as the ability to deposit cheques by taking a photo and to set up savings goals.
+To prepare for the change, online banking will be unavailable from 10:00 p.m. on Friday, May 9, until 8:00 a.m. on Saturday, May 10. ATMs and debit cards will continue to work normally during this time.
+When you log in to the new system for the first time, you will need your member number and your current password. You will then be asked to create a new password and set up two-step verification, which sends a code to your phone each time you log in from a new device.
+Please note that any bill payments or transfers you have scheduled will be moved to the new system automatically. However, you will need to add your saved payees again.
+If you need help, our branch staff will be available for extended hours on May 10 and 11.
+Sincerely,
+Greenfield Credit Union
+#q What is the main purpose of the letter? | To inform members about a new online banking system | To announce new fees | To close a branch | To offer a new loan
+#q What new feature will be available? | Depositing cheques by taking a photo | Free international transfers | Cash withdrawals at home | Lower interest rates
+#q What will continue to work during the system change? | ATMs and debit cards | Online banking | The mobile app | Bill payments online
+#q What will members need when they first log in? | Their member number and current password | A new bank card | Their passport | A branch appointment
+#q What is two-step verification? | A code sent to the phone when logging in from a new device | A second password | A visit to the branch | A security question
+#q What will members need to do again? | Add their saved payees | Schedule bill payments | Change their account number | Order new cheques
+#resp
+Dear Greenfield Credit Union,
+Thank you for the information about the new online banking system. I have a [7] question.
+I am seventy-eight years old, and I'm not very [8] with technology. My granddaughter usually helps me with online banking, but she will be travelling in May. I'm worried that I won't be able to set up the two-step [9] by myself.
+Also, I don't have a smartphone, only a home phone. Will I still be able to [10] the new system?
+I would like to make an appointment at my local branch on May 10 or 11 to get help. Could you please let me know how to [11] an appointment?
+Thank you,
+Dorothy Clark
+#b 7 | quick | long | difficult | funny
+#b 8 | comfortable | angry | busy | happy
+#b 9 | verification | password | payment | account
+#b 10 | use | close | sell | avoid
+#b 11 | book | cancel | miss | pay
+
+== R2
+#diagram
+<div class="dg"><h3>Harbour City Aquarium — Admission</h3>
+<table><tr><th>Ticket</th><th>Price</th><th>Notes</th></tr>
+<tr><td>Adult (18–64)</td><td>$38</td><td>—</td></tr>
+<tr><td>Senior (65+)</td><td>$32</td><td>—</td></tr>
+<tr><td>Child (3–17)</td><td>$22</td><td>Under 3 free</td></tr>
+<tr><td>Family (2 adults + 2 children)</td><td>$105</td><td>Extra child $18</td></tr>
+<tr><td>Annual membership (family)</td><td>$240</td><td>Unlimited visits, 10% off gift shop</td></tr>
+</table><p>Dolphin talk daily at 11 a.m. and 2 p.m. Behind-the-scenes tour: $20 extra, ages 8+.<br>Buy online and save $3 per ticket. Open 9:30 a.m.–6 p.m.</p></div>
+#email
+Hi Mike,
+Let's take the kids to the aquarium on Sunday! With two adults and our two kids, the [1] ticket would be $105.
+If we buy online, we save [2] per ticket.
+I'd love to see the dolphin talk, which happens at 11 a.m. and [3].
+Emma is 9, so she's old enough for the [4] tour, which costs $20 extra.
+If we like it, we could buy the annual membership, which also gives [5] off at the gift shop.
+Love,
+Sara
+#b 1 | family | adult | child | annual
+#b 2 | $3 | $5 | $10 | $18
+#b 3 | 2 p.m. | 4 p.m. | noon | 6 p.m.
+#b 4 | behind-the-scenes | dolphin | family | night
+#b 5 | 10% | 20% | $10 | $3
+#q How much is a child ticket? | $22 | $18 | $38 | $32
+#q Who gets in free? | Children under 3 | Seniors | Members only | Children under 8
+#q What time does the aquarium close? | 6 p.m. | 5 p.m. | 9:30 p.m. | 8 p.m.
+
+== R3
+#passage
+A. Many people dream of seeing the Rocky Mountains, and Banff National Park in Alberta is one of the most visited places in Canada. Established in 1885, it was Canada's first national park and is now part of a UNESCO World Heritage Site.
+B. The park was originally created to protect natural hot springs that had been discovered by railway workers. Today, visitors can still relax in the Banff Upper Hot Springs, where the water is around thirty-nine degrees all year round.
+C. Banff is home to a wide variety of wildlife, including elk, bighorn sheep, grizzly bears, and wolves. To protect both animals and drivers, the park has built wildlife overpasses and underpasses that allow animals to cross the highway safely.
+D. With more than four million visitors each year, the park faces challenges such as traffic, crowded trails, and pressure on wildlife. Park managers have introduced shuttle buses and limits on parking at popular lakes to reduce congestion.
+#s Wildlife overpasses help animals cross the highway. | C
+#s The park was created to protect hot springs. | B
+#s Banff was Canada's first national park. | A
+#s Shuttle buses help reduce congestion. | D
+#s The hot spring water is about thirty-nine degrees. | B
+#s More than four million people visit each year. | D
+#s Grizzly bears and wolves live in the park. | C
+#s The park is part of a UNESCO World Heritage Site. | A
+#s Hunting is allowed in Banff during the summer. | E
+
+== R4
+#passage
+The Benefits of Learning to Play Chess
+Chess has been played for more than fifteen hundred years, and it is enjoying a surge in popularity. Online chess platforms now have millions of active players, and chess clubs in schools and community centres are seeing more members than ever.
+Many experts believe chess offers important benefits, especially for children. Playing chess requires concentration, planning, and patience. Players must think several moves ahead and consider how their opponent might respond. Some studies have found that children who play chess regularly show improvements in math and problem-solving skills.
+Chess also teaches valuable life lessons. Players learn to accept defeat, learn from mistakes, and stay calm under pressure. Because games can last a long time, chess helps players develop focus in a world full of distractions.
+For older adults, chess may help keep the brain active. Some research suggests that mentally challenging activities, like chess, may reduce the risk of memory problems later in life, although more studies are needed.
+"The great thing about chess is that anyone can play, regardless of age or physical ability," says chess coach Igor Petrov. "All you need is a board, or even just a phone, and a willingness to learn."
+#q How long has chess been played? | More than fifteen hundred years | About two hundred years | About fifty years | More than five thousand years
+#q What skills does chess require? | Concentration, planning, and patience | Speed and strength | Memory and singing | Drawing and writing
+#q What have some studies found about children who play chess? | They show improvements in math and problem-solving. | They become better athletes. | They sleep better. | They make more friends.
+#q What life lesson does chess teach? | How to accept defeat and learn from mistakes | How to win at any cost | How to make money | How to work alone
+#q What does Igor Petrov say about chess? | Anyone can play, regardless of age or ability. | Only children should learn it. | It requires expensive equipment. | It is too difficult for most people.
+#comment
+My son started playing chess at school last year, and it has really [6] him. He used to get frustrated very quickly when things didn't go his way, but now he's much more [7]. When he loses a game, he looks at what went wrong instead of getting upset. His teacher also said he [8] better in math class. Now we play together every Sunday after dinner, and I have to admit, he usually [9] me! I'm thinking of joining an online chess club so I can [10] up with him.
+#b 6 | helped | hurt | bored | worried
+#b 7 | patient | angry | lazy | noisy
+#b 8 | focuses | sleeps | talks | eats
+#b 9 | beats | loses | helps | teaches
+#b 10 | keep | give | look | wake
+
+== W1
+#title A Problem with a Phone Repair
+#info You took your phone to a repair shop to fix a cracked screen. A few days after picking it up, the phone started having new problems.
+#task Write an email to the repair shop's manager in about 150-200 words. Your email should do the following things:
+#point Give details about the repair.
+#point Describe the new problems.
+#point Say what you want the shop to do.
+#sample
+Dear Manager,
+I am writing about a repair that your shop, Fix It Fast, completed on my phone last week. On Monday, April 14, I brought my Samsung Galaxy phone to your Main Street location to replace a cracked screen. The repair cost $230, and I picked up my phone the next day. My receipt number is FF-77291.
+At first, the new screen looked fine. However, three days after the repair, I started noticing several problems. The touchscreen stops responding for several seconds at a time, especially in the bottom corner, which makes it very difficult to type messages. In addition, the phone's battery now drains much faster than before, and the phone becomes hot even when I'm not using it. None of these problems existed before the repair.
+I use my phone for work, so these issues are causing me a lot of trouble. Since your shop offers a ninety-day warranty on repairs, I would like you to check the phone and fix these problems at no extra cost. If the problems cannot be fixed, I would like a full refund. I can bring the phone to your shop any weekday after 5:00 p.m.
+Thank you for your help.
+Sincerely,
+Priya Sharma
+== W2
+#title Supporting Local Businesses
+#info Your city wants to help small local businesses that have been struggling. The city council is asking residents to choose between two options.
+#optA Give small businesses a one-year property tax reduction.
+#optB Create a "shop local" campaign with discount coupons for residents to use at local stores.
+#sample
+I would choose Option B, a "shop local" campaign with discount coupons.
+My main reason is that the biggest problem for many small businesses is a lack of customers. A tax reduction would help them save some money, but it wouldn't bring new people through their doors. Discount coupons would encourage residents to visit local stores they've never tried before. Once people discover a great bakery or bookstore nearby, many will become regular customers, which would help the businesses for years to come.
+Second, the campaign would also benefit residents, who would save money during a time when many families are struggling with the high cost of living. It would also build a stronger sense of community, as people get to know local shop owners.
+I understand that a property tax reduction would give businesses immediate financial relief, which is also important. However, many small businesses rent their spaces, so the tax reduction might go to the property owners rather than the businesses themselves. For these reasons, I believe a "shop local" campaign is the better choice.
+
+== S1
+#text A friend of yours wants to improve their English speaking skills. Give your friend some advice.
+#sample
+That's great that you want to improve your speaking! Here's some advice that helped me a lot. First, practise speaking every day, even just for a few minutes. You can talk to yourself while cooking or describe what you're doing out loud. It sounds silly, but it really helps. Second, find a conversation partner. You could join a language exchange, an English conversation group at the library or an online community. Third, don't be afraid of making mistakes. Native speakers usually care more about understanding you than about perfect grammar. Fourth, listen to podcasts and watch shows in English, and try to repeat phrases you hear. This helps with pronunciation and natural expressions. Fifth, record yourself speaking and listen back. You'll notice things you can improve. And finally, be patient. Speaking is the hardest skill, but with regular practice, you'll become more confident.
+== S2
+#text Talk about a time when you had to make an important decision quickly. Describe what happened.
+#sample
+A few years ago, I had to make a quick decision when my grandmother suddenly got sick. I was living in Canada, and she lived in my home country. One evening, my uncle called and told me that she was in the hospital and that her condition was serious. He said if I wanted to see her, I should come as soon as possible. I had an important project deadline at work that week, and flights were very expensive because it was the holiday season. I only had a few hours to decide. I talked to my manager, who was very understanding and gave me time off. I booked a flight that left the next morning, even though it cost almost two thousand dollars. I'm so glad I went, because I was able to spend a week with my grandmother before she passed away. I learned that family should always come first.
+== S3
+#scene bg=office
+🏆 50 30 30
+👏 30 60 40
+👩‍💼 50 56 46
+👨‍💼 70 60 40
+🎉 80 20 30
+#sample
+This picture shows a celebration in an office. In the middle, there's a woman who seems to be receiving an award, because there's a trophy above her. On the left side, someone is clapping, and on the right side, there's a man who is also celebrating with her. In the top right corner, there's some party decoration. Overall, it looks like the woman has achieved something important, maybe she was named employee of the year or her team reached a big goal. Everyone looks happy and proud. I imagine they'll have some cake and maybe take a group photo to remember the moment.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🐕 30 60 40
+🐈 70 60 30
+🧑 20 50 40
+🌳 80 40 50
+#sample
+In this picture, a man is walking his dog down the street. The dog seems to have just noticed a cat on the right side of the picture, near a tree. I think the dog will get very excited and start barking and pulling on the leash to chase the cat. The man might not be ready, so the leash could slip out of his hand. The dog will run toward the cat, and the cat will quickly climb up the tree to escape. The man will run after his dog and try to grab the leash again. Eventually, he'll catch his dog and calm it down. The cat will probably stay up in the tree for a while until the dog is gone. Next time, the man will probably hold the leash more tightly.
+== S5
+#scenario Your school is choosing how to celebrate the end of the school year. Two options have been suggested. Choose the one you prefer.
+#a Sports Day | A full day of outdoor games and races for all students, with a barbecue lunch.
+#b Talent Show | Students perform music, dance, and comedy for families in the evening.
+#persuade Another parent prefers the other option. Persuade them that your choice is better.
+#sample
+I know a talent show would be fun, but I think a sports day would be a better way to celebrate the end of the school year. First, a sports day includes every student. In a talent show, only a small number of students would perform, and many children who are shy or don't have a performing talent would just sit and watch. On sports day, everyone can participate in games and races, and there are activities for all abilities, like relay races, tug-of-war and sack races. Second, it would be outdoors, so after a long school year, students could enjoy the sunshine and fresh air together. Third, a barbecue lunch would give families and teachers a chance to relax and talk together. And sports day teaches teamwork and good sportsmanship. Students who love performing could still do a short performance during lunch.
+== S6
+#situation You recently found out that your best friend has been telling other people a private story that you shared with them in confidence.
+#a Talk to your friend about how you feel.
+#b Talk to another friend for advice.
+#sample
+Hi, Laura. Can we talk for a minute? There's something that's been bothering me, and I want to be honest with you. Last month, I told you about the problems I was having with my sister, and I asked you to keep it private. But yesterday, Maria mentioned it to me, and she said she heard it from you. I felt really hurt and embarrassed, because it was something very personal. You're one of my closest friends, and I trust you a lot, so I was surprised. I'm sure you didn't mean to hurt me, and maybe you were just worried about me. But I need to know that when I share something private with you, it stays between us. Can you understand why I'm upset? I really value our friendship, and I don't want this to come between us.
+== S7
+#q Some people think that it is better to rent a car when travelling. Others prefer using public transportation. Which do you prefer? Explain your reasons.
+#sample
+When I travel, I usually prefer using public transportation, especially in big cities. My first reason is cost. Renting a car can be expensive, with daily fees, insurance, gas and parking. In cities like New York or Paris, parking alone can cost more than fifty dollars a day. Public transportation is much cheaper. Second, it's less stressful. Driving in an unfamiliar city with different traffic rules can be scary, and it's easy to get lost. With buses and trains, I can relax, look out the window and enjoy the trip. Third, using public transportation helps me experience the local culture, because I'm travelling with local people. However, I think renting a car makes more sense in some situations, like visiting national parks or rural areas where there's no public transit. For example, on a road trip through the Rocky Mountains, a car is definitely necessary.
+== S8
+#text Your friend is looking for a good blender to make smoothies. You found the blender below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🥤 46 50 80
+🍓 78 40 26
+#sample
+Hi, it's me! I'm at the kitchen store, and I found a blender that would be perfect for your morning smoothies. It's a high-powered blender, with a strong motor that can crush ice and frozen fruit easily. The base is black, and it has a large glass jug that holds about one and a half litres, enough for smoothies for the whole family. It comes with two smaller travel cups with lids, so you can blend directly in the cup and take it to work. On the front, there are five speed settings and a special smoothie button that blends for exactly the right amount of time. The blades are stainless steel and can be removed for cleaning, and everything except the base is dishwasher-safe. It also has a safety lock, so it won't start unless the lid is on properly. It's one hundred and twenty dollars. What do you think?

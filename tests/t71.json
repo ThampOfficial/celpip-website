@@ -1,0 +1,1252 @@
+{
+ "id": "t71",
+ "title": "Practice Test 71",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "M",
+  "Olivia": "F",
+  "Ryan": "M",
+  "Mei": "F",
+  "Guide": "M",
+  "Reporter": "F",
+  "Sara": "F",
+  "Luis": "M",
+  "Beth": "F",
+  "Host": "F",
+  "Claire": "F",
+  "Hamid": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a clerk at a bicycle store.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Hi there. Looking for anything in particular?"
+       ],
+       [
+        "Olivia",
+        "Yes, I'd like to buy a bike for my daughter. She's turning nine next week, and she's outgrown her old one."
+       ],
+       [
+        "Clerk",
+        "How tall is she?"
+       ],
+       [
+        "Olivia",
+        "About one hundred and thirty-five centimetres."
+       ],
+       [
+        "Clerk",
+        "Then a bike with twenty-four-inch wheels would be the right size. These ones over here are popular for kids her age. They're light, so she can carry them up stairs, and they have seven gears for hills."
+       ],
+       [
+        "Olivia",
+        "We live on a hill, so gears would be helpful. Her old bike didn't have any."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman buying a bike?",
+        "opts": [
+         "Her daughter has outgrown her old one.",
+         "She wants to bike to work.",
+         "Her daughter's bike was stolen.",
+         "Her daughter is starting school."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What wheel size does the clerk recommend?",
+        "opts": [
+         "Sixteen inches",
+         "Twenty inches",
+         "Twenty-six inches",
+         "Twenty-four inches"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why would gears be helpful?",
+        "opts": [
+         "They ride on trails.",
+         "Her daughter races.",
+         "They live on a hill.",
+         "The bike is heavy."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Olivia",
+        "How much are these bikes?"
+       ],
+       [
+        "Clerk",
+        "They range from three hundred and fifty to five hundred dollars. The more expensive ones have disc brakes, which work better in the rain."
+       ],
+       [
+        "Olivia",
+        "Hmm. It rains a lot here. I'll consider the disc brakes. Does the price include a helmet?"
+       ],
+       [
+        "Clerk",
+        "No, but if you buy a bike today, you get twenty percent off any helmet and lock."
+       ],
+       [
+        "Olivia",
+        "That's good. She definitely needs a new helmet."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the advantage of disc brakes?",
+        "opts": [
+         "They are lighter.",
+         "They are easier to repair.",
+         "They are cheaper.",
+         "They work better in the rain."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What discount is offered today?",
+        "opts": [
+         "Free delivery",
+         "A free bell",
+         "Twenty percent off a helmet and lock",
+         "Ten percent off the bike"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does the woman consider disc brakes?",
+        "opts": [
+         "It rains a lot where she lives.",
+         "Her daughter is a fast rider.",
+         "They are on sale.",
+         "The clerk insisted."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "We also offer a free tune-up after the first month. New bikes need small adjustments once the cables stretch a little."
+       ],
+       [
+        "Olivia",
+        "That's great. Can my daughter come in to try a few bikes on Saturday?"
+       ],
+       [
+        "Clerk",
+        "Of course. Saturdays are busy, so come in the morning if you can."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the store offer after the first month?",
+        "opts": [
+         "A full refund",
+         "A free helmet",
+         "A new bell",
+         "A free tune-up"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When does the clerk suggest coming on Saturday?",
+        "opts": [
+         "In the evening",
+         "At lunchtime",
+         "In the morning",
+         "Any time"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Ryan",
+        "Mei, did you hear that the office is closing early on Friday?"
+       ],
+       [
+        "Mei",
+        "No! Why?"
+       ],
+       [
+        "Ryan",
+        "There's going to be a power outage in the building from three o'clock. The electrical company is upgrading the system."
+       ],
+       [
+        "Mei",
+        "Oh no. I have a client presentation at three thirty."
+       ],
+       [
+        "Ryan",
+        "Can you move it to the morning?"
+       ],
+       [
+        "Mei",
+        "Maybe. Or I could do it from home over video. My client is in Calgary anyway, so it's online."
+       ],
+       [
+        "Ryan",
+        "That's easier. Just make sure your laptop is fully charged and download anything you need before you leave, because the shared drive will be offline too."
+       ],
+       [
+        "Mei",
+        "Good point. Will the internet work?"
+       ],
+       [
+        "Ryan",
+        "No, the whole building will be without power until about nine p.m."
+       ],
+       [
+        "Mei",
+        "Okay. I'll leave at two thirty and do the presentation from home. Thanks for telling me."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the office closing early on Friday?",
+        "opts": [
+         "There is a holiday.",
+         "There will be a power outage.",
+         "There is a fire drill.",
+         "The office is moving."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Mei have at three thirty?",
+        "opts": [
+         "A training session",
+         "A client presentation",
+         "A team meeting",
+         "A doctor's appointment"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where is Mei's client?",
+        "opts": [
+         "In another country",
+         "In the same building",
+         "In Calgary",
+         "In Toronto"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Ryan suggest Mei do before leaving?",
+        "opts": [
+         "Turn off her computer",
+         "Download anything she needs",
+         "Call the client",
+         "Print her presentation"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What time will Mei leave?",
+        "opts": [
+         "Two thirty",
+         "Three o'clock",
+         "Nine p.m.",
+         "Noon"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a guide speaking at the start of a food tour.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Guide",
+        "Welcome, everyone, to the Taste of Chinatown food tour! I'm Jack, and over the next three hours, we'll visit six family-owned restaurants and shops, some of which have been here for more than seventy years."
+       ],
+       [
+        "Guide",
+        "At each stop, you'll get a small tasting portion, so please don't eat a big breakfast. By the end of the tour, most people feel like they've had a full meal."
+       ],
+       [
+        "Guide",
+        "Our first stop is a bakery famous for its barbecue pork buns. Then we'll visit a tea shop where the owner will show you how to brew traditional oolong tea."
+       ],
+       [
+        "Guide",
+        "If you have food allergies or dietary restrictions, please tell me now. I've already been told that two of you are vegetarian, and I've arranged special dishes for you."
+       ],
+       [
+        "Guide",
+        "We'll be walking about two kilometres in total, at a relaxed pace. The sidewalks can be uneven in some places, so please watch your step."
+       ],
+       [
+        "Guide",
+        "Also, many of these businesses are cash-only, so if you'd like to buy anything extra, please bring some cash. There's an ATM at our third stop."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long is the food tour?",
+        "opts": [
+         "Three hours",
+         "Five hours",
+         "Two hours",
+         "One hour"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many places will the tour visit?",
+        "opts": [
+         "Ten",
+         "Six",
+         "Three",
+         "Seventy"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does the guide say not to eat a big breakfast?",
+        "opts": [
+         "The first stop is a breakfast place.",
+         "By the end, most people feel they've had a full meal.",
+         "Walking on a full stomach is hard.",
+         "Food will be spicy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will the tea shop owner show visitors?",
+        "opts": [
+         "How to use chopsticks",
+         "How to grow tea",
+         "How to brew traditional oolong tea",
+         "How to make dumplings"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What has the guide arranged for vegetarians?",
+        "opts": [
+         "A separate tour",
+         "A discount",
+         "Special dishes",
+         "Extra tea"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should visitors bring cash?",
+        "opts": [
+         "The tour fee must be paid in cash.",
+         "Tips are required.",
+         "Many businesses are cash-only.",
+         "There are no ATMs."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A hospital in Winnipeg has introduced therapy dogs to help reduce stress for patients and staff in its emergency department."
+       ],
+       [
+        "Reporter",
+        "The program started in the spring with five trained dogs and their volunteer handlers, who visit the emergency waiting room three evenings a week."
+       ],
+       [
+        "Reporter",
+        "Researchers from the University of Manitoba studied the program and found that patients who spent just ten minutes with a therapy dog reported lower levels of pain, anxiety, and depression."
+       ],
+       [
+        "Reporter",
+        "Hospital staff also say the dogs have improved morale during busy and stressful shifts. One nurse said seeing the dogs is the highlight of her week."
+       ],
+       [
+        "Reporter",
+        "All dogs must pass a temperament test and be up to date on vaccinations. Patients who are allergic or afraid of dogs can choose not to interact with them."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where have therapy dogs been introduced?",
+        "opts": [
+         "In an airport",
+         "In a hospital emergency department",
+         "In a school",
+         "In a seniors' home"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many dogs are in the program?",
+        "opts": [
+         "Ten",
+         "Fifteen",
+         "Five",
+         "Three"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long did patients spend with a dog to report lower pain and anxiety?",
+        "opts": [
+         "Thirty minutes",
+         "Just ten minutes",
+         "All evening",
+         "One hour"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How have the dogs affected staff?",
+        "opts": [
+         "They have improved morale.",
+         "They have caused extra work.",
+         "They have caused allergies.",
+         "They have reduced staff numbers."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What must all dogs pass?",
+        "opts": [
+         "A temperament test",
+         "An obedience competition",
+         "A speed test",
+         "A hearing test"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a trip to watch a hockey game.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Sara",
+        "The Canucks are playing the Maple Leafs next month. Should we try to go?"
+       ],
+       [
+        "Luis",
+        "Definitely! I've never seen them play live."
+       ],
+       [
+        "Beth",
+        "But tickets for that game are going to be expensive. Everyone wants to see those two teams."
+       ],
+       [
+        "Sara",
+        "I checked. The cheapest seats are about one hundred and twenty dollars each, up in the top section."
+       ],
+       [
+        "Luis",
+        "That's a lot, but it's a special game. I'm willing to pay that."
+       ],
+       [
+        "Beth",
+        "Me too, as long as we can see the ice. Some upper seats have a pole in the way."
+       ],
+       [
+        "Sara",
+        "I'll look at the seating chart carefully before buying. Should we eat before the game? Food at the arena is really expensive."
+       ],
+       [
+        "Luis",
+        "Let's go to that ramen place near the arena. It's quick and cheap."
+       ],
+       [
+        "Beth",
+        "Good idea. How are we getting there? Parking downtown is a nightmare on game nights."
+       ],
+       [
+        "Sara",
+        "The SkyTrain stops right next to the arena. It's the easiest option."
+       ],
+       [
+        "Luis",
+        "And we can wear our Canucks jerseys! Mine still has the tag on it."
+       ],
+       [
+        "Beth",
+        "Okay, I'll make a reservation at the ramen place for five o'clock."
+       ],
+       [
+        "Sara",
+        "And I'll buy the tickets tonight before they sell out."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Which teams are playing?",
+        "opts": [
+         "The Canucks and the Maple Leafs",
+         "The Canucks and the Oilers",
+         "The Oilers and the Flames",
+         "The Maple Leafs and the Canadiens"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much are the cheapest seats?",
+        "opts": [
+         "About fifty dollars",
+         "About one hundred and twenty dollars",
+         "About two hundred dollars",
+         "About eighty dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is Beth's concern about upper seats?",
+        "opts": [
+         "They are uncomfortable.",
+         "They are too cold.",
+         "They are too far from the exit.",
+         "Some have a pole in the way."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why do they plan to eat before the game?",
+        "opts": [
+         "It's someone's birthday.",
+         "They will be hungry after.",
+         "The arena has no food.",
+         "Food at the arena is expensive."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where will they eat?",
+        "opts": [
+         "At the arena",
+         "At home",
+         "At a ramen place near the arena",
+         "At a pizza place"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How will they get to the arena?",
+        "opts": [
+         "By bus",
+         "By taxi",
+         "By car",
+         "By SkyTrain"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What time is the restaurant reservation?",
+        "opts": [
+         "Five o'clock",
+         "Seven o'clock",
+         "Six o'clock",
+         "Four o'clock"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who will buy the tickets?",
+        "opts": [
+         "Beth",
+         "Sara",
+         "Luis",
+         "All of them"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether social media companies should verify users' ages.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Many social media platforms say users must be at least thirteen, but it's easy to lie about your age. Should companies be required to verify users' ages? I'm joined by Claire Dubois, a child-safety advocate, and Hamid Rezaei, a digital privacy expert."
+       ],
+       [
+        "Claire",
+        "I strongly believe age verification is necessary. Research shows that many children under thirteen are using social media, where they can be exposed to harmful content, online predators, and cyberbullying. Companies have a responsibility to protect them."
+       ],
+       [
+        "Hamid",
+        "I share those concerns about children's safety. But the problem is how age verification would work. Most methods require users to upload government ID or a photo of their face, which means companies collect even more personal data. That's a serious privacy risk."
+       ],
+       [
+        "Claire",
+        "That's a fair point. But there are newer methods that estimate age without storing ID, like analyzing a short video selfie and then deleting it immediately."
+       ],
+       [
+        "Hamid",
+        "Those methods are improving, but they're not always accurate, especially for certain groups of people. And many adults may not want to share their faces with tech companies."
+       ],
+       [
+        "Claire",
+        "What would you suggest, then?"
+       ],
+       [
+        "Hamid",
+        "I'd focus more on design. Companies could make their platforms safer by default for young users, like limiting messages from strangers and turning off addictive features. And parents need better tools to supervise their children's accounts."
+       ],
+       [
+        "Claire",
+        "I agree those steps are important. But I still think some form of age check is needed."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the minimum age many platforms require?",
+        "opts": [
+         "Sixteen",
+         "Thirteen",
+         "Ten",
+         "Eighteen"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What risks does Claire mention for children?",
+        "opts": [
+         "Harmful content, predators, and cyberbullying",
+         "High costs",
+         "Eye problems",
+         "Poor grades only"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is Hamid's main concern about age verification?",
+        "opts": [
+         "It would slow down websites.",
+         "Companies would collect more personal data.",
+         "It would be too expensive.",
+         "Children would stop using social media."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What newer method does Claire mention?",
+        "opts": [
+         "Using credit cards",
+         "Analyzing a short video selfie and deleting it",
+         "Asking parents to call",
+         "Checking school records"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What problem does Hamid see with newer methods?",
+        "opts": [
+         "They are illegal.",
+         "They are not always accurate.",
+         "They are too slow.",
+         "They are too cheap."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Hamid suggest instead?",
+        "opts": [
+         "Banning social media",
+         "Charging users a fee",
+         "Allowing only adults",
+         "Making platforms safer by default and giving parents better tools"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Parents and Guardians,",
+    "We are excited to announce that Maple Ridge Elementary will hold its annual Winter Concert on Thursday, December 11, at 6:30 p.m. in the school gymnasium.",
+    "All students from kindergarten to Grade 5 will perform songs with their classes. Students should arrive at their classrooms by 6:00 p.m. so that teachers can help them get ready. Please dress your child in dark pants or a skirt and a white top. Holiday hats and accessories are welcome.",
+    "Because of limited space in the gym, each family may bring up to four guests. Seating is on a first-come, first-served basis, and doors will open at 6:15 p.m. A video recording of the concert will be shared with families by email the following week, so we ask that you please avoid filming during the performance, as it can block the view of others.",
+    "Our Parent Advisory Council will be selling hot chocolate and baked goods before the concert and during the intermission. All money raised will go toward new playground equipment.",
+    "If your child will not be able to attend, please let their teacher know by December 5.",
+    "We look forward to celebrating the season with you!",
+    "Maple Ridge Elementary School"
+   ],
+   "resp": [
+    "Dear Mrs. Thompson,",
+    "My son, Noah, is in your Grade 2 class, and he is very [7] about the Winter Concert. He has been practising his songs at home every evening!",
+    "I have a question about guests. Our family is quite large, and both sets of grandparents would love to [8]. That would make six guests in total. Is there any way we could bring two [9] people, or perhaps sit in a separate area?",
+    "Also, I would be happy to [10] with the bake sale. I could bake some cookies or help sell hot chocolate during the [11].",
+    "Thank you,",
+    "Rebecca Wilson"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce a school closure",
+      "To ask for donations",
+      "To invite parents to a meeting",
+      "To inform families about the Winter Concert"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What time should students arrive?",
+     "opts": [
+      "6:00 p.m.",
+      "6:15 p.m.",
+      "5:30 p.m.",
+      "6:30 p.m."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What should students wear?",
+     "opts": [
+      "Their school uniform",
+      "Dark pants or a skirt and a white top",
+      "Holiday costumes",
+      "Any colourful clothing"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How many guests can each family bring?",
+     "opts": [
+      "Up to two",
+      "Up to six",
+      "Up to four",
+      "Unlimited"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why are parents asked not to film?",
+     "opts": [
+      "The school will sell videos.",
+      "It can block the view of others.",
+      "It disturbs the students.",
+      "Filming is illegal."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What will the money from food sales be used for?",
+     "opts": [
+      "New playground equipment",
+      "Music instruments",
+      "A class trip",
+      "Library books"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "excited",
+      "nervous",
+      "angry",
+      "tired"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "teach",
+      "attend",
+      "leave",
+      "sing"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "quiet",
+      "extra",
+      "young",
+      "fewer"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "compete",
+      "pay",
+      "help",
+      "complain"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "intermission",
+      "performance",
+      "rehearsal",
+      "morning"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Lakeside Yoga Studio — Membership Options</h3>\n<table><tr><th>Option</th><th>Price</th><th>Classes</th><th>Notes</th></tr>\n<tr><td>Drop-in</td><td>$22</td><td>1 class</td><td>Mat rental $3</td></tr>\n<tr><td>5-class pass</td><td>$95</td><td>5 classes</td><td>Valid 2 months</td></tr>\n<tr><td>Monthly unlimited</td><td>$140</td><td>Unlimited</td><td>Auto-renews monthly</td></tr>\n<tr><td>Intro offer</td><td>$40</td><td>Unlimited for 2 weeks</td><td>New students only</td></tr>\n</table><p>Students and seniors: 15% off monthly unlimited. Classes 60 or 75 minutes.<br>Book online; cancel at least 12 hours before class to keep your credit.</p></div>",
+   "email": [
+    "Hi Jess,",
+    "I finally signed up at Lakeside Yoga! Since I've never been there before, I bought the [1] for $40, which gives me unlimited classes for two weeks.",
+    "After that, I'll probably get the [2] pass, because I can only go about twice a month, and it's valid for two months.",
+    "I don't have my own mat yet, so I'll rent one for [3] each time.",
+    "If I can't make it to a class, I need to cancel at least [4] before, or I lose the credit.",
+    "You should join me! As a student, you'd get [5] off the monthly unlimited.",
+    "Love,",
+    "Ana"
+   ],
+   "qs": [
+    {
+     "q": "How long are classes?",
+     "opts": [
+      "60 or 75 minutes",
+      "30 minutes",
+      "90 minutes",
+      "2 hours"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What happens to the monthly unlimited option each month?",
+     "opts": [
+      "It auto-renews.",
+      "It pauses.",
+      "It becomes cheaper.",
+      "It expires."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much is a single drop-in class?",
+     "opts": [
+      "$40",
+      "$95",
+      "$140",
+      "$22"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "intro offer",
+      "drop-in",
+      "5-class pass",
+      "monthly unlimited"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "monthly",
+      "5-class",
+      "drop-in",
+      "annual"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "$5",
+      "$22",
+      "$3",
+      "$10"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "12 hours",
+      "24 hours",
+      "2 days",
+      "1 hour"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "15%",
+      "20%",
+      "$15",
+      "10%"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Confederation Bridge connects Prince Edward Island to New Brunswick and is one of the longest bridges in the world over ice-covered water. It stretches nearly thirteen kilometres and opened in 1997 after four years of construction.",
+    "B. Before the bridge was built, people travelled to the island by ferry. In winter, ice in the strait sometimes made crossings slow or impossible. The bridge made travel faster and more reliable, and the crossing now takes only about ten minutes by car.",
+    "C. Engineers designed the bridge to withstand strong winds, waves, and huge sheets of moving ice. Special cone-shaped structures at the base of each pier break up the ice as it flows past, preventing it from damaging the bridge.",
+    "D. The bridge has had a major impact on the island's economy, especially tourism. However, some residents were concerned that it would change the quiet, rural character of the island. Today, tolls are only charged when leaving the island, not when arriving."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "The crossing takes about ten minutes.",
+     "ans": "B"
+    },
+    {
+     "s": "Cone-shaped structures break up the ice.",
+     "ans": "C"
+    },
+    {
+     "s": "The bridge opened in 1997.",
+     "ans": "A"
+    },
+    {
+     "s": "Tolls are charged only when leaving the island.",
+     "ans": "D"
+    },
+    {
+     "s": "Ferries were sometimes slowed by ice.",
+     "ans": "B"
+    },
+    {
+     "s": "Some residents worried about the island's character.",
+     "ans": "D"
+    },
+    {
+     "s": "The bridge is nearly thirteen kilometres long.",
+     "ans": "A"
+    },
+    {
+     "s": "The bridge was built to withstand strong winds.",
+     "ans": "C"
+    },
+    {
+     "s": "The bridge is closed to cars every winter.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Why More People Are Choosing Second-Hand Clothes",
+    "Shopping for second-hand clothes was once seen as something people did only to save money. Today, buying used clothing has become popular among people of all incomes, especially young shoppers. Thrift stores are busier than ever, and online platforms for reselling clothes have grown rapidly.",
+    "One reason is the environmental impact of new clothing. The fashion industry uses huge amounts of water and energy, and produces large amounts of waste. Buying second-hand extends the life of clothes and reduces the need to produce new ones.",
+    "Second-hand shopping also allows people to find unique styles. Many shoppers enjoy searching for vintage pieces that no one else has, and some even see it as a fun hobby.",
+    "However, there are some challenges. Finding the right size and style can take time, and online purchases can't be tried on before buying. Some shoppers also worry about quality and cleanliness, although most stores check items before selling them.",
+    "\"Second-hand shopping is a simple way to be more sustainable,\" says fashion researcher Dr. Emily Wong. \"And when you're done with clothes, donating or selling them keeps them in use even longer.\""
+   ],
+   "comment": [
+    "I used to buy new clothes almost every month, but last year, I [6] to shop only second-hand for twelve months. At first, I thought it would be [7], but it turned out to be really fun. I found a beautiful wool coat for only twenty-five dollars, and people always ask me where I [8] it. The hardest part was finding jeans that fit, so I had to [9] patient. I saved a lot of money, and I feel better knowing I'm not adding to clothing waste. Now I [10] my friends to try it too."
+   ],
+   "qs": [
+    {
+     "q": "How has the image of second-hand shopping changed?",
+     "opts": [
+      "It is now popular among people of all incomes.",
+      "It is only done online.",
+      "It has become less popular.",
+      "It is only for people with low incomes."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What environmental benefit is mentioned?",
+     "opts": [
+      "It reduces car traffic.",
+      "It reduces food waste.",
+      "It reduces the need to produce new clothes.",
+      "It saves electricity at home."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why do some shoppers enjoy second-hand stores?",
+     "opts": [
+      "Stores are open late.",
+      "They can find unique styles.",
+      "Clothes are brand new.",
+      "Prices are always the lowest."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one challenge of buying used clothes online?",
+     "opts": [
+      "They can't be tried on before buying.",
+      "They are more expensive.",
+      "Delivery is slow.",
+      "They are always damaged."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Dr. Wong suggest people do with clothes they no longer want?",
+     "opts": [
+      "Donate or sell them",
+      "Throw them away",
+      "Keep them forever",
+      "Cut them into rags"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "decided",
+      "forgot",
+      "refused",
+      "failed"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "cheap",
+      "difficult",
+      "easy",
+      "quick"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "bought",
+      "made",
+      "sold",
+      "lost"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "get",
+      "be",
+      "make",
+      "have"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "encourage",
+      "warn",
+      "stop",
+      "prevent"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your order.",
+    "Describe what went wrong.",
+    "Say what you want the company to do."
+   ],
+   "title": "A Problem with a Food Delivery Order",
+   "info": "You ordered dinner for a family celebration through a food delivery app. The food arrived very late, cold, and with several items missing.",
+   "task": "Write an email to the delivery company's customer service team in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service,\nI am writing to complain about a food order I placed through your app on Saturday, February 8. I ordered dinner from Golden Dragon Restaurant for my mother's sixtieth birthday celebration. The order number is FD-209347, and I paid $142, including the delivery fee and a tip.\nThe app said the food would arrive at 6:30 p.m., but it did not arrive until 7:45 p.m., more than an hour late. I tried to contact the driver through the app several times, but I didn't receive a reply. When the food finally arrived, most of the dishes were cold. In addition, two items were missing: the Peking duck, which cost $38, and an order of spring rolls. These were my mother's favourite dishes, and she was very disappointed. Our guests had to wait a long time, and the evening did not go as planned.\nI would like a full refund for the missing items and the delivery fee, as well as a partial refund for the cold food. I would also suggest that your company improve communication between drivers and customers, so people are informed about delays.\nI look forward to your response.\nSincerely,\nKenji Tanaka"
+  },
+  "t2": {
+   "title": "Choosing a New City Event",
+   "info": "Your city wants to create a new yearly event to attract visitors. Residents are asked to choose between two options.",
+   "options": [
+    "A winter light festival with large light sculptures in the downtown area.",
+    "A summer food festival featuring local restaurants and farmers."
+   ],
+   "sample": "I would choose Option A, a winter light festival.\nMy main reason is that our city has many summer events already, such as concerts, markets and sports tournaments, but there is very little to do in the winter. The winter months are long, dark and cold, and many people stay inside and feel lonely or bored. A light festival would give residents a reason to go outside, walk around downtown and enjoy something beautiful during the darkest time of the year.\nSecond, a winter festival would help local businesses at a time when they usually have fewer customers. Visitors coming to see the lights would stop at restaurants and cafés to warm up, and hotels would have more guests. Cities like Montreal and Quebec City have very successful winter festivals that attract thousands of tourists.\nI understand that a food festival would celebrate local restaurants and farmers, which is also important. However, the summer is already busy, and local restaurants could still be part of a winter festival by setting up food stands. For these reasons, I believe a winter light festival is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to buy a used car but doesn't know much about cars. Give your friend some advice.",
+   "sample": "That's a good idea, because used cars can be much cheaper. But you need to be careful. First, set a budget and remember to include insurance, registration and maintenance, not just the price of the car. Second, research reliable models online. Some brands are known for lasting a long time with fewer problems. Third, ask for a vehicle history report, like a Carfax report. It will show if the car has been in accidents or had major repairs. Fourth, take the car for a test drive on both city streets and the highway. Listen for strange noises and make sure the brakes feel good. Fifth, and this is the most important, take the car to an independent mechanic for an inspection before you buy it. It might cost about a hundred dollars, but it can save you thousands. And finally, don't be afraid to negotiate the price."
+  },
+  "t2": {
+   "text": "Talk about a time when something didn't go as planned. Describe what happened and what you did.",
+   "sample": "A couple of years ago, I planned a surprise picnic for my partner's birthday. I spent a whole week preparing. I booked a nice spot in a park by the lake, made her favourite sandwiches, baked a cake and even invited a few of her close friends. On the morning of her birthday, the weather forecast said sunny skies. But just as we arrived at the park, it suddenly started pouring rain. Everyone was running for cover, and the cake was getting wet. At first, I felt really disappointed and stressed. But then one of her friends suggested we go to my apartment, which was only ten minutes away. We moved everything inside, put the picnic blanket on the living room floor and had an indoor picnic. My partner said it was one of her favourite birthdays ever. It taught me that even when plans change, you can still create special memories."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🎪",
+      "x": 50.0,
+      "y": 34.0,
+      "s": 70.0,
+      "label": ""
+     },
+     {
+      "e": "🎠",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🍭",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👧",
+      "x": 60.0,
+      "y": 70.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🎈",
+      "x": 80.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a fun fair or carnival in the city. In the middle, there's a big striped tent, maybe for a circus show. On the left side, there's a carousel, and children are probably riding on it. On the right side, there's a family, a mother, a father and a little girl, who seem to be enjoying the fair. Near them, there's a big lollipop, so maybe they've bought some candy. In the top right corner, there are colourful balloons. Overall, it looks like a happy and exciting day. I imagine the little girl is having a great time, and the family will probably stay at the fair until evening, trying different rides and games."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "📦",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🪜",
+      "x": 60.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 60.0,
+      "y": 40.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 24.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is standing on a ladder in an office, trying to reach a big box on a high shelf. The ladder looks a bit unstable, and the box seems heavy. On the left side, there's a woman who might be his co-worker. I think when the man pulls the box down, it will be heavier than he expects, and he'll lose his balance. The ladder might start to wobble. Hopefully, the woman will notice and rush over to hold the ladder steady. She might also help him lower the box safely. If she doesn't help in time, he might drop the box, and things inside could break. After this, their manager will probably remind everyone to use the proper safety equipment and to ask for help when lifting heavy objects."
+  },
+  "t5": {
+   "scenario": "Your apartment building wants to use part of the backyard for a new shared space. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Children's Playground",
+    "desc": "A small playground with swings and a slide for families in the building."
+   },
+   "b": {
+    "name": "Barbecue Area",
+    "desc": "A covered barbecue area with tables for all residents to use."
+   },
+   "persuade": "A neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know a barbecue area would be fun for everyone, but I think a children's playground would be a better use of the space. First, there are at least fifteen young children living in our building, and right now, the nearest playground is a twenty-minute walk away. Parents have to cross a busy street to get there, which is dangerous. A playground in our backyard would be safe and convenient, especially for parents with babies and toddlers. Second, it would help the children make friends with each other and give parents a chance to meet their neighbours while their kids play. Third, a barbecue area could create problems, like smoke going into nearby windows, noise late at night and fire risk. Also, many of us already have small barbecues on our balconies. If people want to have a barbecue together, we could still use the nearby park, which has public grills."
+  },
+  "t6": {
+   "situation": "You recently moved into a new neighbourhood. Your neighbour's tree is dropping a lot of leaves and branches into your yard and blocking your gutters.",
+   "a": "Talk to your neighbour about the problem.",
+   "b": "Talk to the city about tree rules.",
+   "sample": "Hi, I'm Michelle. I just moved into the house next door last month. It's nice to finally meet you! I wanted to talk to you about something small. Your big maple tree is beautiful, but this fall, a lot of the leaves and some branches have been falling into my yard. Last week, my gutters got completely blocked, and water started overflowing during the rainstorm. I'm worried it could damage my roof or basement. I don't want to cause any trouble, and I'm happy to rake the leaves in my yard. But would you be open to having the branches that hang over the fence trimmed? We could even share the cost of a tree service, so it's fair for both of us. I think some of the branches look a bit dead, too, so it might be good for the tree's health. What do you think?"
+  },
+  "t7": {
+   "q": "Some people believe that people should take long vacations once a year. Others prefer to take several short breaks throughout the year. Which do you prefer? Explain your reasons.",
+   "sample": "In my opinion, it's better to take several short breaks throughout the year rather than one long vacation. My first reason is that regular breaks help prevent burnout. If you wait a whole year for your vacation, you can become very tired and stressed by the end. Short breaks every few months give you a chance to rest and recharge more often. Second, short breaks are often easier to plan and cheaper. You can go on a weekend trip to a nearby city or go camping, without spending a lot of money on flights. Third, you have more things to look forward to. Having a trip every few months keeps you motivated at work. However, I understand that some people prefer long vacations, especially if they want to travel far away, like visiting family in another country. In that case, a longer trip makes more sense. But for most people, I think regular short breaks are healthier."
+  },
+  "t8": {
+   "text": "Your friend loves board games and is looking for a new one for game nights. You found the game below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🎲",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🃏",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the game store, and I found a board game that I think you and your friends would love for game night. It's a strategy game about building cities on a map of Canada. The box is quite large and colourful, with a picture of mountains and lakes on the front. Inside, there's a big game board, small wooden houses and trains in five different colours, and a deck of cards. It's for two to five players, and the box says it takes about sixty to ninety minutes to play. Players compete to connect cities with train routes and earn points. The salesperson said it's easy to learn but has lots of strategy, so even people who don't usually play board games enjoy it. It also has great reviews online. It's sixty-five dollars. What do you think? Should I get it?"
+  }
+ }
+}

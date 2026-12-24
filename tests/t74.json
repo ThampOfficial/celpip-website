@@ -1,0 +1,1260 @@
+{
+ "id": "t74",
+ "title": "Practice Test 74",
+ "speakers": {
+  "Narrator": "N",
+  "Host": "F",
+  "Simon": "M",
+  "Karen": "F",
+  "Wes": "M",
+  "Organizer": "M",
+  "Reporter": "F",
+  "Abby": "F",
+  "Matt": "M",
+  "Jill": "F",
+  "Moderator": "M",
+  "Grace": "F",
+  "Neil": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a host at a restaurant.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Good evening, and welcome to Bella Vista. Do you have a reservation?"
+       ],
+       [
+        "Simon",
+        "Yes, under Simon Clarke, for four people at seven o'clock. I'm a little early."
+       ],
+       [
+        "Host",
+        "No problem, Mr. Clarke. Your table isn't quite ready. The guests at your table are finishing dessert. Would you like to wait at the bar? It should be about fifteen minutes."
+       ],
+       [
+        "Simon",
+        "Sure. My friends should be here soon anyway."
+       ],
+       [
+        "Host",
+        "I also see a note on your reservation that it's a birthday celebration."
+       ],
+       [
+        "Simon",
+        "Yes, it's my wife's fortieth birthday. Is it possible to bring out a dessert with a candle at the end?"
+       ],
+       [
+        "Host",
+        "Of course. We'll bring a complimentary slice of our chocolate cake with a candle, and the staff will sing if you'd like."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man have to wait?",
+        "opts": [
+         "The restaurant is full.",
+         "His reservation was lost.",
+         "His friends are late.",
+         "His table isn't ready yet."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How long will he probably wait?",
+        "opts": [
+         "About an hour",
+         "About thirty minutes",
+         "About five minutes",
+         "About fifteen minutes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the occasion?",
+        "opts": [
+         "His wife's fortieth birthday",
+         "Their anniversary",
+         "A graduation",
+         "A business dinner"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Simon",
+        "That would be lovely. But please don't sing. She's a bit shy."
+       ],
+       [
+        "Host",
+        "Understood. No singing, just the cake and candle. Does anyone in your group have food allergies?"
+       ],
+       [
+        "Simon",
+        "Yes, one of our friends is allergic to shellfish."
+       ],
+       [
+        "Host",
+        "Thank you for letting us know. I'll inform the kitchen. Several of our pasta dishes contain shrimp, so your server will point out safe options."
+       ],
+       [
+        "Simon",
+        "Great. Also, could we have a quieter table if possible?"
+       ],
+       [
+        "Host",
+        "Your table is in the back corner, away from the kitchen, so it's one of our quietest spots."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why doesn't Simon want the staff to sing?",
+        "opts": [
+         "It's too loud.",
+         "It costs extra.",
+         "He wants to sing himself.",
+         "His wife is shy."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is one friend allergic to?",
+        "opts": [
+         "Dairy",
+         "Gluten",
+         "Nuts",
+         "Shellfish"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where is their table?",
+        "opts": [
+         "On the patio",
+         "Near the bar",
+         "In the back corner, away from the kitchen",
+         "Next to the window"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Host",
+        "While you wait, our bartender can offer you a drink. Tonight's special is a sparkling lemon soda, which is non-alcoholic."
+       ],
+       [
+        "Simon",
+        "That sounds good. I'm driving tonight."
+       ],
+       [
+        "Host",
+        "Perfect. I'll come and get you when your table is ready."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What special drink does the host mention?",
+        "opts": [
+         "A coffee",
+         "A sparkling lemon soda",
+         "A red wine",
+         "A beer"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Simon want a non-alcoholic drink?",
+        "opts": [
+         "It's cheaper.",
+         "He is on a diet.",
+         "He doesn't like alcohol.",
+         "He is driving."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Karen",
+        "Wes, did you get the letter about the property tax increase?"
+       ],
+       [
+        "Wes",
+        "Yes. Six percent this year. That's a big jump."
+       ],
+       [
+        "Karen",
+        "The city says it's because of rising costs for road repairs and the new fire station."
+       ],
+       [
+        "Wes",
+        "I understand they need money, but six percent is a lot for seniors on a fixed income, like my parents."
+       ],
+       [
+        "Karen",
+        "I read that seniors and people with low incomes can apply to defer their property taxes. They pay later, when they sell the house."
+       ],
+       [
+        "Wes",
+        "Really? I didn't know that. Is there interest?"
+       ],
+       [
+        "Karen",
+        "Yes, but the interest rate is low, lower than a bank loan. There's information on the provincial government website."
+       ],
+       [
+        "Wes",
+        "I'll look into it for my parents. They've been worried about this."
+       ],
+       [
+        "Karen",
+        "There's also a public meeting at City Hall next Tuesday where residents can ask questions about the budget."
+       ],
+       [
+        "Wes",
+        "I might go to that. I'd like to know why the increase is so high."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is the property tax increase?",
+        "opts": [
+         "Sixteen percent",
+         "Six percent",
+         "Three percent",
+         "Ten percent"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What reasons does the city give?",
+        "opts": [
+         "Higher salaries",
+         "A new library",
+         "Road repairs and a new fire station",
+         "A new stadium"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What can seniors and people with low incomes apply for?",
+        "opts": [
+         "A tax-free year",
+         "A lower home price",
+         "A full refund",
+         "To defer their property taxes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When do people pay deferred taxes?",
+        "opts": [
+         "Every month",
+         "Never",
+         "Next year",
+         "When they sell the house"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is happening next Tuesday?",
+        "opts": [
+         "A public meeting at City Hall",
+         "A tax deadline",
+         "A community festival",
+         "An election"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an organizer speaking at the start of a community tree-planting event.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Organizer",
+        "Good morning, volunteers! Thank you so much for coming out to the Riverside Tree Planting Day. I'm Ethan from Green Streets Society. Today, we're hoping to plant three hundred native trees and shrubs along the riverbank."
+       ],
+       [
+        "Organizer",
+        "These trees will help prevent erosion, provide shade that keeps the river cool for fish, and create habitat for birds and insects."
+       ],
+       [
+        "Organizer",
+        "First, please make sure you've signed the waiver at the registration table. Everyone under eighteen also needs a form signed by a parent."
+       ],
+       [
+        "Organizer",
+        "We'll divide into teams of four. Each team will have a team leader who will show you how to dig the holes and plant correctly. The most important thing is not to plant the tree too deep. The top of the roots should be level with the ground."
+       ],
+       [
+        "Organizer",
+        "Gloves and shovels are available at the tool tent. Please wear sturdy shoes, because the ground is uneven and muddy in places."
+       ],
+       [
+        "Organizer",
+        "At noon, we'll have a free lunch provided by a local café, and you'll each get a free T-shirt as a thank-you."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many trees and shrubs do they hope to plant?",
+        "opts": [
+         "Three thousand",
+         "Three hundred",
+         "One hundred",
+         "Thirty"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How will the trees help fish?",
+        "opts": [
+         "By providing shade that keeps the river cool",
+         "By providing food",
+         "By blocking pollution",
+         "By cleaning the water"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What must volunteers under eighteen have?",
+        "opts": [
+         "Previous experience",
+         "A school ID",
+         "Their own shovel",
+         "A form signed by a parent"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the most important thing when planting?",
+        "opts": [
+         "Not planting the tree too deep",
+         "Watering it immediately",
+         "Adding fertilizer",
+         "Planting it in the sun"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why should volunteers wear sturdy shoes?",
+        "opts": [
+         "The ground is uneven and muddy.",
+         "It is a rule of the park.",
+         "There are sharp rocks.",
+         "They will walk a long way."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will volunteers receive as a thank-you?",
+        "opts": [
+         "A gift card",
+         "A free T-shirt",
+         "A free tree",
+         "A certificate"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "Schools in Saskatchewan are adding a new subject to the curriculum: mental health education."
+       ],
+       [
+        "Reporter",
+        "Starting this fall, students from Grade 4 to Grade 12 will take weekly lessons about recognizing emotions, managing stress, and knowing when and how to ask for help."
+       ],
+       [
+        "Reporter",
+        "The provincial government says the decision follows a survey that found nearly one in three high school students reported feeling anxious or sad most days."
+       ],
+       [
+        "Reporter",
+        "Teachers will receive special training before the program begins, and schools will also hire additional counsellors. Students who need extra support will be connected with local mental health services."
+       ],
+       [
+        "Reporter",
+        "Parents' groups have welcomed the change, though some teachers say they are concerned about finding enough time in an already busy school day."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What new subject is being added?",
+        "opts": [
+         "Computer programming",
+         "Financial literacy",
+         "Mental health education",
+         "A second language"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Which grades will take the lessons?",
+        "opts": [
+         "Grade 4 to Grade 12",
+         "All grades",
+         "Kindergarten to Grade 6",
+         "Grade 9 to Grade 12"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What did the survey find?",
+        "opts": [
+         "Nearly one in three high school students felt anxious or sad most days.",
+         "Students wanted more homework.",
+         "Students needed more sports.",
+         "Most students were happy."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will schools also do?",
+        "opts": [
+         "Hire additional counsellors",
+         "Build new gyms",
+         "Remove other subjects",
+         "Shorten the school day"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What concern do some teachers have?",
+        "opts": [
+         "There is no funding",
+         "The topic is too difficult",
+         "Finding enough time in the school day",
+         "Parents don't agree"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing how to support a local animal shelter.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Abby",
+        "The animal shelter near my house is really full right now. They posted that they need help."
+       ],
+       [
+        "Matt",
+        "What kind of help?"
+       ],
+       [
+        "Abby",
+        "Donations, volunteers, and foster homes for cats and dogs."
+       ],
+       [
+        "Jill",
+        "I can't adopt a pet because my building doesn't allow them, but I could volunteer. What do volunteers do?"
+       ],
+       [
+        "Abby",
+        "Walking dogs, cleaning cages, and socializing cats so they get used to people."
+       ],
+       [
+        "Matt",
+        "I'd love to walk dogs. I need more exercise anyway."
+       ],
+       [
+        "Jill",
+        "What about donations? I'm a bit short on money right now."
+       ],
+       [
+        "Abby",
+        "They also need things like old towels, blankets, and newspapers. You don't have to give money."
+       ],
+       [
+        "Jill",
+        "Oh, I have lots of old towels. That's easy."
+       ],
+       [
+        "Matt",
+        "What if we organize a donation drive at work? We could put a box in the lunch room for pet food and supplies."
+       ],
+       [
+        "Abby",
+        "That's a great idea! The shelter has a wish list on its website."
+       ],
+       [
+        "Matt",
+        "I'll print it and put it on the box."
+       ],
+       [
+        "Abby",
+        "And I'll call the shelter to sign us up for a volunteer orientation."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the shelter need?",
+        "opts": [
+         "Money only",
+         "A veterinarian",
+         "A new building",
+         "Donations, volunteers, and foster homes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why can't Jill adopt a pet?",
+        "opts": [
+         "Her building doesn't allow pets.",
+         "She works too much.",
+         "She travels often.",
+         "She is allergic."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Matt want to do as a volunteer?",
+        "opts": [
+         "Clean cages",
+         "Answer phones",
+         "Walk dogs",
+         "Foster cats"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What can Jill donate?",
+        "opts": [
+         "A cat bed",
+         "Old towels",
+         "Dog food",
+         "Money"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Matt suggest organizing at work?",
+        "opts": [
+         "A fundraiser party",
+         "A donation drive",
+         "A pet adoption day",
+         "A bake sale"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where can they find what the shelter needs?",
+        "opts": [
+         "In the newspaper",
+         "By asking the vet",
+         "On the shelter's wish list on its website",
+         "At the pet store"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Matt print?",
+        "opts": [
+         "A poster",
+         "A sign-up sheet",
+         "A map",
+         "The wish list"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Abby do?",
+        "opts": [
+         "Buy pet food",
+         "Build a box",
+         "Call the shelter to sign them up for orientation",
+         "Adopt a dog"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether workplaces should ban sending emails after hours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Moderator",
+        "In some countries, laws give employees the \"right to disconnect,\" meaning they don't have to answer work emails after hours. Should Canada adopt similar rules? I'm joined by Grace Thompson, a labour lawyer, and Neil Banerjee, a small business owner."
+       ],
+       [
+        "Grace",
+        "I strongly support the right to disconnect. Many employees feel pressure to check emails late at night and on weekends, which leads to stress, burnout, and poor sleep. Ontario already requires larger employers to have a written policy about disconnecting from work."
+       ],
+       [
+        "Neil",
+        "I understand the concern, but for small businesses like mine, flexibility is important. Sometimes a client has an urgent problem in the evening, and we need to respond quickly to keep their business."
+       ],
+       [
+        "Grace",
+        "The right to disconnect doesn't mean nobody can ever work after hours. It means employees shouldn't be punished for not responding, and urgent situations can be handled by an on-call system."
+       ],
+       [
+        "Neil",
+        "An on-call system could work for larger companies, but with only six employees, it's harder to organize."
+       ],
+       [
+        "Grace",
+        "That's true. But even small businesses can set clear expectations, like agreeing that emails sent after six p.m. don't need a reply until the next morning."
+       ],
+       [
+        "Neil",
+        "That's reasonable. Actually, I've started scheduling my emails to send in the morning, so my staff don't feel pressure at night."
+       ],
+       [
+        "Grace",
+        "That's a great example. Small changes like that can make a big difference."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the \"right to disconnect\" mean?",
+        "opts": [
+         "Employees don't have to answer work emails after hours.",
+         "Employees can work from home.",
+         "Employees can turn off their phones at work.",
+         "Employees can quit without notice."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What problems does Grace mention?",
+        "opts": [
+         "Technology costs",
+         "Lower salaries",
+         "Stress, burnout, and poor sleep",
+         "Lost clients"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Ontario already require?",
+        "opts": [
+         "Larger employers must have a written policy about disconnecting.",
+         "Employees must work fewer hours.",
+         "Companies must pay overtime for emails.",
+         "All emails must stop at five p.m."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is flexibility important for Neil?",
+        "opts": [
+         "His business is open twenty-four hours.",
+         "He travels a lot.",
+         "Clients sometimes have urgent problems in the evening.",
+         "His employees prefer to work late."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many employees does Neil have?",
+        "opts": [
+         "Sixty",
+         "Six",
+         "Two",
+         "Sixteen"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What has Neil started doing?",
+        "opts": [
+         "Closing his business earlier",
+         "Turning off his phone",
+         "Hiring more staff",
+         "Scheduling his emails to send in the morning"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Tenant,",
+    "As part of our ongoing efforts to make Parkview Apartments more environmentally friendly, we are pleased to announce a new recycling and composting program, starting Monday, June 2.",
+    "Each apartment will receive a small green bin for food scraps, which can be emptied into the large compost bins located in the garbage room on the ground floor. Accepted items include fruit and vegetable peels, coffee grounds, eggshells, and cooked food. Please do not include plastic bags, even those labelled \"compostable.\"",
+    "The recycling area has also been reorganized. There are now separate bins for paper and cardboard, glass bottles and jars, and plastic and metal containers. Please rinse all containers before placing them in the bins, and flatten cardboard boxes to save space.",
+    "Large items, such as furniture, appliances, and mattresses, must not be left in the garbage room. Please contact the building office to arrange a special pickup, which costs $25 per item.",
+    "A short information session will be held in the lobby on Wednesday, May 28, at 7:00 p.m. Staff will explain the new program and answer any questions.",
+    "Thank you for helping us reduce waste!",
+    "Parkview Apartments Management"
+   ],
+   "resp": [
+    "Dear Parkview Apartments Management,",
+    "Thank you for the information about the new composting program. I think it's a great [7].",
+    "However, I'm a little [8] about smells and insects, especially in the summer. I live on the ground floor, close to the garbage room, and last year we had a problem with fruit flies. Will the compost bins be emptied [9]?",
+    "Also, I'm moving out at the end of June, and I need to [10] of an old sofa and a broken microwave. Can I book one special pickup for both items, or do I need to [11] for each one separately?",
+    "Thank you,",
+    "Diana Ross, Unit 104"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask tenants to move",
+      "To announce a new recycling and composting program",
+      "To announce a rent increase",
+      "To announce building repairs"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What will each apartment receive?",
+     "opts": [
+      "A new garbage can",
+      "A small green bin for food scraps",
+      "A coupon",
+      "A new recycling bag"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What should not be put in the compost?",
+     "opts": [
+      "Eggshells",
+      "Coffee grounds",
+      "Cooked food",
+      "Plastic bags, even compostable ones"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should tenants do before recycling containers?",
+     "opts": [
+      "Remove the labels",
+      "Rinse them",
+      "Put them in bags",
+      "Crush them"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How much does a special pickup for large items cost?",
+     "opts": [
+      "It is free",
+      "$25 per item",
+      "$10 per item",
+      "$50 per item"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "When is the information session?",
+     "opts": [
+      "Monday, June 2",
+      "Friday, May 30",
+      "Wednesday, May 28, at 7:00 p.m.",
+      "Tuesday, June 3"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "mistake",
+      "idea",
+      "problem",
+      "cost"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "angry",
+      "worried",
+      "happy",
+      "sure"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "rarely",
+      "regularly",
+      "never",
+      "slowly"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "hear",
+      "think",
+      "get rid",
+      "take care"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "call",
+      "pay",
+      "ask",
+      "wait"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Westside Driving School — Packages</h3>\n<table><tr><th>Package</th><th>Lessons</th><th>Price</th><th>Includes</th></tr>\n<tr><td>Starter</td><td>5 × 1 hour</td><td>$325</td><td>Pickup from home</td></tr>\n<tr><td>Standard</td><td>10 × 1 hour</td><td>$590</td><td>Pickup, 1 mock road test</td></tr>\n<tr><td>Road Test Ready</td><td>15 × 1 hour</td><td>$860</td><td>Pickup, 2 mock tests, car for road test</td></tr>\n<tr><td>Refresher (licensed drivers)</td><td>3 × 1.5 hours</td><td>$240</td><td>Highway practice</td></tr>\n</table><p>Students under 25: 5% off any package. Lessons available 7 a.m.–8 p.m., 7 days a week.<br>Cancel 24 hours ahead or the lesson is charged. Packages valid for 6 months.</p></div>",
+   "email": [
+    "Hi Aunt Rosa,",
+    "I'm finally learning to drive! I signed up for the [1] package at Westside Driving School, which includes 15 lessons.",
+    "It also includes [2] mock tests and the use of their car for my real road test.",
+    "The price is $860, but since I'm 19, I get [3] off.",
+    "They can [4] me up from home before each lesson, which is really convenient.",
+    "I have to use all the lessons within [5], so I'll try to take two lessons a week.",
+    "Love,",
+    "Daniel"
+   ],
+   "qs": [
+    {
+     "q": "Which package is for drivers who already have a licence?",
+     "opts": [
+      "Refresher",
+      "Road Test Ready",
+      "Starter",
+      "Standard"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How long are Refresher lessons?",
+     "opts": [
+      "2 hours",
+      "1.5 hours",
+      "1 hour",
+      "30 minutes"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What happens if a lesson is cancelled with less than 24 hours' notice?",
+     "opts": [
+      "A fee of $25 is charged.",
+      "It is free.",
+      "The lesson is charged.",
+      "The package is cancelled."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Refresher",
+      "Starter",
+      "Standard",
+      "Road Test Ready"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "1",
+      "no",
+      "2",
+      "3"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "5%",
+      "10%",
+      "$25",
+      "25%"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "look",
+      "pick",
+      "call",
+      "drop"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "15 weeks",
+      "6 months",
+      "1 year",
+      "3 months"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The tradition of the Calgary Stampede began in 1912, when a group of businessmen organized a rodeo and celebration of Western culture. Today, it is one of the largest outdoor festivals in the world, attracting more than one million visitors each July.",
+    "B. The heart of the Stampede is the rodeo, where cowboys and cowgirls compete in events such as bull riding, barrel racing, and calf roping. Competitors come from across North America and compete for millions of dollars in prize money.",
+    "C. Outside the rodeo grounds, the whole city joins the celebration. Many businesses offer free pancake breakfasts, and people wear cowboy hats and boots to work. There is also a large parade through downtown on the opening day.",
+    "D. In recent years, some animal welfare groups have criticized certain rodeo events, saying they can cause stress and injuries to animals. Stampede organizers say they have introduced new rules and veterinary care to improve animal safety."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Animal welfare groups have criticized some events.",
+     "ans": "D"
+    },
+    {
+     "s": "The Stampede began in 1912.",
+     "ans": "A"
+    },
+    {
+     "s": "Businesses offer free pancake breakfasts.",
+     "ans": "C"
+    },
+    {
+     "s": "Competitors come from across North America.",
+     "ans": "B"
+    },
+    {
+     "s": "More than one million people visit each year.",
+     "ans": "A"
+    },
+    {
+     "s": "There is a parade on opening day.",
+     "ans": "C"
+    },
+    {
+     "s": "Organizers have introduced veterinary care.",
+     "ans": "D"
+    },
+    {
+     "s": "Events include bull riding and barrel racing.",
+     "ans": "B"
+    },
+    {
+     "s": "The Stampede takes place every December.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "The Hidden Benefits of Boredom",
+    "In today's world, many people try to avoid boredom at all costs. Whenever we have a free moment, such as waiting in line or riding the bus, we reach for our phones. But some researchers believe that boredom may actually be good for us.",
+    "Studies suggest that when people are bored, their minds begin to wander, which can lead to creative ideas. In one experiment, participants who first completed a boring task, such as copying phone numbers from a list, later came up with more creative uses for everyday objects than those who didn't.",
+    "Boredom can also motivate people to make changes. When we feel bored with our job, hobbies, or routines, it may be a sign that we need new challenges or goals.",
+    "For children, experts say that some boredom is healthy. Instead of constantly providing entertainment, parents can let children find ways to entertain themselves, which helps them develop independence and imagination.",
+    "However, chronic boredom, feeling bored most of the time, can be linked to stress and unhealthy behaviours. \"A little boredom is normal and even useful,\" says psychologist Dr. Rachel Moore. \"The key is to notice it and use it as an opportunity, rather than immediately reaching for your phone.\""
+   ],
+   "comment": [
+    "After reading about the benefits of boredom, I decided to try an experiment. For one week, I didn't use my phone while waiting for the bus or in line at the store. At first, I felt [6] and kept reaching into my pocket. But after a few days, I started to [7] the quiet moments. I noticed things around me, like the trees changing colour, and I even [8] an idea for a short story I'd like to write. I also realized how much time I usually [9] scrolling through social media. I'm going to [10] doing this, at least on my morning commute."
+   ],
+   "qs": [
+    {
+     "q": "What do many people do when they have a free moment?",
+     "opts": [
+      "Read a book",
+      "Reach for their phones",
+      "Go for a walk",
+      "Talk to strangers"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What can happen when people are bored?",
+     "opts": [
+      "They work faster.",
+      "Their minds wander, which can lead to creative ideas.",
+      "They become more tired.",
+      "They forget things."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What did participants in the experiment do first?",
+     "opts": [
+      "Watched a movie",
+      "Exercised",
+      "Completed a boring task",
+      "Played a game"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do experts say about boredom in children?",
+     "opts": [
+      "Children should never be bored.",
+      "Some boredom is healthy.",
+      "Boredom causes bad grades.",
+      "Parents should always entertain children."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Dr. Moore recommend?",
+     "opts": [
+      "Keeping busy all day",
+      "Using phones more often",
+      "Avoiding boredom completely",
+      "Using boredom as an opportunity"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "relaxed",
+      "restless",
+      "proud",
+      "sleepy"
+     ],
+     "ans": 1
+    },
+    "7": {
+     "opts": [
+      "hate",
+      "fear",
+      "enjoy",
+      "miss"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "came up with",
+      "ran out of",
+      "looked up",
+      "gave up"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "spend",
+      "earn",
+      "save",
+      "lose"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "stop",
+      "avoid",
+      "keep",
+      "finish"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your original booking.",
+    "Explain why the change is a problem.",
+    "Say what you would like the venue to do."
+   ],
+   "title": "Problem with a Wedding Venue",
+   "info": "You booked a venue for your wedding reception six months ago. The venue has just told you that your booking has been changed to a smaller room.",
+   "task": "Write an email to the venue's event manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Laurent,\nI am writing about the wedding reception booking I made at Lakeside Gardens six months ago. On February 10, I booked the Grand Ballroom for Saturday, August 16, for a reception with 120 guests. I paid a deposit of $3,000, and my booking number is LG-5582.\nYesterday, I received an email informing me that my reception has been moved to the Willow Room because of a scheduling error. I was very shocked and upset by this news. According to your website, the Willow Room can only hold 80 guests, so it is far too small for my wedding. We have already sent out our invitations, and 115 guests have confirmed that they will attend. In addition, the Willow Room does not have a dance floor, which was one of the main reasons we chose your venue.\nI would like you to return my booking to the Grand Ballroom, as originally agreed. If this is not possible, I expect a full refund of my deposit, as well as compensation for the extra costs I will have to pay to find another venue at such short notice.\nI look forward to your quick response.\nSincerely,\nEmily Watson"
+  },
+  "t2": {
+   "title": "Learning Opportunities for Adults",
+   "info": "Your community centre wants to offer a new free program for adults. Residents are asked to choose between two options.",
+   "options": [
+    "Weekly workshops on practical skills, such as basic home repairs and budgeting.",
+    "Weekly art classes, such as painting, pottery, and photography."
+   ],
+   "sample": "I would choose Option A, weekly workshops on practical skills.\nMy main reason is that these skills can help people save money and solve everyday problems. Many adults don't know how to fix a leaking tap, patch a hole in a wall, or change a light fixture, so they have to pay someone to do it. Learning these skills would save residents a lot of money, especially now that the cost of living is so high. Budgeting workshops would also help people manage their finances better, pay off debt, and plan for the future.\nSecond, practical skills give people confidence and independence. Seniors who live alone, newcomers who are setting up their first home, and young adults living on their own for the first time would all benefit.\nI understand that art classes are also valuable. They help people relax, express themselves, and meet new people. However, there are already several affordable art studios in our area, while there are almost no places to learn practical home and money skills for free. For these reasons, I believe practical skills workshops are the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is going to a job interview for the first time in Canada. Give your friend some advice.",
+   "sample": "That's great that you have an interview! Here's some advice to help you prepare. First, research the company. Look at their website and social media, and try to understand what they do and what their values are. Second, practise common interview questions, like \"Tell me about yourself\" and \"What are your strengths and weaknesses?\" Canadian employers often ask behavioural questions, like \"Tell me about a time when you solved a problem.\" Use specific examples from your past work. Third, dress professionally, even if the company seems casual. Fourth, arrive about ten minutes early, or log in early if it's an online interview, and make sure your internet connection works. Fifth, prepare a couple of questions to ask the interviewer, like \"What does a typical day look like in this role?\" And finally, send a short thank-you email after the interview. It shows that you're professional and interested."
+  },
+  "t2": {
+   "text": "Talk about a time when you helped someone you didn't know. Describe what happened.",
+   "sample": "Last winter, I helped a tourist who was lost in downtown Vancouver. It was a rainy evening, and I was walking home from work when I noticed an older woman standing at a bus stop looking very confused. She was holding a map and a phone with a dead battery. I asked if she needed help, and she told me in broken English that she was from Japan and was trying to get back to her hotel. She had taken the wrong bus and didn't know where she was. Her hotel was about twenty minutes away. I didn't want to leave her alone in the rain, so I walked her to the right bus stop and waited with her. When the bus came, I got on with her and made sure she got off at the right stop. She was so grateful that she gave me a small Japanese fan as a thank-you. It made me feel really good to help."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚴",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚦",
+      "x": 60.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🚶‍♀️",
+      "x": 60.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚗",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🏙️",
+      "x": 50.0,
+      "y": 14.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a busy street in the city. At the top, there are tall buildings, so it's probably downtown. On the left side, there's a cyclist riding along the street. In the middle, there's a traffic light, and below it, a woman is crossing the street. On the right side, there's a car waiting, probably for the light to change. Overall, it looks like a typical busy city scene, maybe during rush hour. Everyone seems to be going somewhere, to work or to run errands. It looks like the traffic is well organized, and people are following the rules, so it seems safe."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🍦",
+      "x": 50.0,
+      "y": 50.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "👦",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 70.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "☀️",
+      "x": 80.0,
+      "y": 10.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a young boy is holding an ice cream cone on a very hot, sunny day. The ice cream seems to be melting quickly. On the right side, there's a dog that's looking up at the boy, probably very interested in the ice cream. I think the ice cream will start dripping, and maybe the top scoop will fall off the cone onto the ground. The dog will quickly run over and eat it. The boy will probably be upset and might start crying because he lost his ice cream. His parents might come over to comfort him and maybe buy him another one. Or, the boy might laugh, because the dog looks so happy. Either way, the dog will probably have the best day."
+  },
+  "t5": {
+   "scenario": "Your company is choosing a new location for its annual summer picnic. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Beach Park",
+    "desc": "A park by the beach with swimming, volleyball, and picnic tables. 45 minutes away."
+   },
+   "b": {
+    "name": "City Park",
+    "desc": "A park in the city with a playground, sports field, and covered shelter. 10 minutes away."
+   },
+   "persuade": "Your co-worker prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know the beach park sounds amazing, but I think the city park would be the better choice for our company picnic. First, it's only ten minutes away, so it's much easier for everyone to get there, including people who don't have cars. They could take the bus or even walk. The beach park is forty-five minutes away, which means people with young children would spend a lot of time in traffic. Second, the city park has a covered shelter. If it rains, which happens often even in summer, we can still have the picnic. At the beach, we would have nowhere to go. Third, the playground and sports field mean there are activities for everyone, from young kids to adults. And honestly, not everyone enjoys swimming or being in the sun all day. We could always organize an optional beach trip later in the summer for people who are interested."
+  },
+  "t6": {
+   "situation": "You recently noticed that a co-worker has been taking credit for some of your work in meetings with your manager.",
+   "a": "Talk to your co-worker about the problem.",
+   "b": "Talk to your manager about the situation.",
+   "sample": "Hi, Mark. Do you have a minute? I wanted to talk about something that's been on my mind. In the last two team meetings, when we discussed the new marketing report, you presented some ideas that I had developed, like the customer survey and the social media plan. You didn't mention that I had worked on them, and I felt like my contributions weren't recognized. I'm sure you didn't do it on purpose, and I know we're working on this project together. But it's important to me that our manager knows what I'm contributing, especially with performance reviews coming up. In future meetings, could we make sure to give credit to each person for their work? Maybe we could even present the report together. I really enjoy working with you, and I'd like to keep our working relationship positive. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think that children should be allowed to choose their own activities, such as sports or music. Others think parents should choose for them. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should be allowed to choose their own activities, but parents should guide them. My first reason is that children are more motivated when they do something they actually enjoy. If parents force their child to take piano lessons when the child really wants to play soccer, the child might lose interest quickly or feel resentful. Second, choosing their own activities helps children develop independence and discover their own talents and passions. Third, activities should be fun, especially for young children, and enjoyment is more important than becoming an expert. However, I think parents still play an important role. They can introduce children to many different activities, so they can try new things they might not have chosen otherwise. Parents can also encourage children to keep going when things get difficult, instead of quitting right away. So I think the best approach is a balance between freedom and guidance."
+  },
+  "t8": {
+   "text": "Your friend wants a good water bottle for hiking. You found the bottle below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧴",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🏔️",
+      "x": 78.0,
+      "y": 30.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the outdoor store, and I found a water bottle that would be perfect for your hiking trips. It's made of stainless steel and has double walls, so it keeps water cold for twenty-four hours and hot drinks warm for twelve hours. It holds about one litre, which is great for long hikes. It's dark blue with a matte finish, so it won't be slippery when your hands are sweaty. It has two lids: one with a straw for easy drinking while you walk, and a regular screw lid that's completely leak-proof, so you can put it in your backpack without worrying. There's also a strong loop on the top, so you can clip it to your backpack. It's dishwasher-safe and has a lifetime warranty. It's forty-two dollars, and they'll even engrave your name on it for free. What do you think?"
+  }
+ }
+}

@@ -1,0 +1,287 @@
+@title Practice Test 71
+@speakers Narrator:N Clerk:M Olivia:F Ryan:M Mei:F Guide:M Reporter:F Sara:F Luis:M Beth:F Host:F Claire:F Hamid:M
+
+== L1
+#ctx You will hear a conversation between a woman and a clerk at a bicycle store.
+#sec
+Clerk: Hi there. Looking for anything in particular?
+Olivia: Yes, I'd like to buy a bike for my daughter. She's turning nine next week, and she's outgrown her old one.
+Clerk: How tall is she?
+Olivia: About one hundred and thirty-five centimetres.
+Clerk: Then a bike with twenty-four-inch wheels would be the right size. These ones over here are popular for kids her age. They're light, so she can carry them up stairs, and they have seven gears for hills.
+Olivia: We live on a hill, so gears would be helpful. Her old bike didn't have any.
+#q Why is the woman buying a bike? | Her daughter has outgrown her old one. | Her daughter's bike was stolen. | Her daughter is starting school. | She wants to bike to work.
+#q! What wheel size does the clerk recommend? | Twenty-four inches | Twenty inches | Twenty-six inches | Sixteen inches
+#q Why would gears be helpful? | They live on a hill. | Her daughter races. | The bike is heavy. | They ride on trails.
+#sec
+Olivia: How much are these bikes?
+Clerk: They range from three hundred and fifty to five hundred dollars. The more expensive ones have disc brakes, which work better in the rain.
+Olivia: Hmm. It rains a lot here. I'll consider the disc brakes. Does the price include a helmet?
+Clerk: No, but if you buy a bike today, you get twenty percent off any helmet and lock.
+Olivia: That's good. She definitely needs a new helmet.
+#q What is the advantage of disc brakes? | They work better in the rain. | They are lighter. | They are cheaper. | They are easier to repair.
+#q What discount is offered today? | Twenty percent off a helmet and lock | A free bell | Ten percent off the bike | Free delivery
+#q Why does the woman consider disc brakes? | It rains a lot where she lives. | Her daughter is a fast rider. | They are on sale. | The clerk insisted.
+#sec
+Clerk: We also offer a free tune-up after the first month. New bikes need small adjustments once the cables stretch a little.
+Olivia: That's great. Can my daughter come in to try a few bikes on Saturday?
+Clerk: Of course. Saturdays are busy, so come in the morning if you can.
+#q What does the store offer after the first month? | A free tune-up | A free helmet | A full refund | A new bell
+#q When does the clerk suggest coming on Saturday? | In the morning | In the evening | At lunchtime | Any time
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Ryan: Mei, did you hear that the office is closing early on Friday?
+Mei: No! Why?
+Ryan: There's going to be a power outage in the building from three o'clock. The electrical company is upgrading the system.
+Mei: Oh no. I have a client presentation at three thirty.
+Ryan: Can you move it to the morning?
+Mei: Maybe. Or I could do it from home over video. My client is in Calgary anyway, so it's online.
+Ryan: That's easier. Just make sure your laptop is fully charged and download anything you need before you leave, because the shared drive will be offline too.
+Mei: Good point. Will the internet work?
+Ryan: No, the whole building will be without power until about nine p.m.
+Mei: Okay. I'll leave at two thirty and do the presentation from home. Thanks for telling me.
+#q Why is the office closing early on Friday? | There will be a power outage. | There is a holiday. | There is a fire drill. | The office is moving.
+#q! What does Mei have at three thirty? | A client presentation | A doctor's appointment | A team meeting | A training session
+#q Where is Mei's client? | In Calgary | In the same building | In Toronto | In another country
+#q What does Ryan suggest Mei do before leaving? | Download anything she needs | Print her presentation | Call the client | Turn off her computer
+#q What time will Mei leave? | Two thirty | Three o'clock | Noon | Nine p.m.
+
+== L3
+#ctx You will hear a guide speaking at the start of a food tour.
+Guide: Welcome, everyone, to the Taste of Chinatown food tour! I'm Jack, and over the next three hours, we'll visit six family-owned restaurants and shops, some of which have been here for more than seventy years.
+Guide: At each stop, you'll get a small tasting portion, so please don't eat a big breakfast. By the end of the tour, most people feel like they've had a full meal.
+Guide: Our first stop is a bakery famous for its barbecue pork buns. Then we'll visit a tea shop where the owner will show you how to brew traditional oolong tea.
+Guide: If you have food allergies or dietary restrictions, please tell me now. I've already been told that two of you are vegetarian, and I've arranged special dishes for you.
+Guide: We'll be walking about two kilometres in total, at a relaxed pace. The sidewalks can be uneven in some places, so please watch your step.
+Guide: Also, many of these businesses are cash-only, so if you'd like to buy anything extra, please bring some cash. There's an ATM at our third stop.
+#q How long is the food tour? | Three hours | One hour | Five hours | Two hours
+#q How many places will the tour visit? | Six | Three | Seventy | Ten
+#q! Why does the guide say not to eat a big breakfast? | By the end, most people feel they've had a full meal. | The first stop is a breakfast place. | Food will be spicy. | Walking on a full stomach is hard.
+#q What will the tea shop owner show visitors? | How to brew traditional oolong tea | How to grow tea | How to make dumplings | How to use chopsticks
+#q What has the guide arranged for vegetarians? | Special dishes | A separate tour | Extra tea | A discount
+#q Why should visitors bring cash? | Many businesses are cash-only. | Tips are required. | The tour fee must be paid in cash. | There are no ATMs.
+
+== L4
+#ctx You will hear a news report.
+Reporter: A hospital in Winnipeg has introduced therapy dogs to help reduce stress for patients and staff in its emergency department.
+Reporter: The program started in the spring with five trained dogs and their volunteer handlers, who visit the emergency waiting room three evenings a week.
+Reporter: Researchers from the University of Manitoba studied the program and found that patients who spent just ten minutes with a therapy dog reported lower levels of pain, anxiety, and depression.
+Reporter: Hospital staff also say the dogs have improved morale during busy and stressful shifts. One nurse said seeing the dogs is the highlight of her week.
+Reporter: All dogs must pass a temperament test and be up to date on vaccinations. Patients who are allergic or afraid of dogs can choose not to interact with them.
+#q Where have therapy dogs been introduced? | In a hospital emergency department | In a school | In an airport | In a seniors' home
+#q How many dogs are in the program? | Five | Ten | Three | Fifteen
+#q! How long did patients spend with a dog to report lower pain and anxiety? | Just ten minutes | One hour | Thirty minutes | All evening
+#q How have the dogs affected staff? | They have improved morale. | They have caused extra work. | They have caused allergies. | They have reduced staff numbers.
+#q What must all dogs pass? | A temperament test | A speed test | A hearing test | An obedience competition
+
+== L5
+#ctx You will hear three friends planning a trip to watch a hockey game.
+Sara: The Canucks are playing the Maple Leafs next month. Should we try to go?
+Luis: Definitely! I've never seen them play live.
+Beth: But tickets for that game are going to be expensive. Everyone wants to see those two teams.
+Sara: I checked. The cheapest seats are about one hundred and twenty dollars each, up in the top section.
+Luis: That's a lot, but it's a special game. I'm willing to pay that.
+Beth: Me too, as long as we can see the ice. Some upper seats have a pole in the way.
+Sara: I'll look at the seating chart carefully before buying. Should we eat before the game? Food at the arena is really expensive.
+Luis: Let's go to that ramen place near the arena. It's quick and cheap.
+Beth: Good idea. How are we getting there? Parking downtown is a nightmare on game nights.
+Sara: The SkyTrain stops right next to the arena. It's the easiest option.
+Luis: And we can wear our Canucks jerseys! Mine still has the tag on it.
+Beth: Okay, I'll make a reservation at the ramen place for five o'clock.
+Sara: And I'll buy the tickets tonight before they sell out.
+#q Which teams are playing? | The Canucks and the Maple Leafs | The Oilers and the Flames | The Canucks and the Oilers | The Maple Leafs and the Canadiens
+#q How much are the cheapest seats? | About one hundred and twenty dollars | About fifty dollars | About two hundred dollars | About eighty dollars
+#q! What is Beth's concern about upper seats? | Some have a pole in the way. | They are too far from the exit. | They are uncomfortable. | They are too cold.
+#q Why do they plan to eat before the game? | Food at the arena is expensive. | The arena has no food. | They will be hungry after. | It's someone's birthday.
+#q Where will they eat? | At a ramen place near the arena | At the arena | At home | At a pizza place
+#q How will they get to the arena? | By SkyTrain | By car | By taxi | By bus
+#q What time is the restaurant reservation? | Five o'clock | Six o'clock | Seven o'clock | Four o'clock
+#q Who will buy the tickets? | Sara | Luis | Beth | All of them
+
+== L6
+#ctx You will hear a discussion on a radio program about whether social media companies should verify users' ages.
+Host: Many social media platforms say users must be at least thirteen, but it's easy to lie about your age. Should companies be required to verify users' ages? I'm joined by Claire Dubois, a child-safety advocate, and Hamid Rezaei, a digital privacy expert.
+Claire: I strongly believe age verification is necessary. Research shows that many children under thirteen are using social media, where they can be exposed to harmful content, online predators, and cyberbullying. Companies have a responsibility to protect them.
+Hamid: I share those concerns about children's safety. But the problem is how age verification would work. Most methods require users to upload government ID or a photo of their face, which means companies collect even more personal data. That's a serious privacy risk.
+Claire: That's a fair point. But there are newer methods that estimate age without storing ID, like analyzing a short video selfie and then deleting it immediately.
+Hamid: Those methods are improving, but they're not always accurate, especially for certain groups of people. And many adults may not want to share their faces with tech companies.
+Claire: What would you suggest, then?
+Hamid: I'd focus more on design. Companies could make their platforms safer by default for young users, like limiting messages from strangers and turning off addictive features. And parents need better tools to supervise their children's accounts.
+Claire: I agree those steps are important. But I still think some form of age check is needed.
+#q What is the minimum age many platforms require? | Thirteen | Sixteen | Eighteen | Ten
+#q What risks does Claire mention for children? | Harmful content, predators, and cyberbullying | High costs | Poor grades only | Eye problems
+#q! What is Hamid's main concern about age verification? | Companies would collect more personal data. | It would be too expensive. | Children would stop using social media. | It would slow down websites.
+#q What newer method does Claire mention? | Analyzing a short video selfie and deleting it | Checking school records | Asking parents to call | Using credit cards
+#q What problem does Hamid see with newer methods? | They are not always accurate. | They are too slow. | They are illegal. | They are too cheap.
+#q What does Hamid suggest instead? | Making platforms safer by default and giving parents better tools | Banning social media | Charging users a fee | Allowing only adults
+
+== R1
+#passage
+Dear Parents and Guardians,
+We are excited to announce that Maple Ridge Elementary will hold its annual Winter Concert on Thursday, December 11, at 6:30 p.m. in the school gymnasium.
+All students from kindergarten to Grade 5 will perform songs with their classes. Students should arrive at their classrooms by 6:00 p.m. so that teachers can help them get ready. Please dress your child in dark pants or a skirt and a white top. Holiday hats and accessories are welcome.
+Because of limited space in the gym, each family may bring up to four guests. Seating is on a first-come, first-served basis, and doors will open at 6:15 p.m. A video recording of the concert will be shared with families by email the following week, so we ask that you please avoid filming during the performance, as it can block the view of others.
+Our Parent Advisory Council will be selling hot chocolate and baked goods before the concert and during the intermission. All money raised will go toward new playground equipment.
+If your child will not be able to attend, please let their teacher know by December 5.
+We look forward to celebrating the season with you!
+Maple Ridge Elementary School
+#q What is the main purpose of the letter? | To inform families about the Winter Concert | To ask for donations | To announce a school closure | To invite parents to a meeting
+#q What time should students arrive? | 6:00 p.m. | 6:30 p.m. | 6:15 p.m. | 5:30 p.m.
+#q What should students wear? | Dark pants or a skirt and a white top | Their school uniform | Holiday costumes | Any colourful clothing
+#q How many guests can each family bring? | Up to four | Up to two | Unlimited | Up to six
+#q Why are parents asked not to film? | It can block the view of others. | Filming is illegal. | The school will sell videos. | It disturbs the students.
+#q What will the money from food sales be used for? | New playground equipment | A class trip | Music instruments | Library books
+#resp
+Dear Mrs. Thompson,
+My son, Noah, is in your Grade 2 class, and he is very [7] about the Winter Concert. He has been practising his songs at home every evening!
+I have a question about guests. Our family is quite large, and both sets of grandparents would love to [8]. That would make six guests in total. Is there any way we could bring two [9] people, or perhaps sit in a separate area?
+Also, I would be happy to [10] with the bake sale. I could bake some cookies or help sell hot chocolate during the [11].
+Thank you,
+Rebecca Wilson
+#b 7 | excited | tired | angry | nervous
+#b 8 | attend | leave | sing | teach
+#b 9 | extra | fewer | young | quiet
+#b 10 | help | complain | compete | pay
+#b 11 | intermission | performance | rehearsal | morning
+
+== R2
+#diagram
+<div class="dg"><h3>Lakeside Yoga Studio — Membership Options</h3>
+<table><tr><th>Option</th><th>Price</th><th>Classes</th><th>Notes</th></tr>
+<tr><td>Drop-in</td><td>$22</td><td>1 class</td><td>Mat rental $3</td></tr>
+<tr><td>5-class pass</td><td>$95</td><td>5 classes</td><td>Valid 2 months</td></tr>
+<tr><td>Monthly unlimited</td><td>$140</td><td>Unlimited</td><td>Auto-renews monthly</td></tr>
+<tr><td>Intro offer</td><td>$40</td><td>Unlimited for 2 weeks</td><td>New students only</td></tr>
+</table><p>Students and seniors: 15% off monthly unlimited. Classes 60 or 75 minutes.<br>Book online; cancel at least 12 hours before class to keep your credit.</p></div>
+#email
+Hi Jess,
+I finally signed up at Lakeside Yoga! Since I've never been there before, I bought the [1] for $40, which gives me unlimited classes for two weeks.
+After that, I'll probably get the [2] pass, because I can only go about twice a month, and it's valid for two months.
+I don't have my own mat yet, so I'll rent one for [3] each time.
+If I can't make it to a class, I need to cancel at least [4] before, or I lose the credit.
+You should join me! As a student, you'd get [5] off the monthly unlimited.
+Love,
+Ana
+#b 1 | intro offer | monthly unlimited | drop-in | 5-class pass
+#b 2 | 5-class | monthly | drop-in | annual
+#b 3 | $3 | $22 | $5 | $10
+#b 4 | 12 hours | 24 hours | 1 hour | 2 days
+#b 5 | 15% | 10% | 20% | $15
+#q How long are classes? | 60 or 75 minutes | 30 minutes | 90 minutes | 2 hours
+#q What happens to the monthly unlimited option each month? | It auto-renews. | It expires. | It becomes cheaper. | It pauses.
+#q How much is a single drop-in class? | $22 | $40 | $95 | $140
+
+== R3
+#passage
+A. The Confederation Bridge connects Prince Edward Island to New Brunswick and is one of the longest bridges in the world over ice-covered water. It stretches nearly thirteen kilometres and opened in 1997 after four years of construction.
+B. Before the bridge was built, people travelled to the island by ferry. In winter, ice in the strait sometimes made crossings slow or impossible. The bridge made travel faster and more reliable, and the crossing now takes only about ten minutes by car.
+C. Engineers designed the bridge to withstand strong winds, waves, and huge sheets of moving ice. Special cone-shaped structures at the base of each pier break up the ice as it flows past, preventing it from damaging the bridge.
+D. The bridge has had a major impact on the island's economy, especially tourism. However, some residents were concerned that it would change the quiet, rural character of the island. Today, tolls are only charged when leaving the island, not when arriving.
+#s The crossing takes about ten minutes. | B
+#s Cone-shaped structures break up the ice. | C
+#s The bridge opened in 1997. | A
+#s Tolls are charged only when leaving the island. | D
+#s Ferries were sometimes slowed by ice. | B
+#s Some residents worried about the island's character. | D
+#s The bridge is nearly thirteen kilometres long. | A
+#s The bridge was built to withstand strong winds. | C
+#s The bridge is closed to cars every winter. | E
+
+== R4
+#passage
+Why More People Are Choosing Second-Hand Clothes
+Shopping for second-hand clothes was once seen as something people did only to save money. Today, buying used clothing has become popular among people of all incomes, especially young shoppers. Thrift stores are busier than ever, and online platforms for reselling clothes have grown rapidly.
+One reason is the environmental impact of new clothing. The fashion industry uses huge amounts of water and energy, and produces large amounts of waste. Buying second-hand extends the life of clothes and reduces the need to produce new ones.
+Second-hand shopping also allows people to find unique styles. Many shoppers enjoy searching for vintage pieces that no one else has, and some even see it as a fun hobby.
+However, there are some challenges. Finding the right size and style can take time, and online purchases can't be tried on before buying. Some shoppers also worry about quality and cleanliness, although most stores check items before selling them.
+"Second-hand shopping is a simple way to be more sustainable," says fashion researcher Dr. Emily Wong. "And when you're done with clothes, donating or selling them keeps them in use even longer."
+#q How has the image of second-hand shopping changed? | It is now popular among people of all incomes. | It is only for people with low incomes. | It has become less popular. | It is only done online.
+#q What environmental benefit is mentioned? | It reduces the need to produce new clothes. | It reduces car traffic. | It saves electricity at home. | It reduces food waste.
+#q Why do some shoppers enjoy second-hand stores? | They can find unique styles. | Prices are always the lowest. | Stores are open late. | Clothes are brand new.
+#q What is one challenge of buying used clothes online? | They can't be tried on before buying. | They are more expensive. | They are always damaged. | Delivery is slow.
+#q What does Dr. Wong suggest people do with clothes they no longer want? | Donate or sell them | Throw them away | Keep them forever | Cut them into rags
+#comment
+I used to buy new clothes almost every month, but last year, I [6] to shop only second-hand for twelve months. At first, I thought it would be [7], but it turned out to be really fun. I found a beautiful wool coat for only twenty-five dollars, and people always ask me where I [8] it. The hardest part was finding jeans that fit, so I had to [9] patient. I saved a lot of money, and I feel better knowing I'm not adding to clothing waste. Now I [10] my friends to try it too.
+#b 6 | decided | refused | forgot | failed
+#b 7 | difficult | easy | cheap | quick
+#b 8 | bought | lost | made | sold
+#b 9 | be | get | have | make
+#b 10 | encourage | prevent | stop | warn
+
+== W1
+#title A Problem with a Food Delivery Order
+#info You ordered dinner for a family celebration through a food delivery app. The food arrived very late, cold, and with several items missing.
+#task Write an email to the delivery company's customer service team in about 150-200 words. Your email should do the following things:
+#point Give details about your order.
+#point Describe what went wrong.
+#point Say what you want the company to do.
+#sample
+Dear Customer Service,
+I am writing to complain about a food order I placed through your app on Saturday, February 8. I ordered dinner from Golden Dragon Restaurant for my mother's sixtieth birthday celebration. The order number is FD-209347, and I paid $142, including the delivery fee and a tip.
+The app said the food would arrive at 6:30 p.m., but it did not arrive until 7:45 p.m., more than an hour late. I tried to contact the driver through the app several times, but I didn't receive a reply. When the food finally arrived, most of the dishes were cold. In addition, two items were missing: the Peking duck, which cost $38, and an order of spring rolls. These were my mother's favourite dishes, and she was very disappointed. Our guests had to wait a long time, and the evening did not go as planned.
+I would like a full refund for the missing items and the delivery fee, as well as a partial refund for the cold food. I would also suggest that your company improve communication between drivers and customers, so people are informed about delays.
+I look forward to your response.
+Sincerely,
+Kenji Tanaka
+== W2
+#title Choosing a New City Event
+#info Your city wants to create a new yearly event to attract visitors. Residents are asked to choose between two options.
+#optA A winter light festival with large light sculptures in the downtown area.
+#optB A summer food festival featuring local restaurants and farmers.
+#sample
+I would choose Option A, a winter light festival.
+My main reason is that our city has many summer events already, such as concerts, markets and sports tournaments, but there is very little to do in the winter. The winter months are long, dark and cold, and many people stay inside and feel lonely or bored. A light festival would give residents a reason to go outside, walk around downtown and enjoy something beautiful during the darkest time of the year.
+Second, a winter festival would help local businesses at a time when they usually have fewer customers. Visitors coming to see the lights would stop at restaurants and cafés to warm up, and hotels would have more guests. Cities like Montreal and Quebec City have very successful winter festivals that attract thousands of tourists.
+I understand that a food festival would celebrate local restaurants and farmers, which is also important. However, the summer is already busy, and local restaurants could still be part of a winter festival by setting up food stands. For these reasons, I believe a winter light festival is the better choice.
+
+== S1
+#text A friend of yours wants to buy a used car but doesn't know much about cars. Give your friend some advice.
+#sample
+That's a good idea, because used cars can be much cheaper. But you need to be careful. First, set a budget and remember to include insurance, registration and maintenance, not just the price of the car. Second, research reliable models online. Some brands are known for lasting a long time with fewer problems. Third, ask for a vehicle history report, like a Carfax report. It will show if the car has been in accidents or had major repairs. Fourth, take the car for a test drive on both city streets and the highway. Listen for strange noises and make sure the brakes feel good. Fifth, and this is the most important, take the car to an independent mechanic for an inspection before you buy it. It might cost about a hundred dollars, but it can save you thousands. And finally, don't be afraid to negotiate the price.
+== S2
+#text Talk about a time when something didn't go as planned. Describe what happened and what you did.
+#sample
+A couple of years ago, I planned a surprise picnic for my partner's birthday. I spent a whole week preparing. I booked a nice spot in a park by the lake, made her favourite sandwiches, baked a cake and even invited a few of her close friends. On the morning of her birthday, the weather forecast said sunny skies. But just as we arrived at the park, it suddenly started pouring rain. Everyone was running for cover, and the cake was getting wet. At first, I felt really disappointed and stressed. But then one of her friends suggested we go to my apartment, which was only ten minutes away. We moved everything inside, put the picnic blanket on the living room floor and had an indoor picnic. My partner said it was one of her favourite birthdays ever. It taught me that even when plans change, you can still create special memories.
+== S3
+#scene bg=street
+🎪 50 34 70
+🎠 30 60 40
+🍭 70 60 26
+👨‍👩‍👧 60 70 40
+🎈 80 30 30
+#sample
+This picture shows a fun fair or carnival in the city. In the middle, there's a big striped tent, maybe for a circus show. On the left side, there's a carousel, and children are probably riding on it. On the right side, there's a family, a mother, a father and a little girl, who seem to be enjoying the fair. Near them, there's a big lollipop, so maybe they've bought some candy. In the top right corner, there are colourful balloons. Overall, it looks like a happy and exciting day. I imagine the little girl is having a great time, and the family will probably stay at the fair until evening, trying different rides and games.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+📦 40 50 50
+🪜 60 50 50
+👨 60 40 40
+👩 24 60 40
+#sample
+In this picture, a man is standing on a ladder in an office, trying to reach a big box on a high shelf. The ladder looks a bit unstable, and the box seems heavy. On the left side, there's a woman who might be his co-worker. I think when the man pulls the box down, it will be heavier than he expects, and he'll lose his balance. The ladder might start to wobble. Hopefully, the woman will notice and rush over to hold the ladder steady. She might also help him lower the box safely. If she doesn't help in time, he might drop the box, and things inside could break. After this, their manager will probably remind everyone to use the proper safety equipment and to ask for help when lifting heavy objects.
+== S5
+#scenario Your apartment building wants to use part of the backyard for a new shared space. Two options have been suggested. Choose the one you prefer.
+#a Children's Playground | A small playground with swings and a slide for families in the building.
+#b Barbecue Area | A covered barbecue area with tables for all residents to use.
+#persuade A neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I know a barbecue area would be fun for everyone, but I think a children's playground would be a better use of the space. First, there are at least fifteen young children living in our building, and right now, the nearest playground is a twenty-minute walk away. Parents have to cross a busy street to get there, which is dangerous. A playground in our backyard would be safe and convenient, especially for parents with babies and toddlers. Second, it would help the children make friends with each other and give parents a chance to meet their neighbours while their kids play. Third, a barbecue area could create problems, like smoke going into nearby windows, noise late at night and fire risk. Also, many of us already have small barbecues on our balconies. If people want to have a barbecue together, we could still use the nearby park, which has public grills.
+== S6
+#situation You recently moved into a new neighbourhood. Your neighbour's tree is dropping a lot of leaves and branches into your yard and blocking your gutters.
+#a Talk to your neighbour about the problem.
+#b Talk to the city about tree rules.
+#sample
+Hi, I'm Michelle. I just moved into the house next door last month. It's nice to finally meet you! I wanted to talk to you about something small. Your big maple tree is beautiful, but this fall, a lot of the leaves and some branches have been falling into my yard. Last week, my gutters got completely blocked, and water started overflowing during the rainstorm. I'm worried it could damage my roof or basement. I don't want to cause any trouble, and I'm happy to rake the leaves in my yard. But would you be open to having the branches that hang over the fence trimmed? We could even share the cost of a tree service, so it's fair for both of us. I think some of the branches look a bit dead, too, so it might be good for the tree's health. What do you think?
+== S7
+#q Some people believe that people should take long vacations once a year. Others prefer to take several short breaks throughout the year. Which do you prefer? Explain your reasons.
+#sample
+In my opinion, it's better to take several short breaks throughout the year rather than one long vacation. My first reason is that regular breaks help prevent burnout. If you wait a whole year for your vacation, you can become very tired and stressed by the end. Short breaks every few months give you a chance to rest and recharge more often. Second, short breaks are often easier to plan and cheaper. You can go on a weekend trip to a nearby city or go camping, without spending a lot of money on flights. Third, you have more things to look forward to. Having a trip every few months keeps you motivated at work. However, I understand that some people prefer long vacations, especially if they want to travel far away, like visiting family in another country. In that case, a longer trip makes more sense. But for most people, I think regular short breaks are healthier.
+== S8
+#text Your friend loves board games and is looking for a new one for game nights. You found the game below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🎲 46 50 80
+🃏 78 40 26
+#sample
+Hi, it's me! I'm at the game store, and I found a board game that I think you and your friends would love for game night. It's a strategy game about building cities on a map of Canada. The box is quite large and colourful, with a picture of mountains and lakes on the front. Inside, there's a big game board, small wooden houses and trains in five different colours, and a deck of cards. It's for two to five players, and the box says it takes about sixty to ninety minutes to play. Players compete to connect cities with train routes and earn points. The salesperson said it's easy to learn but has lots of strategy, so even people who don't usually play board games enjoy it. It also has great reviews online. It's sixty-five dollars. What do you think? Should I get it?

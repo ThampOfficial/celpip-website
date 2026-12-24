@@ -1,0 +1,1249 @@
+{
+ "id": "t73",
+ "title": "Practice Test 73",
+ "speakers": {
+  "Narrator": "N",
+  "Nurse": "F",
+  "Derek": "M",
+  "Amy": "F",
+  "Jon": "M",
+  "Officer": "M",
+  "Reporter": "F",
+  "Tina": "F",
+  "Rob": "M",
+  "Sue": "F",
+  "Host": "F",
+  "Laura": "F",
+  "Kevin": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a nurse at a travel health clinic.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Nurse",
+        "Hi, Derek. What brings you to the travel clinic today?"
+       ],
+       [
+        "Derek",
+        "I'm going to Kenya for three weeks in March. I'll be volunteering at a school and then going on a safari. I want to make sure I have all the right vaccines."
+       ],
+       [
+        "Nurse",
+        "Great, you've come at the right time. Some vaccines need to be given several weeks before you travel. Let me check your records. Your tetanus shot is up to date, which is good."
+       ],
+       [
+        "Derek",
+        "What else do I need?"
+       ],
+       [
+        "Nurse",
+        "For Kenya, I'd recommend yellow fever and typhoid vaccines, and hepatitis A if you haven't had it. You'll also need medication to prevent malaria."
+       ],
+       [
+        "Derek",
+        "I've heard malaria pills can have side effects."
+       ],
+       [
+        "Nurse",
+        "Some do, but there are several options. I'll recommend one that has fewer side effects for most people."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the man going to Kenya?",
+        "opts": [
+         "To visit family",
+         "To volunteer and go on a safari",
+         "For business",
+         "To study"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long will he stay?",
+        "opts": [
+         "Two weeks",
+         "Three months",
+         "Three weeks",
+         "One week"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is it good that he came now?",
+        "opts": [
+         "He needs a booster every month.",
+         "Some vaccines need to be given weeks before travel.",
+         "The clinic is closing soon.",
+         "Prices will increase."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Derek",
+        "How do I take the malaria medication?"
+       ],
+       [
+        "Nurse",
+        "For the type I'm recommending, you start taking it one or two days before you arrive, take it every day while you're there, and continue for seven days after you leave."
+       ],
+       [
+        "Derek",
+        "Okay. Are the vaccines covered by my provincial health plan?"
+       ],
+       [
+        "Nurse",
+        "Unfortunately, travel vaccines usually aren't covered. The total today will be about three hundred and twenty dollars. Some work insurance plans cover part of it, so keep your receipt."
+       ],
+       [
+        "Derek",
+        "I'll check with my insurance."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When should he start taking the malaria medication?",
+        "opts": [
+         "After returning home",
+         "One or two days before arriving",
+         "One month before",
+         "The day he arrives"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long should he continue after leaving?",
+        "opts": [
+         "Two weeks",
+         "Seven days",
+         "One month",
+         "Three days"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much will the vaccines cost today?",
+        "opts": [
+         "Nothing",
+         "About three hundred and twenty dollars",
+         "About five hundred dollars",
+         "About one hundred dollars"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Nurse",
+        "One more thing. Use insect repellent and sleep under a mosquito net. Medication isn't one hundred percent effective, so avoiding bites is just as important."
+       ],
+       [
+        "Derek",
+        "Got it. Where can I buy a net?"
+       ],
+       [
+        "Nurse",
+        "Most outdoor stores sell them, or you can buy one here at the front desk."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why should he avoid mosquito bites?",
+        "opts": [
+         "Bites are painful.",
+         "Medication isn't one hundred percent effective.",
+         "Mosquitoes carry no diseases.",
+         "It's a local rule."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where can he buy a mosquito net?",
+        "opts": [
+         "At a pharmacy only",
+         "Only in Kenya",
+         "Online only",
+         "At outdoor stores or the clinic's front desk"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Amy",
+        "Jon, are you okay? You keep rubbing your eyes."
+       ],
+       [
+        "Jon",
+        "My eyes are so tired. I stare at my computer screen for about nine hours a day."
+       ],
+       [
+        "Amy",
+        "That's a lot. Have you heard of the twenty-twenty-twenty rule?"
+       ],
+       [
+        "Jon",
+        "No, what's that?"
+       ],
+       [
+        "Amy",
+        "Every twenty minutes, look at something twenty feet away for twenty seconds. It gives your eyes a break."
+       ],
+       [
+        "Jon",
+        "That's easy enough. I'll try it."
+       ],
+       [
+        "Amy",
+        "Also, your screen is really bright, and it's very close to your face. Maybe move it a bit further back and lower the brightness."
+       ],
+       [
+        "Jon",
+        "Good idea. My chair is also too low, so I'm looking up at the screen."
+       ],
+       [
+        "Amy",
+        "The top of the screen should be at eye level or slightly below. You could ask the office manager for an ergonomic assessment. They'll adjust your desk and chair for free."
+       ],
+       [
+        "Jon",
+        "I didn't know they did that. I'll send her an email this afternoon."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Jon's problem?",
+        "opts": [
+         "His back hurts from lifting.",
+         "His eyes are tired.",
+         "He has a headache from noise.",
+         "He can't sleep."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long does Jon look at his screen each day?",
+        "opts": [
+         "About four hours",
+         "About two hours",
+         "About twelve hours",
+         "About nine hours"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the twenty-twenty-twenty rule?",
+        "opts": [
+         "Work twenty minutes, rest twenty minutes",
+         "Blink twenty times every twenty minutes",
+         "Take twenty-minute breaks",
+         "Every twenty minutes, look twenty feet away for twenty seconds"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where should the top of the screen be?",
+        "opts": [
+         "Above eye level",
+         "Far below eye level",
+         "It doesn't matter",
+         "At eye level or slightly below"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Jon do this afternoon?",
+        "opts": [
+         "Email the office manager",
+         "See an eye doctor",
+         "Buy a new screen",
+         "Go home early"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an officer speaking to new residents at a community information session.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Officer",
+        "Good evening, everyone. My name is Constable Lee, and I work with the community policing office here in Surrey. Thank you for coming to tonight's session for new residents."
+       ],
+       [
+        "Officer",
+        "I'd like to share some important information about staying safe in our community. First, if there's an emergency, like a crime in progress, a fire, or someone seriously injured, call nine-one-one. For non-emergencies, like a stolen bike or a noise complaint, please call our non-emergency number instead, so nine-one-one lines stay free for real emergencies."
+       ],
+       [
+        "Officer",
+        "Car break-ins are the most common crime in our area. Never leave valuables visible in your car, even for a few minutes. Thieves look for bags, phones, and even loose change."
+       ],
+       [
+        "Officer",
+        "Many neighbourhoods also have Block Watch programs, where neighbours look out for each other and share information about suspicious activity. Joining is free, and it's a great way to meet people."
+       ],
+       [
+        "Officer",
+        "Finally, be aware of scams targeting newcomers. Government agencies will never call and threaten to deport you or ask for payment in gift cards. If this happens, hang up and report it."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who is speaking?",
+        "opts": [
+         "A firefighter",
+         "A city councillor",
+         "A teacher",
+         "A police officer"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When should people call the non-emergency number?",
+        "opts": [
+         "For a fire",
+         "For things like a stolen bike or noise complaint",
+         "For a serious injury",
+         "For a crime in progress"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the most common crime in the area?",
+        "opts": [
+         "House fires",
+         "Bank robberies",
+         "Shoplifting",
+         "Car break-ins"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What do thieves look for in cars?",
+        "opts": [
+         "Documents",
+         "Bags, phones, and loose change",
+         "Car keys only",
+         "Food"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is a Block Watch program?",
+        "opts": [
+         "Police patrol every block.",
+         "Neighbours look out for each other.",
+         "A sports league.",
+         "Cameras are installed on every street."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should people do if someone threatens to deport them by phone?",
+        "opts": [
+         "Hang up and report it",
+         "Call back the number",
+         "Give their address",
+         "Pay immediately"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A Canadian company has developed a new type of road paving made from recycled plastic, and the first test section has been installed on a busy street in Vancouver."
+       ],
+       [
+        "Reporter",
+        "The material, called PlastiRoad, replaces part of the asphalt with shredded plastic waste, such as bottles and grocery bags. Each kilometre of road uses the equivalent of about one million plastic bags."
+       ],
+       [
+        "Reporter",
+        "According to the company, the new roads are more resistant to cracking and potholes, which are common in cold climates, and could last up to twice as long as regular asphalt."
+       ],
+       [
+        "Reporter",
+        "The city will monitor the test section for two years to check its durability and any environmental effects. Some scientists have raised concerns about whether the roads could release tiny plastic particles over time."
+       ],
+       [
+        "Reporter",
+        "If the test is successful, the city may use the material on more roads starting in 2028."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the new road paving made from?",
+        "opts": [
+         "Recycled glass",
+         "Recycled plastic",
+         "Rubber tires",
+         "Wood chips"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many plastic bags does each kilometre of road use?",
+        "opts": [
+         "About one million",
+         "About ten million",
+         "About one hundred thousand",
+         "About one thousand"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What advantage does the company claim?",
+        "opts": [
+         "The roads are quieter.",
+         "The roads melt snow.",
+         "The roads could last up to twice as long.",
+         "The roads are cheaper to clean."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long will the city monitor the test section?",
+        "opts": [
+         "Two years",
+         "One year",
+         "Six months",
+         "Five years"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What concern have some scientists raised?",
+        "opts": [
+         "The roads are too expensive.",
+         "The roads are too slippery.",
+         "The roads could release tiny plastic particles.",
+         "The roads smell bad."
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing how to help a friend who has just had a baby.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Tina",
+        "So, Jessica had her baby last week! A little boy. She's exhausted, though."
+       ],
+       [
+        "Rob",
+        "I can imagine. The first few weeks are really hard. How can we help?"
+       ],
+       [
+        "Sue",
+        "I was thinking we could organize a meal train. Each of us brings dinner on a different night, so she and her husband don't have to cook."
+       ],
+       [
+        "Tina",
+        "That's a great idea. There's a free website where we can set up a schedule and invite her other friends too."
+       ],
+       [
+        "Rob",
+        "We should ask if they have any food allergies or things they don't eat."
+       ],
+       [
+        "Sue",
+        "I know her husband is vegetarian, so we should make vegetarian meals."
+       ],
+       [
+        "Tina",
+        "Also, we shouldn't stay too long when we drop off food. They need rest, and the baby needs quiet."
+       ],
+       [
+        "Rob",
+        "Good point. Maybe just leave the food at the door and send a text."
+       ],
+       [
+        "Sue",
+        "What about a gift? Everyone gives baby clothes, and babies grow out of them so fast."
+       ],
+       [
+        "Tina",
+        "How about a gift card for a cleaning service? They won't have time to clean for a while."
+       ],
+       [
+        "Rob",
+        "That's really practical. Let's all chip in."
+       ],
+       [
+        "Sue",
+        "I'll set up the meal train website tonight."
+       ],
+       [
+        "Tina",
+        "And I'll look into cleaning services."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did Jessica have?",
+        "opts": [
+         "A baby girl",
+         "A puppy",
+         "A baby boy",
+         "Twins"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Sue suggest organizing?",
+        "opts": [
+         "A meal train",
+         "A baby shower",
+         "A party",
+         "A fundraiser"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What should they ask about?",
+        "opts": [
+         "Their favourite restaurants",
+         "The baby's name",
+         "Food allergies and things they don't eat",
+         "Their work schedule"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do they know about Jessica's husband?",
+        "opts": [
+         "He loves to cook.",
+         "He is vegetarian.",
+         "He is allergic to nuts.",
+         "He works at night."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why shouldn't they stay too long when dropping off food?",
+        "opts": [
+         "They have other plans.",
+         "The baby is sick.",
+         "The family needs rest and quiet.",
+         "The apartment is small."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why don't they want to give baby clothes?",
+        "opts": [
+         "Babies grow out of them quickly.",
+         "They are too expensive.",
+         "Jessica has enough.",
+         "They don't know the size."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What gift do they choose?",
+        "opts": [
+         "Diapers",
+         "A gift card for a cleaning service",
+         "A restaurant gift card",
+         "A stroller"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Sue do tonight?",
+        "opts": [
+         "Visit Jessica",
+         "Set up the meal train website",
+         "Cook dinner",
+         "Buy the gift card"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether cities should build more bike lanes.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Bike lanes have become a hot topic in many Canadian cities. Some people love them, while others say they make traffic worse. I'm joined by Laura Chen, a cycling advocate, and Kevin Murphy, who owns a small business on a street where a new bike lane was built."
+       ],
+       [
+        "Laura",
+        "Protected bike lanes make cycling safer and encourage more people to ride. In Montreal, after a network of protected lanes was built, the number of cyclists doubled in some areas. More cyclists means fewer cars, less pollution, and healthier residents."
+       ],
+       [
+        "Kevin",
+        "I'm not against cycling, but when the city removed parking spaces on my street to build a bike lane, my business suffered. Many of my customers drive, and now they can't find parking nearby."
+       ],
+       [
+        "Laura",
+        "That's an understandable concern. But studies in several cities show that cyclists and pedestrians often spend more money at local shops over a month than drivers do, because they visit more often."
+       ],
+       [
+        "Kevin",
+        "Maybe that's true in some places, but my customers are mostly seniors who can't ride bikes. The city should have consulted business owners before making the change."
+       ],
+       [
+        "Laura",
+        "I agree that consultation is important. Cities could also add loading zones and short-term parking spots on nearby side streets to help businesses."
+       ],
+       [
+        "Kevin",
+        "That would definitely help. I just want a solution that works for everyone, not only cyclists."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened in Montreal after protected bike lanes were built?",
+        "opts": [
+         "Bike lanes were removed.",
+         "Traffic got much worse.",
+         "The number of cyclists doubled in some areas.",
+         "Fewer people cycled."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why did Kevin's business suffer?",
+        "opts": [
+         "The street was closed.",
+         "Parking spaces were removed.",
+         "His rent increased.",
+         "Cyclists were rude."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do studies show about cyclists and pedestrians?",
+        "opts": [
+         "They only shop online.",
+         "They spend less than drivers.",
+         "They never shop locally.",
+         "They often spend more at local shops over a month."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who are most of Kevin's customers?",
+        "opts": [
+         "Students",
+         "Cyclists",
+         "Tourists",
+         "Seniors who can't ride bikes"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Kevin say the city should have done?",
+        "opts": [
+         "Removed the bike lane",
+         "Lowered taxes",
+         "Consulted business owners",
+         "Built more parking lots"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What solution does Laura suggest?",
+        "opts": [
+         "Adding loading zones and short-term parking nearby",
+         "Building a parking garage",
+         "Closing the street to cars",
+         "Removing the bike lane"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Patient,",
+    "Thank you for choosing Westbrook Family Clinic. As a new patient, please read the following information about our services and policies.",
+    "Our clinic is open Monday to Friday, 8:00 a.m. to 6:00 p.m., and Saturday, 9:00 a.m. to 1:00 p.m. Appointments can be booked by phone or through our online booking system. For urgent but non-emergency health concerns, we keep a limited number of same-day appointments, which are available starting at 8:00 a.m. each day.",
+    "Each appointment is ten minutes long and can cover one health concern. If you have several concerns, please book a longer appointment so that your doctor has enough time.",
+    "Please arrive ten minutes before your appointment and bring your provincial health card. If you are more than fifteen minutes late, we may need to reschedule your appointment.",
+    "If you cannot attend your appointment, please cancel at least twenty-four hours in advance. Patients who miss appointments without notice may be charged a $40 fee.",
+    "Prescription renewals can be requested online, and they are usually ready within two business days. Please note that some medications require an appointment before they can be renewed.",
+    "For medical emergencies, please call 9-1-1 or go to the nearest hospital emergency department.",
+    "Westbrook Family Clinic"
+   ],
+   "resp": [
+    "Dear Westbrook Family Clinic,",
+    "Thank you for accepting me as a new patient. I recently moved to the area, and I'm very [7] to have a family doctor again.",
+    "I would like to book my first appointment. I have several health [8] that I'd like to discuss, including a skin problem and back pain, so I think I need a longer appointment. Could you please tell me how to [9] one online?",
+    "Also, I take medication for high blood pressure, and I only have about two weeks of pills [10]. Can I request a renewal before my first appointment, or do I need to [11] the doctor first?",
+    "Thank you,",
+    "Robert Ng"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce new hours",
+      "To advertise a new doctor",
+      "To give new patients information about the clinic",
+      "To request payment"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When are same-day appointments available?",
+     "opts": [
+      "After 6:00 p.m.",
+      "Only online",
+      "Starting at 8:00 a.m. each day",
+      "Only on Saturdays"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What can a ten-minute appointment cover?",
+     "opts": [
+      "Any number of concerns",
+      "One health concern",
+      "Three health concerns",
+      "A full check-up"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What should patients bring?",
+     "opts": [
+      "Their provincial health card",
+      "A referral letter",
+      "Their medical records",
+      "Their passport"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What may happen if patients miss appointments without notice?",
+     "opts": [
+      "They will be removed from the clinic.",
+      "They cannot book again.",
+      "Nothing happens.",
+      "They may be charged a $40 fee."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How long do prescription renewals usually take?",
+     "opts": [
+      "One week",
+      "One hour",
+      "Same day",
+      "Two business days"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "bored",
+      "relieved",
+      "worried",
+      "angry"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "records",
+      "bills",
+      "concerns",
+      "cards"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "book",
+      "pay",
+      "cancel",
+      "find"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "lost",
+      "left",
+      "taken",
+      "bought"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "pay",
+      "call",
+      "email",
+      "see"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Northern Lights Tours — Yellowknife Packages</h3>\n<table><tr><th>Package</th><th>Nights</th><th>Price per person</th><th>Includes</th></tr>\n<tr><td>Aurora Basic</td><td>3</td><td>$1,190</td><td>Hotel, 2 aurora viewing nights</td></tr>\n<tr><td>Aurora Plus</td><td>4</td><td>$1,690</td><td>Hotel, 3 viewing nights, dog sledding</td></tr>\n<tr><td>Aurora Deluxe</td><td>5</td><td>$2,450</td><td>Lodge, 4 viewing nights, dog sledding, ice fishing</td></tr>\n</table><p>Winter clothing rental (parka, boots, mitts): $90 per person. Flights not included.<br>Best season: mid-November to early April. Book 3 months ahead; 10% off for groups of 4+.</p></div>",
+   "email": [
+    "Hi Mom and Dad,",
+    "For your anniversary, I'd like to send you both to see the northern lights in Yellowknife! I'm thinking of the [1] package, which includes 3 viewing nights and dog sledding.",
+    "It costs [2] per person for 4 nights.",
+    "Flights aren't included, so I'll book those [3].",
+    "You'll also need warm clothes. You can rent a parka, boots, and mitts for [4] each.",
+    "The best time to go is between mid-November and early April, so I'll book for [5].",
+    "Love,",
+    "Jenny"
+   ],
+   "qs": [
+    {
+     "q": "Which package includes ice fishing?",
+     "opts": [
+      "Aurora Basic",
+      "All packages",
+      "Aurora Plus",
+      "Aurora Deluxe"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How far in advance should people book?",
+     "opts": [
+      "2 weeks",
+      "3 months",
+      "6 months",
+      "1 month"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What discount do groups of 4 or more receive?",
+     "opts": [
+      "10%",
+      "5%",
+      "$90",
+      "20%"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Aurora Classic",
+      "Aurora Deluxe",
+      "Aurora Plus",
+      "Aurora Basic"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "$1,690",
+      "$2,450",
+      "$1,190",
+      "$90"
+     ],
+     "ans": 0
+    },
+    "3": {
+     "opts": [
+      "separately",
+      "never",
+      "together",
+      "later"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "$190",
+      "$90",
+      "$45",
+      "$100"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "October",
+      "February",
+      "June",
+      "August"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. For centuries, the Inuit have lived in the Arctic, one of the harshest environments on Earth. They developed skills, tools, and knowledge that allowed them to survive extreme cold, long dark winters, and limited resources.",
+    "B. One of the best-known Inuit inventions is the kayak, a light boat made from wood or bone covered in animal skin. Kayaks allowed hunters to travel quietly across the water to hunt seals and other marine animals. Today, kayaks are used all over the world for sport and recreation.",
+    "C. The Inuit also created the inukshuk, a stone structure in the shape of a person. Inukshuks served many purposes, such as marking trails, showing good hunting or fishing spots, and helping travellers find their way across the open land.",
+    "D. Today, Inuit communities are working to keep their language, Inuktitut, and traditional knowledge alive. Elders teach young people traditional skills, such as building igloos, sewing clothing from animal skins, and hunting."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Elders teach young people traditional skills.",
+     "ans": "D"
+    },
+    {
+     "s": "Kayaks allowed hunters to travel quietly.",
+     "ans": "B"
+    },
+    {
+     "s": "Inukshuks helped travellers find their way.",
+     "ans": "C"
+    },
+    {
+     "s": "The Inuit survived in extreme cold.",
+     "ans": "A"
+    },
+    {
+     "s": "Kayaks are now used around the world.",
+     "ans": "B"
+    },
+    {
+     "s": "Communities are keeping Inuktitut alive.",
+     "ans": "D"
+    },
+    {
+     "s": "Inukshuks marked good fishing spots.",
+     "ans": "C"
+    },
+    {
+     "s": "The Inuit lived in the Arctic for centuries.",
+     "ans": "A"
+    },
+    {
+     "s": "The Inuit invented the snowmobile.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is Remote Learning Here to Stay?",
+    "During the COVID-19 pandemic, schools and universities around the world were forced to move classes online. Now that in-person learning has returned, many institutions are deciding how much online learning to keep.",
+    "For many university students, online courses offer flexibility. Students who work part-time, live far from campus, or have family responsibilities can watch recorded lectures whenever it suits them. Some universities now offer hybrid courses, where students can choose to attend in person or online.",
+    "However, research shows that online learning doesn't work equally well for everyone. Many students report feeling isolated and less motivated without the structure of in-person classes. Younger students, in particular, often struggle to concentrate on screens for long periods.",
+    "Teachers also notice differences. Group discussions, laboratory work, and hands-on activities are much harder to do online, and it can be difficult to know whether students truly understand the material.",
+    "\"Online learning is a useful tool, but it can't completely replace the classroom,\" says education professor Dr. Mark Allen. \"The best approach for most students is a balance: in-person learning for interaction and hands-on activities, and online options for flexibility.\""
+   ],
+   "comment": [
+    "I'm in my second year of nursing school, and my program uses a [6] model. Lectures are online, which I really appreciate, because I work part-time at a pharmacy and can watch them in the evening. But our clinical skills classes are always in person, and I think that's the right [7]. You can't learn how to give an injection by watching a video! Sometimes I do feel a bit [8] when I study alone at home, so I joined a study group that meets every Thursday at the library. It [9] me stay motivated. I agree with Dr. Allen that a balance is the best [10]."
+   ],
+   "qs": [
+    {
+     "q": "What happened to schools during the pandemic?",
+     "opts": [
+      "Schools closed permanently.",
+      "Classes moved online.",
+      "Students stopped studying.",
+      "Classes became shorter."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who benefits most from online courses?",
+     "opts": [
+      "Students who work or have family responsibilities",
+      "Young children",
+      "Students who live on campus",
+      "Students in laboratory programs"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What problem do many online students report?",
+     "opts": [
+      "Feeling isolated and less motivated",
+      "Having too much homework",
+      "Paying higher fees",
+      "Having too many exams"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What is difficult to do online, according to teachers?",
+     "opts": [
+      "Writing essays",
+      "Reading assignments",
+      "Laboratory work and hands-on activities",
+      "Watching videos"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Dr. Allen recommend?",
+     "opts": [
+      "Only in-person learning",
+      "Shorter school days",
+      "A balance of in-person and online learning",
+      "Only online learning"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "old",
+      "strict",
+      "free",
+      "hybrid"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "mistake",
+      "price",
+      "problem",
+      "choice"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "busy",
+      "excited",
+      "lonely",
+      "proud"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "stops",
+      "hurts",
+      "helps",
+      "costs"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "approach",
+      "problem",
+      "teacher",
+      "test"
+     ],
+     "ans": 0
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Describe the problem.",
+    "Explain how it is affecting you and others.",
+    "Suggest possible solutions."
+   ],
+   "title": "A Parking Problem at Work",
+   "info": "Your workplace recently reduced the number of employee parking spaces because of construction. Many employees, including you, now have trouble finding parking.",
+   "task": "Write an email to your company's facilities manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Johnson,\nI am writing about the parking situation at our office since the construction of the new building began last month. About half of the employee parking spaces have been closed, and there are now only around forty spaces for more than ninety employees.\nThis has created serious problems. Many employees, including me, now arrive at work thirty minutes early just to find a parking spot. Those who arrive later have to park on residential streets several blocks away, and some have received parking tickets because of the two-hour limit. Last week, a colleague who uses a cane had to walk ten minutes in the snow because there were no spaces left. Many people are frustrated and stressed before they even start work.\nI would like to suggest a few solutions. First, the company could rent spaces in the public parking garage on Main Street for the next few months. Second, employees could be offered a transit pass or a carpool program, with reserved spaces for carpools. Finally, the remaining spaces near the entrance should be reserved for employees with mobility issues.\nThank you for considering these ideas.\nSincerely,\nMonica Reyes"
+  },
+  "t2": {
+   "title": "Improving a Children's Playground",
+   "info": "Your city has money to improve an old playground in your neighbourhood. Residents are asked to choose between two options.",
+   "options": [
+    "Install a water spray park for children to use in the summer.",
+    "Build a covered play area that can be used all year in rain or snow."
+   ],
+   "sample": "I would choose Option B, a covered play area that can be used all year.\nMy main reason is that in our city, it rains for much of the year, from October to April. During these months, the playground is almost always empty, because the equipment is wet and the ground turns into mud. Parents with young children have very few places to go, and indoor play centres are expensive. A covered play area would give families a free place to let their children play and burn off energy, no matter what the weather is like.\nSecond, a covered area would also benefit parents and caregivers, who could meet and talk while their children play, instead of feeling isolated during the long, grey winter.\nI understand that a water spray park would be very popular in the summer, and it would help children stay cool on hot days. However, it could only be used for about three months a year, and there are already two spray parks in nearby neighbourhoods. A covered play area would be used every day of the year. For these reasons, I believe it is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to become more organized at home. Give your friend some advice.",
+   "sample": "That's a great goal! Being organized at home can really reduce stress. Here's some advice. First, start small. Don't try to organize your whole home in one weekend. Choose one area, like your kitchen drawers or your closet, and finish it before moving on. Second, get rid of things you don't need. If you haven't used something in a year, consider donating or selling it. Less stuff means less to organize. Third, give everything a home. Keep your keys, wallet and bag in the same place near the door, so you always know where they are. Fourth, use storage containers and labels, especially for small items. Fifth, create a simple daily habit, like spending ten minutes every evening putting things back where they belong. And finally, use a calendar or app for appointments and bills, so you don't forget important dates."
+  },
+  "t2": {
+   "text": "Talk about a time when you tried a new activity that you ended up enjoying. Describe what happened.",
+   "sample": "Last year, my friend convinced me to try rock climbing at an indoor climbing gym. Honestly, I was nervous because I'm a little afraid of heights, and I thought I wasn't strong enough. On the first day, an instructor taught us how to wear the harness, tie the safety knots and work with a partner who holds the rope. My first climb was a very easy wall, but halfway up, I looked down and froze. My friend encouraged me from below, and I slowly kept going until I reached the top. When I touched the top, I felt amazing. After that, I started going every week. I've become much stronger, and I've made new friends at the gym. Climbing is like solving a puzzle, because you have to think about where to put your hands and feet. It's now one of my favourite hobbies."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🏃",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🏃‍♀️",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🏁",
+      "x": 80.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👏",
+      "x": 70.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🌤️",
+      "x": 80.0,
+      "y": 10.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a running race in a park. On the left side, there are two runners, a man and a woman, running toward the finish line on the right. Near the finish line, there are some people clapping and cheering for the runners. At the top, the sky is partly cloudy, so it's a nice day for running. Overall, it looks like a community race, maybe a five-kilometre fun run or a charity event. The runners look determined, and the crowd seems to be encouraging them. I imagine they'll cross the finish line soon and receive a medal or a bottle of water."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🍳",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 70.0,
+      "y": 40.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🔥",
+      "x": 40.0,
+      "y": 36.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is cooking in the kitchen, but he's looking at his phone instead of the frying pan. There's a small flame rising from the pan, which means the food is starting to burn. I think the smoke will set off the smoke alarm, and the man will suddenly realize what's happening. He'll probably drop his phone on the counter and quickly turn off the stove. If the flame gets bigger, he should cover the pan with a lid or use a fire extinguisher, not water. The food will probably be burnt, so he'll have to throw it away and start again, or maybe order takeout. He'll also need to open the windows to let the smoke out. Next time, he'll probably keep his phone away while he cooks."
+  },
+  "t5": {
+   "scenario": "Your family wants to adopt a pet. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "A Cat",
+    "desc": "Independent, can stay alone during the day, needs a litter box."
+   },
+   "b": {
+    "name": "A Dog",
+    "desc": "Loyal and active, needs walks every day and more attention."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know you love dogs, but I think a cat would be a better choice for our family right now. First, we both work full-time, and the kids are at school all day. A dog would be alone for eight or nine hours, which isn't fair to the dog. Cats are much more independent and are happy to stay home alone, sleeping in the sun. Second, cats don't need to be walked. With our busy schedules and the long, rainy winters here, it would be hard to walk a dog twice a day, every day. Third, cats are generally less expensive. They eat less, and we wouldn't need to pay for a dog walker or daycare. Also, our apartment is quite small, and a cat would be more comfortable here. Maybe in the future, when we have a house with a yard, we could think about getting a dog too."
+  },
+  "t6": {
+   "situation": "You are organizing a group trip with friends, but one friend keeps changing their mind about the dates, which is making it hard to book anything.",
+   "a": "Talk to your friend about the problem.",
+   "b": "Talk to the other friends about booking without them.",
+   "sample": "Hey, Ryan, can we talk about the trip for a minute? I'm really excited that we're all going to the coast together, and I'm glad you want to come. But I'm having a hard time booking anything, because the dates keep changing. First we chose the second weekend in July, then you asked to move it to the third weekend, and yesterday you suggested August. Everyone else has already asked for time off work, and the cabin we like is filling up fast. I understand that your schedule is complicated with your new job. But I need to book this week, or we'll lose the cabin. Could you check with your manager and give me a final answer by Friday? If the second weekend in July doesn't work, we might have to go without you this time, which I'd really hate. Let me know."
+  },
+  "t7": {
+   "q": "Some people believe that high school students should be required to take a course on personal finance. Others think it is not necessary. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, high school students should definitely be required to take a personal finance course. My first reason is that many young adults make serious financial mistakes because no one taught them how money works. For example, some people get credit cards at eighteen and quickly build up debt because they don't understand interest rates. Second, personal finance skills, like budgeting, saving and understanding taxes, are useful for everyone, no matter what career they choose. Third, not all parents are able to teach their children about money, either because they're too busy or because they don't have this knowledge themselves. A required course would give every student the same opportunity. Some people might argue that schools already have too many subjects. However, I believe learning how to manage money is just as important as math or science, and it could prevent many financial problems in the future."
+  },
+  "t8": {
+   "text": "Your friend wants a good backpack for their child starting school. You found the backpack below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🎒",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "✏️",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the department store, and I found a school backpack that would be perfect for Mia. It's medium-sized, so it's not too big for a six-year-old, but it can fit a binder, a lunch box and a water bottle. It's purple with little white stars, and I think she'll love it. The shoulder straps are padded, and there's a chest strap that keeps the backpack from slipping off her shoulders. It also has reflective strips on the front, so she'll be easy to see when walking to school in the dark winter mornings. There are two side pockets for water bottles and a small front pocket for pencils and snacks. The material is water-resistant, and you can wipe it clean easily. There's even a name tag inside. It's forty-five dollars, and it comes with a matching pencil case. What do you think?"
+  }
+ }
+}
