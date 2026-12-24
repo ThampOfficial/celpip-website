@@ -1,0 +1,293 @@
+@title Practice Test 95
+@speakers Narrator:N Teacher:F Pedro:M Hailey:F Simon:M Speaker:F Reporter:M Kara:F Leon:M Mia:F Host:M Sophie:F George:M
+
+== L1
+#ctx You will hear a conversation between a man and a music school teacher.
+#sec
+Teacher: Hello, Harmony Music School. How can I help you?
+Pedro: Hi. I'd like to sign up my daughter for piano lessons. She's seven years old.
+Teacher: Wonderful. Has she played piano before?
+Pedro: No, she's a complete beginner. But she's been asking for lessons for months.
+Teacher: That's great to hear. For children her age, we recommend thirty-minute lessons once a week. Young children can lose focus in longer lessons.
+Pedro: That makes sense. How much are the lessons?
+Teacher: Thirty-minute lessons are thirty-five dollars each. We charge by the term, which is ten weeks, so it's three hundred and fifty dollars per term.
+#q How old is Pedro's daughter? | Seven | Five | Nine | Twelve
+#q! How long should lessons be for children her age? | Thirty minutes once a week | One hour once a week | Thirty minutes twice a week | Forty-five minutes once a week
+#q How much is one term? | Three hundred and fifty dollars | Thirty-five dollars | Three hundred dollars | Five hundred dollars
+#sec
+Pedro: Okay. What days are available?
+Teacher: We have openings on Tuesday at four thirty and Thursday at five p.m.
+Pedro: Thursday would be better. She has swimming on Tuesdays.
+Teacher: Great. Do you have a piano or keyboard at home? She'll need to practise for about fifteen minutes every day.
+Pedro: Not yet. Should I buy a piano?
+Teacher: For beginners, a digital keyboard with eighty-eight keys is fine. It's much cheaper than a piano. We also rent keyboards for twenty dollars a month.
+#q Why can't the daughter take lessons on Tuesday? | She has swimming on Tuesdays. | She has school. | Pedro works late. | The school is closed.
+#q How long should she practise every day? | About fifteen minutes | About one hour | About thirty minutes | About five minutes
+#q How much does it cost to rent a keyboard? | Twenty dollars a month | Thirty-five dollars a month | Fifty dollars a month | It's free.
+#sec
+Pedro: I think we'll rent one first, to see if she enjoys it.
+Teacher: That's a good idea. Her first lesson will be next Thursday. Please arrive ten minutes early to fill out a registration form.
+#q What does Pedro decide to do? | Rent a keyboard first | Buy a piano | Buy a keyboard | Borrow a piano
+#q Why should they arrive ten minutes early? | To fill out a registration form | To meet other students | To practise | To pay for parking
+
+== L2
+#ctx You will hear a conversation between two friends.
+Hailey: Simon, I heard you started a garden in your backyard!
+Simon: Yes! It's my first year, and I'm really enjoying it.
+Hailey: What are you growing?
+Simon: Tomatoes, lettuce, carrots, and lots of herbs, like basil and mint.
+Hailey: That's amazing. Has it been difficult?
+Simon: At first, yes. I planted my tomatoes too early in the spring, and a late frost killed them. I had to buy new plants.
+Hailey: Oh no! When should you plant tomatoes?
+Simon: Here, it's best to wait until late May, when there's no more risk of frost.
+Hailey: Good to know. I'd love to start a garden, but I only have a small balcony.
+Simon: You can grow a lot in containers! Herbs, lettuce, and even cherry tomatoes grow well in pots.
+Hailey: Really? I'll try that. Can you give me some tips?
+Simon: Of course. Come over this weekend, and I'll show you my garden.
+#q What is Simon growing? | Tomatoes, lettuce, carrots, and herbs | Only flowers | Fruit trees | Potatoes and corn
+#q! What happened to Simon's first tomato plants? | A late frost killed them. | Animals ate them. | They didn't get enough water. | They grew too big.
+#q When is it best to plant tomatoes, according to Simon? | Late May | Early March | July | April
+#q Why can't Hailey have a big garden? | She only has a small balcony. | She doesn't have time. | She doesn't like gardening. | She lives in a cold area.
+#q What can grow well in pots? | Herbs, lettuce, and cherry tomatoes | Only flowers | Large trees | Corn
+
+== L3
+#ctx You will hear a speaker at a workplace safety training session.
+Speaker: Good morning, everyone, and welcome to today's workplace safety training. I'm Linda, the health and safety officer. Today, we'll cover some important safety practices for working in our warehouse.
+Speaker: First, always wear your personal protective equipment, which includes safety boots, high-visibility vests, and hard hats in certain areas. These items are provided free of charge.
+Speaker: Second, when lifting heavy items, bend your knees and keep your back straight. Never lift anything heavier than twenty-three kilograms by yourself. Ask a co-worker for help or use a lifting machine.
+Speaker: Third, forklifts are a major safety risk. Only trained and certified employees can operate them. If you're walking near a forklift, make eye contact with the driver to make sure they see you.
+Speaker: Fourth, keep all walkways clear. Boxes and cords on the floor can cause people to trip and fall, which is one of the most common workplace injuries.
+Speaker: Finally, if you see a safety hazard or get injured, no matter how small, report it to your supervisor immediately. Remember, you have the right to refuse unsafe work.
+#q Who is Linda? | The health and safety officer | The warehouse manager | A forklift driver | A doctor
+#q What personal protective equipment is mentioned? | Safety boots, vests, and hard hats | Gloves and masks only | Goggles only | Raincoats
+#q! What is the maximum weight a person should lift alone? | Twenty-three kilograms | Fifty kilograms | Ten kilograms | Thirty-five kilograms
+#q Who can operate forklifts? | Only trained and certified employees | Any employee | Only supervisors | Only drivers with a car licence
+#q What is one of the most common workplace injuries? | Tripping and falling | Burns | Cuts | Eye injuries
+#q What right do employees have? | The right to refuse unsafe work | The right to work overtime | The right to choose their supervisor | The right to free lunch
+
+== L4
+#ctx You will hear a news report.
+Reporter: A town in Prince Edward Island has become the first community in Canada to offer free public transit to all residents.
+Reporter: The town of Charlottetown started the program last month, and buses are now free for everyone, at any time of day. The town council says the goal is to reduce traffic, lower greenhouse gas emissions, and help residents save money.
+Reporter: Since the program started, the number of bus riders has increased by more than sixty percent. Many residents say they now leave their cars at home and take the bus to work, school, and shopping.
+Reporter: The program costs the town about one point five million dollars per year, which is paid for through property taxes and parking fees.
+Reporter: Some residents have complained that buses are now too crowded during rush hour. The town plans to add five new buses to its fleet next year.
+#q What is the town offering? | Free public transit to all residents | Free parking | Free bicycles | Free taxis
+#q What is one goal of the program? | To reduce traffic | To increase parking fees | To build more roads | To attract tourists
+#q! By how much has the number of bus riders increased? | More than sixty percent | About ten percent | About six percent | More than two hundred percent
+#q How is the program paid for? | Through property taxes and parking fees | Through donations | Through bus ticket sales | Through federal funding
+#q What will the town do next year? | Add five new buses | End the program | Charge for buses | Build a train
+
+== L5
+#ctx You will hear three friends discussing a charity bike ride.
+Kara: So, are we doing the charity bike ride for cancer research this year?
+Leon: Definitely! It's such a great cause. My mother had cancer two years ago, and she's healthy now, thanks to research.
+Mia: I'm in too. But I'm worried. The route is one hundred kilometres. I've never cycled that far.
+Kara: There's also a fifty-kilometre route for beginners. You could do that one.
+Mia: That sounds more realistic. When is it?
+Leon: On Sunday, June 22. That gives us about two months to train.
+Kara: We should train together on weekends. Maybe start with twenty kilometres and add a bit more each week.
+Mia: Good idea. My bike is quite old, though. I should get it checked.
+Leon: There's a bike shop near my house that does tune-ups for fifty dollars.
+Kara: Each rider has to raise at least five hundred dollars. How should we do it?
+Mia: I could post about it on social media and ask friends and family to donate.
+Leon: My company might sponsor us. I'll ask my manager.
+Kara: Great. Let's create a team page online, so people can donate to all of us.
+#q What is the charity bike ride for? | Cancer research | A children's hospital | An animal shelter | A food bank
+#q! Why is Mia worried? | She's never cycled one hundred kilometres. | She doesn't have a bike. | She's busy on Sunday. | She doesn't like charity events.
+#q How long is the beginner route? | Fifty kilometres | Twenty kilometres | One hundred kilometres | Seventy-five kilometres
+#q When is the bike ride? | On Sunday, June 22 | On Saturday, June 21 | In August | In two weeks
+#q How will they start training? | With twenty kilometres, adding more each week | With fifty kilometres | With one hundred kilometres | With indoor cycling
+#q How much does a tune-up cost? | Fifty dollars | Twenty dollars | One hundred dollars | Five hundred dollars
+#q How much must each rider raise? | At least five hundred dollars | At least one hundred dollars | At least fifty dollars | At least one thousand dollars
+#q What will Leon do? | Ask his manager about a sponsorship | Post on social media | Create the team page | Fix Mia's bike
+
+== L6
+#ctx You will hear a discussion on a radio program about whether fast fashion should be regulated.
+Host: Fast fashion refers to cheap, trendy clothing that is produced quickly and in large amounts. Should governments regulate the fast fashion industry? I'm joined by Sophie Laurent, a sustainable fashion designer, and George Patel, who owns several clothing stores.
+Sophie: The fast fashion industry has a huge environmental impact. It uses massive amounts of water and produces lots of pollution. Many clothes are worn only a few times before being thrown away. Governments should require companies to take responsibility for their clothes, for example, by collecting and recycling old clothing.
+George: I understand those concerns, but fast fashion makes clothing affordable for many families. Not everyone can pay one hundred dollars for a shirt. Regulations would make clothes more expensive.
+Sophie: Affordable clothing is important. But the low prices often hide the real cost. Many workers who make these clothes in other countries are paid very low wages and work in unsafe conditions.
+George: That's a serious problem, and I agree that workers should be treated fairly. My stores only buy from suppliers who follow fair labour standards.
+Sophie: That's great to hear. Maybe regulations could focus on transparency, so customers know where and how their clothes are made.
+George: I could support that. Customers have the right to make informed choices.
+Sophie: And people can also buy fewer, better-quality clothes, or shop second-hand.
+#q What is fast fashion? | Cheap, trendy clothing produced quickly and in large amounts | Expensive designer clothing | Sports clothing | Handmade clothing
+#q! What does Sophie say about many fast fashion clothes? | They are worn only a few times before being thrown away. | They last for many years. | They are made locally. | They are too expensive.
+#q What does George say fast fashion does? | Makes clothing affordable for many families | Damages small businesses | Creates fair jobs | Reduces pollution
+#q What problem does Sophie mention about workers? | They are paid very low wages and work in unsafe conditions. | They work too few hours. | They are paid too much. | They don't have enough training.
+#q What do George's stores do? | Buy only from suppliers who follow fair labour standards | Make their own clothes | Sell only second-hand clothes | Sell only expensive clothes
+#q What could regulations focus on, according to Sophie? | Transparency about where and how clothes are made | Banning all fast fashion | Higher taxes on clothes | Lower prices
+
+== R1
+#passage
+Dear Students,
+Welcome to the fall semester at Riverside College! We're pleased to inform you about some important services available to help you succeed.
+The Learning Centre, located on the second floor of the library, offers free tutoring in math, writing, and science. You can book a thirty-minute session online or drop in between 10:00 a.m. and 4:00 p.m. from Monday to Friday.
+If you're feeling stressed or overwhelmed, the Student Wellness Centre offers free and confidential counselling. Appointments can be booked by phone or in person in Room 115 of the Student Centre.
+Students who need academic accommodations because of a disability should contact Accessibility Services as soon as possible. Accommodations may include extra time on exams or note-taking support. You will need to provide documentation from a healthcare professional.
+The campus food bank is available every Wednesday from noon to 3:00 p.m. for any student who needs help with groceries. No questions are asked.
+Finally, don't forget to get your student ID card from the Registration Office before September 15. You'll need it to use the library, gym, and computer labs.
+Student Services Office
+#q What is the main purpose of the letter? | To inform students about available services | To announce higher tuition fees | To invite students to a party | To announce a new program
+#q Where is the Learning Centre located? | On the second floor of the library | In Room 115 of the Student Centre | In the gym | In the Registration Office
+#q How long is a tutoring session? | Thirty minutes | One hour | Fifteen minutes | Two hours
+#q What do students need to provide for academic accommodations? | Documentation from a healthcare professional | A letter from their parents | Their grades | A recommendation from a professor
+#q When is the campus food bank open? | Every Wednesday from noon to 3:00 p.m. | Every day | Only on weekends | Every Monday morning
+#q When must students get their student ID card? | Before September 15 | Before December | By the end of the year | After classes start
+#resp
+Dear Student Services Office,
+Thank you for the information about student services. I'm a new [7] student, and I'm finding it very helpful.
+I have a learning disability called dyslexia, which makes reading and writing more [8] for me. In high school, I received extra time on exams. I would like to [9] for similar accommodations at the college.
+I have a letter from my doctor that explains my condition. Should I bring it to Accessibility Services in person, or can I [10] it by email?
+Also, my first exam is on October 3. Is there enough time to get the accommodations [11] before then?
+Thank you,
+James Carter
+#b 7 | first-year | graduate | retired | former
+#b 8 | difficult | interesting | enjoyable | simple
+#b 9 | apply | pay | wait | look
+#b 10 | send | print | read | write
+#b 11 | approved | cancelled | delayed | forgotten
+
+== R2
+#diagram
+<div class="dg"><h3>Riverside Cinema — Ticket Prices</h3>
+<table><tr><th>Ticket</th><th>Regular</th><th>Tuesday</th></tr>
+<tr><td>Adult</td><td>$15</td><td>$9</td></tr>
+<tr><td>Senior (65+)</td><td>$11</td><td>$9</td></tr>
+<tr><td>Child (3–12)</td><td>$10</td><td>$7</td></tr>
+<tr><td>3D / IMAX (extra)</td><td>+$5</td><td>+$5</td></tr>
+</table><p>Combo: medium popcorn + drink $12. Members earn 1 point per $1; 100 points = free ticket.<br>Reserved seating — book online. Baby-friendly screenings Wednesdays at 11 a.m.</p></div>
+#email
+Hi Kevin,
+Let's take the kids to the movies! If we go on [1], adult tickets are only $9.
+Children's tickets are $7 that day, so it would be cheap.
+If we want to see the movie in IMAX, it's [2] extra per ticket.
+We can buy a popcorn and drink [3] for $12.
+Also, the seats are reserved, so we should book [4].
+By the way, my sister wants to bring her baby, so she's going to the [5] screening on Wednesday.
+See you,
+Jen
+#b 1 | Tuesday | Wednesday | Saturday | Monday
+#b 2 | $5 | $9 | $12 | $7
+#b 3 | combo | membership | ticket | coupon
+#b 4 | online | at the door | by phone | in person
+#b 5 | baby-friendly | IMAX | senior | late-night
+#q How much is a regular senior ticket? | $11 | $9 | $15 | $10
+#q How many points do you need for a free ticket? | 100 | 50 | 200 | 10
+#q When are baby-friendly screenings? | Wednesdays at 11 a.m. | Tuesdays at 7 p.m. | Saturdays at noon | Every morning
+
+== R3
+#passage
+A. Vancouver Island, located off the west coast of British Columbia, is the largest island on the Pacific coast of North America. It's home to Victoria, the capital city of British Columbia.
+B. The island has some of the oldest and tallest trees in Canada. In an area called Cathedral Grove, visitors can walk among giant Douglas fir trees that are more than eight hundred years old.
+C. The west coast of the island is famous for its wild beaches and big waves. The town of Tofino is a popular destination for surfing, even in winter. Many visitors also come in winter for "storm watching," to see powerful ocean storms.
+D. The waters around Vancouver Island are home to many marine animals, including orcas, also known as killer whales, sea lions, and sea otters. Whale-watching tours are popular from spring to fall.
+#s Visitors come in winter for storm watching. | C
+#s Orcas live in the waters around the island. | D
+#s Some trees are more than eight hundred years old. | B
+#s Victoria is the capital of British Columbia. | A
+#s Tofino is popular for surfing. | C
+#s Cathedral Grove has giant Douglas fir trees. | B
+#s Whale-watching tours are popular from spring to fall. | D
+#s It is the largest island on the Pacific coast of North America. | A
+#s The island has no roads or towns. | E
+
+== R4
+#passage
+Should Children Have Unstructured Playtime?
+Many children today have busy schedules filled with organized activities, such as sports teams, music lessons, and tutoring. While these activities have benefits, some experts are concerned that children don't have enough unstructured playtime.
+Unstructured play is free play that is not directed by adults. Children decide what to play, how to play, and with whom. Examples include building forts, playing make-believe, or exploring outdoors.
+Experts say unstructured play is important for children's development. It helps them develop creativity, problem-solving skills, and independence. When children play freely with others, they also learn important social skills, like sharing, taking turns, and solving conflicts.
+However, many parents feel pressure to keep their children busy with organized activities, hoping it will help them succeed in the future. Others worry about safety and don't feel comfortable letting their children play outside without supervision.
+"Children need time to be bored," says child development expert Dr. Laura Chen. "Boredom encourages creativity. Parents should make sure children have at least one hour of free play every day, ideally outdoors."
+#q What is unstructured play? | Free play not directed by adults | Organized sports | Music lessons | Homework time
+#q What is one example of unstructured play? | Building forts | Piano lessons | Soccer practice | Tutoring
+#q What does unstructured play help children develop? | Creativity, problem-solving skills, and independence | Only physical strength | Math skills only | Reading skills only
+#q Why do some parents keep children busy with organized activities? | They hope it will help them succeed. | Children prefer it. | Schools require it. | It's cheaper.
+#q What does Dr. Laura Chen recommend? | At least one hour of free play every day | No organized activities | More homework | More screen time
+#comment
+When I was a child, I spent hours playing outside with my friends after school, building forts and inventing [6]. My own children have much busier schedules, with soccer, swimming, and piano lessons. Recently, I [7] that they seemed tired and stressed. So, we decided to reduce their activities and give them more free time. At first, they complained that they were [8]. But after a few days, they started creating their own games and even built a small treehouse in the backyard with a little [9] from me. I've noticed that they're much happier and more [10] now.
+#b 6 | games | problems | rules | mistakes
+#b 7 | noticed | forgot | refused | denied
+#b 8 | bored | excited | busy | hungry
+#b 9 | help | money | anger | noise
+#b 10 | creative | tired | stressed | angry
+
+== W1
+#title Request to Change a Medical Appointment
+#info You have an appointment with a specialist next week, but you cannot attend because of an important work commitment.
+#task Write an email to the specialist's office in about 150-200 words. Your email should do the following things:
+#point Give details about your current appointment.
+#point Explain why you need to change it.
+#point Suggest alternative times.
+#sample
+Dear Dr. Morrison's Office,
+I am writing to request a change to my appointment with Dr. Morrison. My name is Paul Henderson, my date of birth is March 4, 1985, and my appointment is currently scheduled for Tuesday, October 14, at 10:30 a.m. It is a follow-up appointment for my knee injury.
+Unfortunately, I will not be able to attend at that time. My company has asked me to travel to Calgary for an important meeting with a new client on October 13 and 14, and I can't change the date of the meeting. I'm very sorry for the short notice, as I only found out about the trip yesterday.
+I would be grateful if you could reschedule my appointment. I'm available any time on Thursday, October 16, or Friday, October 17. If those dates are not possible, I could also come in the following week, on any morning before noon. I understand that Dr. Morrison is very busy, so I'm happy to be flexible.
+Please let me know if there is a cancellation fee. You can reach me by email or at 604-555-0119.
+Thank you for your understanding.
+Sincerely,
+Paul Henderson
+== W2
+#title Choosing a Retirement Gift
+#info A co-worker who has worked at your company for thirty years is retiring. Employees are asked to choose a gift.
+#optA A personalized photo album with messages from all co-workers.
+#optB A gift card for a weekend trip to a resort.
+#sample
+I would choose Option A, a personalized photo album with messages from all co-workers.
+My main reason is that a photo album would be a very meaningful and personal gift. After thirty years at our company, our co-worker has created many memories and friendships. A photo album with pictures from team events, holiday parties and everyday moments at work would help her remember these special times. Messages from co-workers would also show her how much she has meant to all of us.
+Second, a photo album is something she can keep forever. She could look at it years from now and share it with her family and grandchildren. In contrast, a weekend trip would be enjoyable, but it would only last a few days.
+Third, creating the album would give everyone in the company a chance to participate and say goodbye in their own way. Even employees who don't know her well could share a short message.
+I understand that a resort trip would be relaxing and a nice reward after so many years of hard work. However, she will have plenty of free time to travel in her retirement. For these reasons, I believe a personalized photo album is the better choice.
+
+== S1
+#text A friend of yours is starting their first job after graduating from university. Give your friend some advice.
+#sample
+Congratulations on your first job! That's a big step. Here's some advice to help you succeed. First, arrive on time, or even a few minutes early, especially during your first few weeks. It shows that you're reliable and serious about your job. Second, don't be afraid to ask questions. Everyone knows you're new, and it's better to ask than to make mistakes. Third, take notes during your training, so you remember important information. Fourth, try to get to know your co-workers. Have lunch with them, and be friendly and helpful. Good relationships will make your work more enjoyable. Fifth, be open to feedback. If your manager suggests improvements, listen carefully and don't take it personally. And finally, take care of yourself. Starting a new job can be tiring, so make sure you get enough sleep and keep some time for your hobbies and friends.
+== S2
+#text Talk about a time when you made a mistake and learned from it. Describe what happened.
+#sample
+A few years ago, I made a mistake at work that taught me an important lesson. I was working as an administrative assistant, and my manager asked me to send an email to all our clients about a change in our office hours. I was in a hurry, so I wrote the email quickly and sent it without checking it carefully. A few minutes later, my manager came to my desk and told me that I had written the wrong date. Instead of saying the office would be closed on Friday, I wrote Thursday. Many clients had already read the email, and some had changed their plans. I felt terrible, so I immediately sent a correction email and apologized. I also called some of our most important clients. My manager was understanding, but I learned that it's always important to check my work carefully, even when I'm busy. Now, I always read my emails twice before sending them.
+== S3
+#scene bg=kitchen
+👨‍👧 40 50 50
+🥞 50 70 26
+🍓 60 70 22
+☀️ 80 20 30
+#sample
+This picture shows a father and his daughter in the kitchen, probably in the morning, since there's a bright sun coming through the window. At the bottom, there are some pancakes and strawberries on the table. It looks like the father is making breakfast for his daughter, maybe on a weekend morning. They both look happy and relaxed. The daughter might be helping her father cook or waiting excitedly to eat. Overall, it looks like a warm and loving family moment. I imagine that after breakfast, they might go to the park or do something fun together.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+🧑‍💼 30 50 46
+📄 50 60 26
+🖨️ 66 50 40
+💨 70 36 26
+#sample
+In this picture, a man is in an office, standing next to a printer. It looks like the printer is having a problem, because there's smoke or steam coming out of it. I think the man will quickly unplug the printer to stop the problem from getting worse. He might also open the printer to see if there's paper stuck inside. If the smoke continues, he'll probably call the IT department or the building manager for help. Other employees might come over to see what's happening. The printer will probably need to be repaired or replaced, so the man won't be able to print his important documents right away. He might have to use a printer on another floor, or send the documents by email instead.
+== S5
+#scenario Your city wants to make downtown more attractive to visitors. Two options have been suggested. Choose the one you prefer.
+#a Street Art Murals | Hire local artists to paint colourful murals on buildings downtown.
+#b Seasonal Markets | Hold weekend markets with local food and crafts throughout the year.
+#persuade A city councillor prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why seasonal markets sound appealing, but I believe street art murals would be a better way to attract visitors downtown. First, murals are permanent attractions that visitors can enjoy every day of the year, at any time. Markets would only take place on weekends, and they might be cancelled because of bad weather. Second, murals would make downtown more beautiful and unique. Many cities, like Montreal, have become famous for their street art, and tourists come specifically to take photos and join mural tours. This would also bring more people to local shops and restaurants. Third, murals would support local artists and celebrate our city's culture and history. Each mural could tell a story about our community. Finally, murals are a one-time investment, while markets require ongoing costs for organization, security and cleaning every weekend.
+== S6
+#situation Your neighbour's tree has grown over your fence, and its branches are dropping leaves and fruit into your yard. You're tired of cleaning up.
+#a Ask your neighbour to trim the tree.
+#b Offer to share the cost of trimming the tree.
+#sample
+Hi, Mrs. Wilson. How are you? Do you have a minute to chat? I wanted to talk to you about your beautiful apple tree. It's grown a lot over the past few years, and now some of the big branches are hanging over the fence into my yard. Every day, a lot of leaves and apples fall onto my lawn and patio, and I have to spend quite a bit of time cleaning up. Some of the fallen apples also attract wasps, which is a problem because my son is allergic to bee stings. I was wondering if you would consider trimming the branches that hang over the fence. If you know a good tree service, that would be great. If not, I could recommend one that I've used before. I'd really appreciate it, and of course, I'd be happy to help you with anything you need. What do you think?
+== S7
+#q Some people think that it is important to eat organic food. Others think it is not necessary. What is your opinion? Explain your reasons.
+#sample
+In my opinion, eating organic food is not always necessary, but it can be a good choice for some products. My first reason is that organic food is usually much more expensive than regular food. Many families, especially those with low incomes, can't afford to buy only organic products. I believe it's more important to eat plenty of fruits and vegetables, whether they're organic or not. Second, regular fruits and vegetables in Canada must meet strict safety standards, so they're safe to eat. Washing them well can also reduce pesticide residues. However, I understand that organic farming has some benefits. It uses fewer chemicals, which is better for the environment, soil and wildlife like bees. Some people also feel that organic food tastes better. So, I think a balanced approach is best. People who can afford it might choose organic for certain products, but a healthy diet is the most important thing.
+== S8
+#text Your friend wants to buy a good suitcase for an upcoming trip. You found the suitcase below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🧳 46 50 80
+✈️ 78 30 26
+#sample
+Hi, it's me! I'm at the luggage store, and I found a suitcase that would be perfect for your trip to Europe. It's a medium-sized, hard-shell suitcase, so it will protect your belongings well. It's dark green, which is nice because it's easy to recognize at the baggage claim. It has four wheels that spin in all directions, so it's very easy to roll, even through crowded airports. The handle is adjustable and feels very strong. Inside, there are two compartments with zippers, so you can keep your clothes organized, and there are a few small pockets for shoes and toiletries. It also has a built-in TSA lock for security. The suitcase is expandable, so you can make it a little bigger if you buy souvenirs. It weighs only three kilograms, and it comes with a ten-year warranty. It's one hundred and seventy-nine dollars. What do you think?

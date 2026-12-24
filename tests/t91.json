@@ -1,0 +1,1242 @@
+{
+ "id": "t91",
+ "title": "Practice Test 91",
+ "speakers": {
+  "Narrator": "N",
+  "Agent": "M",
+  "Kim": "F",
+  "Dev": "M",
+  "Laura": "F",
+  "Speaker": "F",
+  "Reporter": "M",
+  "Max": "M",
+  "Ivy": "F",
+  "Sean": "M",
+  "Host": "F",
+  "Rachel": "F",
+  "Tom": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and an airline agent at a baggage service desk.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Agent",
+        "Hello. How can I help you?"
+       ],
+       [
+        "Kim",
+        "Hi. I just arrived on the flight from Montreal, but my suitcase didn't come out on the baggage belt."
+       ],
+       [
+        "Agent",
+        "I'm sorry about that. Could I see your boarding pass and baggage tag?"
+       ],
+       [
+        "Kim",
+        "Sure. Here they are."
+       ],
+       [
+        "Agent",
+        "Thank you. Let me check the system. It looks like your suitcase was put on a later flight by mistake. It's arriving tonight at nine p.m."
+       ],
+       [
+        "Kim",
+        "Oh, that's a relief. I was worried it was lost."
+       ],
+       [
+        "Agent",
+        "No, it's not lost, just delayed. We can deliver it to your hotel or home free of charge."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where did Kim fly from?",
+        "opts": [
+         "Montreal",
+         "Halifax",
+         "Calgary",
+         "Toronto"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happened to Kim's suitcase?",
+        "opts": [
+         "It was put on a later flight.",
+         "It was damaged.",
+         "It was sent to another city.",
+         "It was lost."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When will the suitcase arrive?",
+        "opts": [
+         "Tonight at nine p.m.",
+         "Tomorrow morning",
+         "In one hour",
+         "In two days"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Kim",
+        "Great. I'm staying at the Harbourview Hotel downtown for three days."
+       ],
+       [
+        "Agent",
+        "Perfect. We'll deliver it there by midnight tonight. Can you describe your suitcase?"
+       ],
+       [
+        "Kim",
+        "It's a large red hard-shell suitcase with four wheels. There's a yellow ribbon tied to the handle."
+       ],
+       [
+        "Agent",
+        "Thank you. Do you need anything tonight, like toiletries?"
+       ],
+       [
+        "Kim",
+        "Yes, actually. All my things are in that suitcase."
+       ],
+       [
+        "Agent",
+        "We can give you an overnight kit with a toothbrush, toothpaste, and a T-shirt. You can also buy other essential items and send us the receipts. We'll reimburse up to one hundred dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where will the suitcase be delivered?",
+        "opts": [
+         "To the Harbourview Hotel",
+         "To Kim's office",
+         "To the airport",
+         "To Kim's home"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Kim's suitcase look like?",
+        "opts": [
+         "A small black bag",
+         "A blue suitcase with two wheels",
+         "A large red hard-shell suitcase with a yellow ribbon",
+         "A green backpack"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much will the airline reimburse?",
+        "opts": [
+         "Up to one hundred dollars",
+         "Nothing",
+         "Up to two hundred dollars",
+         "Up to fifty dollars"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Kim",
+        "Thank you. How will I know when it arrives?"
+       ],
+       [
+        "Agent",
+        "You'll receive a text message when the driver is on the way. Here's your file reference number, in case you need to call us."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How will Kim know when the suitcase is coming?",
+        "opts": [
+         "By phone call",
+         "By text message",
+         "By email",
+         "The hotel will tell her."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does the agent give Kim?",
+        "opts": [
+         "A hotel room",
+         "A voucher for a free flight",
+         "A file reference number",
+         "A new boarding pass"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Dev",
+        "Laura, you look tired. Are you okay?"
+       ],
+       [
+        "Laura",
+        "I'm just stressed. I'm planning my wedding, and there's so much to do."
+       ],
+       [
+        "Dev",
+        "Oh, I can imagine. When is the wedding?"
+       ],
+       [
+        "Laura",
+        "In five months, but we still haven't found a photographer."
+       ],
+       [
+        "Dev",
+        "My cousin is a photographer. She did my brother's wedding last year, and the photos were beautiful."
+       ],
+       [
+        "Laura",
+        "Really? Is she expensive?"
+       ],
+       [
+        "Dev",
+        "Her full-day package is about two thousand five hundred dollars. That includes eight hours of photos and an online album."
+       ],
+       [
+        "Laura",
+        "That's actually less than most photographers we've contacted."
+       ],
+       [
+        "Dev",
+        "She also offers a free meeting before booking, so you can see her work and ask questions."
+       ],
+       [
+        "Laura",
+        "That sounds great. Could you send me her contact information?"
+       ],
+       [
+        "Dev",
+        "Of course. I'll text it to you tonight."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is Laura stressed?",
+        "opts": [
+         "She's planning her wedding.",
+         "She has exams.",
+         "She has a new job.",
+         "She's moving."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When is Laura's wedding?",
+        "opts": [
+         "In five weeks",
+         "In one year",
+         "Next month",
+         "In five months"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who does Dev recommend?",
+        "opts": [
+         "His cousin",
+         "His friend",
+         "His neighbour",
+         "His brother"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the full-day package include?",
+        "opts": [
+         "Eight hours of photos and an online album",
+         "A video",
+         "Two photographers",
+         "Printed photos"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Dev do tonight?",
+        "opts": [
+         "Call his cousin",
+         "Book the photographer",
+         "Visit Laura",
+         "Text Laura his cousin's contact information"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker giving a presentation about online safety for seniors.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good afternoon, everyone. I'm Constable Diana Ross from the city police, and today I'll be talking about how to protect yourself from online and phone scams. Unfortunately, seniors are often targeted by scammers."
+       ],
+       [
+        "Speaker",
+        "One common scam is the \"grandparent scam.\" Someone calls and pretends to be your grandchild in trouble. They might say they've been arrested or had an accident and need money right away. They often ask you to keep it a secret. If you get a call like this, hang up and call your grandchild or another family member directly."
+       ],
+       [
+        "Speaker",
+        "Another common scam involves fake messages from banks or the government. Remember, your bank and the Canada Revenue Agency will never ask for your password or ask you to pay with gift cards."
+       ],
+       [
+        "Speaker",
+        "When using email, never click on links or open attachments from people you don't know."
+       ],
+       [
+        "Speaker",
+        "Also, use strong passwords and don't use the same password for every account."
+       ],
+       [
+        "Speaker",
+        "If you think you've been scammed, don't feel embarrassed. Report it to the police and your bank right away. The faster you report it, the better the chances of stopping it."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who is giving the presentation?",
+        "opts": [
+         "A bank manager",
+         "A police officer",
+         "A lawyer",
+         "A computer teacher"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happens in the \"grandparent scam\"?",
+        "opts": [
+         "Someone hacks a computer.",
+         "Someone sells fake products.",
+         "Someone steals a wallet.",
+         "Someone pretends to be a grandchild in trouble."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should people do if they get a call like this?",
+        "opts": [
+         "Call back the same number",
+         "Hang up and call the family member directly",
+         "Send the money quickly",
+         "Keep it a secret"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will banks and the government never ask for?",
+        "opts": [
+         "Your address",
+         "Passwords or payment with gift cards",
+         "Your phone number",
+         "Your name"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What advice does the speaker give about passwords?",
+        "opts": [
+         "Share them with family",
+         "Write them on paper",
+         "Use strong passwords and don't reuse them",
+         "Use your birthday"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should people do if they've been scammed?",
+        "opts": [
+         "Keep it secret",
+         "Change their phone number",
+         "Report it to the police and bank right away",
+         "Wait a few days"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A new program in Toronto is matching university students with seniors who have extra bedrooms, so students can find affordable housing and seniors can get companionship and help."
+       ],
+       [
+        "Reporter",
+        "Under the program, called Home Share, students pay a low monthly rent, usually between four hundred and six hundred dollars. In return, they agree to spend a few hours each week helping their senior hosts with tasks like grocery shopping, cooking, or using technology."
+       ],
+       [
+        "Reporter",
+        "Rents in Toronto are among the highest in Canada, with a one-bedroom apartment costing over two thousand five hundred dollars a month."
+       ],
+       [
+        "Reporter",
+        "Before being matched, students and seniors complete interviews and background checks to make sure they're a good fit."
+       ],
+       [
+        "Reporter",
+        "Organizers say the program has been very successful. Many participants have become close friends, and several students have continued living with their hosts for more than one year."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Who does the program match?",
+        "opts": [
+         "Seniors and nurses",
+         "Families and students",
+         "Students and landlords",
+         "University students and seniors with extra bedrooms"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much rent do students usually pay?",
+        "opts": [
+         "About two thousand five hundred dollars",
+         "About one thousand dollars",
+         "Nothing",
+         "Between four hundred and six hundred dollars"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What do students agree to do?",
+        "opts": [
+         "Help their hosts with tasks a few hours each week",
+         "Clean the whole house daily",
+         "Pay all the bills",
+         "Cook every meal"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much does a one-bedroom apartment in Toronto cost?",
+        "opts": [
+         "About one thousand dollars",
+         "About four thousand dollars a year",
+         "About six hundred dollars",
+         "Over two thousand five hundred dollars a month"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What happens before students and seniors are matched?",
+        "opts": [
+         "A visit to the university",
+         "Interviews and background checks",
+         "A one-month trial",
+         "A cooking test"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three parents discussing a problem at their children's school.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Max",
+        "Thanks for coming. As you know, many parents are worried about traffic around the school in the morning."
+       ],
+       [
+        "Ivy",
+        "Yes, it's really dangerous. Cars are double-parked, and some drivers make U-turns right in front of the school."
+       ],
+       [
+        "Sean",
+        "Last week, a car almost hit a little boy who was crossing the street. It was really scary."
+       ],
+       [
+        "Max",
+        "Exactly. We need to do something before someone gets hurt."
+       ],
+       [
+        "Ivy",
+        "What if we organized a \"walking school bus\"? Parent volunteers could walk groups of children to school along set routes."
+       ],
+       [
+        "Sean",
+        "That's a great idea. It would reduce the number of cars and encourage kids to be more active."
+       ],
+       [
+        "Max",
+        "We could also ask the city to put a crossing guard at the busiest intersection."
+       ],
+       [
+        "Ivy",
+        "And maybe the school could create a drop-off zone one block away, so cars don't stop right in front of the school."
+       ],
+       [
+        "Sean",
+        "I'll talk to the principal about the drop-off zone tomorrow."
+       ],
+       [
+        "Max",
+        "I'll write to the city about the crossing guard."
+       ],
+       [
+        "Ivy",
+        "And I'll create a sign-up sheet for parents who want to volunteer for the walking school bus."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What problem are they discussing?",
+        "opts": [
+         "Too much homework",
+         "Dangerous traffic around the school",
+         "School lunches",
+         "Bullying"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do some drivers do in front of the school?",
+        "opts": [
+         "Double-park and make U-turns",
+         "Drive too slowly",
+         "Park on the grass",
+         "Honk their horns"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happened last week?",
+        "opts": [
+         "A teacher got hurt.",
+         "A car accident happened.",
+         "A car almost hit a little boy.",
+         "The school was closed."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is a \"walking school bus\"?",
+        "opts": [
+         "A walking club for adults",
+         "A small school bus",
+         "Parents walk groups of children to school",
+         "A bus for parents"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What would a walking school bus encourage?",
+        "opts": [
+         "Shorter school days",
+         "Kids being more active",
+         "More driving",
+         "Later start times"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Ivy suggest the school create?",
+        "opts": [
+         "A bike path",
+         "A new entrance",
+         "A drop-off zone one block away",
+         "A parking lot"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Max do?",
+        "opts": [
+         "Create a sign-up sheet",
+         "Talk to the principal",
+         "Write to the city about a crossing guard",
+         "Walk the children"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Ivy do?",
+        "opts": [
+         "Become a crossing guard",
+         "Create a sign-up sheet for volunteers",
+         "Talk to the principal",
+         "Write to the city"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether there should be limits on children's screen time.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Children today spend more time on screens than ever before. Should parents set strict limits? I'm joined by Rachel Kim, a child psychologist, and Tom Barnes, a father of three and a video game designer."
+       ],
+       [
+        "Rachel",
+        "Research shows that too much screen time can affect children's sleep, attention, and physical activity. For children aged five to seventeen, experts recommend no more than two hours of recreational screen time per day."
+       ],
+       [
+        "Tom",
+        "I agree that balance is important. But I think not all screen time is the same. Some video games and apps can be educational and creative. My kids build entire worlds in games and learn problem-solving skills."
+       ],
+       [
+        "Rachel",
+        "That's a good point. The type of content matters. But even good content can be a problem if it replaces sleep, exercise, or time with family."
+       ],
+       [
+        "Tom",
+        "In our home, we have a simple rule: no screens during meals or one hour before bed. On weekends, we spend time outdoors as a family."
+       ],
+       [
+        "Rachel",
+        "That's an excellent approach. It's also important for parents to be good role models. If parents are always on their phones, children will copy them."
+       ],
+       [
+        "Tom",
+        "That's true. I'm guilty of checking my work emails too often. I should probably follow my own rules."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What can too much screen time affect, according to research?",
+        "opts": [
+         "Sleep, attention, and physical activity",
+         "Eyesight only",
+         "Grades only",
+         "Height"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much recreational screen time do experts recommend for children aged five to seventeen?",
+        "opts": [
+         "No more than one hour per week",
+         "No more than two hours per day",
+         "No more than four hours per day",
+         "Unlimited"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Tom say about some video games?",
+        "opts": [
+         "They are too expensive.",
+         "They are always harmful.",
+         "They should be banned.",
+         "They can be educational and creative."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What rule does Tom's family have?",
+        "opts": [
+         "No screens on weekdays",
+         "No video games",
+         "Only one hour per day",
+         "No screens during meals or one hour before bed"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Rachel say parents should be?",
+        "opts": [
+         "Strict",
+         "Video game players",
+         "Teachers",
+         "Good role models"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Tom admit?",
+        "opts": [
+         "He watches too much TV.",
+         "He checks his work emails too often.",
+         "He doesn't set rules.",
+         "He plays too many games."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Residents,",
+    "The City of Lakeview is pleased to announce the launch of our new food scraps collection program, starting Monday, April 7. This program will help reduce the amount of waste going to landfills and turn food scraps into compost for local parks and gardens.",
+    "Each household will receive a green bin and a small kitchen container by the end of March. Please use the kitchen container to collect food scraps, such as fruit and vegetable peels, coffee grounds, eggshells, bread, meat, and bones. When the kitchen container is full, empty it into the green bin outside.",
+    "Green bins will be collected every week on the same day as your regular garbage collection. Garbage collection will change from every week to every two weeks, since much of your household waste will now go into the green bin.",
+    "Please do not put plastic bags, diapers, or pet waste in the green bin. Paper bags and newspaper can be used to line your kitchen container.",
+    "To help reduce odours, empty your kitchen container often and keep the green bin lid closed. In summer, you can freeze food scraps until collection day.",
+    "For more information, visit lakeview.ca/greenbin.",
+    "City of Lakeview"
+   ],
+   "resp": [
+    "Dear City of Lakeview,",
+    "I think the new green bin program is a great [7] for our community. My family produces a lot of food scraps, so this will help us reduce our [8].",
+    "However, I have a concern. I live in a small apartment with a [9] kitchen, and there isn't much space for another container. Is it possible to get a smaller kitchen container?",
+    "I'm also worried about raccoons. In my area, they often [10] garbage bins at night. Do the green bins have a lock to keep animals out?",
+    "Thank you for your [11].",
+    "Sincerely,",
+    "Carlos Mendez"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask residents to recycle more",
+      "To announce a new park",
+      "To announce a new food scraps collection program",
+      "To announce higher garbage fees"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "When will households receive their green bins?",
+     "opts": [
+      "On April 7",
+      "By the end of March",
+      "In the summer",
+      "By the end of April"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How often will green bins be collected?",
+     "opts": [
+      "Every month",
+      "Every two weeks",
+      "Twice a week",
+      "Every week"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How will garbage collection change?",
+     "opts": [
+      "It will stay the same.",
+      "It will be every two weeks.",
+      "It will be every day.",
+      "It will stop."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What should not be put in the green bin?",
+     "opts": [
+      "Plastic bags, diapers, or pet waste",
+      "Coffee grounds",
+      "Bread",
+      "Eggshells"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What can residents do in summer to reduce odours?",
+     "opts": [
+      "Add water to the bin",
+      "Freeze food scraps until collection day",
+      "Put the bin in the house",
+      "Use plastic bags"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "mistake",
+      "problem",
+      "cost",
+      "idea"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "waste",
+      "money",
+      "food",
+      "time"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "bright",
+      "huge",
+      "tiny",
+      "modern"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "open",
+      "fix",
+      "clean",
+      "paint"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "help",
+      "complaint",
+      "bin",
+      "money"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Westgate Medical Clinic — Hours &amp; Services</h3>\n<table><tr><th>Service</th><th>Days</th><th>Hours</th><th>Booking</th></tr>\n<tr><td>Family doctor</td><td>Mon–Fri</td><td>8 a.m.–6 p.m.</td><td>Appointment</td></tr>\n<tr><td>Walk-in clinic</td><td>Mon–Sat</td><td>9 a.m.–8 p.m.</td><td>No appointment</td></tr>\n<tr><td>Flu shots</td><td>Tue &amp; Thu</td><td>10 a.m.–3 p.m.</td><td>Drop-in</td></tr>\n<tr><td>Physiotherapy</td><td>Mon, Wed, Fri</td><td>7 a.m.–4 p.m.</td><td>Appointment</td></tr>\n</table><p>Bring your health card to every visit. Closed Sundays and holidays.<br>Book online or call 604-555-0144. Free parking for patients.</p></div>",
+   "email": [
+    "Hi Andrew,",
+    "I think you should get that knee pain checked. Westgate Medical Clinic has [1], but you need an appointment.",
+    "It's available on Monday, Wednesday, and Friday from 7 a.m. to [2].",
+    "If you just want to see a doctor quickly, the [3] is open until 8 p.m. from Monday to Saturday, and you don't need to book.",
+    "Also, I'm going to get my flu shot there on [4] next week.",
+    "Don't forget to bring your [5].",
+    "Take care,",
+    "Helen"
+   ],
+   "qs": [
+    {
+     "q": "When is the clinic closed?",
+     "opts": [
+      "Mondays",
+      "Saturdays",
+      "Sundays and holidays",
+      "Every evening"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How can people book appointments?",
+     "opts": [
+      "By email",
+      "By mail",
+      "Only in person",
+      "Online or by phone"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Do patients pay for parking?",
+     "opts": [
+      "Yes, $10 per day.",
+      "No, it's free.",
+      "Yes, $5 per hour.",
+      "Only on weekends."
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "a dentist",
+      "flu shots",
+      "physiotherapy",
+      "a walk-in clinic"
+     ],
+     "ans": 2
+    },
+    "2": {
+     "opts": [
+      "3 p.m.",
+      "4 p.m.",
+      "8 p.m.",
+      "6 p.m."
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "physiotherapy",
+      "walk-in clinic",
+      "family doctor",
+      "pharmacy"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "Saturday",
+      "Monday",
+      "Tuesday",
+      "Sunday"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "credit card",
+      "health card",
+      "passport",
+      "prescription"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every year, around eighteen million visitors travel to Niagara Falls, one of the most famous natural attractions in the world. The falls are located on the border between Ontario, Canada, and New York State in the United States.",
+    "B. Niagara Falls is actually made up of three waterfalls. The largest, called Horseshoe Falls, is mostly on the Canadian side. The other two, American Falls and Bridal Veil Falls, are on the American side.",
+    "C. The falls are not only beautiful but also useful. The fast-moving water is used to produce hydroelectric power for millions of homes and businesses in both countries.",
+    "D. Visitors can experience the falls in many ways. They can take a boat tour that goes very close to the bottom of the falls, walk through tunnels behind the water, or see the falls lit up with colourful lights at night. In winter, the area around the falls often freezes, creating beautiful ice formations."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Horseshoe Falls is mostly on the Canadian side.",
+     "ans": "B"
+    },
+    {
+     "s": "The water is used to produce hydroelectric power.",
+     "ans": "C"
+    },
+    {
+     "s": "Visitors can walk through tunnels behind the water.",
+     "ans": "D"
+    },
+    {
+     "s": "About eighteen million people visit every year.",
+     "ans": "A"
+    },
+    {
+     "s": "Niagara Falls is made up of three waterfalls.",
+     "ans": "B"
+    },
+    {
+     "s": "The falls are lit up with colourful lights at night.",
+     "ans": "D"
+    },
+    {
+     "s": "The power is used in both countries.",
+     "ans": "C"
+    },
+    {
+     "s": "The falls are on the border between Canada and the US.",
+     "ans": "A"
+    },
+    {
+     "s": "Swimming at the bottom of the falls is permitted.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is It Time to Bring Back Home Economics Classes?",
+    "Home economics, a class that teaches practical life skills like cooking, sewing, and budgeting, used to be common in Canadian high schools. In many schools, these classes have been reduced or removed to make more time for academic subjects.",
+    "Now, some educators and parents are calling for home economics to return. They say many young people leave high school without knowing how to cook a healthy meal, manage their money, or do basic home repairs.",
+    "Supporters say these skills are essential for independent living. Studies show that young adults who know how to cook are more likely to eat healthy food and spend less money on takeout. Learning about budgeting and credit can also help young people avoid debt.",
+    "However, some people argue that schools are already too busy, and adding more classes would take time away from important subjects like math and science. Others believe that families, not schools, should teach these skills at home.",
+    "\"Not every family has the time or knowledge to teach these skills,\" says teacher Linda Morris. \"Schools can make sure that all students, no matter their background, are prepared for adult life.\""
+   ],
+   "comment": [
+    "When I moved out of my parents' house for university, I didn't know how to [6] anything except instant noodles! I spent so much money on takeout during my first year. I also had no idea how to make a [7], so I often ran out of money before the end of the month. I [8] wish my high school had offered home economics classes. Now I'm learning these skills by watching online videos, but it would have been much [9] to learn them in school. I think every student should have the [10] to learn these important skills."
+   ],
+   "qs": [
+    {
+     "q": "What does home economics teach?",
+     "opts": [
+      "Advanced math",
+      "Foreign languages",
+      "History",
+      "Practical life skills like cooking and budgeting"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Why were many home economics classes removed?",
+     "opts": [
+      "Teachers retired",
+      "They were too expensive",
+      "Students didn't like them",
+      "To make more time for academic subjects"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What are young adults who know how to cook more likely to do?",
+     "opts": [
+      "Live with their parents",
+      "Become chefs",
+      "Eat healthy food and spend less on takeout",
+      "Eat more fast food"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do some people argue?",
+     "opts": [
+      "Classes should be online.",
+      "Families should teach these skills at home.",
+      "Students already know these skills.",
+      "These skills are not useful."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Linda Morris say?",
+     "opts": [
+      "Schools should focus only on academics.",
+      "Students should learn online.",
+      "Not every family can teach these skills.",
+      "Home economics is outdated."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "buy",
+      "sell",
+      "eat",
+      "cook"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "budget",
+      "mistake",
+      "meal",
+      "friend"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "really",
+      "never",
+      "rarely",
+      "hardly"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "worse",
+      "harder",
+      "easier",
+      "longer"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "problem",
+      "opportunity",
+      "money",
+      "homework"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Remind your former manager of your work together.",
+    "Describe the job you are applying for.",
+    "Explain what you would like them to include in the letter."
+   ],
+   "title": "Request for a Reference Letter",
+   "info": "You are applying for a new job, and you would like your former manager to write a reference letter for you.",
+   "task": "Write an email to your former manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Bennett,\nI hope you are doing well. My name is Daniel Wong, and I worked as a customer service representative on your team at Pacific Telecom from 2019 to 2023. I really enjoyed working with you, and I still use many of the skills I learned from you, especially how to handle difficult customer calls calmly.\nI am writing because I am applying for a position as a customer service team leader at Northern Bank. In this role, I would supervise a team of ten representatives, train new employees, and help solve complex customer problems. The application deadline is March 15.\nI would be very grateful if you could write a reference letter for me. In particular, it would be helpful if you could mention my communication skills, my ability to work well under pressure, and the training program I helped create for new employees in 2022. You might also mention that I received the \"Employee of the Quarter\" award twice.\nI have attached my updated resume and the job description for your reference. Please let me know if you need any other information.\nThank you very much for your time and support.\nBest regards,\nDaniel Wong"
+  },
+  "t2": {
+   "title": "Spending a Community Grant",
+   "info": "Your community has received a grant. Residents are asked to choose how to spend it.",
+   "options": [
+    "Create free English classes for newcomers.",
+    "Create free after-school sports programs for children."
+   ],
+   "sample": "I would choose Option A, creating free English classes for newcomers.\nMy main reason is that language is the key to success in a new country. Many newcomers have valuable education and work experience, but they struggle to find good jobs because their English isn't strong enough. Free English classes would help them get better jobs, communicate with their children's teachers and doctors, and become more independent.\nSecond, English classes would help newcomers feel more connected to the community. When people can communicate with their neighbours, they are less likely to feel isolated or lonely. Classes also give newcomers a chance to meet other people going through similar experiences, which can be very comforting.\nThird, when newcomers succeed, the whole community benefits. They can start businesses, pay taxes, and contribute their skills to the local economy.\nI understand that after-school sports programs would be great for children's health and development. However, many schools and community centres already offer sports programs at low cost. Free English classes for adults are much harder to find. For these reasons, I believe English classes for newcomers are the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is going to travel abroad for the first time. Give your friend some advice.",
+   "sample": "That's so exciting! Here's some advice for your first trip abroad. First, make sure your passport is valid for at least six months after your travel date, and check if you need a visa for the country you're visiting. Second, buy travel insurance. If you get sick or have an accident, medical costs in other countries can be very expensive. Third, make copies of your important documents, like your passport and tickets, and keep them separate from the originals. You can also save photos on your phone. Fourth, tell your bank that you'll be travelling, so they don't block your credit card. Fifth, learn a few basic phrases in the local language, like \"hello,\" \"thank you\" and \"excuse me.\" People really appreciate the effort. And finally, don't overpack. Bring comfortable shoes and leave some space in your suitcase for souvenirs."
+  },
+  "t2": {
+   "text": "Talk about a time when you received a special gift. Describe what happened.",
+   "sample": "The most special gift I've ever received was from my grandmother on my eighteenth birthday. My family had a small party at home, and after everyone had given me their presents, my grandmother handed me a small wooden box. Inside, there was a beautiful old gold necklace with a small heart-shaped pendant. She told me that her mother had given it to her on her own eighteenth birthday, more than sixty years earlier, and that she had always planned to give it to her first granddaughter. I was so moved that I started crying. She also gave me a handwritten letter, telling me stories about her life and giving me advice for the future. My grandmother passed away a few years later, so this gift is even more meaningful to me now. I wear the necklace on special occasions, and I keep her letter in the same wooden box."
+  },
+  "t3": {
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🧘",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🧘‍♀️",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🧘‍♂️",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🌅",
+      "x": 50.0,
+      "y": 20.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a group of people doing yoga outdoors. In the middle and on both sides, there are three people sitting in a meditation or yoga position. At the top, there's a beautiful sunrise, so it's probably early in the morning. It looks like they're taking a yoga class in the park. Everyone seems calm and relaxed, with their eyes closed. Overall, it looks like a peaceful and healthy way to start the day. I imagine the instructor is guiding them through breathing exercises, and after the class, they'll feel refreshed and ready for the day."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🎂",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🕯️",
+      "x": 50.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👧",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "😺",
+      "x": 76.0,
+      "y": 56.0,
+      "s": 34.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, there's a birthday cake with candles on a table, and a young girl is standing next to it. On the right side, there's a cat that seems very interested in the cake. I think the girl will close her eyes to make a wish before blowing out the candles. While her eyes are closed, the cat might jump onto the table and try to lick the frosting. When the girl opens her eyes, she'll be surprised to see the cat on the table. Her parents will probably quickly pick up the cat and move it away from the candles, because it could be dangerous. Everyone will probably laugh about it. Then, the girl will blow out the candles, and they'll cut the cake, maybe removing the part the cat touched."
+  },
+  "t5": {
+   "scenario": "Your local community centre wants to offer a new free class. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "First Aid Course",
+    "desc": "Learn CPR and how to respond to medical emergencies."
+   },
+   "b": {
+    "name": "Gardening Workshop",
+    "desc": "Learn how to grow vegetables and herbs at home."
+   },
+   "persuade": "A staff member prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a gardening workshop would be popular, but I believe a first aid course would be much more valuable for our community. First, first aid skills can save lives. If someone has a heart attack, chokes on food or gets badly injured, knowing CPR or basic first aid can make the difference between life and death. Many people don't know what to do in an emergency, and they feel helpless. Second, a first aid course would benefit everyone, including parents, seniors, teenagers and workers. Parents could learn how to help their children, and seniors could learn how to help their partners. Third, first aid courses usually cost over one hundred dollars, so many people can't afford them. A free course would make this important training accessible to everyone. Gardening is a nice hobby, but people can learn it from books, online videos or friends."
+  },
+  "t6": {
+   "situation": "Your manager has asked you to work on an important project, but you're already very busy and don't think you have enough time to do a good job.",
+   "a": "Talk to your manager about accepting the project with some changes.",
+   "b": "Talk to your manager about declining the project.",
+   "sample": "Hi, Ms. Chen. Thank you for thinking of me for this project. I'm really excited about it, and I appreciate your trust in me. I'd love to work on it, but I want to be honest about my current workload. Right now, I'm finishing the quarterly report, which is due next Friday, and I'm also training two new employees. I'm worried that if I take on the new project without any changes, I won't be able to give it the attention it deserves. Would it be possible to adjust a few things? For example, could someone else take over the training for the next two weeks? Or could the project deadline be moved back by one week? If one of these options is possible, I'm confident that I can do an excellent job on the project. I just want to make sure that the quality of my work stays high. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think that it is better to have a job that you love even if it pays less. Others think it is better to have a job that pays well even if you don't enjoy it. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's better to have a job that you love, even if it pays less. My first reason is that we spend a large part of our lives at work, about forty hours a week for many years. If we don't enjoy our job, we'll feel unhappy and stressed most of the time, which can affect our health and relationships. Second, when people love their work, they're usually more motivated and creative. This can actually lead to success and better pay in the long run. Third, money can't buy happiness. Many people with high salaries still feel unsatisfied with their lives. However, I understand that money is important, especially for people who have families to support or debts to pay. Living with financial stress can also make people unhappy. So, I think the ideal job is one that you enjoy and that pays enough to live comfortably."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good vacuum cleaner. You found the vacuum cleaner below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧹",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🐕",
+      "x": 78.0,
+      "y": 60.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the home appliance store, and I found a vacuum cleaner that I think would be perfect for you, especially with your two dogs. It's a cordless stick vacuum, so you don't have to worry about plugging it in or tripping over cords. It's very light, only about two and a half kilograms, so it's easy to carry up and down the stairs. It's purple and silver. The best part is that it has a special brush for pet hair, which doesn't get tangled. The battery lasts up to sixty minutes, which is enough to clean your whole house. It also converts into a small handheld vacuum, which is great for cleaning the couch or the car. The dust container is easy to empty, and it has a filter that traps allergens. It's three hundred and ninety-nine dollars. What do you think?"
+  }
+ }
+}

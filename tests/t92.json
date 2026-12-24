@@ -1,0 +1,1261 @@
+{
+ "id": "t92",
+ "title": "Practice Test 92",
+ "speakers": {
+  "Narrator": "N",
+  "Manager": "F",
+  "Andre": "M",
+  "Jenny": "F",
+  "Matt": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Cole": "M",
+  "Dina": "F",
+  "Ivan": "M",
+  "Host": "M",
+  "Erin": "F",
+  "Luke": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a property manager during an apartment viewing.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Manager",
+        "Welcome! This is the two-bedroom unit I mentioned on the phone. Please come in."
+       ],
+       [
+        "Andre",
+        "Thank you. Wow, it's very bright."
+       ],
+       [
+        "Manager",
+        "Yes, the living room faces south, so it gets sunlight most of the day. The floors are new hardwood, and the kitchen was renovated last year."
+       ],
+       [
+        "Andre",
+        "The kitchen looks great. Does it come with a dishwasher?"
+       ],
+       [
+        "Manager",
+        "Yes, and the fridge, stove, and dishwasher are all new. There's also a washer and dryer in the unit."
+       ],
+       [
+        "Andre",
+        "That's excellent. In my current apartment, I have to go to the basement to do laundry."
+       ],
+       [
+        "Manager",
+        "Many people appreciate having laundry inside the unit."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the apartment bright?",
+        "opts": [
+         "It has big lights.",
+         "The living room faces south.",
+         "It has white walls.",
+         "It's on the top floor."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What was renovated last year?",
+        "opts": [
+         "The bathroom",
+         "The bedrooms",
+         "The kitchen",
+         "The living room"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Andre like having a washer and dryer in the unit?",
+        "opts": [
+         "He doesn't like laundromats.",
+         "He has a big family.",
+         "His clothes are expensive.",
+         "In his current apartment, he has to go to the basement."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Andre",
+        "How much is the rent?"
+       ],
+       [
+        "Manager",
+        "It's two thousand four hundred dollars a month, including heat and hot water. Electricity and internet are separate."
+       ],
+       [
+        "Andre",
+        "Is parking included?"
+       ],
+       [
+        "Manager",
+        "There's one underground parking spot included. A second spot is available for seventy-five dollars a month."
+       ],
+       [
+        "Andre",
+        "I only have one car, so that's fine. Are pets allowed? I have a small cat."
+       ],
+       [
+        "Manager",
+        "Yes, cats are allowed. We just ask for a pet deposit of half a month's rent."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is the rent?",
+        "opts": [
+         "Three thousand dollars a month",
+         "Two thousand four hundred dollars a month",
+         "Two thousand dollars a month",
+         "Seventy-five dollars a month"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is included in the rent?",
+        "opts": [
+         "Everything",
+         "Cable TV",
+         "Heat and hot water",
+         "Electricity and internet"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much is the pet deposit?",
+        "opts": [
+         "Seventy-five dollars",
+         "There's no deposit.",
+         "Half a month's rent",
+         "One month's rent"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Andre",
+        "When would the apartment be available?"
+       ],
+       [
+        "Manager",
+        "On the first of next month. If you're interested, you'll need to fill out an application and provide a reference from your current landlord."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When will the apartment be available?",
+        "opts": [
+         "Next week",
+         "Immediately",
+         "On the first of next month",
+         "In two months"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Andre need to provide?",
+        "opts": [
+         "A reference from his current landlord",
+         "His passport",
+         "A letter from his employer",
+         "A bank statement"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Jenny",
+        "Matt, how was your first time volunteering at the food bank?"
+       ],
+       [
+        "Matt",
+        "It was amazing, actually. I didn't expect to enjoy it so much."
+       ],
+       [
+        "Jenny",
+        "What did you do there?"
+       ],
+       [
+        "Matt",
+        "In the morning, I sorted donated food and checked expiry dates. Then in the afternoon, I helped pack boxes for families."
+       ],
+       [
+        "Jenny",
+        "That sounds like hard work."
+       ],
+       [
+        "Matt",
+        "It was, but the people were so friendly. And it felt really good to know I was helping families in need."
+       ],
+       [
+        "Jenny",
+        "How many people use the food bank?"
+       ],
+       [
+        "Matt",
+        "The coordinator said they help about eight hundred families every month, and the number keeps increasing."
+       ],
+       [
+        "Jenny",
+        "Wow, that's a lot. Do they need more volunteers?"
+       ],
+       [
+        "Matt",
+        "Yes, especially on Saturday mornings. Would you like to come with me next time?"
+       ],
+       [
+        "Jenny",
+        "Sure, I'd love to. What should I wear?"
+       ],
+       [
+        "Matt",
+        "Comfortable clothes and closed-toe shoes. It's a warehouse, so safety is important."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where did Matt volunteer?",
+        "opts": [
+         "At a hospital",
+         "At the food bank",
+         "At an animal shelter",
+         "At a library"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What did Matt do in the morning?",
+        "opts": [
+         "Delivered food",
+         "Sorted donated food and checked expiry dates",
+         "Cooked meals",
+         "Packed boxes"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many families does the food bank help each month?",
+        "opts": [
+         "About two hundred",
+         "About eighty",
+         "About eight thousand",
+         "About eight hundred"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When do they especially need volunteers?",
+        "opts": [
+         "Every day",
+         "Sunday afternoons",
+         "Saturday mornings",
+         "Weekday evenings"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should Jenny wear?",
+        "opts": [
+         "Sandals",
+         "A uniform",
+         "Formal clothes",
+         "Comfortable clothes and closed-toe shoes"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at a museum talking about an exhibition.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Welcome to the Royal Museum's new exhibition, \"Dinosaurs of Alberta.\" I'm Dr. James Wilson, a paleontologist, which means I study fossils. Alberta is one of the richest places in the world for dinosaur fossils."
+       ],
+       [
+        "Speaker",
+        "In this first room, you'll see the skeleton of an Albertosaurus, a meat-eating dinosaur that lived about seventy million years ago. It was smaller than its famous cousin, the T. rex, but it was faster and probably hunted in groups."
+       ],
+       [
+        "Speaker",
+        "Most of the fossils in this exhibition were found in an area called the Badlands, in southern Alberta. The dry land and erosion from wind and rain have exposed many fossils over time."
+       ],
+       [
+        "Speaker",
+        "In the next room, you can touch real dinosaur bones and see how scientists carefully remove fossils from rock using small tools and brushes."
+       ],
+       [
+        "Speaker",
+        "Children will love our \"Dig Pit,\" where they can pretend to be paleontologists and dig for fossil replicas in the sand."
+       ],
+       [
+        "Speaker",
+        "Please note that photography is allowed, but flash is not permitted, as it can damage some of the delicate fossils."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does a paleontologist do?",
+        "opts": [
+         "Studies plants",
+         "Studies fossils",
+         "Studies stars",
+         "Studies rocks only"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "When did the Albertosaurus live?",
+        "opts": [
+         "About seven million years ago",
+         "About seven hundred years ago",
+         "About seventy million years ago",
+         "About seven thousand years ago"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How was the Albertosaurus different from the T. rex?",
+        "opts": [
+         "It could fly.",
+         "It ate plants.",
+         "It was bigger and slower.",
+         "It was smaller but faster."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where were most of the fossils found?",
+        "opts": [
+         "In the Badlands",
+         "In British Columbia",
+         "In the Rocky Mountains",
+         "Near Calgary"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What can children do in the \"Dig Pit\"?",
+        "opts": [
+         "Dig for fossil replicas in the sand",
+         "Draw dinosaurs",
+         "Build models",
+         "Watch a movie"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why is flash photography not permitted?",
+        "opts": [
+         "It makes the photos look bad.",
+         "It can damage delicate fossils.",
+         "It bothers other visitors.",
+         "It's against copyright rules."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A grocery store chain in British Columbia has introduced \"quiet hours\" for shoppers who are sensitive to noise and bright lights."
+       ],
+       [
+        "Reporter",
+        "Every Tuesday and Saturday from eight to ten a.m., the stores dim their lights, turn off background music, and reduce announcements over the speaker system. Employees also avoid restocking shelves with noisy carts during these times."
+       ],
+       [
+        "Reporter",
+        "The program was created to help people with autism, anxiety, and other conditions who may feel overwhelmed in busy stores. However, the company says many other customers, including seniors and parents with babies, have also enjoyed the calmer atmosphere."
+       ],
+       [
+        "Reporter",
+        "The idea came from an employee whose son has autism and often found grocery shopping stressful."
+       ],
+       [
+        "Reporter",
+        "Because of positive feedback, the company plans to expand quiet hours to all of its forty stores across the province by next year."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When are the quiet hours?",
+        "opts": [
+         "Every evening",
+         "Tuesday and Saturday from eight to ten a.m.",
+         "Sunday mornings",
+         "Every weekday at noon"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do the stores do during quiet hours?",
+        "opts": [
+         "Offer discounts",
+         "Dim the lights and turn off music",
+         "Open extra registers",
+         "Close some sections"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who was the program created to help?",
+        "opts": [
+         "Delivery drivers",
+         "Store employees",
+         "Tourists",
+         "People with autism, anxiety, and other conditions"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where did the idea come from?",
+        "opts": [
+         "An employee whose son has autism",
+         "A store manager in another country",
+         "A government program",
+         "A customer survey"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the company plan to do by next year?",
+        "opts": [
+         "Expand quiet hours to all forty stores",
+         "Extend opening hours",
+         "Close some stores",
+         "Add more music"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing ideas for reducing their household waste.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Cole",
+        "I was shocked when I saw how much garbage we threw away last week. We filled three bags!"
+       ],
+       [
+        "Dina",
+        "Same here. I want to start reducing our waste. Any ideas?"
+       ],
+       [
+        "Ivan",
+        "We could start by bringing reusable bags and containers when we go shopping."
+       ],
+       [
+        "Cole",
+        "Good idea. There's a store downtown called Fill Up, where you can bring your own jars and buy things like rice, pasta, and cleaning products."
+       ],
+       [
+        "Dina",
+        "I've heard of it. I'd like to try it. What about food waste? I always throw away vegetables that go bad."
+       ],
+       [
+        "Ivan",
+        "Planning meals for the week helps a lot. You only buy what you need."
+       ],
+       [
+        "Cole",
+        "And we could start composting. The city gives free compost bins to residents."
+       ],
+       [
+        "Dina",
+        "I'll order one. What about coffee cups? I buy a coffee every morning on my way to work."
+       ],
+       [
+        "Ivan",
+        "You should get a reusable cup. Many cafés give a discount of twenty-five cents if you bring your own."
+       ],
+       [
+        "Dina",
+        "That's a great idea. I'll buy one this weekend."
+       ],
+       [
+        "Cole",
+        "Let's try all of this for a month and then compare how much garbage we have."
+       ],
+       [
+        "Ivan",
+        "Sounds like a fun challenge!"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many bags of garbage did Cole fill last week?",
+        "opts": [
+         "One",
+         "Three",
+         "Two",
+         "Five"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What can people do at Fill Up?",
+        "opts": [
+         "Bring their own jars to buy products",
+         "Donate clothes",
+         "Buy compost",
+         "Recycle electronics"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Ivan suggest to reduce food waste?",
+        "opts": [
+         "Planning meals for the week",
+         "Eating out more",
+         "Growing vegetables",
+         "Buying frozen food"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the city give residents for free?",
+        "opts": [
+         "Reusable bags",
+         "Coffee cups",
+         "Recycling bins",
+         "Compost bins"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Dina order?",
+        "opts": [
+         "A compost bin",
+         "Jars",
+         "A reusable bag",
+         "Coffee"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much is the discount at many cafés for bringing your own cup?",
+        "opts": [
+         "One dollar",
+         "Ten cents",
+         "Fifty cents",
+         "Twenty-five cents"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When will Dina buy a reusable cup?",
+        "opts": [
+         "Next month",
+         "Today",
+         "This weekend",
+         "Tomorrow"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long will they try the challenge?",
+        "opts": [
+         "For a month",
+         "For a year",
+         "For a week",
+         "For two weeks"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether self-driving cars should be allowed on public roads.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Self-driving cars are being tested in several countries. Should they be allowed on Canadian roads? I'm joined by Erin Wallace, a transportation engineer, and Luke Harper, a taxi driver with twenty years of experience."
+       ],
+       [
+        "Erin",
+        "Self-driving cars could make our roads much safer. Most car accidents are caused by human error, like distracted driving, speeding, or driving while tired. Self-driving cars don't get distracted or tired."
+       ],
+       [
+        "Luke",
+        "That sounds good in theory, but the technology isn't perfect yet. There have been accidents involving self-driving cars in other countries. And I'm not sure how they would handle Canadian winters, with snow covering road lines and signs."
+       ],
+       [
+        "Erin",
+        "That's a valid concern. Snow and ice are a big challenge for the sensors. That's why more testing is needed in Canadian conditions before they're widely used."
+       ],
+       [
+        "Luke",
+        "I'm also worried about jobs. Thousands of Canadians work as taxi drivers, truck drivers, and delivery drivers. What will happen to them?"
+       ],
+       [
+        "Erin",
+        "That's an important question. The government would need to support workers through retraining programs, so they can find new jobs."
+       ],
+       [
+        "Luke",
+        "I think we should go slowly. Maybe start with self-driving buses on fixed routes, where it's easier to control the conditions."
+       ],
+       [
+        "Erin",
+        "I agree. A gradual approach would allow us to learn and improve the technology safely."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What causes most car accidents, according to Erin?",
+        "opts": [
+         "Bad weather",
+         "Car problems",
+         "Road conditions",
+         "Human error"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is Luke's concern about the technology?",
+        "opts": [
+         "It isn't perfect yet.",
+         "It is too expensive.",
+         "It uses too much energy.",
+         "It is too slow."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why are Canadian winters a challenge?",
+        "opts": [
+         "Roads are closed.",
+         "Snow can cover road lines and signs.",
+         "Batteries don't work.",
+         "Cars freeze."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is Luke worried about?",
+        "opts": [
+         "More traffic",
+         "Pollution",
+         "Drivers losing their jobs",
+         "Higher taxes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Erin say the government should provide?",
+        "opts": [
+         "Retraining programs",
+         "Lower taxes",
+         "New roads",
+         "Free cars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Luke suggest starting with?",
+        "opts": [
+         "Self-driving taxis",
+         "Banning self-driving cars",
+         "Self-driving buses on fixed routes",
+         "Self-driving trucks"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Passengers,",
+    "Coastal Rail is pleased to announce new improvements to our train service between Vancouver and Seattle, starting June 1.",
+    "We are adding a second daily departure from Vancouver. Trains will now leave at 6:30 a.m. and 5:45 p.m., making it easier for both business and leisure travellers to plan their trips. The journey takes about four hours.",
+    "All trains will now offer free high-speed Wi-Fi and power outlets at every seat. Our café car has also been redesigned and will serve fresh, locally made sandwiches, salads, and snacks.",
+    "Please note that because this is an international train, all passengers must have a valid passport. Customs and immigration checks take place at the station before boarding, so please arrive at least one hour before departure.",
+    "Each passenger may bring two pieces of luggage and one personal item, such as a purse or laptop bag, at no extra cost. Bicycles can be brought on board for an additional fee of ten dollars, but space is limited and must be reserved in advance.",
+    "Book your tickets at coastalrail.com.",
+    "Coastal Rail"
+   ],
+   "resp": [
+    "Dear Coastal Rail,",
+    "I'm very happy to hear about the new evening [7] from Vancouver. I often travel to Seattle for work, and the morning train was always too [8] for me.",
+    "I have a question about bringing my bicycle. I'm planning a cycling trip in Washington State in July. How far in [9] should I reserve space for my bike? I'm worried that it might be full during the busy summer season.",
+    "Also, I have a [10] that requires a special diet. Does the new café car offer gluten-free options?",
+    "Thank you for your [11].",
+    "Best regards,",
+    "Natalie Evans"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce the end of a service",
+      "To announce improvements to train service",
+      "To apologize for delays",
+      "To announce higher prices"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What time is the new departure?",
+     "opts": [
+      "6:30 a.m.",
+      "5:45 p.m.",
+      "8:00 p.m.",
+      "Noon"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How long does the journey take?",
+     "opts": [
+      "About four hours",
+      "About six hours",
+      "About one hour",
+      "About two hours"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why must passengers arrive at least one hour early?",
+     "opts": [
+      "For customs and immigration checks",
+      "To buy food",
+      "To find parking",
+      "To check luggage"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How many pieces of luggage can each passenger bring for free?",
+     "opts": [
+      "Three pieces",
+      "Unlimited",
+      "One piece only",
+      "Two pieces and one personal item"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is required to bring a bicycle?",
+     "opts": [
+      "An extra ten dollars and a reservation",
+      "A special ticket only",
+      "Nothing",
+      "A passport"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "ticket",
+      "arrival",
+      "delay",
+      "departure"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "slow",
+      "late",
+      "long",
+      "early"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "case",
+      "time",
+      "advance",
+      "person"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "condition",
+      "job",
+      "bike",
+      "ticket"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "help",
+      "train",
+      "food",
+      "money"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Brightside Language School — Spring Courses</h3>\n<table><tr><th>Course</th><th>Schedule</th><th>Length</th><th>Fee</th></tr>\n<tr><td>French Beginner</td><td>Mon &amp; Wed 6–8 p.m.</td><td>10 weeks</td><td>$320</td></tr>\n<tr><td>Spanish Beginner</td><td>Tue &amp; Thu 6–8 p.m.</td><td>10 weeks</td><td>$320</td></tr>\n<tr><td>Japanese Beginner</td><td>Saturdays 10 a.m.–1 p.m.</td><td>12 weeks</td><td>$390</td></tr>\n<tr><td>Business English</td><td>Online, self-paced</td><td>8 weeks</td><td>$250</td></tr>\n</table><p>Textbook not included ($40). Register two weeks before start date for 15% early-bird discount.<br>Free trial class for all in-person courses.</p></div>",
+   "email": [
+    "Hi Rachel,",
+    "You mentioned you wanted to learn Japanese before your trip to Tokyo! Brightside Language School has a beginner course on [1] mornings.",
+    "It lasts [2] and costs $390.",
+    "Remember that the [3] is not included, so you'll need to pay $40 extra.",
+    "If you register at least two weeks before the start date, you'll get a [4] discount.",
+    "You can also try a [5] first to see if you like it.",
+    "Let me know if you want to sign up together!",
+    "Amy"
+   ],
+   "qs": [
+    {
+     "q": "Which course is online and self-paced?",
+     "opts": [
+      "Spanish Beginner",
+      "Business English",
+      "French Beginner",
+      "Japanese Beginner"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "When is the Spanish Beginner course?",
+     "opts": [
+      "Tuesday and Thursday evenings",
+      "Monday and Wednesday evenings",
+      "Saturday mornings",
+      "Online"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much is the French Beginner course?",
+     "opts": [
+      "$320",
+      "$250",
+      "$390",
+      "$40"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Saturday"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "10 weeks",
+      "12 weeks",
+      "6 weeks",
+      "8 weeks"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "textbook",
+      "registration",
+      "online access",
+      "exam"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "15%",
+      "5%",
+      "10%",
+      "20%"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "private lesson",
+      "online lesson",
+      "test",
+      "free trial class"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Canadian Shield is a huge area of ancient rock that covers about half of Canada. It stretches from the Great Lakes to the Arctic Ocean and includes parts of several provinces and territories.",
+    "B. The rock of the Canadian Shield is some of the oldest on Earth, with some parts more than four billion years old. During the last Ice Age, huge glaciers moved across the land, scraping away soil and creating thousands of lakes.",
+    "C. Because the soil is thin and rocky, the Canadian Shield is not good for farming. However, it is rich in minerals, such as gold, silver, copper, and nickel. Mining has been an important industry in the region for more than one hundred years.",
+    "D. The Canadian Shield is also known for its natural beauty, with forests, lakes, and rivers. It's a popular area for outdoor activities, like canoeing, fishing, and camping. Many of Canada's famous paintings, including works by the Group of Seven, show landscapes from the Canadian Shield."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "The soil is not good for farming.",
+     "ans": "C"
+    },
+    {
+     "s": "Glaciers created thousands of lakes.",
+     "ans": "B"
+    },
+    {
+     "s": "It is a popular area for canoeing and camping.",
+     "ans": "D"
+    },
+    {
+     "s": "It covers about half of Canada.",
+     "ans": "A"
+    },
+    {
+     "s": "Some rock is more than four billion years old.",
+     "ans": "B"
+    },
+    {
+     "s": "Mining has been important for over one hundred years.",
+     "ans": "C"
+    },
+    {
+     "s": "Famous paintings show its landscapes.",
+     "ans": "D"
+    },
+    {
+     "s": "It stretches from the Great Lakes to the Arctic Ocean.",
+     "ans": "A"
+    },
+    {
+     "s": "The region has many active volcanoes.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Children Be Paid for Doing Chores?",
+    "Many parents give their children an allowance, a small amount of money each week. Some parents give it with no conditions, while others pay children only when they complete chores, like washing dishes or cleaning their rooms.",
+    "Supporters of paying for chores say it teaches children the value of money and hard work. Children learn that they need to work to earn money, just like adults do. It can also help them learn to save and make decisions about how to spend their money.",
+    "However, some experts disagree. They say children should help at home because they are part of the family, not because they're being paid. If children are paid for every task, they may refuse to help unless they get money in return.",
+    "Some families use a mixed approach. Children are expected to do basic chores, like making their beds and setting the table, without payment. However, they can earn extra money by doing bigger jobs, like washing the car or helping in the garden.",
+    "\"There's no single right answer,\" says family counsellor Dr. Rebecca Lee. \"The most important thing is to talk to children about money and help them develop good habits for the future.\""
+   ],
+   "comment": [
+    "In our family, we use a mixed approach. My two children are expected to [6] their beds, put away their toys, and help clear the table after dinner. They don't get paid for these tasks because they're part of being a [7]. But if they want to earn extra money, they can do bigger jobs, like washing the car or raking leaves. My daughter is [8] money to buy a new bike, so she's been working very hard! I think this approach teaches them both [9] and the value of money. I'd [10] it to other parents."
+   ],
+   "qs": [
+    {
+     "q": "What is an allowance?",
+     "opts": [
+      "A bank account",
+      "A type of chore",
+      "A small amount of money given each week",
+      "A school prize"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What do supporters of paying for chores say?",
+     "opts": [
+      "It teaches children the value of money and hard work.",
+      "It costs parents too much.",
+      "It makes children lazy.",
+      "It replaces school lessons."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What concern do some experts have?",
+     "opts": [
+      "Parents will forget to pay.",
+      "Children may refuse to help without money.",
+      "Children will spend too much.",
+      "Children will work too hard."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is the mixed approach?",
+     "opts": [
+      "No chores at all",
+      "Basic chores without pay, bigger jobs for extra money",
+      "Paying children monthly",
+      "Paying for all chores"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Dr. Rebecca Lee say is most important?",
+     "opts": [
+      "Talking to children about money and developing good habits",
+      "Doing chores for children",
+      "Paying children as much as possible",
+      "Never giving an allowance"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "sell",
+      "buy",
+      "break",
+      "make"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "worker",
+      "team",
+      "student",
+      "family"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "losing",
+      "wasting",
+      "saving",
+      "spending"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "responsibility",
+      "laziness",
+      "anger",
+      "fear"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "refuse",
+      "recommend",
+      "forget",
+      "forbid"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Introduce yourself.",
+    "Explain why you want to volunteer.",
+    "Describe your availability and any useful skills."
+   ],
+   "title": "Applying to Volunteer",
+   "info": "Your city's hospital is looking for volunteers to help patients and visitors.",
+   "task": "Write an email to the hospital's volunteer coordinator in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Volunteer Coordinator,\nMy name is Fatima Hassan, and I am writing to apply for a volunteer position at Riverside General Hospital. I saw your advertisement on the hospital website, and I am very interested in helping patients and visitors.\nI moved to Canada from Egypt two years ago, and I am currently studying to become a nurse at City College. I would like to volunteer at the hospital to gain experience in a healthcare setting and to give back to my community. When my father was in the hospital last year, I saw how much the volunteers helped patients feel more comfortable, and I would like to do the same for others.\nI am available on Tuesday and Thursday afternoons, as well as on Saturday mornings. I speak English, Arabic and some French, so I could help patients and families who don't speak English well. I also have a valid first aid and CPR certificate, and I have experience working with seniors, because I worked part-time at a retirement home for one year.\nI have attached my resume. Please let me know if you need any more information. I look forward to hearing from you.\nSincerely,\nFatima Hassan"
+  },
+  "t2": {
+   "title": "Improving Health in the Community",
+   "info": "Your city wants to encourage residents to be healthier. Residents are asked to choose between two options.",
+   "options": [
+    "Build a free outdoor fitness park with exercise equipment.",
+    "Offer free cooking classes about healthy eating."
+   ],
+   "sample": "I would choose Option B, offering free cooking classes about healthy eating.\nMy main reason is that a healthy diet is one of the most important factors for good health. Many health problems, like diabetes, heart disease and obesity, are linked to poor eating habits. However, many people don't know how to prepare healthy meals, or they think healthy food is too expensive or takes too much time. Cooking classes would teach people simple, affordable and healthy recipes that they can make at home every day.\nSecond, cooking classes would benefit the whole family. When parents learn to cook healthy meals, their children also eat better, which helps them develop healthy habits for life.\nThird, cooking classes would be suitable for people of all ages and abilities, including seniors and people with disabilities who might not be able to use outdoor exercise equipment.\nI understand that an outdoor fitness park would encourage people to be more active, and exercise is also important. However, people can already exercise for free by walking, running or cycling. For these reasons, I believe cooking classes would have a bigger impact on residents' health."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to improve their public speaking skills for work. Give your friend some advice.",
+   "sample": "That's a great goal, because public speaking is an important skill at work. Here's some advice. First, prepare well. Know your topic and organize your ideas clearly, with an introduction, main points and a conclusion. Second, practise many times. You could practise in front of a mirror, record yourself on your phone, or present to a friend. When you watch the recording, you'll notice things you can improve, like speaking too fast. Third, focus on your body language. Stand up straight, make eye contact with your audience and use natural hand gestures. Fourth, don't memorize every word. Instead, use short notes with key points, so you sound natural. Fifth, consider joining a public speaking club, like Toastmasters. They meet regularly and give helpful feedback. And finally, remember that it's normal to feel nervous. Take a few deep breaths before you begin."
+  },
+  "t2": {
+   "text": "Talk about a time when you had a problem with a product or service. Describe what happened.",
+   "sample": "Last year, I had a frustrating experience with an online clothing store. I ordered a winter jacket for my daughter, and the website said it would arrive within five business days. After two weeks, the jacket still hadn't arrived, and the tracking number didn't work. I sent three emails to customer service, but I didn't receive any replies. It was getting colder, and my daughter really needed the jacket for school. Finally, I found the company's phone number and called them. After waiting for almost forty minutes, I spoke to an agent, who told me that the jacket had been sent to the wrong address. She apologized and offered to send a new jacket with express shipping at no extra cost. She also gave me a twenty percent discount on my next order. The new jacket arrived two days later. In the end, I was happy with the solution, but the experience taught me to always keep records of my orders."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🧑‍🌾",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🍎",
+      "x": 50.0,
+      "y": 66.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🥕",
+      "x": 60.0,
+      "y": 66.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 76.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "⛺",
+      "x": 30.0,
+      "y": 30.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a farmers' market. On the left side, there's a farmer standing under a tent, and in front of him, there are some fresh fruits and vegetables, like apples and carrots. On the right side, there's a woman who seems to be a customer. It looks like she's buying some fresh produce from the farmer. They both seem friendly and happy. Overall, it looks like a sunny weekend morning at a local market. I imagine the woman likes to buy local food because it's fresh and supports small farmers. She might also be planning to cook a healthy meal for her family."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🏃",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 44.0,
+      "label": ""
+     },
+     {
+      "e": "👟",
+      "x": 40.0,
+      "y": 74.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🪨",
+      "x": 56.0,
+      "y": 76.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 80.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is jogging in the park, but it looks like one of his shoelaces is untied, and there's a rock on the path ahead of him. I think he won't notice the rock or his shoelace, and he'll trip and fall. He might hurt his knee or his hands when he falls. People nearby will probably run over to help him and ask if he's okay. If he's not badly hurt, he'll probably sit on a bench for a few minutes, tie his shoelace and then walk slowly home. If his injury is more serious, someone might call for help or drive him to a clinic. After this, he'll probably make sure to double-knot his shoelaces before going for a run."
+  },
+  "t5": {
+   "scenario": "Your company wants to improve its employees' work-life balance. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Flexible Hours",
+    "desc": "Employees can choose their start and end times, as long as they work eight hours."
+   },
+   "b": {
+    "name": "On-Site Daycare",
+    "desc": "The company provides a daycare centre in the office building for employees' children."
+   },
+   "persuade": "Your manager prefers the other option. Persuade your manager that your choice is better.",
+   "sample": "I understand why an on-site daycare would be helpful, but I believe flexible hours would benefit more employees. First, flexible hours would help everyone, not just parents with young children. Employees could avoid rush-hour traffic, take care of elderly parents, go to medical appointments or attend classes. In contrast, a daycare would only help employees with children under five, which is a small group in our company. Second, flexible hours would cost the company almost nothing, while building and running a daycare would be very expensive, including staff salaries, insurance and safety requirements. Third, flexible hours could actually improve productivity. Some people work best early in the morning, while others are more focused in the afternoon. Allowing employees to choose their own schedules would help them do their best work. Parents could also use flexible hours to drop off and pick up their kids from school or daycare."
+  },
+  "t6": {
+   "situation": "Your sister has asked you to be in charge of planning your parents' surprise anniversary party, but you're very busy at work.",
+   "a": "Agree to plan the party but ask for help.",
+   "b": "Explain that you can't plan the party this time.",
+   "sample": "Hi, Emma. Thanks for asking me to plan Mom and Dad's anniversary party. I'd love to be part of it, because I know how important it is to them and to our family. But I have to be honest. Right now, work is extremely busy. I'm leading a big project that ends next month, and I'm working late almost every night. I'd still like to help organize the party, but I don't think I can do it alone. Could we share the responsibilities? For example, I could book the restaurant and order the cake, since I can do those things online during my lunch break. Maybe you could take care of the guest list and invitations, and our brother could organize the music and decorations. If we divide the tasks, I think we can make it a really special party without anyone feeling too stressed. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think that it is important to spend time with family every day. Others think it is enough to spend time with family only on weekends. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's important to spend at least some time with family every day. My first reason is that daily time together, even just thirty minutes, helps family members stay connected. For example, having dinner together allows everyone to share what happened during their day, which builds strong relationships. Second, spending time together every day helps parents notice if their children are having problems at school or with friends. If families only see each other on weekends, these problems might be missed. Third, daily family time creates a sense of routine and security, especially for children. However, I understand that modern life is very busy. Many parents work long hours, and children have activities after school. In that case, quality is more important than quantity. But overall, I believe even a small amount of daily family time is valuable."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good laptop for university. You found the laptop below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "💻",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🎓",
+      "x": 78.0,
+      "y": 36.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the electronics store, and I found a laptop that would be great for your university studies. It's a thin, lightweight laptop, only about one point three kilograms, so it's easy to carry around campus in your backpack. It's silver with a backlit keyboard, which is useful when you're studying late at night. The screen is fourteen inches, so it's big enough for writing essays and watching lectures, but not too heavy. The battery lasts up to fifteen hours, so you won't need to charge it during the day. It has a fast processor, sixteen gigabytes of memory and a large hard drive for all your files. It also has a fingerprint reader for security. Since you're a student, you can get a ten percent student discount. It's normally one thousand two hundred dollars. What do you think?"
+  }
+ }
+}

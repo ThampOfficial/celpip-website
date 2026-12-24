@@ -1,0 +1,291 @@
+@title Practice Test 93
+@speakers Narrator:N Tech:M Rita:F Hamid:M Julia:F Speaker:F Reporter:M Gina:F Omar:M Tess:F Host:M Nicole:F Frank:M
+
+== L1
+#ctx You will hear a conversation between a woman and an appliance repair technician.
+#sec
+Tech: Hello, this is Pro Appliance Repair. You called about your fridge?
+Rita: Yes, thank you for calling back. My fridge stopped cooling yesterday. The freezer is still cold, but the fridge part is warm.
+Tech: I see. How old is the fridge?
+Rita: About seven years old.
+Tech: That's a common problem. It's often caused by a fan that stops working or ice blocking the air flow between the freezer and the fridge.
+Rita: Can you come to look at it today? I have a lot of food that might go bad.
+Tech: I'm fully booked today, but I could come tomorrow morning between eight and ten.
+#q What is wrong with the fridge? | The fridge part is warm. | The freezer stopped working. | It's making a loud noise. | Water is leaking.
+#q How old is the fridge? | About seven years old | About two years old | About ten years old | About one year old
+#q! When can the technician come? | Tomorrow morning between eight and ten | Today | Tomorrow afternoon | Next week
+#sec
+Rita: Tomorrow morning is fine. How much will it cost?
+Tech: There's a service call fee of eighty-nine dollars, which includes the first thirty minutes. If I need to replace a part, the part costs extra.
+Rita: What should I do with my food in the meantime?
+Tech: Move the most important items, like milk and meat, into the freezer or into a cooler with ice. Also, try not to open the fridge door too often.
+Rita: Is there anything I can try myself before you come?
+Tech: You could unplug the fridge for about six hours to let any ice melt. Sometimes that fixes the problem.
+#q How much is the service call fee? | Eighty-nine dollars | Thirty dollars | Fifty dollars | One hundred and twenty dollars
+#q What should Rita do with her food? | Move important items to the freezer or a cooler | Throw it away | Give it to neighbours | Leave it in the fridge
+#q! What can Rita try herself? | Unplug the fridge for about six hours | Clean the fridge | Replace the fan | Buy a new fridge
+#sec
+Rita: Thanks, I'll try that. If it works, should I cancel the appointment?
+Tech: Yes, please call us before eight a.m. If you cancel, there's no charge.
+#q When should Rita call to cancel? | Before eight a.m. | Before noon | Tonight | One hour before
+#q What happens if she cancels? | There's no charge. | She pays half the fee. | She pays the full fee. | She gets a discount next time.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Hamid: Julia, I'm thinking about getting solar panels for my house.
+Julia: Really? That's interesting. Why?
+Hamid: My electricity bills have gone up a lot. And I'd like to do something good for the environment.
+Julia: How much do they cost?
+Hamid: For my house, about eighteen thousand dollars. But the government offers a rebate of up to five thousand dollars.
+Julia: That's still a lot of money. How long would it take to pay for itself?
+Hamid: The company said about ten to twelve years, because I'd save a lot on my electricity bills.
+Julia: And how long do the panels last?
+Hamid: Around twenty-five years, so I'd save money for many years after they pay for themselves.
+Julia: That actually sounds like a good investment. Do they work in winter?
+Hamid: Yes, but they produce less energy when the days are shorter. They work best in summer.
+Julia: Let me know how it goes. I might consider it too.
+#q Why is Hamid thinking about solar panels? | His electricity bills have gone up. | His roof is new. | His neighbour has them. | He's building a new house.
+#q How much would the solar panels cost? | About eighteen thousand dollars | About five thousand dollars | About twelve thousand dollars | About twenty-five thousand dollars
+#q! How much is the government rebate? | Up to five thousand dollars | Up to ten thousand dollars | Up to eighteen thousand dollars | Up to one thousand dollars
+#q How long do the panels last? | Around twenty-five years | Around ten years | Around five years | Around fifty years
+#q When do the panels work best? | In summer | In winter | At night | When it's cloudy
+
+== L3
+#ctx You will hear a speaker at a parenting workshop about helping children sleep better.
+Speaker: Good evening, everyone. I'm Dr. Hannah Lee, a pediatrician. Tonight, I'll share some tips to help your children get a good night's sleep. Children aged six to twelve need about nine to twelve hours of sleep each night.
+Speaker: First, create a regular bedtime routine. Doing the same activities every night, like taking a bath, brushing teeth, and reading a story, helps children's bodies know it's time to sleep.
+Speaker: Second, keep bedtime and wake-up times consistent, even on weekends. A difference of more than one hour can make it harder for children to fall asleep.
+Speaker: Third, turn off screens at least one hour before bedtime. The blue light from phones, tablets, and TVs can make it harder for the brain to produce melatonin, the hormone that helps us sleep.
+Speaker: Fourth, make sure your child's bedroom is cool, dark, and quiet.
+Speaker: Finally, encourage your children to be physically active during the day. Children who spend time playing outside usually fall asleep more easily at night. If your child continues to have trouble sleeping, please talk to your doctor.
+#q How much sleep do children aged six to twelve need? | About nine to twelve hours | About six to eight hours | About twelve to fourteen hours | About five hours
+#q What helps children's bodies know it's time to sleep? | A regular bedtime routine | A large dinner | Exercise before bed | Watching TV
+#q! What can happen if bedtime differs by more than one hour on weekends? | It can be harder to fall asleep. | Children sleep better. | Children grow faster. | Nothing happens.
+#q When should screens be turned off? | At least one hour before bedtime | Right before bed | After dinner | At noon
+#q What is melatonin? | A hormone that helps us sleep | A type of light | A vitamin | A sleep medicine
+#q What should a child's bedroom be like? | Cool, dark, and quiet | Warm and bright | Full of toys | Noisy
+
+== L4
+#ctx You will hear a news report.
+Reporter: A library in Saskatoon is offering a new service to help people find jobs: free professional clothing for job interviews.
+Reporter: The program, called Dress for Success, allows people to borrow business clothes, such as suits, dress shirts, blouses, and shoes, for up to one week. All the clothes have been donated by local residents and businesses.
+Reporter: Library staff say many people, especially newcomers and young people, can't afford to buy professional clothes for interviews. A good first impression can make a big difference in getting hired.
+Reporter: The library also offers free help with writing resumes and practising for interviews.
+Reporter: Since the program started three months ago, more than two hundred people have borrowed clothing, and many have reported that they got the job they interviewed for.
+#q What does the library offer? | Free professional clothing for job interviews | Free job placements | Free haircuts | Free transportation
+#q! How long can people borrow the clothes? | Up to one week | Up to one month | One day | Up to two weeks
+#q Where do the clothes come from? | Donations from local residents and businesses | A clothing company | The government | Library staff
+#q What else does the library offer? | Help with resumes and interview practice | Free meals | Childcare | Language classes
+#q How many people have borrowed clothing? | More than two hundred | About twenty | More than two thousand | About fifty
+
+== L5
+#ctx You will hear three friends discussing a trip to Japan.
+Gina: I'm so excited! Our trip to Japan is only two months away.
+Omar: Me too. We should start planning what we want to see.
+Tess: I definitely want to visit Kyoto. There are so many beautiful temples and gardens.
+Gina: Yes! And Tokyo, of course. I want to see the famous Shibuya crossing and go shopping.
+Omar: How long will we stay in each city?
+Tess: We have ten days. Maybe five days in Tokyo, three in Kyoto, and two in Osaka?
+Gina: That sounds good. Osaka is famous for its street food, so I'm looking forward to that.
+Omar: How will we travel between cities?
+Tess: I read that the Japan Rail Pass is a good option. It lets you take unlimited trains, including the bullet train, for a fixed price.
+Gina: Is it worth it for only ten days?
+Tess: It costs about five hundred dollars for seven days. If we take the bullet train from Tokyo to Kyoto and back, it would almost pay for itself.
+Omar: Let's buy it, then. What about hotels?
+Gina: I'll look for hotels near the train stations. It'll make it easier to travel with our luggage.
+Omar: And I'll make a list of restaurants we should try.
+#q When is their trip to Japan? | In two months | In two weeks | Next year | Next month
+#q What does Tess want to see in Kyoto? | Temples and gardens | Shopping malls | Beaches | Museums
+#q! How many days will they stay in Tokyo? | Five days | Three days | Two days | Ten days
+#q What is Osaka famous for? | Street food | Temples | Mountains | Shopping
+#q What does the Japan Rail Pass allow? | Unlimited train travel for a fixed price | Free hotel stays | Discounts at restaurants | Free bus rides
+#q How much is the Japan Rail Pass for seven days? | About five hundred dollars | About one hundred dollars | About one thousand dollars | About fifty dollars
+#q Where will Gina look for hotels? | Near the train stations | Near the airport | In the countryside | Near the beach
+#q What will Omar do? | Make a list of restaurants | Book the hotels | Buy the rail pass | Plan the temple visits
+
+== L6
+#ctx You will hear a discussion on a radio program about whether companies should require employees to return to the office.
+Host: After years of remote work, many companies are now asking employees to return to the office. Is this the right decision? I'm joined by Nicole Grant, a human resources director, and Frank Moore, a software developer who works from home.
+Nicole: At our company, we've asked employees to come to the office three days a week. We believe that working together in person improves teamwork, creativity, and communication. It's also easier for new employees to learn from experienced colleagues.
+Frank: I understand the benefits of meeting in person, but working from home has improved my life a lot. I save two hours of commuting every day, and I'm more productive because there are fewer interruptions.
+Nicole: Many employees say the same. That's why we chose a hybrid model, instead of requiring people to be in the office every day.
+Frank: A hybrid model is better than full-time office work. But I think employees should be able to choose which days they come in, depending on their tasks.
+Nicole: That's a good suggestion. Some teams choose the same days, so everyone is in the office at the same time for meetings and collaboration.
+Frank: That makes sense. If I know my whole team will be there, the commute feels more worthwhile.
+Nicole: Exactly. The goal is to make office days valuable, not just to fill the building.
+#q How many days a week must Nicole's employees be in the office? | Three days | Five days | Two days | One day
+#q! Why does Nicole believe working in person is important? | It improves teamwork, creativity, and communication. | It saves money. | Employees prefer it. | It reduces stress.
+#q How much commuting time does Frank save? | Two hours every day | One hour every day | Thirty minutes every day | Four hours every week
+#q Why is Frank more productive at home? | There are fewer interruptions. | He has a better computer. | He works longer hours. | His manager is nearby.
+#q What does Frank suggest? | Employees should choose which days they come in. | Employees should never go to the office. | Employees should work in the office every day. | Companies should close offices.
+#q What does Nicole say the goal is? | To make office days valuable | To fill the building | To reduce costs | To monitor employees
+
+== R1
+#passage
+Dear Parents and Guardians,
+We are writing to inform you about a change to Oakridge Middle School's start and end times, beginning in September.
+Starting September 2, classes will begin at 8:45 a.m. instead of 8:15 a.m., and the school day will end at 3:15 p.m. instead of 2:45 p.m. This change was made after a two-year study, which found that teenagers learn better and have fewer health problems when they get more sleep in the morning.
+Before school, supervision will be available in the gym starting at 8:15 a.m. for families who need to drop off their children earlier.
+School bus schedules will also change. Updated bus routes and pickup times will be sent to families by email in mid-August. Please check the times carefully, as some stops have also changed.
+After-school activities, such as sports teams and clubs, will now start at 3:30 p.m. and end at 5:00 p.m.
+We understand that this change may affect family schedules. If you have any concerns, please contact the school office or attend our parent information meeting on Thursday, June 12, at 7:00 p.m. in the school library.
+Oakridge Middle School
+#q What is the main purpose of the letter? | To inform parents about changes to school times | To announce a new principal | To ask for volunteers | To announce the school is closing
+#q What time will classes begin in September? | 8:45 a.m. | 8:15 a.m. | 9:00 a.m. | 7:45 a.m.
+#q Why was this change made? | Teenagers learn better with more sleep. | Teachers asked for it. | Bus drivers asked for it. | It saves money.
+#q Where will supervision be available before school? | In the gym | In the library | In the classrooms | Outside
+#q When will updated bus routes be sent? | In mid-August | In June | On September 2 | Next week
+#q When is the parent information meeting? | Thursday, June 12, at 7:00 p.m. | September 2 | Mid-August | Every Thursday
+#resp
+Dear Oakridge Middle School,
+Thank you for letting us know about the new school [7]. I understand the reason for the change, and I think it will be [8] for the students.
+However, I have a concern. I start work at 8:00 a.m., so I usually drop my son off at school at 7:45 a.m. With the new schedule, supervision will only start at 8:15 a.m. Is there any [9] for students who need to arrive earlier?
+Also, my son plays on the basketball team. With practices ending at 5:00 p.m., he will get home later than before. Will there be a late [10] for students in after-school activities?
+I plan to [11] the information meeting on June 12.
+Thank you,
+Lisa Fernandez
+#b 7 | schedule | principal | building | uniform
+#b 8 | beneficial | harmful | boring | expensive
+#b 9 | option | problem | reason | test
+#b 10 | bus | class | meal | lesson
+#b 11 | attend | miss | cancel | organize
+
+== R2
+#diagram
+<div class="dg"><h3>Clearwater Car Wash — Services</h3>
+<table><tr><th>Package</th><th>Includes</th><th>Price</th></tr>
+<tr><td>Basic</td><td>Exterior wash, dry</td><td>$12</td></tr>
+<tr><td>Deluxe</td><td>Basic + wax, tire shine</td><td>$20</td></tr>
+<tr><td>Interior</td><td>Vacuum, windows, dashboard</td><td>$25</td></tr>
+<tr><td>Ultimate</td><td>Deluxe + Interior</td><td>$40</td></tr>
+</table><p>Monthly unlimited Basic washes: $35. Seniors save $2 on any package on Wednesdays.<br>Open daily 8 a.m.–7 p.m. Pet hair removal: +$10.</p></div>
+#email
+Hi Jordan,
+Since you're selling your car next week, you should get it cleaned first. I'd suggest the [1] package, which includes both the inside and outside.
+It costs [2].
+Your dog has been riding in the back seat a lot, so you might want to add [3] for $10.
+The car wash is open every day until [4].
+And if you want to keep it clean after you buy your new car, they have a monthly [5] for $35.
+Good luck,
+Sam
+#b 1 | Ultimate | Basic | Deluxe | Interior
+#b 2 | $40 | $25 | $20 | $12
+#b 3 | pet hair removal | wax | tire shine | window cleaning
+#b 4 | 7 p.m. | 8 p.m. | 6 p.m. | 9 p.m.
+#b 5 | unlimited Basic wash plan | Ultimate plan | Deluxe plan | interior plan
+#q What does the Deluxe package include? | Basic wash, wax, and tire shine | Vacuum and windows | Only an exterior wash | Pet hair removal
+#q When do seniors save $2? | On Wednesdays | Every day | On weekends | On Mondays
+#q How much is the Basic package? | $12 | $20 | $25 | $35
+
+== R3
+#passage
+A. The Rideau Canal in Ottawa is the oldest continuously operating canal system in North America. It was built between 1826 and 1832 and stretches two hundred and two kilometres from Ottawa to Kingston.
+B. The canal was originally built for military reasons. After the War of 1812, the British wanted a safe route to transport supplies between Montreal and Kingston, away from the American border.
+C. Building the canal was very dangerous. Thousands of workers, many of them Irish and French-Canadian, worked in difficult conditions. Many workers became sick with malaria, and hundreds died during construction.
+D. Today, the canal is a popular place for boating in the summer. In winter, part of the canal in Ottawa freezes and becomes the Rideau Canal Skateway, which is almost eight kilometres long. It is one of the largest outdoor skating rinks in the world.
+#s The canal was built for military reasons. | B
+#s Many workers became sick with malaria. | C
+#s The skateway is almost eight kilometres long. | D
+#s The canal was built between 1826 and 1832. | A
+#s The British wanted a route away from the American border. | B
+#s Many workers were Irish and French-Canadian. | C
+#s The canal is popular for boating in summer. | D
+#s The canal stretches from Ottawa to Kingston. | A
+#s The canal was built using modern machines. | E
+
+== R4
+#passage
+Is It Good to Have a Side Hustle?
+A "side hustle" is a way of earning extra money in addition to a regular job. Examples include driving for a ride-sharing app, selling handmade items online, tutoring, or freelance writing. In Canada, a growing number of people now have a side hustle.
+For many people, the main reason is money. With rising living costs, extra income can help pay bills, reduce debt, or save for a goal, such as buying a home or travelling.
+A side hustle can also be a chance to follow a passion. Some people turn their hobbies, like photography or baking, into small businesses. In some cases, a side hustle can grow into a full-time career.
+However, side hustles also have disadvantages. Working extra hours after a full-time job can be exhausting and leave little time for family, friends, or rest. Some people also forget that income from a side hustle must be reported on their taxes.
+"A side hustle can be very rewarding, but it's important to set limits," says financial advisor Mark Davies. "Make sure it doesn't affect your health or your main job."
+#q What is a "side hustle"? | A way of earning extra money in addition to a regular job | A full-time job | A type of sport | A business meeting
+#q What is the main reason many people have a side hustle? | Money | Boredom | Their boss requires it | To meet new people
+#q How can a side hustle help people follow a passion? | By turning hobbies into small businesses | By quitting their job | By travelling | By taking classes
+#q What is one disadvantage of a side hustle? | It can be exhausting. | It's illegal. | It pays too much. | It's too easy.
+#q What does Mark Davies advise? | Set limits so it doesn't affect your health or main job. | Quit your main job. | Work as much as possible. | Don't report the income.
+#comment
+I started selling my homemade candles online about two years ago as a side hustle. At first, I only [6] a few candles a month to friends and family. But now, I have customers across Canada! It has been very [7], but also tiring. I work on my candles every evening and on weekends, so I don't have much free time. Last year, I [8] to reduce my hours at my main job to focus more on my business. I agree that it's important to set [9]. I now take Sundays off to rest and spend time with my [10].
+#b 6 | sold | bought | lost | broke
+#b 7 | rewarding | boring | easy | expensive
+#b 8 | decided | refused | forgot | failed
+#b 9 | limits | prices | goals | candles
+#b 10 | family | customers | boss | candles
+
+== W1
+#title Complaint About a Restaurant Reservation
+#info You booked a table at a restaurant for a special family dinner, but when you arrived, the restaurant had no record of your reservation.
+#task Write an email to the restaurant manager in about 150-200 words. Your email should do the following things:
+#point Explain the reservation you made.
+#point Describe what happened when you arrived.
+#point Say what you would like the restaurant to do.
+#sample
+Dear Restaurant Manager,
+I am writing to express my disappointment about an experience at your restaurant, The Olive Garden Bistro, last Saturday, April 12.
+Two weeks earlier, on March 29, I called your restaurant and made a reservation for a table for eight people at 7:00 p.m. It was for my parents' fortieth wedding anniversary, and I told the staff member it was a special occasion. She confirmed the reservation and took my name and phone number. I also received a confirmation text message, which I still have.
+However, when my family arrived at 6:55 p.m., the host told us that there was no reservation under my name and that the restaurant was fully booked. We waited for almost an hour before a table became available, and it was a small table near the kitchen door. My parents, who are both in their seventies, were very tired, and the special evening I had planned was ruined.
+I would like you to look into what went wrong with my reservation. I would also appreciate a partial refund or a gift certificate, so that I can bring my parents back for a proper anniversary dinner.
+Sincerely,
+Michelle Tan
+== W2
+#title Choosing a New Park Feature
+#info Your city plans to add a new feature to the local park. Residents are asked to choose between two options.
+#optA A splash pad with water fountains for children.
+#optB An off-leash area for dogs.
+#sample
+I would choose Option A, a splash pad with water fountains for children.
+My main reason is that a splash pad would provide a safe and fun place for children to cool down during hot summer days. Summers are getting hotter every year, and many families in our neighbourhood live in apartments without air conditioning or don't have access to a pool. A free splash pad would give children a place to play and stay cool without spending money.
+Second, a splash pad would bring families together. Parents could meet other parents while their children play, which would help build a stronger community. It's also a great way to encourage children to be active and spend time outdoors instead of in front of screens.
+I understand that dog owners would like an off-leash area, and dogs need exercise too. However, there's already an off-leash dog park about two kilometres away, near the river. Also, an off-leash area might create conflicts with other park users, such as people who are afraid of dogs or families with young children. For these reasons, I believe a splash pad would benefit more residents.
+
+== S1
+#text A friend of yours is having trouble sleeping at night. Give your friend some advice.
+#sample
+I'm sorry to hear that you're having trouble sleeping. Here are a few tips that might help. First, try to go to bed and wake up at the same time every day, even on weekends. This helps your body get into a regular rhythm. Second, avoid caffeine in the afternoon and evening, like coffee, tea and energy drinks. Third, stop using your phone, computer or TV at least one hour before bed. The light from screens can keep your brain awake. Instead, you could read a book or listen to relaxing music. Fourth, make sure your bedroom is dark, quiet and cool. Fifth, try to exercise during the day, but not right before bed. And finally, if you can't fall asleep after twenty minutes, get up and do something calm until you feel sleepy. If the problem continues for a long time, you should talk to your doctor.
+== S2
+#text Talk about a time when you had to work as part of a team. Describe what happened.
+#sample
+Last year at work, I was part of a team that organized our company's annual charity fundraiser. There were five of us, and we had only two months to plan the whole event. At first, it was a bit chaotic, because we all had different ideas and nobody knew exactly what to do. So, during our first meeting, we decided to divide the tasks based on our strengths. I was responsible for contacting local businesses to ask for donations for a raffle, because I have good communication skills. Others took care of the venue, food and advertising. We met every Friday to share updates and help each other with problems. There were some challenges, like when our venue cancelled two weeks before the event, but we worked together and quickly found another one. In the end, the event was a huge success, and we raised over fifteen thousand dollars for the children's hospital.
+== S3
+#scene bg=office
+👩‍💻 30 50 46
+👨‍💻 50 50 46
+🧑‍💼 70 40 46
+📊 84 30 30
+#sample
+This picture shows a meeting in an office. On the left side and in the middle, there are two people working on laptops, and on the right side, there's a person standing, who might be the manager. In the top right corner, there's a chart, probably showing some data or results. It looks like the manager is presenting information to the team, maybe about sales or a new project. The two employees seem to be listening and taking notes on their laptops. Overall, it looks like a professional and busy workplace. I imagine they're discussing how to improve their results in the next quarter.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🛒 40 60 34
+🍉 40 50 24
+👩 30 50 44
+🕳️ 60 74 26
+#sample
+In this picture, a woman is pushing a shopping cart full of groceries, including a big watermelon, across a parking lot. There's a large pothole in front of her, but she doesn't seem to notice it. I think the wheel of the shopping cart will get stuck in the pothole, and the cart will suddenly stop or tip over. The watermelon might fall out and break on the ground, along with some other groceries. The woman will probably be surprised and frustrated. Some people nearby might come to help her pick up her groceries. She might go back into the store to buy a new watermelon, and she might also tell the store manager about the pothole, so it can be fixed before someone else has the same problem.
+== S5
+#scenario Your apartment building wants to improve security. Two options have been suggested. Choose the one you prefer.
+#a Security Cameras | Install security cameras at all entrances and in the parking garage.
+#b Security Guard | Hire a security guard to work at the front desk at night.
+#persuade A neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a security guard sounds reassuring, but I believe installing security cameras would be a better choice for our building. First, cameras work twenty-four hours a day, seven days a week, while a security guard would only work at night. Many break-ins and thefts happen during the day when people are at work. Second, cameras can cover all entrances and the parking garage at the same time, while a guard can only be in one place. Third, security cameras are much cheaper in the long run. After the initial installation, the cost is low, while a security guard's salary would cost tens of thousands of dollars every year, which would increase our fees. Also, camera footage can be used as evidence if a crime does happen, which can help the police catch the people responsible. Cameras also discourage criminals from trying in the first place.
+== S6
+#situation Your teenage son wants to quit his piano lessons after seven years. You think he is very talented and will regret it.
+#a Encourage your son to continue the lessons.
+#b Support your son's decision to stop.
+#sample
+Hi, Alex. I've been thinking about what you said about quitting piano, and I'd like to talk about it with you. First, I want you to know that I'm listening, and I understand that you're feeling tired of it. Seven years is a long time, and I know high school has been really busy. But I'd like to encourage you to keep going, at least for a while. You're very talented, and you've worked so hard to get where you are. Your teacher says you could pass your Grade 8 exam next year. I'm worried that you might regret stopping now, when you're so close to an important goal. What if we changed things a bit? Maybe you could take lessons every two weeks instead of every week, or learn some modern songs you enjoy, instead of only classical music. What do you think would make piano fun for you again?
+== S7
+#q Some people think that it is better to work in an office. Others think it is better to work from home. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to have a mix of both, but if I had to choose, I'd prefer working from home. My first reason is that working from home saves a lot of time and money. People don't have to spend hours commuting every day or pay for gas, parking or public transit. This extra time can be used for exercise, family or rest. Second, many people are more productive at home, because there are fewer distractions, like noisy co-workers or unnecessary meetings. Third, working from home gives people more flexibility to balance their work and personal lives. However, I understand that working in an office also has benefits. It's easier to collaborate, build relationships with co-workers and learn from experienced colleagues. Some people also feel lonely working from home. So I think a hybrid model, with a few days in the office and a few days at home, is the best option.
+== S8
+#text Your friend wants to buy a good bicycle for commuting to work. You found the bicycle below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🚲 46 50 80
+🔒 78 40 26
+#sample
+Hi, it's me! I'm at the bike shop, and I found a bike that would be perfect for your commute. It's a hybrid bike, which means it's good for both city roads and bike paths. It's dark blue with a light aluminum frame, so it's easy to carry up the stairs to your apartment. It has twenty-one gears, which will help you go up the hill near your office. It also comes with fenders, so you won't get wet or muddy when it rains, and a rear rack where you can attach a bag for your laptop. There are front and rear lights that you can charge with a USB cable, which is important for riding in the dark during winter. The seat is padded and comfortable. It's six hundred and fifty dollars, and they're offering a free lock and a free tune-up after one month. What do you think?

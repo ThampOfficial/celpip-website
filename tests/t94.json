@@ -1,0 +1,1258 @@
+{
+ "id": "t94",
+ "title": "Practice Test 94",
+ "speakers": {
+  "Narrator": "N",
+  "Coordinator": "F",
+  "Neil": "M",
+  "Bella": "F",
+  "Jamal": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Fiona": "F",
+  "Hugo": "M",
+  "Amy": "F",
+  "Host": "F",
+  "Greta": "F",
+  "Dennis": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a wedding venue coordinator.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Coordinator",
+        "Hello, Lakeside Gardens. This is Sarah speaking."
+       ],
+       [
+        "Neil",
+        "Hi, Sarah. My fiancée and I are planning our wedding for next September, and we'd like to know if you have any dates available."
+       ],
+       [
+        "Coordinator",
+        "Congratulations! September is a very popular month. Which date were you thinking of?"
+       ],
+       [
+        "Neil",
+        "We were hoping for Saturday, September 13."
+       ],
+       [
+        "Coordinator",
+        "Let me check. I'm sorry, that Saturday is already booked. But we have Friday, September 12, or Sunday, September 14, available."
+       ],
+       [
+        "Neil",
+        "Hmm. Is there a difference in price?"
+       ],
+       [
+        "Coordinator",
+        "Yes. Friday and Sunday weddings are fifteen percent cheaper than Saturday weddings."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When are they planning their wedding?",
+        "opts": [
+         "Next June",
+         "Next spring",
+         "Next September",
+         "This December"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why can't they have their wedding on Saturday, September 13?",
+        "opts": [
+         "It's a holiday.",
+         "It's already booked.",
+         "The venue is closed.",
+         "It's too expensive."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much cheaper are Friday and Sunday weddings?",
+        "opts": [
+         "Fifteen percent",
+         "Ten percent",
+         "Fifty percent",
+         "Five percent"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Neil",
+        "How many guests can the venue hold?"
+       ],
+       [
+        "Coordinator",
+        "Our garden can hold up to two hundred guests for the ceremony. For the dinner and reception, our main hall can seat up to one hundred and fifty people."
+       ],
+       [
+        "Neil",
+        "We're expecting about one hundred and twenty guests, so that's perfect. What happens if it rains?"
+       ],
+       [
+        "Coordinator",
+        "Good question. We have a large covered terrace, so the ceremony can be moved there if the weather is bad."
+       ],
+       [
+        "Neil",
+        "That's a relief. Does the price include catering?"
+       ],
+       [
+        "Coordinator",
+        "Yes, our packages include a three-course dinner, but drinks are extra."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many people can the main hall seat?",
+        "opts": [
+         "Up to one hundred and fifty",
+         "Up to two hundred",
+         "Up to one hundred and twenty",
+         "Up to one hundred"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many guests is Neil expecting?",
+        "opts": [
+         "About two hundred",
+         "About one hundred and fifty",
+         "About one hundred and twenty",
+         "About fifty"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What happens if it rains?",
+        "opts": [
+         "They'll get a refund.",
+         "The ceremony can be moved to a covered terrace.",
+         "Guests will use umbrellas.",
+         "The wedding will be cancelled."
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Neil",
+        "Could we come and visit the venue this weekend?"
+       ],
+       [
+        "Coordinator",
+        "Of course. I have openings on Saturday at eleven a.m. or Sunday at two p.m."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the package include?",
+        "opts": [
+         "A three-course dinner",
+         "Flowers",
+         "Music",
+         "Drinks"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When can Neil visit the venue?",
+        "opts": [
+         "Friday evening",
+         "Monday morning",
+         "Anytime",
+         "Saturday at eleven a.m. or Sunday at two p.m."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Bella",
+        "Jamal, do you have a minute? I need some advice."
+       ],
+       [
+        "Jamal",
+        "Sure, Bella. What's up?"
+       ],
+       [
+        "Bella",
+        "I've been offered a promotion to team leader. It's more money, but I'm not sure if I should accept it."
+       ],
+       [
+        "Jamal",
+        "Congratulations! Why are you unsure?"
+       ],
+       [
+        "Bella",
+        "I love my current work. As a team leader, I'd spend most of my time in meetings and managing people, instead of doing the design work I enjoy."
+       ],
+       [
+        "Jamal",
+        "That's a valid concern. But you're great with people. Everyone on the team goes to you for help."
+       ],
+       [
+        "Bella",
+        "That's nice of you to say. I'm also worried about the extra hours. My daughter is only three, and I don't want to miss time with her."
+       ],
+       [
+        "Jamal",
+        "Have you asked about the hours? Maybe they're more flexible than you think."
+       ],
+       [
+        "Bella",
+        "No, not yet. That's a good idea. I'll ask my manager about the expectations."
+       ],
+       [
+        "Jamal",
+        "And you could ask if you could still do some design work. Some team leaders do both."
+       ],
+       [
+        "Bella",
+        "Thanks, Jamal. I'll talk to my manager tomorrow before deciding."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What has Bella been offered?",
+        "opts": [
+         "A raise",
+         "A new job at another company",
+         "A promotion to team leader",
+         "A training course"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why is Bella unsure?",
+        "opts": [
+         "She loves her current design work.",
+         "The pay is too low.",
+         "She wants to move.",
+         "She doesn't like her team."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Jamal say about Bella?",
+        "opts": [
+         "She works too slowly.",
+         "She should leave the company.",
+         "She's great with people.",
+         "She needs more training."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How old is Bella's daughter?",
+        "opts": [
+         "Three",
+         "One",
+         "Five",
+         "Seven"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Bella do tomorrow?",
+        "opts": [
+         "Take a day off",
+         "Decline the promotion",
+         "Talk to her manager",
+         "Accept the promotion"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at a seminar about buying a first home.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good evening, everyone. I'm Kevin, a mortgage advisor, and tonight I'll be talking about how to prepare to buy your first home."
+       ],
+       [
+        "Speaker",
+        "First, check your credit score. Your credit score shows lenders how reliable you are at paying back money. A higher score can help you get a lower interest rate on your mortgage. You can check your score for free online."
+       ],
+       [
+        "Speaker",
+        "Second, save for a down payment. In Canada, the minimum down payment is five percent for homes under five hundred thousand dollars. However, if you put down less than twenty percent, you'll need to pay for mortgage insurance."
+       ],
+       [
+        "Speaker",
+        "Third, get pre-approved for a mortgage before you start looking for homes. This tells you how much you can borrow, so you can focus on homes within your budget."
+       ],
+       [
+        "Speaker",
+        "Fourth, remember the extra costs. In addition to the purchase price, you'll need to pay for things like legal fees, a home inspection, and moving costs. These can add up to several thousand dollars."
+       ],
+       [
+        "Speaker",
+        "Finally, first-time buyers in Canada may qualify for special programs, such as a tax-free savings account for buying a first home. Ask your bank for more information."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does a credit score show lenders?",
+        "opts": [
+         "How much money you earn",
+         "How many homes you own",
+         "How reliable you are at paying back money",
+         "Where you work"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is the minimum down payment for homes under five hundred thousand dollars?",
+        "opts": [
+         "Ten percent",
+         "Fifty percent",
+         "Twenty percent",
+         "Five percent"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When do you need to pay for mortgage insurance?",
+        "opts": [
+         "Always",
+         "Never",
+         "If you buy a house over one million dollars",
+         "If you put down less than twenty percent"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should people get pre-approved for a mortgage?",
+        "opts": [
+         "It tells them how much they can borrow.",
+         "It lowers the house price.",
+         "It's free.",
+         "It's required to look at homes."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What are some extra costs of buying a home?",
+        "opts": [
+         "Car payments",
+         "Furniture only",
+         "School fees",
+         "Legal fees, a home inspection, and moving costs"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What special program is mentioned for first-time buyers?",
+        "opts": [
+         "A lower price",
+         "Free homes",
+         "Free furniture",
+         "A tax-free savings account"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A new study from McGill University has found that learning to play a musical instrument can help protect the brain as people age."
+       ],
+       [
+        "Reporter",
+        "Researchers studied more than one thousand adults over the age of sixty-five. They found that those who had played an instrument for at least ten years had better memory and thinking skills than those who had never played."
+       ],
+       [
+        "Reporter",
+        "Surprisingly, the study also found benefits for people who started learning an instrument later in life. Seniors who took music lessons for just six months showed improvements in memory and attention."
+       ],
+       [
+        "Reporter",
+        "The researchers believe that playing music is a complex activity that exercises many parts of the brain at the same time, including those responsible for hearing, movement, and emotion."
+       ],
+       [
+        "Reporter",
+        "Several community centres in Montreal are now offering free music lessons for seniors, including piano, guitar, and ukulele."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did the study find?",
+        "opts": [
+         "Music causes stress.",
+         "Playing an instrument can help protect the brain as people age.",
+         "Music lessons are too expensive.",
+         "Seniors don't like music."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many adults were studied?",
+        "opts": [
+         "About five hundred",
+         "About one hundred",
+         "More than ten thousand",
+         "More than one thousand"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What did seniors who took lessons for six months show?",
+        "opts": [
+         "Better sleep",
+         "Better hearing",
+         "Weight loss",
+         "Improvements in memory and attention"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why do researchers think music helps the brain?",
+        "opts": [
+         "It exercises many parts of the brain at the same time.",
+         "It improves eyesight.",
+         "It reduces noise.",
+         "It makes people sleep more."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What are community centres in Montreal offering?",
+        "opts": [
+         "Free instruments",
+         "Free memory tests",
+         "Free concerts",
+         "Free music lessons for seniors"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing a book club.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Fiona",
+        "So, what did everyone think of this month's book?"
+       ],
+       [
+        "Hugo",
+        "Honestly, I loved it. The main character was so interesting, and I couldn't put it down."
+       ],
+       [
+        "Amy",
+        "I enjoyed it too, but I thought the ending was a bit disappointing. It ended too suddenly."
+       ],
+       [
+        "Fiona",
+        "I agree. I wanted to know what happened to the family after they moved to Vancouver."
+       ],
+       [
+        "Hugo",
+        "Maybe the author is planning a second book."
+       ],
+       [
+        "Amy",
+        "That would be great. So, what should we read next month?"
+       ],
+       [
+        "Fiona",
+        "I'd like to read something different. We've read three novels in a row. Maybe we could try a non-fiction book?"
+       ],
+       [
+        "Hugo",
+        "Good idea. I've heard great things about a book about the history of Canadian railways."
+       ],
+       [
+        "Amy",
+        "That sounds interesting, but it might be a bit long. How many pages is it?"
+       ],
+       [
+        "Hugo",
+        "About five hundred."
+       ],
+       [
+        "Fiona",
+        "That's a lot for one month. Could we give ourselves two months for that one?"
+       ],
+       [
+        "Amy",
+        "That works for me. And let's meet at my place next time. I'll make dinner."
+       ],
+       [
+        "Hugo",
+        "Perfect. I'll bring dessert."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did Amy think of the book's ending?",
+        "opts": [
+         "It ended too suddenly.",
+         "It was perfect.",
+         "It was too long.",
+         "It was confusing."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where did the family in the book move?",
+        "opts": [
+         "Vancouver",
+         "Montreal",
+         "Calgary",
+         "Toronto"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many novels have they read in a row?",
+        "opts": [
+         "Two",
+         "Three",
+         "Five",
+         "Four"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What kind of book does Fiona want to read next?",
+        "opts": [
+         "A poetry book",
+         "A non-fiction book",
+         "A romance novel",
+         "A mystery novel"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the book Hugo suggests about?",
+        "opts": [
+         "A famous Canadian",
+         "Canadian cooking",
+         "Canadian wildlife",
+         "The history of Canadian railways"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many pages does the book have?",
+        "opts": [
+         "About five hundred",
+         "About one thousand",
+         "About three hundred",
+         "About two hundred"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long will they give themselves to read it?",
+        "opts": [
+         "Two months",
+         "Three months",
+         "Three weeks",
+         "One month"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Hugo bring?",
+        "opts": [
+         "Snacks",
+         "Drinks",
+         "Dinner",
+         "Dessert"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether the voting age should be lowered to sixteen.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "In Canada, people must be eighteen to vote in federal elections. Some people want to lower the voting age to sixteen. I'm joined by Greta Olsen, a high school student and youth activist, and Dennis Ward, a political science professor."
+       ],
+       [
+        "Greta",
+        "Young people are affected by many government decisions, like education, climate policy, and the cost of housing. We should have a voice. At sixteen, many of us work, pay taxes, and can drive. Why can't we vote?"
+       ],
+       [
+        "Dennis",
+        "I understand that argument. But some people worry that sixteen-year-olds may not have enough life experience or knowledge to make informed decisions about complex political issues."
+       ],
+       [
+        "Greta",
+        "That's not fair. Many adults don't follow politics closely either. And schools could teach more about government and elections to help young people prepare."
+       ],
+       [
+        "Dennis",
+        "That's a fair point. Research from countries like Austria and Scotland, where sixteen-year-olds can vote, shows that young voters are just as informed as older first-time voters."
+       ],
+       [
+        "Greta",
+        "Also, studies show that if people start voting young, they're more likely to keep voting throughout their lives."
+       ],
+       [
+        "Dennis",
+        "That's true. Voting while still living at home, with support from family and school, can build good habits."
+       ],
+       [
+        "Greta",
+        "Exactly. Lowering the voting age would strengthen our democracy."
+       ],
+       [
+        "Dennis",
+        "I'm not fully convinced yet, but I think it deserves serious discussion."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the current voting age in Canadian federal elections?",
+        "opts": [
+         "Twenty-one",
+         "Nineteen",
+         "Sixteen",
+         "Eighteen"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Greta say many sixteen-year-olds do?",
+        "opts": [
+         "Live alone",
+         "Own homes",
+         "Go to university",
+         "Work, pay taxes, and drive"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What concern does Dennis mention?",
+        "opts": [
+         "Sixteen-year-olds may not have enough life experience.",
+         "Young people don't care about politics.",
+         "Schools would close.",
+         "It would be too expensive."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Which countries does Dennis mention?",
+        "opts": [
+         "Austria and Scotland",
+         "Australia and New Zealand",
+         "Germany and France",
+         "Sweden and Norway"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do studies show about people who start voting young?",
+        "opts": [
+         "They're more likely to keep voting throughout their lives.",
+         "They vote less later.",
+         "They change parties often.",
+         "They don't understand politics."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is Dennis's final opinion?",
+        "opts": [
+         "He strongly agrees.",
+         "He strongly disagrees.",
+         "He thinks the voting age should be higher.",
+         "He's not fully convinced but thinks it deserves discussion."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Neighbours,",
+    "The Maple Street Neighbourhood Association is excited to invite you to our annual Block Party on Saturday, August 23, from 2:00 p.m. to 9:00 p.m. Maple Street will be closed to traffic between Oak Avenue and Pine Road for the event.",
+    "There will be activities for all ages, including a bouncy castle and face painting for kids, live music from local bands, and a talent show at 6:00 p.m. Anyone who would like to perform in the talent show should sign up by August 15.",
+    "We're also organizing a potluck dinner at 5:00 p.m. Please bring a dish to share, enough for about eight to ten people. To make sure we have a variety of food, please sign up on our website to let us know what you'll bring. Please label your dish if it contains common allergens, such as nuts, dairy, or gluten.",
+    "Tables and chairs will be provided, but feel free to bring your own lawn chairs and blankets.",
+    "If you need to drive your car out of the street during the event, please move it before 1:00 p.m., as the street will be closed until 10:00 p.m.",
+    "We're still looking for volunteers to help set up in the morning and clean up afterward.",
+    "Maple Street Neighbourhood Association"
+   ],
+   "resp": [
+    "Dear Maple Street Neighbourhood Association,",
+    "Thank you for organizing the block party again this year! My family had a [7] time last year, and we're looking forward to it.",
+    "My daughter, Sophie, is twelve, and she would love to [8] in the talent show. She plays the violin and would like to perform a short piece. Does she need to bring her own music [9], or will one be provided?",
+    "For the potluck, I'm planning to bring a large vegetable lasagna. I'll make sure to [10] it, since it contains dairy and gluten.",
+    "I'm also happy to [11] with the cleanup after the party. Please let me know what time I should come.",
+    "Best wishes,",
+    "Karen Liu"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To announce road construction",
+      "To ask for donations",
+      "To complain about noise",
+      "To invite neighbours to a block party"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When must people sign up for the talent show?",
+     "opts": [
+      "By 6:00 p.m.",
+      "On the day of the event",
+      "By August 23",
+      "By August 15"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How many people should each potluck dish serve?",
+     "opts": [
+      "About twenty",
+      "About fifty",
+      "About two to four",
+      "About eight to ten"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should people label their dish with?",
+     "opts": [
+      "The price",
+      "Their name and address",
+      "The recipe",
+      "Common allergens"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When should people move their cars if they need to drive during the event?",
+     "opts": [
+      "After 9:00 p.m.",
+      "Before 1:00 p.m.",
+      "Before 5:00 p.m.",
+      "Before 2:00 p.m."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What are volunteers needed for?",
+     "opts": [
+      "Cooking all the food",
+      "Setting up and cleaning up",
+      "Selling tickets",
+      "Performing in the talent show"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "terrible",
+      "quiet",
+      "boring",
+      "wonderful"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "watch",
+      "perform",
+      "sing",
+      "judge"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "book",
+      "stand",
+      "teacher",
+      "lesson"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "freeze",
+      "share",
+      "label",
+      "cook"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "argue",
+      "pay",
+      "complain",
+      "help"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Summit Climbing Gym — Membership</h3>\n<table><tr><th>Option</th><th>Price</th><th>Includes</th></tr>\n<tr><td>Day Pass</td><td>$22</td><td>All-day access</td></tr>\n<tr><td>10-Visit Pass</td><td>$190</td><td>Valid 1 year</td></tr>\n<tr><td>Monthly</td><td>$85</td><td>Unlimited climbing + yoga classes</td></tr>\n<tr><td>Intro to Climbing</td><td>$45</td><td>2-hour lesson + day pass + rental</td></tr>\n</table><p>Shoe and harness rental: $8. First-time climbers must complete a safety orientation (free, 20 min).<br>Youth (under 18): 20% off. Open 6 a.m.–11 p.m. daily.</p></div>",
+   "email": [
+    "Hi Tyler,",
+    "I'm thinking of trying rock climbing at Summit Climbing Gym. Since I've never climbed before, I'll sign up for the [1] for $45.",
+    "It includes a two-hour lesson, a day pass, and [2], so I don't need to rent anything separately.",
+    "Before climbing, all first-time climbers must complete a free [3].",
+    "If I like it, I might get the [4] membership, which also includes yoga classes.",
+    "The gym is open until [5] every day, so I can go after work.",
+    "Want to join me?",
+    "Ashley"
+   ],
+   "qs": [
+    {
+     "q": "How long is the 10-Visit Pass valid?",
+     "opts": [
+      "1 year",
+      "6 months",
+      "2 years",
+      "1 month"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much is shoe and harness rental?",
+     "opts": [
+      "$45",
+      "$8",
+      "$22",
+      "Free"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who gets 20% off?",
+     "opts": [
+      "Families",
+      "Students",
+      "Youth under 18",
+      "Seniors"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Monthly",
+      "Intro to Climbing",
+      "10-Visit Pass",
+      "Day Pass"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "a T-shirt",
+      "lunch",
+      "rental",
+      "parking"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "safety orientation",
+      "test",
+      "interview",
+      "yoga class"
+     ],
+     "ans": 0
+    },
+    "4": {
+     "opts": [
+      "Day Pass",
+      "Annual",
+      "10-Visit",
+      "Monthly"
+     ],
+     "ans": 3
+    },
+    "5": {
+     "opts": [
+      "midnight",
+      "9 p.m.",
+      "11 p.m.",
+      "10 p.m."
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Canada goose is one of the most recognizable birds in North America, with its black head and neck, white cheeks, and brown body. It can be found in every province and territory.",
+    "B. Canada geese are known for their long migrations. Every autumn, many of them fly south to warmer areas in the United States, travelling in a famous V-shaped formation. This formation helps them save energy, because each bird flies in the air currents created by the bird in front.",
+    "C. Canada geese are very loyal birds. They usually find one partner and stay together for life. Both parents take care of their young, called goslings, and protect them fiercely from predators.",
+    "D. In recent decades, some Canada geese have stopped migrating and now live in cities all year round. They can often be found in parks, golf courses, and near lakes, where there is plenty of grass to eat and few predators."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some geese now live in cities all year round.",
+     "ans": "D"
+    },
+    {
+     "s": "The V-shaped formation helps them save energy.",
+     "ans": "B"
+    },
+    {
+     "s": "Both parents take care of their young.",
+     "ans": "C"
+    },
+    {
+     "s": "The Canada goose has a black head and white cheeks.",
+     "ans": "A"
+    },
+    {
+     "s": "Many fly south every autumn.",
+     "ans": "B"
+    },
+    {
+     "s": "Canada geese usually stay with one partner for life.",
+     "ans": "C"
+    },
+    {
+     "s": "Geese can often be found on golf courses.",
+     "ans": "D"
+    },
+    {
+     "s": "It can be found in every province and territory.",
+     "ans": "A"
+    },
+    {
+     "s": "Canada geese eat mostly fish.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should We Have Daylight Saving Time?",
+    "Twice a year, most Canadians change their clocks. In March, the clocks move forward one hour, and in November, they move back one hour. This is called daylight saving time, and it was introduced to make better use of daylight during summer evenings.",
+    "Supporters say daylight saving time gives people more daylight in the evenings, which encourages outdoor activities and can benefit businesses like restaurants and shops. Some also argue that it reduces energy use, although recent studies show the savings are very small.",
+    "However, many people dislike changing the clocks. Research shows that the change in March, when people lose an hour of sleep, is linked to an increase in car accidents, heart attacks, and workplace injuries in the days that follow. It can also be difficult for children, pets, and people who work shifts.",
+    "Some provinces, such as Saskatchewan, don't change their clocks at all. Other provinces have discussed stopping the clock changes, but they want to coordinate with neighbouring provinces and U.S. states.",
+    "\"The biggest problem is not daylight saving time itself, but switching back and forth,\" says sleep expert Dr. Anna Lewis. \"Choosing one time and keeping it all year would be healthier.\""
+   ],
+   "comment": [
+    "I really [6] changing the clocks every spring. For about a week afterward, I feel tired all the time, and my kids are very [7] in the mornings. My dog is also confused, because he wakes me up at his usual time! I [8] with Dr. Lewis that we should choose one time and keep it all year. I don't really [9] which time we choose, as long as we stop switching. I hope our province makes a [10] soon."
+   ],
+   "qs": [
+    {
+     "q": "When do the clocks move forward one hour?",
+     "opts": [
+      "In June",
+      "In March",
+      "In January",
+      "In November"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why was daylight saving time introduced?",
+     "opts": [
+      "To help farmers in winter",
+      "To make better use of daylight during summer evenings",
+      "To reduce traffic",
+      "To help schools"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is linked to the clock change in March?",
+     "opts": [
+      "Better sleep",
+      "Fewer workplace injuries",
+      "Higher school grades",
+      "An increase in car accidents and heart attacks"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Which province doesn't change its clocks?",
+     "opts": [
+      "Quebec",
+      "Saskatchewan",
+      "Ontario",
+      "British Columbia"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Dr. Anna Lewis say?",
+     "opts": [
+      "Clocks should change four times a year.",
+      "Daylight saving time should be extended.",
+      "Choosing one time and keeping it all year would be healthier.",
+      "People should sleep less."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "prefer",
+      "enjoy",
+      "dislike",
+      "love"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "happy",
+      "quiet",
+      "energetic",
+      "grumpy"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "compete",
+      "agree",
+      "disagree",
+      "argue"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "forget",
+      "know",
+      "mind",
+      "remember"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "problem",
+      "decision",
+      "mistake",
+      "clock"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain what happened.",
+    "Describe the damage to the book.",
+    "Say how you would like to solve the problem."
+   ],
+   "title": "Damaged Library Book",
+   "info": "You borrowed a book from the public library. While you had it, your young child accidentally spilled juice on it, and some pages were damaged.",
+   "task": "Write an email to the library in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Central Library Staff,\nI am writing to let you know about a problem with a book I borrowed from your branch on Main Street. My library card number is 2093 8847, and the book is \"The Great Canadian Road Trip\" by Michael Harris. I borrowed it on May 3, and it is due on May 24.\nUnfortunately, last night, my four-year-old son accidentally spilled a glass of apple juice on the book while I was reading it at the kitchen table. I dried it as quickly as I could, but about twenty pages near the middle of the book are now wrinkled and stained. The cover is not damaged, and all the pages can still be read, but the book doesn't look the same as before.\nI feel terrible about this, and I want to take responsibility. I'd be happy to pay for the cost of replacing the book, or I could buy a new copy myself and bring it to the library, if that's easier for you. Please let me know which option you prefer and how much it would cost.\nI'm very sorry for the inconvenience.\nSincerely,\nEmily Watson"
+  },
+  "t2": {
+   "title": "Choosing a Family Vacation",
+   "info": "Your family is planning a one-week summer vacation. Family members are asked to choose between two options.",
+   "options": [
+    "A camping trip in a national park.",
+    "A city vacation with museums and restaurants."
+   ],
+   "sample": "I would choose Option A, a camping trip in a national park.\nMy main reason is that camping allows our family to spend quality time together without distractions. At home and in cities, we're often busy with our phones, TVs and computers. In a national park, we would have the chance to disconnect from technology and really talk, play games and enjoy each other's company around the campfire.\nSecond, camping is a great way to enjoy nature and stay active. We could go hiking, swimming in lakes, canoeing and watching wildlife. These activities are healthy and fun for everyone, from children to grandparents. They also teach children to appreciate and respect the environment.\nThird, camping is much more affordable than a city vacation. Hotels, restaurants and museum tickets in big cities can be very expensive, especially for a large family. With camping, we would only need to pay for a campsite and food, which we could cook ourselves.\nI understand that a city vacation would offer interesting cultural experiences and delicious food. However, we can visit museums any time of the year, while summer is the best season for camping. For these reasons, I believe a camping trip is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to buy their first car. Give your friend some advice.",
+   "sample": "That's exciting! Buying your first car is a big decision, so here's some advice. First, set a budget. Don't forget to include costs like insurance, gas, parking and maintenance, not just the price of the car. Second, think about what you really need. If you mostly drive in the city, a small, fuel-efficient car would be a good choice. Third, consider buying a used car. Cars lose a lot of value in the first few years, so a two- or three-year-old car can save you thousands of dollars. Fourth, if you buy a used car, get a vehicle history report and have a mechanic inspect it before you buy. Fifth, test drive several cars to compare how they feel. And finally, get insurance quotes before you decide, because insurance costs can be very different depending on the car model. Don't feel pressured by salespeople to buy immediately."
+  },
+  "t2": {
+   "text": "Talk about a time when you had to deal with bad weather. Describe what happened.",
+   "sample": "Two winters ago, I experienced a huge snowstorm while driving home from work. It was a Friday evening, and the weather forecast had said there would be some snow, but I didn't expect it to be so bad. About halfway home, the snow started falling very heavily, and the wind made it difficult to see the road. Traffic slowed down to a crawl, and I saw several cars stuck in ditches. A trip that usually takes thirty minutes took more than three hours. I was really nervous, but I drove slowly, kept a long distance from the car in front of me, and listened to the radio for updates. When I finally got home, my family was so relieved. My husband had been calling me every half hour. After that experience, I always keep an emergency kit in my car, with blankets, snacks, water and a shovel."
+  },
+  "t3": {
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🎤",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🎸",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🥁",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👥",
+      "x": 50.0,
+      "y": 80.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a concert or a live music performance. On the left side, there's a microphone, probably for the singer. In the middle, there's a guitar, and on the right side, there's a drum set. At the bottom, there's a crowd of people watching the performance. It looks like a local band is playing, maybe at a music festival or a bar. The audience seems excited and is enjoying the music. Overall, it looks like a fun, energetic evening. I imagine the band is playing their most popular songs, and people are singing and dancing along."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🐕",
+      "x": 36.0,
+      "y": 60.0,
+      "s": 36.0,
+      "label": ""
+     },
+     {
+      "e": "🦴",
+      "x": 60.0,
+      "y": 70.0,
+      "s": 24.0,
+      "label": ""
+     },
+     {
+      "e": "🌊",
+      "x": 76.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 24.0,
+      "y": 50.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is at the park with his dog near a lake. The man has just thrown a stick, or a bone, and it's landed close to the water. I think the dog will run very fast to get the stick, and it might jump into the lake to catch it. The dog will probably come out of the water completely wet and happy, holding the stick in its mouth. Then, the dog will run back to the man and shake itself, splashing water all over him. The man will probably laugh, even though his clothes will be wet. They'll probably continue playing for a while, and then the man will dry the dog with a towel before putting it back in the car."
+  },
+  "t5": {
+   "scenario": "Your school's parent council has money to improve the school. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "New Library Books",
+    "desc": "Buy new books for the school library."
+   },
+   "b": {
+    "name": "Music Instruments",
+    "desc": "Buy new instruments for the school's music program."
+   },
+   "persuade": "A parent prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why new music instruments would be exciting, but I believe new library books would benefit more students. First, every student in the school uses the library, while only some students take music classes or play an instrument. New books would help all students, from kindergarten to Grade 7. Second, reading is the foundation of learning in every subject. When students read more, they improve their vocabulary, writing skills and imagination. Having new, interesting books can encourage reluctant readers to pick up a book. Third, many of our library books are very old and outdated. Some science and history books contain information that's no longer accurate, and many students say there aren't enough books that reflect diverse cultures. Also, books are relatively inexpensive, so the money would go a long way. Many families can also borrow instruments from community programs or rent them at a low cost."
+  },
+  "t6": {
+   "situation": "Your landlord wants to raise your rent by a large amount. You love your apartment, but you're not sure you can afford it.",
+   "a": "Ask your landlord to reduce the rent increase.",
+   "b": "Tell your landlord you will need to move out.",
+   "sample": "Hi, Mr. Peterson. Thank you for meeting with me. I wanted to talk about the rent increase you mentioned in your letter. As you know, I've lived here for five years, and I've always paid my rent on time. I've also taken good care of the apartment, and I even repainted the living room at my own cost. I really love living here, and I'd like to stay for many more years. However, a three-hundred-dollar increase is a lot for me right now. It would be very difficult to fit into my budget. Would you consider a smaller increase, maybe one hundred dollars a month? I believe this is closer to the guideline amount. I'd also be happy to sign a longer lease, maybe two years, so you have a reliable tenant and don't need to find someone new. I hope we can find a solution that works for both of us."
+  },
+  "t7": {
+   "q": "Some people think that children should learn a second language when they are very young. Others think it is better to wait until they are older. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should start learning a second language when they are very young. My first reason is that young children learn languages much more easily than adults. Their brains are very flexible, and they can learn to speak with a natural accent and understand grammar without studying rules. Second, learning a second language early can improve children's thinking skills, like memory, problem-solving and creativity. Studies show that bilingual children are often better at focusing and switching between tasks. Third, knowing a second language opens many doors in the future, such as better job opportunities and the ability to communicate with people from different cultures. However, I understand that some parents worry that learning two languages might confuse young children or slow down their first language. But research shows that this is usually only temporary. Overall, I believe the benefits of early language learning are much greater."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good smartwatch for exercising. You found the smartwatch below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "⌚",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🏃",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the electronics store, and I found a smartwatch that would be perfect for your running and workouts. It has a round screen with a black sports band that's soft and comfortable. It tracks your heart rate, steps, calories and sleep, and it has a built-in GPS, so you can track your running routes without bringing your phone. It's also waterproof up to fifty metres, so you can wear it when you go swimming. The battery lasts up to seven days, which is great, so you don't have to charge it every night. It can also show text messages and phone notifications, and you can control music with it. There are more than one hundred different workout modes, like cycling, yoga and hiking. It's two hundred and ninety-nine dollars, and it comes with an extra band in blue. What do you think?"
+  }
+ }
+}
