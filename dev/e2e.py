@@ -1,5 +1,7 @@
 """End-to-end test of the website against dev/server.mjs (mock Supabase on real Postgres, fake Stripe/Claude).
 Run: dev/resetdb.sh; node --experimental-strip-types dev/server.mjs & ; python3 dev/e2e.py"""
+import json as _json
+TOTAL = len([t for t in _json.load(open("tests/index.json"))])
 import asyncio, json, subprocess, sys, pathlib
 from playwright.async_api import async_playwright
 
@@ -93,7 +95,7 @@ async def main():
         await pg.goto(BASE + '/'); await pg.wait_for_selector('#af')
         check(await pg.locator('text=Sign in').count() > 0, 'visitors must sign in first')
         await signup(pg, 'alice@test.com')
-        n = await pg.locator('.set').count(); check(n == 50, f'home lists 50 tests (got {n})')
+        n = await pg.locator('.set').count(); check(n == TOTAL, f'home lists {TOTAL} tests (got {n})')
         await pg.screenshot(path=str(SHOTS / 'e2e_home.png'))
 
         # 2. full 4-section run of test 1
@@ -191,7 +193,7 @@ async def main():
 
         # Alice sees the admin changes
         await pg.goto(BASE + '/'); await pg.reload(); await pg.wait_for_selector('.setgrid')
-        check(await pg.locator('.set').count() == 49, 'hidden test no longer shown to users')
+        check(await pg.locator('.set').count() == TOTAL - 1, 'hidden test no longer shown to users')
         await pg.goto(BASE + '/#/test/t01/reading'); await pg.wait_for_selector('#tNext:not(.hidden)'); await pg.click('#tNext')
         check(await pg.locator('text=EDITED: Why did Gerald').count() == 1, 'user sees the edited question')
         await pg.click('#tExit'); await modal_ok(pg)
@@ -203,7 +205,7 @@ async def main():
                                    user_agent='Mozilla/5.0 (iPad; CPU OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1')
         pi = await ipad.new_page(); pi.on('pageerror', lambda e: errs.append('ipad: ' + str(e) + ' @ ' + (e.stack or '').split(chr(10))[1:3].__str__() + ' url=' + pi.url))
         await signin(pi, 'alice@test.com')
-        check(await pi.locator('.set').count() == 49 and '38/38' in await pi.inner_text('.hist'), 'iPad: signed in, tests and history from other device shown')
+        check(await pi.locator('.set').count() == TOTAL - 1 and '38/38' in await pi.inner_text('.hist'), 'iPad: signed in, tests and history from other device shown')
         await pi.screenshot(path=str(SHOTS / 'e2e_ipad_home.png'))
         await pi.goto(BASE + '/#/test/t02/reading'); await pi.wait_for_selector('#tNext:not(.hidden)'); await pi.tap('#tNext'); await pi.wait_for_selector('select.dd')
         await pi.screenshot(path=str(SHOTS / 'e2e_ipad_reading.png'))

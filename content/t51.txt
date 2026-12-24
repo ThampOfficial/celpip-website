@@ -1,0 +1,291 @@
+@title Practice Test 51
+@speakers Narrator:N Clerk:F Victor:M Anna:F Leo:M Guide:F Reporter:M Maya:F Jon:M Ruth:F Host:M Sana:F Greg:M
+
+== L1
+#ctx You will hear a conversation between a man and a clerk at a post office.
+#sec
+Clerk: Hi, what can I do for you today?
+Victor: I'd like to send this box to my daughter in Halifax. It's a birthday present, and her birthday is next Friday.
+Clerk: Let me weigh it. It's three point two kilograms. With regular parcel post, it would take six to eight business days, so it might arrive late.
+Victor: Oh, that's too slow. What are my other options?
+Clerk: Expedited parcel takes about three business days and costs thirty-one dollars. Priority would arrive in two days, but it's fifty-four dollars.
+Victor: Expedited should be fine if it arrives by Thursday.
+#q Why is the man sending the box? | It is a birthday present. | He is returning an item. | He is moving. | It is a work document.
+#q How long would regular parcel post take? | Six to eight business days | Two days | Three days | Two weeks
+#q! Why does the man choose expedited parcel? | It should arrive in time and costs less than priority. | It is the cheapest option. | It includes insurance. | The clerk insists.
+#sec
+Clerk: Would you like to add tracking and insurance? Tracking is included with expedited. Insurance up to one hundred dollars is free, and after that, it's two dollars for every extra hundred.
+Victor: The gift is a camera worth about three hundred dollars.
+Clerk: Then insurance would cost four dollars extra.
+Victor: Okay, I'll take it. Does she need to sign for it?
+Clerk: Signature is optional. If you choose it, and nobody's home, she'll get a card to pick it up at her local post office.
+Victor: She works all day, so no signature, please. Just leave it at the door.
+#q How much does the extra insurance cost? | Four dollars | Two dollars | Nothing | Thirty-one dollars
+#q What is inside the box? | A camera | A phone | Clothing | Books
+#q Why doesn't the man want a signature? | His daughter works all day. | It costs too much. | She is moving. | He forgot her address.
+#sec
+Clerk: Your total is thirty-five dollars. Here's your receipt with the tracking number. You can check it online or in our app.
+Victor: Great. Can I also buy some stamps for holiday cards?
+Clerk: Sure. A booklet of ten domestic stamps is twelve fifty.
+#q What is the total for the parcel? | Thirty-five dollars | Thirty-one dollars | Fifty-four dollars | Twelve fifty
+#q What else does the man buy? | Stamps | Envelopes | A box | Tape
+
+== L2
+#ctx You will hear a conversation between two friends.
+Anna: Leo, are you still thinking about getting a dog?
+Leo: Yes, but my building has a rule. Dogs are allowed, but they can't weigh more than fifteen kilograms.
+Anna: That limits your choices. What kind of dog were you hoping for?
+Leo: I always wanted a golden retriever, but they get much bigger than that.
+Anna: What about a smaller breed, like a beagle or a cocker spaniel? They're friendly, like retrievers.
+Leo: Maybe. I'm also worried about leaving a dog alone while I'm at work. I'm out about nine hours a day.
+Anna: That's a long time. You could hire a dog walker at lunch, or use a doggy daycare a few days a week.
+Leo: How much does daycare cost?
+Anna: Around thirty-five dollars a day near my place. My sister takes her dog twice a week.
+Leo: That adds up. Maybe I should wait until I can work from home more often.
+Anna: Or you could foster a dog from a rescue group first. You'd see if it works for you, and they pay for food and vet bills.
+Leo: That's a great idea. I'll look into it this weekend.
+#q What is the rule in Leo's building? | Dogs can't weigh more than fifteen kilograms. | No pets are allowed. | Only cats are allowed. | Dogs must stay inside.
+#q Why can't Leo get a golden retriever? | It would be too big. | It is too expensive. | He is allergic. | His landlord dislikes them.
+#q How long is Leo out each day? | About nine hours | About five hours | About twelve hours | About two hours
+#q! How much does daycare cost near Anna's place? | Around thirty-five dollars a day | Around fifteen dollars a day | Around fifty dollars a week | Around one hundred dollars a day
+#q What does Anna suggest at the end? | Fostering a dog first | Buying a cat | Moving to a house | Getting a fish
+
+== L3
+#ctx You will hear a guide speaking at the start of a tour of a chocolate factory.
+Guide: Welcome to Prairie Sweet Chocolate! I'm Jess, and I'll be your guide for the next hour. Our company started fifty years ago as a small family shop, and today we make more than two million chocolate bars a year.
+Guide: Before we enter the factory, everyone must wash their hands and put on a hairnet. You'll find them by the door. Please don't bring any food or drinks inside, and keep your phones in your pockets. Photos are not allowed in the production area to protect our recipes.
+Guide: First, we'll see where the cocoa beans are roasted. The beans come from small farms in Ecuador and Ghana. We pay the farmers above the fair trade price.
+Guide: Then we'll visit the mixing room, where the chocolate is stirred for up to three days to make it smooth. After that, you'll see the machines that pour chocolate into moulds.
+Guide: At the end of the tour, there's a tasting room where you can try six different chocolates, including our new sea salt caramel. And our gift shop offers fifteen percent off for tour guests today.
+#q How long is the tour? | One hour | Two hours | Thirty minutes | All day
+#q What must visitors do before entering the factory? | Wash their hands and wear a hairnet | Sign a form | Remove their shoes | Leave their bags
+#q! Why are photos not allowed in the production area? | To protect the recipes | Because of safety rules | Because machines are noisy | To protect workers' privacy
+#q Where do the cocoa beans come from? | Ecuador and Ghana | Brazil and Mexico | Canada | India and Peru
+#q How long is the chocolate stirred? | Up to three days | Up to three hours | Thirty minutes | One week
+#q What discount do tour guests get in the gift shop? | Fifteen percent | Ten percent | Fifty percent | Five percent
+
+== L4
+#ctx You will hear a news report.
+Reporter: A town in northern Ontario is offering free land to families willing to move there and build a home, in an effort to stop its population from shrinking.
+Reporter: The town of Pine Falls has about two thousand residents, down from more than three thousand twenty years ago. Many young people have left to find work in larger cities.
+Reporter: Under the program, families can receive a lot for one dollar if they agree to build a house within two years and live in it for at least five years.
+Reporter: The mayor says the town has good internet, an elementary school with small class sizes, and many outdoor activities, making it attractive for remote workers.
+Reporter: So far, the town has received more than four hundred applications from across Canada and even from overseas. Twenty lots are available in the first round.
+#q Why is the town offering free land? | To stop its population from shrinking | To build a factory | To raise money | To create a park
+#q How many residents does the town have now? | About two thousand | About three thousand | About four hundred | About twenty thousand
+#q! What must families agree to do? | Build within two years and live there five years | Pay one thousand dollars | Work for the town | Start a business
+#q Who does the mayor think the town will attract? | Remote workers | Retired farmers | Students | Factory workers
+#q How many lots are available in the first round? | Twenty | Four hundred | Two thousand | Five
+
+== L5
+#ctx You will hear three colleagues planning a booth at a career fair.
+Maya: So, our company has a booth at the college career fair next month. We need to plan how to attract students.
+Jon: Last year our booth was pretty quiet. We just had a table with brochures.
+Ruth: I think we need something interactive. Maybe a short game or a challenge related to our work.
+Maya: Good idea. We're an engineering firm, so what about a bridge-building challenge with popsicle sticks? Students could test how much weight their bridge holds.
+Jon: That's fun, but it might take too long. Students only stop for a few minutes.
+Ruth: We could make it quick. Five minutes, and the strongest bridge of the day wins a prize.
+Maya: What kind of prize?
+Jon: Maybe wireless earbuds. And everyone who tries gets a company water bottle.
+Ruth: We should also bring some of our younger engineers. Students relate better to people who graduated recently.
+Maya: Agreed. I'll ask Priya and Marco. They both graduated from that college.
+Jon: I'll order the supplies and the water bottles.
+Ruth: And I'll design a simple sign with a QR code so students can apply for internships right away.
+#q What happened at last year's booth? | It was quiet. | It was very busy. | It was cancelled. | It won an award.
+#q What kind of company do they work for? | An engineering firm | A bank | A hospital | A software company
+#q! What challenge does Maya suggest? | Building bridges with popsicle sticks | A quiz about the company | A coding contest | A drawing competition
+#q Why is Jon worried about the challenge? | Students only stop for a few minutes. | It is too expensive. | It is dangerous. | It is too easy.
+#q How long will the challenge last? | Five minutes | Thirty minutes | One hour | Two minutes
+#q What will everyone who tries receive? | A water bottle | Earbuds | A T-shirt | A gift card
+#q Why does Ruth want younger engineers at the booth? | Students relate better to recent graduates. | They are better at games. | They need training. | They asked to go.
+#q What will Ruth create? | A sign with a QR code | A brochure | A video | A website
+
+== L6
+#ctx You will hear a discussion on a radio program about whether movie theatres will survive.
+Host: With streaming services offering new movies at home, many people wonder if movie theatres have a future. I'm joined by Sana Ali, who owns an independent cinema, and Greg Morris, a media analyst.
+Greg: The numbers are worrying. Theatre attendance in North America is still lower than it was before the pandemic. Many people now prefer to wait a few weeks and watch new movies at home on a big TV.
+Sana: That's true for some movies, but not all. Big films, like action movies and horror films, are still much better in a theatre with a huge screen and powerful sound. People want that shared experience.
+Greg: The problem is cost. For a family of four, tickets and snacks can easily cost more than one hundred dollars.
+Sana: That's why my cinema offers cheap Tuesdays, with all tickets at eight dollars. We also host special events, like classic film nights and trivia, which are very popular.
+Greg: Events are a smart idea. Some theatres are also adding comfortable recliners and serving real food to make the experience feel special.
+Sana: Exactly. Theatres won't survive by doing what they did twenty years ago. They need to offer something you can't get at home.
+Greg: I agree. I think fewer theatres will survive, but the ones that do will be more like entertainment venues than just places to watch movies.
+#q What does Greg say about theatre attendance? | It is still lower than before the pandemic. | It is higher than ever. | It has doubled. | It stopped completely.
+#q Which movies does Sana say are better in theatres? | Action and horror films | Documentaries | Children's movies | Comedies
+#q! What problem does Greg mention for families? | The high cost | Long lines | Few movie choices | Uncomfortable seats
+#q What does Sana's cinema offer on Tuesdays? | Eight-dollar tickets | Free popcorn | Free parking | Two movies for one
+#q What are some theatres adding? | Recliners and real food | Smaller screens | More ads | Fewer showtimes
+#q What does Greg predict? | Fewer theatres will survive, but they will become entertainment venues. | All theatres will close. | Theatres will become more popular than streaming. | Ticket prices will fall.
+
+== R1
+#passage
+Dear Neighbours,
+The Riverside Community Association is organizing a neighbourhood garage sale on Saturday, June 7, from 8:00 a.m. to 2:00 p.m. This is a great chance to clear out items you no longer need, find bargains, and meet your neighbours.
+Participation is free. To register, please send your address to the association by May 30. We will include all registered addresses on a printed map and an online map, which we will share on social media and in the local newspaper.
+On the day of the sale, please set up your items in your driveway or front yard, not on the sidewalk, so that people can walk safely. Clearly mark prices on your items, and have small bills and coins available for change.
+Please do not sell food, weapons, or any items that have been recalled for safety reasons, such as old car seats or cribs.
+At 2:00 p.m., a truck from the Second Chance charity shop will drive through the neighbourhood to pick up any unsold items in good condition. Please leave donations in clearly labelled boxes at the end of your driveway.
+The association will host a barbecue in Riverside Park from 11:00 a.m. to 1:00 p.m., with all money raised going to the new playground.
+Sincerely,
+Riverside Community Association
+#q What is the main purpose of the letter? | To invite neighbours to join a garage sale | To announce a new playground | To ask for donations to a charity | To advertise a local newspaper
+#q How can residents register? | Send their address by May 30 | Pay a fee | Call the newspaper | Attend a meeting
+#q Where should sellers set up their items? | In their driveway or front yard | On the sidewalk | In the park | At the community centre
+#q Which item is not allowed to be sold? | An old car seat | Books | Clothes | Toys
+#q What will happen at 2:00 p.m.? | A truck will collect unsold items. | The barbecue will start. | The map will be shared. | The sale will begin.
+#q What will the barbecue money be used for? | A new playground | The charity shop | Printing maps | Street cleaning
+#resp
+Dear Riverside Community Association,
+Thank you for organizing the garage sale. I'd like to [7] my address. I live at 42 Willow Crescent.
+I have a lot of baby items to sell, since my children are older now. I have a stroller, a high chair, and a crib that is about twelve years old. I want to make sure I'm not selling anything [8]. Could you tell me how I can check whether these items have been [9]?
+Also, I'd be happy to [10] at the barbecue. I could help with cooking or selling drinks for a couple of hours.
+Finally, could you please [11] me a copy of the map once it's ready?
+Thank you,
+Helen Park
+#b 7 | register | remove | change | hide
+#b 8 | unsafe | cheap | new | heavy
+#b 9 | recalled | sold | cleaned | painted
+#b 10 | volunteer | complain | shop | sleep
+#b 11 | send | sell | charge | show
+
+== R2
+#diagram
+<div class="dg"><h3>Mountain View Ski School — Lessons</h3>
+<table><tr><th>Lesson</th><th>Ages</th><th>Length</th><th>Price</th></tr>
+<tr><td>Snow Cubs</td><td>3–5</td><td>1 hour</td><td>$69</td></tr>
+<tr><td>Junior Group</td><td>6–12</td><td>3 hours</td><td>$119</td></tr>
+<tr><td>Adult Beginner Group</td><td>13+</td><td>2 hours</td><td>$99</td></tr>
+<tr><td>Private Lesson</td><td>Any</td><td>2 hours</td><td>$249</td></tr>
+</table><p>Group lessons include lift ticket for the lesson area. Rental equipment not included ($45/day).<br>Book 24 hours in advance. Helmets are required for everyone under 13.</p></div>
+#email
+Hi Tom,
+We booked ski lessons for the weekend! Lily is 4, so she'll be in [1], which lasts one hour.
+Ben is 9, so he'll join the Junior Group, which is [2] long.
+Since neither of us has skied before, we'll take the [3] lesson for $99 each.
+We don't have our own skis, so we'll need to pay an extra [4] per person for rentals.
+Both kids must wear [5], so I'll rent those too.
+See you soon,
+Clara
+#b 1 | Snow Cubs | Junior Group | Adult Beginner Group | Private Lesson
+#b 2 | 3 hours | 1 hour | 2 hours | 4 hours
+#b 3 | Adult Beginner Group | Private | Snow Cubs | Junior Group
+#b 4 | $45 | $69 | $99 | $119
+#b 5 | helmets | gloves | goggles | jackets
+#q Which lesson is the most expensive? | Private Lesson | Junior Group | Snow Cubs | Adult Beginner Group
+#q How far in advance must lessons be booked? | 24 hours | One week | 48 hours | One hour
+#q What do group lessons include? | A lift ticket for the lesson area | Rental equipment | Lunch | A helmet
+
+== R3
+#passage
+A. Canada has the longest coastline of any country in the world, stretching more than two hundred thousand kilometres along three oceans: the Atlantic, the Pacific, and the Arctic. Including its many islands, the coastline is long enough to go around the Earth about five times.
+B. Coastal waters support a huge variety of life, from whales and seals to tiny plankton. They also provide food and jobs for many communities. Fishing has been an important part of life in places like Newfoundland and British Columbia for centuries.
+C. However, Canada's coasts face many threats. Rising sea levels and stronger storms caused by climate change are eroding beaches and damaging homes. Plastic pollution and oil spills also harm wildlife.
+D. To protect these areas, the government has created marine protected areas, where fishing and development are limited. Canada has promised to protect thirty percent of its oceans by 2030, working closely with Indigenous communities who have cared for these waters for thousands of years.
+#s Canada's coastline could go around the Earth about five times. | A
+#s Fishing has been important for centuries. | B
+#s Rising sea levels are eroding beaches. | C
+#s Canada plans to protect thirty percent of its oceans. | D
+#s The coastline touches three oceans. | A
+#s Plastic pollution harms wildlife. | C
+#s Coastal waters provide food and jobs. | B
+#s Indigenous communities help protect the waters. | D
+#s Canada's coastline is the shortest in North America. | E
+
+== R4
+#passage
+Why Some Companies Are Bringing Back the Office Nap Room
+In some workplaces, employees can now take a short nap during the workday without anyone thinking they are lazy. Companies such as tech firms, hospitals, and even some banks have created quiet "nap rooms" with comfortable chairs or small beds.
+The idea is based on research showing that a short nap, around twenty minutes, can improve alertness, memory, and mood. Many adults do not get the recommended seven to nine hours of sleep each night, and tired employees are more likely to make mistakes.
+Supporters say nap rooms are especially useful for workers with long shifts, such as nurses and air traffic controllers, where fatigue can be dangerous. Some employees also say that knowing they can rest makes them feel more trusted by their employer.
+However, critics argue that nap rooms do not solve the real problem. "If employees are exhausted, companies should look at workloads and working hours," says workplace researcher Dr. Laura Kim. "A nap room shouldn't be an excuse to make people work longer."
+There are also practical concerns, such as how to share the rooms fairly and keep them clean. Most companies with nap rooms use a booking system and limit naps to thirty minutes.
+#q What have some companies created? | Quiet nap rooms | Gyms | Free cafeterias | Game rooms
+#q How long is an ideal short nap, according to research? | Around twenty minutes | Around two hours | Around five minutes | Around one hour
+#q Which workers are nap rooms especially useful for? | Workers with long shifts, like nurses | Part-time workers | Remote workers | Students
+#q What is Dr. Kim's main concern? | Nap rooms may hide problems with workloads. | Nap rooms are too expensive. | Employees will sleep too long. | Nap rooms are noisy.
+#q How do most companies manage their nap rooms? | With a booking system and time limits | By letting managers decide | By charging a fee | By opening them only at night
+#comment
+Our hospital opened a nap room last year, and as a night-shift nurse, I find it [6] useful. During a twelve-hour shift, a twenty-minute rest helps me stay [7] and focused. We book the room through an app, and the limit is thirty minutes, which seems [8]. However, I agree with Dr. Kim. The real problem is that we are [9] staffed, so we work very long hours. A nap room helps, but hiring more nurses would [10] the problem.
+#b 6 | very | barely | never | rarely
+#b 7 | alert | bored | sleepy | angry
+#b 8 | fair | strange | short | expensive
+#b 9 | under | over | well | fully
+#b 10 | solve | create | ignore | hide
+
+== W1
+#title A Mistake on Your Bill
+#info You recently stayed at a hotel for a business trip. After you returned home, you noticed that your credit card was charged for extra items that you did not use.
+#task Write an email to the hotel manager in about 150-200 words. Your email should do the following things:
+#point Give details about your stay.
+#point Describe the incorrect charges.
+#point Say what you want the hotel to do.
+#sample
+Dear Hotel Manager,
+I am writing about my recent stay at the Harbour Grand Hotel in Halifax. I stayed in room 814 from March 3 to March 6 for a business conference, and my booking number was HG-50721. Overall, I enjoyed my stay, and your staff were very friendly.
+However, when I checked my credit card statement this week, I noticed that I had been charged $186 more than the room rate. After calling your front desk, I received a copy of my bill, which shows charges of $96 for room service on March 4 and $90 for items from the minibar. I did not order any room service during my stay, and I did not use the minibar at all. On the evening of March 4, I was at a conference dinner until late at night, which my colleagues can confirm.
+I believe these charges may have been added to my room by mistake. I would appreciate it if you could investigate and refund the $186 to my credit card as soon as possible. Please contact me at 416-555-0189 or by email if you need any more information.
+Thank you for your help.
+Sincerely,
+Daniel Lee
+== W2
+#title Town Square Improvement
+#info Your town is planning to improve its main square. Residents are being asked to choose between two options.
+#optA Build a large outdoor skating rink that becomes a splash pad in summer.
+#optB Create a covered market space for farmers' markets, festivals, and community events.
+#sample
+I would choose Option B, a covered market space.
+My main reason is that a covered market could be used all year in any weather. Our town has many rainy days in spring and fall, and the farmers' market often has fewer customers when it rains. A roof would protect vendors and shoppers, so the market could stay busy and support local farmers and small businesses.
+Second, a covered space would be very flexible. Besides markets, it could be used for festivals, concerts, craft fairs, and even outdoor movie nights. Different groups in the community could book it for their events, so many more people would benefit from it.
+I understand that a skating rink and splash pad would be fun for children and families, and it would make the square lively in winter and summer. However, our town already has an indoor arena and a public pool nearby. A covered market would offer something new and bring people together in the centre of town. For these reasons, I believe a covered market is the best choice.
+
+== S1
+#text A friend of yours wants to start learning a new language but doesn't know how to begin. Give your friend some advice.
+#sample
+That's a great idea. Learning a language is fun, and here are some tips to help you start. First, set a clear and realistic goal, like being able to have a simple conversation in six months. Second, try to practise a little every day instead of studying for hours once a week. Even fifteen minutes a day with a language app can make a big difference. Third, focus on the most common words and phrases first, like greetings, numbers and basic questions. Fourth, listen to the language as much as possible. You could watch movies with subtitles, listen to podcasts or play music in that language. Fifth, try to find a conversation partner. There are language exchange groups at libraries and online. Speaking with real people will help you gain confidence. And finally, don't be afraid to make mistakes. That's how everyone learns.
+== S2
+#text Talk about a time when you received good news. Describe what happened and how you felt.
+#sample
+One of the best pieces of good news I've ever received was when I got my permanent residence in Canada. I had applied about a year and a half earlier, and the waiting was very stressful, because I didn't know if my application would be accepted. One morning, I was having breakfast before work when I checked my email. I saw a message from the immigration office, and my hands started shaking. When I opened it and read that my application had been approved, I couldn't believe it. I read it three times to make sure. Then I screamed so loudly that my roommate ran into the kitchen. I called my parents in Mexico right away, even though it was very early there, and my mother started crying with happiness. That evening, my friends took me out for dinner to celebrate. I felt so relieved and grateful, because it meant I could build my future here.
+== S3
+#scene bg=park
+🏕️ 40 50 50
+🔥 56 70 30
+🧑‍🤝‍🧑 30 66 40
+🌲 80 30 50
+🌙 14 10 24
+🎸 66 60 24
+#sample
+This picture shows a camping scene at night, since I can see the moon in the top left corner. In the middle, there's a tent, and in front of it, there's a campfire. On the left side, there's a group of friends sitting near the fire. One of them seems to be playing a guitar, so maybe they're singing songs together. On the right side, there are tall pine trees, so they're probably camping in a forest or a provincial park. Overall, it looks like a relaxing and fun evening. I imagine the friends have been hiking all day, and now they're enjoying the warm fire, telling stories and maybe roasting marshmallows before going to sleep in their tent.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=kitchen
+🥚 40 60 30
+🐕 60 76 34
+🧒 30 50 40
+🛒 76 50 40
+#sample
+In this picture, a young boy is in the kitchen, carrying a carton of eggs. It looks like he's helping to put away the groceries, because there's a shopping bag on the right side. At the bottom of the picture, there's a dog running toward the boy, probably very excited. I think the dog will jump up on the boy or run between his legs, and the boy will lose his balance. The carton of eggs will probably fall on the floor, and many of the eggs will break. The dog will probably start licking the broken eggs. The boy might feel upset or worried that his parents will be angry. Then a parent will probably come into the kitchen, see the mess and help him clean it up. They might laugh about it afterward and decide to keep the dog outside while unpacking the groceries.
+== S5
+#scenario Your family is planning a weekend getaway. Two options have been suggested. Choose the one you prefer.
+#a Hot Springs Resort | A resort in the mountains with natural hot pools and a spa. $600 for the weekend.
+#b City Hotel | A hotel downtown near museums, restaurants, and a theatre show. $550 for the weekend.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know a weekend in the city sounds exciting, but I really think the hot springs resort is the better choice for us. First, we've both been so busy and stressed with work lately. What we need most is to relax, and soaking in natural hot pools in the mountains is the perfect way to do that. In the city, we'd be rushing between museums, restaurants and the theatre, and we might come home even more tired. Second, the price is only fifty dollars more, and it includes the hot pools and access to the spa, while in the city we'd probably spend a lot more on meals, taxis and tickets. Third, the scenery would be beautiful, and we could go for a short hike or just enjoy the fresh air. We live in the city every day, so a change of environment would feel like a real vacation.
+== S6
+#situation Your co-worker has been coming to work with a bad cough for a week, and several people on your team are worried about getting sick.
+#a Talk to your co-worker about staying home.
+#b Talk to your manager about the situation.
+#sample
+Hi, Mark, do you have a minute? I wanted to check how you're feeling. I've noticed that you've had a pretty bad cough all week, and you look tired. I really appreciate how hard you work, and I know we have the big deadline on Friday. But I'm a little worried about you, and honestly, some of us are also worried about catching it, especially Sarah, who's pregnant, and James, whose son has asthma. Would you consider working from home for a few days until you feel better? Our manager has said that's fine when we're sick, and you could still join meetings by video. That way, you could rest and recover faster, and we'd all feel more comfortable. If you need help with your tasks while you're away, I'd be happy to take on a few. I hope you feel better soon.
+== S7
+#q Some people think that university education should be free for everyone. Others think students should pay for their own education. What is your opinion? Explain your reasons.
+#sample
+In my opinion, university education should be free, or at least much cheaper, for everyone. My first reason is equal opportunity. Right now, many talented young people from low-income families don't go to university because they can't afford it, or they're afraid of graduating with huge debts. Free education would allow everyone to reach their potential, no matter how much money their family has. Second, society benefits when more people are educated. Graduates usually earn higher salaries, pay more taxes, and contribute to the economy through innovation and skilled work. Countries like Germany and Norway offer free university, and they have strong economies. Third, student debt causes a lot of stress and delays important life decisions, like buying a home or starting a family. However, I understand that free education is expensive for the government, so students could be asked to contribute in other ways, such as community service.
+== S8
+#text Your friend wants a good backpack for their daily commute by bike. You found the backpack below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🎒 46 50 80
+🚲 78 40 26
+#sample
+Hi, I'm at the bike store, and I found a backpack that would be perfect for your commute. It's a twenty-five-litre cycling backpack, so it's big enough for your laptop, a change of clothes and your lunch. It's bright yellow, which is great for safety, because drivers can see you easily, and it has reflective strips on the front and back for riding at night. It's completely waterproof, with a roll-top opening, so your laptop will stay dry even in heavy rain. Inside, there's a padded laptop sleeve, and on the outside, there's a small pocket for your keys and phone. The back has a mesh panel that lets air flow, so your back won't get too sweaty. It also has a chest strap and a waist strap to keep it stable while you ride. It costs one hundred and thirty dollars. What do you think?

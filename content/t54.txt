@@ -1,0 +1,292 @@
+@title Practice Test 54
+@speakers Narrator:N Banker:F Sam:M Julia:F Ken:M Coordinator:F Reporter:M Zara:F Matt:M Ella:F Host:M Diana:F Robert:M
+
+== L1
+#ctx You will hear a conversation between a young man and a banker about opening his first account.
+#sec
+Banker: Good afternoon. What can I help you with today?
+Sam: Hi. I just started my first part-time job, and my boss said I need a bank account for direct deposit.
+Banker: Congratulations on the new job! How old are you?
+Sam: I'm seventeen.
+Banker: Great. We have a youth account for people under nineteen. There are no monthly fees, and you get unlimited debit transactions.
+Sam: That sounds good. Do I need a parent to sign anything?
+Banker: Since you're under eighteen, a parent or guardian needs to come with you to open the account. Did you bring one today?
+Sam: No, my mom is at work. I didn't know.
+#q Why does the young man need a bank account? | For direct deposit from his job | To buy a car | To save for university | To get a credit card
+#q How old is he? | Seventeen | Nineteen | Eighteen | Sixteen
+#q! Why can't he open the account today? | A parent must come with him. | He forgot his ID. | The bank is closing. | He is too old.
+#sec
+Banker: That's okay. You can book an appointment for when your mom is free. You'll both need to bring photo ID, and you'll need your Social Insurance Number for your job anyway.
+Sam: Okay. Can we come on Saturday?
+Banker: Yes, we're open from nine to two on Saturdays. I have an opening at ten thirty.
+Sam: Perfect. Is there a way I can save some money automatically?
+Banker: Yes, we have a savings account that pays two percent interest. You can set up an automatic transfer every payday, like twenty dollars.
+#q What must they bring to the appointment? | Photo ID | A pay stub | A utility bill | Cash
+#q When is the appointment? | Saturday at ten thirty | Saturday at nine | Monday at two | Tomorrow at ten
+#q How much interest does the savings account pay? | Two percent | Five percent | Ten percent | Nothing
+#sec
+Sam: That's a good idea. I want to save for a car.
+Banker: Great goal. I'll also give you a booklet about budgeting for young people.
+Sam: Thanks a lot. See you Saturday.
+#q What is Sam saving for? | A car | A trip | University | A phone
+#q What will the banker give him? | A booklet about budgeting | A credit card | A gift card | A calendar
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Julia: Ken, did you hear the company is moving to a four-day workweek as a trial?
+Ken: Yes! I'm so excited. Starting next month, right?
+Julia: Yes, for six months. We'll work four ten-hour days instead of five eight-hour days.
+Ken: Hmm, ten hours is a long day. I'm not sure how I'll manage with picking up my kids from daycare.
+Julia: That's a good point. I think we can choose our hours, as long as we work between seven a.m. and seven p.m.
+Ken: That helps. I could start at seven and leave at five thirty. Which day will we have off?
+Julia: Teams can choose either Monday or Friday. Our team needs to decide by the end of the week.
+Ken: I'd prefer Friday. Long weekends would be great for camping.
+Julia: Me too, but our clients often call on Fridays. We might need to rotate, with half the team off on Monday and half on Friday.
+Ken: That's fair. How will they decide if the trial is successful?
+Julia: They'll look at productivity, customer satisfaction and employee surveys.
+Ken: Let's hope it works out.
+#q What is the company trying? | A four-day workweek | Working from home | Longer vacations | Shorter lunch breaks
+#q How long is the trial? | Six months | One month | One year | Three months
+#q! Why is Ken worried about ten-hour days? | Picking up his kids from daycare | He has a second job | His commute is long | He gets tired easily
+#q Why might the team need to rotate days off? | Clients often call on Fridays. | Everyone wants Monday off. | The office is closed on Fridays. | Their manager insists.
+#q How will the company judge the trial? | Productivity, customer satisfaction and surveys | Only sales numbers | Only manager opinions | The number of sick days
+
+== L3
+#ctx You will hear a volunteer coordinator speaking to new volunteers at a food bank.
+Coordinator: Good morning, everyone, and thank you for volunteering with the Eastside Food Bank. I'm Rachel, the volunteer coordinator. Last year, we helped more than eight thousand families, and we couldn't do it without volunteers like you.
+Coordinator: Today, most of you will be sorting donations in the warehouse. You'll check each item for the expiry date and any damage. Throw away anything that's expired, opened, or has a damaged can. Then sort items into categories, like canned vegetables, pasta, and baby food.
+Coordinator: Please wear closed-toe shoes for safety, and lift heavy boxes with your legs, not your back. If a box is too heavy, ask someone to help you.
+Coordinator: In the afternoon, some of you will help at the distribution desk, where clients pick up their food. Please be friendly and respectful. Many clients feel uncomfortable asking for help, so we want everyone to feel welcome.
+Coordinator: We provide coffee and snacks in the break room. Shifts last four hours, and you'll get a fifteen-minute break.
+Coordinator: Finally, if you'd like to volunteer regularly, you can sign up for shifts on our website.
+#q How many families did the food bank help last year? | More than eight thousand | About eight hundred | About eighty thousand | About eighteen thousand
+#q What will most volunteers do today? | Sort donations in the warehouse | Deliver food to homes | Cook meals | Collect donations at stores
+#q! What should volunteers throw away? | Expired, opened, or damaged items | All canned food | Baby food | Pasta
+#q How should volunteers lift heavy boxes? | With their legs, not their back | With one hand | Quickly | Only with a machine
+#q How long do shifts last? | Four hours | Two hours | Eight hours | Six hours
+#q How can volunteers sign up for regular shifts? | On the website | By phone | At the front desk | By email
+
+== L4
+#ctx You will hear a news report.
+Reporter: A group of high school students in Winnipeg has created an app that helps newcomers to Canada find community services in their own language.
+Reporter: The app, called "Welcome Home," lists services such as English classes, food banks, health clinics, and job training programs. It is currently available in twelve languages, including Arabic, Punjabi, Tagalog, and Ukrainian.
+Reporter: The students, who are all children of immigrants, said they were inspired by watching their own parents struggle to find information when they first arrived in Canada.
+Reporter: Since its launch three months ago, the app has been downloaded more than fifteen thousand times. The city of Winnipeg has now agreed to provide funding to keep the app updated.
+Reporter: The students plan to add more languages and expand the app to other cities across Manitoba next year.
+#q What does the app help newcomers do? | Find community services in their language | Learn French | Find apartments | Buy groceries
+#q How many languages is the app available in? | Twelve | Five | Twenty | Two
+#q! What inspired the students to create the app? | Watching their parents struggle when they arrived | A school assignment | A government contest | Their teacher's suggestion
+#q How many times has the app been downloaded? | More than fifteen thousand | About fifteen hundred | About one hundred thousand | About five thousand
+#q What has the city agreed to do? | Provide funding to keep the app updated | Buy the app | Hire the students | Advertise on buses
+
+== L5
+#ctx You will hear three family members planning a holiday dinner.
+Zara: So, it's our turn to host the family holiday dinner this year. We'll have about fourteen people.
+Matt: Fourteen! Our dining table only seats eight.
+Ella: We could borrow a folding table from the neighbours and put it at the end. Then everyone can sit together.
+Zara: Good idea. What about the menu? Grandma always makes turkey.
+Matt: A turkey for fourteen people would need to be really big, maybe nine kilograms. It takes about five hours to cook.
+Ella: Our oven isn't very big. What if we cook a turkey breast and also a ham? They cook faster, and we'd have more variety.
+Zara: I like that. Aunt Lisa is vegetarian, though. We should have a main dish for her too.
+Matt: How about a mushroom and lentil pie? I found a great recipe online.
+Ella: Perfect. We can ask everyone else to bring side dishes and desserts, so we don't have to cook everything.
+Zara: I'll make a list of who brings what, so we don't end up with five potato salads.
+Matt: I'll go to the butcher on Monday and order the turkey breast and ham.
+Ella: And I'll ask the neighbours about the table and some extra chairs.
+#q How many people will come to dinner? | About fourteen | About eight | About twenty | About six
+#q! Why do they need to borrow a table? | Their table only seats eight. | Their table is broken. | They are eating outside. | The neighbours offered.
+#q How long would a large turkey take to cook? | About five hours | About two hours | About one hour | About eight hours
+#q Why does Ella suggest a turkey breast and a ham? | They cook faster and their oven is small. | They are cheaper. | Grandma prefers them. | They are healthier.
+#q Why do they need a vegetarian dish? | Aunt Lisa is vegetarian. | Matt is vegetarian. | The children don't eat meat. | Grandma asked for it.
+#q What vegetarian dish does Matt suggest? | A mushroom and lentil pie | A vegetable soup | Pasta | A salad
+#q Why will Zara make a list? | So people don't bring the same dish | To invite guests | To plan the seating | To track the budget
+#q What will Ella do? | Ask the neighbours about a table and chairs | Order meat | Cook the pie | Buy desserts
+
+== L6
+#ctx You will hear a discussion on a radio program about whether people should be paid to donate blood.
+Host: In Canada, blood donors are volunteers and are not paid. But with blood supplies often running low, some people suggest offering money to donors. I'm joined by Diana Lee, a nurse who works with blood donation, and Robert Hughes, an economist.
+Robert: The current system isn't meeting demand. Only about four percent of eligible Canadians donate blood regularly. Offering a small payment, like twenty or thirty dollars, could encourage more people to donate.
+Diana: I understand the problem, but there are risks. Research suggests that when donors are paid, some people may hide health problems or risky behaviours to get the money, which could make the blood supply less safe.
+Robert: That's a concern, but all donated blood is tested carefully, so the risk is small. Several countries pay donors for plasma, and their supply is much larger than ours.
+Diana: Plasma is different from whole blood, and even so, many health experts worry that paying donors could reduce the number of volunteer donors who give for altruistic reasons.
+Robert: Maybe there are other options, like giving donors small rewards, such as gift cards or time off work, instead of cash.
+Diana: I think rewards and appreciation can help. Many companies already give employees paid time to donate blood. Better advertising and more convenient donation times would also make a big difference.
+#q How are blood donors in Canada currently treated? | They are volunteers and not paid. | They are paid thirty dollars. | They receive free medical care. | They get a tax refund.
+#q What percentage of eligible Canadians donate regularly? | About four percent | About forty percent | About ten percent | About one percent
+#q! What risk does Diana mention about paying donors? | Some may hide health problems to get money. | Donation centres will close. | Blood will become more expensive. | Fewer nurses will be hired.
+#q What does Robert say about testing? | All donated blood is tested carefully. | Testing is too expensive. | Testing is not necessary. | Testing takes months.
+#q What alternative does Robert suggest? | Small rewards like gift cards or time off | Higher cash payments | Mandatory donations | Importing blood
+#q What does Diana think would make a big difference? | Better advertising and convenient donation times | Paying donors | Fewer donation centres | Stricter rules
+
+== R1
+#passage
+Dear Tenants,
+Please be advised that the annual fire alarm inspection for Oakwood Towers will take place on Tuesday, March 18, and Wednesday, March 19, between 9:00 a.m. and 4:00 p.m.
+During the inspection, the fire alarms will ring several times. This is part of the test, and there is no need to leave the building unless you hear an announcement that it is a real emergency.
+Technicians will need to enter every apartment to test the smoke detectors. The 10th to 20th floors will be inspected on Tuesday, and the 1st to 9th floors on Wednesday. Each inspection takes about ten minutes. You do not need to be home. If you are not home, building staff will let the technicians in with a master key, and a staff member will be present at all times.
+Please make sure that pets are secured in a carrier or a closed room during the inspection. Also, please clear a path to your smoke detectors and remove any items blocking them.
+If a smoke detector in your apartment is not working, it will be replaced free of charge.
+If you have any concerns or require a specific time for the inspection due to health reasons, please contact the building office by March 14.
+Thank you for your cooperation.
+Oakwood Towers Management
+#q What is the main purpose of the notice? | To inform tenants about a fire alarm inspection | To announce a fire drill | To ask tenants to buy smoke detectors | To report a fire
+#q What should tenants do when the alarms ring during the inspection? | Stay inside unless there is an announcement | Leave the building immediately | Call the fire department | Turn off the alarms
+#q When will the 5th floor be inspected? | Wednesday | Tuesday | Monday | Thursday
+#q What happens if tenants are not home? | Staff will let technicians in with a master key. | The inspection will be cancelled. | Tenants must reschedule. | Tenants will be fined.
+#q What should tenants do with pets? | Secure them in a carrier or closed room | Take them outside | Leave them with neighbours | Nothing
+#q What will happen if a smoke detector is not working? | It will be replaced free of charge. | Tenants must buy a new one. | Tenants will be fined. | It will be repaired next year.
+#resp
+Dear Oakwood Towers Management,
+Thank you for the information about the fire alarm inspection. I live on the 12th floor, so my apartment will be [7] on Tuesday.
+I have a [8] request. I work night shifts at the hospital, so I sleep during the day. Would it be possible to schedule the inspection of my apartment in the [9] afternoon, after 2:00 p.m.?
+Also, I have a large cat who is very [10] of strangers. I will keep him in my bedroom with the door closed. I hope that is [11].
+Thank you for your understanding.
+Sincerely,
+Rosa Martinez, Apartment 1204
+#b 7 | inspected | painted | rented | sold
+#b 8 | special | strange | late | small
+#b 9 | late | early | cold | busy
+#b 10 | scared | fond | proud | tired
+#b 11 | acceptable | expensive | dangerous | required
+
+== R2
+#diagram
+<div class="dg"><h3>Lakeside Animal Hospital — Services and Fees</h3>
+<table><tr><th>Service</th><th>Cats</th><th>Dogs</th></tr>
+<tr><td>Annual check-up</td><td>$85</td><td>$95</td></tr>
+<tr><td>Vaccination package</td><td>$110</td><td>$130</td></tr>
+<tr><td>Dental cleaning</td><td>$350</td><td>$450</td></tr>
+<tr><td>Microchip</td><td>$60</td><td>$60</td></tr>
+</table><p>New patients get 20% off the first check-up. Open Monday to Saturday, 8 a.m.–7 p.m.<br>Emergency service available 24/7 at an additional $150 fee.</p></div>
+#email
+Hi Paul,
+I just adopted a kitten named Mochi! I booked her first annual check-up at Lakeside Animal Hospital. It normally costs [1] for cats.
+Since we're new patients, we'll get [2] off.
+The vet recommended the vaccination package, which costs $110 for cats, and a [3], so she can be found if she ever gets lost.
+The hospital is open until [4] on weekdays, so I can go after work.
+If there's ever an emergency at night, they're open 24/7, but there's an extra [5] fee.
+Talk soon,
+Lisa
+#b 1 | $85 | $95 | $110 | $60
+#b 2 | 20% | 10% | 50% | $20
+#b 3 | microchip | dental cleaning | collar | check-up
+#b 4 | 7 p.m. | 8 a.m. | 5 p.m. | midnight
+#b 5 | $150 | $60 | $85 | $350
+#q How much is dental cleaning for a dog? | $450 | $350 | $130 | $95
+#q Which service costs the same for cats and dogs? | Microchip | Annual check-up | Vaccination package | Dental cleaning
+#q Is the hospital open on Sundays for regular appointments? | No | Yes, all day | Yes, mornings only | Only for dogs
+
+== R3
+#passage
+A. The Trans Canada Trail, now known as the Great Trail, is one of the longest networks of recreational trails in the world. It stretches about twenty-eight thousand kilometres, connecting the Atlantic, Pacific, and Arctic oceans and passing through every province and territory.
+B. The idea for the trail began in 1992, as part of celebrations for Canada's 125th birthday. Thousands of volunteers, local organizations, and governments worked together for twenty-five years to connect existing trails and build new sections.
+C. The trail is used for many activities, depending on the season and location. People hike, bike, and ride horses in summer, and in winter, some sections are used for cross-country skiing and snowmobiling. Some parts are even water routes for canoes and kayaks.
+D. Very few people have completed the entire trail, as it would take years to walk. However, millions of Canadians use local sections every year. The trail helps people connect with nature and learn about the history and cultures of different regions.
+#s The trail took twenty-five years to connect. | B
+#s Some sections are used for snowmobiling in winter. | C
+#s The trail passes through every province and territory. | A
+#s Very few people have completed the whole trail. | D
+#s The idea began during Canada's 125th birthday. | B
+#s Some parts are water routes. | C
+#s The trail is about twenty-eight thousand kilometres long. | A
+#s Millions of people use local sections each year. | D
+#s The trail was built entirely by one company. | E
+
+== R4
+#passage
+The Rise of Remote Learning for Adults
+Not long ago, adults who wanted to learn new skills had to attend evening classes at a college or community centre. Today, a growing number of adults are taking courses online, from coding and graphic design to cooking and foreign languages.
+One major advantage of online learning is flexibility. Adults with full-time jobs and families can study at any time of day, at their own pace. Many courses are also cheaper than traditional classes, and some are even free.
+Online courses also give people access to teachers and programs from around the world. A person living in a small town can now take a course from a top university without moving or travelling.
+However, online learning also has challenges. Without a fixed schedule or classmates, many learners struggle to stay motivated. Studies show that a large percentage of people who sign up for free online courses never complete them.
+"Online learning works best when people set clear goals and create a routine," says education researcher Dr. Ahmed Patel. "Joining study groups or choosing courses with live sessions can also help learners stay on track."
+#q How did adults usually learn new skills in the past? | By attending evening classes | By watching TV | By reading newspapers | By travelling abroad
+#q What is one major advantage of online learning? | Flexibility | Free meals | Shorter courses | Guaranteed jobs
+#q How can online learning help people in small towns? | They can access courses from top universities. | They can find local jobs. | They can meet neighbours. | They can travel more.
+#q What is a common challenge of online learning? | Staying motivated | Finding a computer | High costs | Too many classmates
+#q What does Dr. Patel recommend? | Setting goals and creating a routine | Taking only free courses | Studying late at night | Avoiding study groups
+#comment
+Last year, I signed up for an online web design course because I wanted to [6] careers. At first, I was very excited, but after a few weeks, I started to fall [7]. I work full-time and have two kids, so it was hard to find time. Then I took Dr. Patel's advice and created a [8]. I study every morning from six to seven before my family wakes up. I also joined an online study group, which keeps me [9]. Now I've almost finished the course, and I've already [10] my first website for a local bakery.
+#b 6 | change | ignore | lose | avoid
+#b 7 | behind | asleep | ahead | apart
+#b 8 | routine | website | problem | mistake
+#b 9 | motivated | tired | confused | bored
+#b 10 | designed | bought | sold | deleted
+
+== W1
+#title Neighbourhood Traffic Problem
+#info Cars often drive very fast on the street where you live, and there have been several near accidents involving children walking to school.
+#task Write an email to your city councillor in about 150-200 words. Your email should do the following things:
+#point Describe the problem.
+#point Explain why it is dangerous.
+#point Suggest what the city could do.
+#sample
+Dear Councillor Martin,
+My name is Priya Sharma, and I live on Birchwood Avenue in the Westview neighbourhood. I am writing to express my concern about the speed of traffic on our street.
+Birchwood Avenue is a long, straight residential street, and many drivers use it as a shortcut to avoid traffic on Main Street. Although the speed limit is forty kilometres per hour, I often see cars driving at sixty or even seventy, especially in the morning and late afternoon.
+This is very dangerous because Westview Elementary School is only two blocks away, and many children walk along our street to and from school. Last month, a seven-year-old boy was almost hit by a speeding car while crossing at the corner of Birchwood and Pine. Many parents, including me, are now afraid to let their children walk to school alone.
+I would like the city to consider adding speed bumps on Birchwood Avenue and installing a marked crosswalk with flashing lights at the corner of Pine Street. A crossing guard during school hours would also help.
+Thank you for your attention to this important issue.
+Sincerely,
+Priya Sharma
+== W2
+#title Company Wellness Program
+#info Your company wants to improve employee health and has budget for one program. Employees are being asked to choose between two options.
+#optA A free gym membership for every employee at a nearby fitness centre.
+#optB Free healthy lunches provided in the office three days a week.
+#sample
+I would choose Option B, free healthy lunches three days a week.
+My main reason is that healthy lunches would benefit every employee, no matter their fitness level or schedule. Not everyone enjoys going to the gym, and many people with families or long commutes don't have time to work out before or after work. However, everyone needs to eat lunch. Providing healthy meals would help all employees eat better and have more energy in the afternoon.
+Second, free lunches would bring people together. Instead of eating alone at their desks or rushing out to buy fast food, employees could sit and eat together in the lunchroom. This would help colleagues from different departments get to know each other and build a stronger team spirit.
+I understand that a gym membership would encourage people to be more active, which is also important for health. However, gym memberships are often unused after the first few weeks. Healthy lunches would make a difference every week. For these reasons, I believe free healthy lunches would be the better choice.
+
+== S1
+#text A friend of yours is going to a job interview next week and feels very nervous. Give your friend some advice.
+#sample
+Don't worry, it's normal to feel nervous before an interview. Here are some tips that can help. First, research the company. Look at their website and social media, and learn about their products, values and recent news. This will help you answer questions and show that you're interested. Second, practise answering common interview questions, like "Tell me about yourself" and "What are your strengths and weaknesses?" You could practise with me or in front of a mirror. Third, prepare a few questions to ask the interviewer, such as what a typical day looks like in the role. Fourth, plan your outfit and your route the day before, and try to arrive ten minutes early. Fifth, during the interview, remember to smile, make eye contact and speak clearly. And finally, take a deep breath. They invited you because they're interested in you, so just be yourself.
+== S2
+#text Talk about a time when you made a new friend. Describe how you met and why you became friends.
+#sample
+I met one of my closest friends, Hannah, about four years ago at a pottery class at the community centre. I had just moved to Victoria and didn't know many people, so I decided to try a new hobby. On the first day, I sat next to Hannah, and we were both terrible at using the pottery wheel. Our clay kept collapsing, and we couldn't stop laughing. After class, she suggested going for a coffee, and we talked for two hours. We discovered that we had a lot in common. We both love hiking, we're both from small towns, and we both have cats. After that, we started going hiking together every weekend. Hannah helped me feel at home in my new city. I think we became friends because we could laugh together and we're both honest and supportive. Now, she's like a sister to me.
+== S3
+#scene bg=kitchen
+👨‍🍳 30 50 50
+🍕 50 66 40
+👧 70 56 36
+👦 80 66 36
+🧀 40 80 20
+#sample
+This picture shows a family making pizza together in the kitchen. On the left side, there's a man wearing a chef's hat, probably the father. In the middle, there's a big pizza on the counter, and at the bottom, there's some cheese. On the right side, there are two children, a girl and a boy, who seem to be helping. Maybe they're adding the toppings. Everyone looks happy and excited. I think this is a fun family activity, maybe on a Friday night. After they finish making the pizza, they'll put it in the oven and then eat it together, maybe while watching a movie.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+⚽ 50 60 20
+👦 30 56 40
+🪟 76 30 40
+🏠 80 40 50
+#sample
+In this picture, a boy is playing soccer in a park near some houses. He has just kicked the ball very hard, and it's flying toward a house on the right side. I can see a window on that house. I think the ball will hit the window and break the glass. The boy will probably be shocked and scared, and he might think about running away. But I think he'll go to the house and knock on the door to apologize. The owner of the house will probably come out and look at the broken window. They might be upset at first, but if the boy is honest and apologizes, they might calm down. The boy will probably have to tell his parents, and they'll likely offer to pay for the repair. Maybe the boy will have to do some chores to help pay for it.
+== S5
+#scenario Your school's parent council is choosing a fundraising activity. Two options have been suggested. Choose the one you prefer.
+#a Book Fair | Sell new children's books at the school for one week. The school gets 30% of sales.
+#b Fun Fair | A one-day outdoor fair with games, a bouncy castle, and food. Tickets sold at the door.
+#persuade Another parent prefers the other option. Persuade them that your choice is better.
+#sample
+I know a fun fair would be exciting, but I really think a book fair is the better choice for our school. First, a book fair supports learning. It encourages children to read and lets them choose books they're excited about, which helps build a love of reading. Second, a book fair is much easier to organize. The book company brings the books and sets up everything, so we only need a few volunteers each day. A fun fair would need dozens of volunteers, equipment rentals, food permits and insurance. Third, the book fair lasts a whole week, so more families can participate, even if they're busy on the weekend. And it doesn't depend on the weather. If it rains on the day of the fun fair, we could lose a lot of money. With the book fair, the school also gets thirty percent of sales, which could add up to a lot.
+== S6
+#situation You ordered furniture online for your new apartment. It was supposed to arrive last week, but it still hasn't come, and the company isn't answering your emails.
+#a Call the company to complain.
+#b Talk to your friend about what to do.
+#sample
+Hello, my name is Jordan Lee, and I'm calling about an order I placed three weeks ago. My order number is 45219. I ordered a sofa and a dining table for my new apartment, and I paid about two thousand dollars, including delivery. The delivery was scheduled for last Thursday, and I took the day off work to wait for it, but nothing arrived. Since then, I've sent three emails to your customer service, but I haven't received any reply. I'm really frustrated, because my apartment is empty, and I have nowhere to sit or eat. Could you please check where my order is and give me a new delivery date? If you can't deliver it within the next week, I'd like a full refund. I'd also appreciate some compensation for the day of work I missed. Can you help me with this today?
+== S7
+#q Some people think that children should have a mobile phone from a young age. Others think they should wait until they are teenagers. What is your opinion? Explain your reasons.
+#sample
+In my opinion, children should wait until they're about thirteen to have their own smartphone, but younger children could have a simple phone for safety. My first reason is that smartphones can be very distracting for young children. With games, videos and social media, children may spend too much time on screens instead of playing outside, reading or spending time with family. Research shows that too much screen time can affect sleep and concentration. Second, young children aren't ready to handle the risks of the internet, such as cyberbullying or inappropriate content. However, I understand that parents want to contact their children, especially if they walk to school alone or take part in activities. So I think a basic phone that can only make calls and send texts is a good solution for younger children. When they're older and more responsible, they can get a smartphone with clear rules about screen time.
+== S8
+#text Your friend wants a new suitcase for an upcoming trip. You found the suitcase below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🧳 46 50 80
+✈️ 78 30 26
+#sample
+Hi, I'm at the luggage store, and I found a suitcase that would be perfect for your trip to Japan. It's a medium-size hard-shell suitcase, about sixty-five centimetres tall, so it should be big enough for two weeks of clothes. It's a dark navy blue, and the shell is made of polycarbonate, which is light but very strong, so it won't crack easily. It has four spinner wheels that turn in every direction, so it's very easy to roll through airports. The handle extends to three different heights. Inside, there are two compartments with zippered dividers and straps to hold your clothes in place. It also has a built-in TSA lock, so airport security can open it without breaking it. And it's expandable, so you can make it bigger if you buy souvenirs. It normally costs two hundred and twenty dollars, but it's on sale for one hundred and sixty. What do you think?

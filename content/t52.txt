@@ -1,0 +1,292 @@
+@title Practice Test 52
+@speakers Narrator:N Agent:M Fiona:F Raj:M Lena:F Instructor:M Reporter:F Owen:M Tara:F Ben:M Host:F Nadia:F Carlos:M
+
+== L1
+#ctx You will hear a conversation between a woman and an agent at a phone company store.
+#sec
+Agent: Hi there. How can I help you today?
+Fiona: Hi. My phone contract ends next month, and my bill keeps going up. I'm paying ninety-five dollars a month now.
+Agent: Let me look at your account. You have unlimited calls and fifty gigabytes of data. But it looks like you only use about eight gigabytes a month.
+Fiona: Really? I didn't know that. I'm usually on Wi-Fi at home and at work.
+Agent: Then you could save a lot with a smaller plan. Our twenty-gigabyte plan is fifty-five dollars a month, with unlimited calls and texts across Canada.
+Fiona: That's forty dollars less. What's the catch?
+#q Why did the woman come to the store? | Her bill keeps going up. | Her phone is broken. | She lost her phone. | She wants a new number.
+#q How much data does she use each month? | About eight gigabytes | About fifty gigabytes | About twenty gigabytes | About two gigabytes
+#q! Why does she use so little data? | She is usually on Wi-Fi. | She rarely uses her phone. | Her phone is old. | She travels a lot.
+#sec
+Agent: There's no catch, but international calls aren't included. Do you call outside Canada often?
+Fiona: Yes, I call my parents in the Philippines every week.
+Agent: Then I'd suggest adding our international calling package. It's ten dollars a month and includes three hundred minutes to over fifty countries, including the Philippines.
+Fiona: That's still cheaper than what I pay now. Do I need to buy a new phone?
+Agent: No, you can keep your current phone. We'll just switch your plan when your contract ends on the fifteenth.
+#q What is not included in the new plan? | International calls | Texts | Data | Calls within Canada
+#q How much does the international package cost? | Ten dollars a month | Forty dollars a month | Fifty-five dollars a month | Three dollars a month
+#q How many minutes does the package include? | Three hundred | Fifty | One hundred | Unlimited
+#sec
+Fiona: Great. Can I also set up automatic payments?
+Agent: Sure. If you pay automatically with a bank account, you get an extra five-dollar discount each month.
+Fiona: Perfect. Let's do that.
+#q What discount does she get for automatic payments? | Five dollars a month | Ten dollars a month | Ten percent | Nothing
+#q When will her plan be switched? | When her contract ends on the fifteenth | Today | Next year | In one week
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Raj: Lena, are you going to the company's holiday party this year?
+Lena: I'm not sure. It's on a Friday night downtown, and I live almost an hour away.
+Raj: The company is paying for taxis home, you know. They sent an email about it.
+Lena: Oh, I missed that. That makes it easier. What's the plan for the evening?
+Raj: Dinner starts at seven, then there's a DJ and dancing. And I heard there's a gift exchange.
+Lena: A gift exchange? What's the price limit?
+Raj: Twenty-five dollars. You bring a wrapped gift, and everyone picks one randomly.
+Lena: Twenty-five dollars is reasonable. But what should I buy? I don't know who will get it.
+Raj: Something that most people would like, like a nice candle, a board game, or a gift card for a coffee shop.
+Lena: A coffee gift card is easy. Do partners come too?
+Raj: Yes, each employee can bring one guest. You need to RSVP by next Wednesday.
+Lena: Okay, I'll ask my husband tonight and reply tomorrow.
+#q Why is Lena unsure about going to the party? | She lives almost an hour away. | She doesn't like parties. | She has to work. | She is sick.
+#q What is the company paying for? | Taxis home | Hotel rooms | Parking | Dinner for families
+#q! What is the price limit for the gift exchange? | Twenty-five dollars | Ten dollars | Fifty dollars | One hundred dollars
+#q What will Lena probably buy? | A coffee gift card | A candle | A board game | A book
+#q When is the RSVP deadline? | Next Wednesday | Tomorrow | Friday | Next month
+
+== L3
+#ctx You will hear an instructor speaking at the start of a beginner pottery class.
+Instructor: Good evening, everyone, and welcome to Beginner Pottery. I'm Sam, and I'll be teaching this class for the next eight weeks.
+Instructor: In the first three weeks, we'll learn hand-building techniques, like pinch pots and coil pots. From week four, we'll start using the pottery wheels. Don't worry if you find the wheel difficult at first. Everyone does.
+Instructor: Please wear old clothes or bring an apron, because clay gets everywhere. Also, keep your nails short, and remove rings and bracelets before working with clay.
+Instructor: After you make a piece, it needs to dry for about a week before it's fired in the kiln. Then you'll paint it with glaze, and it'll be fired a second time. So it takes about three weeks from making a piece to taking it home.
+Instructor: Your fee includes ten kilograms of clay and all glazes. If you need more clay, it's fifteen dollars per bag.
+Instructor: Finally, the studio is open for practice on Saturday afternoons, free for students in this class.
+#q How long does the class last? | Eight weeks | Three weeks | Ten weeks | Four weeks
+#q When will students start using the pottery wheels? | From week four | From the first week | From week eight | Only on Saturdays
+#q! What should students remove before working with clay? | Rings and bracelets | Their shoes | Their glasses | Their watches only
+#q How long does a piece need to dry before firing? | About a week | About a day | About a month | About an hour
+#q What is included in the fee? | Ten kilograms of clay and all glazes | Unlimited clay | Aprons | A pottery wheel to take home
+#q When can students practise for free? | Saturday afternoons | Sunday mornings | Every evening | Never
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new study has found that Canadians are throwing away nearly half of the food they produce, and households are responsible for the largest share of this waste.
+Reporter: According to the report, the average Canadian household wastes about one hundred and forty kilograms of food each year, worth more than one thousand three hundred dollars.
+Reporter: The most commonly wasted foods are vegetables, fruit, bread, and leftovers. Researchers say many people buy too much food, store it incorrectly, or misunderstand "best before" dates.
+Reporter: A "best before" date does not mean food is unsafe after that day. It means the food may lose some freshness or flavour. Only "expiry dates," which are found on a few products like baby formula, indicate that food should not be eaten after that date.
+Reporter: The researchers recommend planning meals, using leftovers, and freezing food before it goes bad.
+#q Who is responsible for the largest share of food waste? | Households | Restaurants | Farms | Grocery stores
+#q How much food does the average household waste each year? | About one hundred and forty kilograms | About fourteen kilograms | About one thousand kilograms | About forty kilograms
+#q! What does a "best before" date mean? | Food may lose freshness or flavour after that date. | Food is unsafe after that date. | Food must be eaten that day. | Food should be frozen.
+#q Which product has an expiry date? | Baby formula | Bread | Fruit | Leftovers
+#q What do the researchers recommend? | Planning meals and freezing food | Buying more food | Eating out more often | Throwing food away sooner
+
+== L5
+#ctx You will hear three neighbours planning a street party.
+Owen: So, the city approved our request to close the street for a party on the last Saturday of July.
+Tara: That's great! How many people do you think will come?
+Ben: There are about forty houses on our street, so maybe a hundred people, including kids.
+Owen: What should we do about food? We can't afford to feed a hundred people.
+Tara: Let's make it a potluck. Each household brings one dish to share, and maybe we can rent a big barbecue.
+Ben: My cousin has a large barbecue on wheels. I'm sure he'd lend it to us.
+Owen: Perfect. What about activities for the kids?
+Tara: We could have sidewalk chalk, a water balloon toss, and maybe a bouncy castle.
+Ben: A bouncy castle costs about two hundred dollars to rent. We could ask each household for five dollars to cover it.
+Owen: That's fair. We also need tables and chairs. Everyone could bring their own chairs, and we can borrow tables from the community centre.
+Tara: I'll make a flyer and deliver it to every house this weekend.
+Ben: And I'll contact the community centre about the tables.
+Owen: I'll take care of the bouncy castle and collect the money.
+#q When is the street party? | The last Saturday of July | The first Saturday of July | Next weekend | In August
+#q How many people do they expect? | About a hundred | About forty | About twenty | About two hundred
+#q! How will they provide food? | A potluck | A caterer | Pizza delivery | Food trucks
+#q Who will lend them a barbecue? | Ben's cousin | The city | Tara's neighbour | The community centre
+#q How much does a bouncy castle cost to rent? | About two hundred dollars | About five dollars | About fifty dollars | About five hundred dollars
+#q How much will each household contribute? | Five dollars | Ten dollars | Twenty dollars | Nothing
+#q Where will they borrow tables? | The community centre | A church | A school | A restaurant
+#q What will Tara do? | Make and deliver a flyer | Rent the bouncy castle | Contact the community centre | Cook food
+
+== L6
+#ctx You will hear a discussion on a radio program about whether cities should allow people to keep chickens in their backyards.
+Host: Several Canadian cities now allow residents to keep a small number of chickens in their backyards. Is this a good idea? I'm joined by Nadia Brown, who keeps chickens in her yard, and Carlos Diaz, a city councillor.
+Nadia: I've had four hens for two years, and it's been wonderful. We get fresh eggs every day, and my children have learned a lot about where food comes from. Chickens also eat kitchen scraps and garden pests, so we produce less waste.
+Carlos: I can see the benefits, but some residents have concerns. One issue is noise. Roosters are very loud, especially early in the morning.
+Nadia: That's why most city bylaws only allow hens, not roosters. Hens are fairly quiet, much quieter than a barking dog.
+Carlos: Another concern is that chickens can attract rats, raccoons, and even coyotes, if their food isn't stored properly.
+Nadia: That's true, but it depends on the owner. My coop is secure, and I keep the feed in metal containers.
+Carlos: The problem is that not every owner is as careful as you. And some people get chickens and then lose interest. Animal shelters have reported more abandoned chickens.
+Nadia: Maybe the city could require owners to take a short course and register their chickens.
+Carlos: That's a reasonable idea. With clear rules and education, it could work.
+#q What does Nadia say her children have learned? | Where food comes from | How to cook eggs | How to build a coop | How to sell eggs
+#q What is one benefit of chickens, according to Nadia? | They eat kitchen scraps and garden pests. | They protect the house. | They are easy to train. | They make money.
+#q! Why do most city bylaws only allow hens? | Roosters are very loud. | Hens lay more eggs. | Hens are cheaper. | Roosters are aggressive.
+#q What can chickens attract if food isn't stored properly? | Rats, raccoons and coyotes | Bees | Birds | Cats
+#q What problem have animal shelters reported? | More abandoned chickens | Fewer adoptions | Sick dogs | Too many cats
+#q What does Nadia suggest the city require? | A short course and registration | A fence | A license fee only | Monthly inspections
+
+== R1
+#passage
+Dear Parents,
+Maple Ridge Elementary School is excited to announce our new Walk and Bike to School Week, from Monday, May 12, to Friday, May 16. The goal is to encourage students to stay active, reduce traffic around the school, and help the environment.
+During this week, we invite all students to walk, bike, scooter, or skate to school. Students who live too far away can be dropped off at the "Park and Walk" zone at Cedar Park, about five hundred metres from the school. Volunteers will meet students there at 8:15 a.m. and walk with them to school.
+Each day, students who arrive actively will receive a stamp on their activity card. Students who collect five stamps will be entered into a draw for a new bicycle, donated by Ridge Cycle Shop.
+For safety, all students riding bikes, scooters, or skateboards must wear a helmet. Bikes must be locked in the bike racks behind the gym. The school is not responsible for lost or stolen items.
+On Wednesday, a police officer will visit the school to teach a short lesson on road safety and how to cross the street safely.
+We are also looking for parent volunteers to help walk students from the Park and Walk zone. If you are able to help, please contact the school office.
+Sincerely,
+Ms. Laura Chen, Principal
+#q What is the main purpose of the letter? | To announce a Walk and Bike to School Week | To ask for donations | To announce a new principal | To report a traffic accident
+#q Where can students who live far away be dropped off? | At Cedar Park | At the school gym | At the police station | At the bike shop
+#q What will students receive each day they arrive actively? | A stamp on their activity card | A free snack | A new helmet | A bicycle
+#q What must students riding bikes wear? | A helmet | A bright vest | Gloves | Knee pads
+#q What will happen on Wednesday? | A police officer will teach road safety. | The bicycle draw will take place. | Students will ride to a park. | Parents will visit classes.
+#q What is the school looking for? | Parent volunteers | Donated bicycles | New bike racks | Teachers
+#resp
+Dear Ms. Chen,
+Thank you for organizing Walk and Bike to School Week. My son Lucas is very [7] about it and wants to ride his bike every day.
+I would also like to [8] to help walk students from Cedar Park. I work from home, so I could help on Monday, Tuesday, and Thursday mornings.
+I do have one [9]. The crosswalk on Elm Street near the park is very busy in the morning, and drivers often don't stop. Would it be possible to have a crossing guard there during the week?
+Also, Lucas's bike lock is broken. Is it okay if he [10] his bike to his friend's bike until I [11] a new lock?
+Thank you,
+Andrea Silva
+#b 7 | excited | worried | bored | sorry
+#b 8 | volunteer | refuse | forget | complain
+#b 9 | concern | gift | plan | prize
+#b 10 | locks | sells | rides | paints
+#b 11 | buy | lose | break | borrow
+
+== R2
+#diagram
+<div class="dg"><h3>Greenway Car Share — Plans</h3>
+<table><tr><th>Plan</th><th>Monthly fee</th><th>Hourly rate</th><th>Daily rate</th></tr>
+<tr><td>Occasional</td><td>$0</td><td>$14</td><td>$95</td></tr>
+<tr><td>Regular</td><td>$15</td><td>$11</td><td>$80</td></tr>
+<tr><td>Frequent</td><td>$45</td><td>$8</td><td>$65</td></tr>
+</table><p>All rates include gas, insurance, and 200 km per day. Extra km: $0.30 each.<br>One-time registration fee: $35. Drivers must be 21+ with 2 years of driving experience.</p></div>
+#email
+Hi Sam,
+I just joined Greenway Car Share. Since I only need a car about twice a month for a few hours, I chose the [1] plan, which has no monthly fee.
+It costs [2] per hour, and gas and insurance are included.
+I had to pay a one-time registration fee of [3].
+Next month, I'm driving to Whistler for a day. The daily rate is $95, and I can drive up to [4] without extra charges.
+You should join too, but you need to be at least [5] years old.
+Talk soon,
+Mia
+#b 1 | Occasional | Regular | Frequent | Monthly
+#b 2 | $14 | $11 | $8 | $15
+#b 3 | $35 | $15 | $45 | $95
+#b 4 | 200 km | 100 km | 300 km | 50 km
+#b 5 | 21 | 18 | 19 | 25
+#q Which plan has the lowest hourly rate? | Frequent | Regular | Occasional | All are the same
+#q How much do extra kilometres cost? | $0.30 each | $0.10 each | $1 each | They are free
+#q What is the daily rate on the Regular plan? | $80 | $95 | $65 | $11
+
+== R3
+#passage
+A. Sleep is essential for good health, but many Canadians don't get enough of it. Experts recommend that adults sleep seven to nine hours per night, yet about one in three Canadian adults regularly sleeps less than seven hours.
+B. Lack of sleep affects both the body and the mind. People who are sleep-deprived often have trouble concentrating, remembering information, and controlling their emotions. Over time, poor sleep is linked to health problems such as heart disease, diabetes, and depression.
+C. One major cause of poor sleep is the use of screens before bed. Phones, tablets, and computers give off blue light, which can make it harder for the brain to produce melatonin, a hormone that helps us feel sleepy. Checking messages late at night can also keep the mind active.
+D. Sleep experts suggest a few simple habits for better sleep: going to bed and waking up at the same time every day, keeping the bedroom dark and cool, avoiding caffeine in the afternoon, and turning off screens at least an hour before bed.
+#s Blue light can make it harder to produce melatonin. | C
+#s Adults should sleep seven to nine hours per night. | A
+#s Poor sleep is linked to heart disease. | B
+#s Keeping the bedroom dark and cool can help. | D
+#s About one in three adults sleeps less than seven hours. | A
+#s Sleep-deprived people have trouble concentrating. | B
+#s Checking messages late at night keeps the mind active. | C
+#s Experts suggest avoiding afternoon caffeine. | D
+#s Most Canadians sleep more than ten hours a night. | E
+
+== R4
+#passage
+The Growing Popularity of Tiny Homes
+As housing prices continue to rise across Canada, some people are choosing to live in tiny homes, which are usually less than forty square metres in size. These small houses often include a compact kitchen, a bathroom, a living area, and a sleeping loft.
+The biggest attraction is cost. A tiny home can cost between fifty thousand and one hundred and fifty thousand dollars, much less than a regular house. Many owners say that living in a tiny home allows them to avoid a large mortgage and save money for travel or retirement.
+Tiny homes also appeal to people who want a simpler lifestyle. With less space, owners must think carefully about what they buy and keep. Many say they feel less stressed and more focused on experiences rather than possessions. Tiny homes also use less energy for heating and cooling.
+However, there are challenges. In many cities, zoning rules do not allow tiny homes as permanent residences, and finding land to park or build one can be difficult. Living in such a small space can also be hard for families or people who work from home.
+"Tiny homes are not for everyone," says housing expert Dr. Michael Grant. "But they can be part of the solution to the housing crisis, especially if cities update their rules."
+#q What is the biggest attraction of tiny homes? | Cost | Location | Size of the kitchen | Modern design
+#q How much can a tiny home cost? | Between fifty thousand and one hundred and fifty thousand dollars | About one million dollars | Less than ten thousand dollars | About five hundred thousand dollars
+#q What lifestyle benefit do many owners mention? | Feeling less stressed | Having more possessions | Making more friends | Working longer hours
+#q What is one challenge of tiny homes? | Zoning rules may not allow them. | They use too much energy. | They are too expensive. | They are hard to clean.
+#q What does Dr. Grant suggest? | Cities should update their rules. | Everyone should live in a tiny home. | Tiny homes should be banned. | Tiny homes are only for retirees.
+#comment
+My husband and I moved into a tiny home last year, and overall, it was a great [6]. We sold most of our furniture and kept only what we really needed. Our monthly costs are much [7] now, and we've already saved enough for a trip to Japan. However, it wasn't easy to find a place to [8] our home. Our city doesn't allow tiny homes in most neighbourhoods, so we rent a spot on a farm outside town. Also, when my husband started working from home, the space felt very [9]. We're now thinking about building a small office shed in the [10].
+#b 6 | decision | mistake | trip | price
+#b 7 | lower | higher | bigger | stranger
+#b 8 | park | sell | paint | clean
+#b 9 | small | large | quiet | bright
+#b 10 | yard | kitchen | city | car
+
+== W1
+#title Requesting Time Off
+#info You would like to take two weeks off work next month to attend a family wedding overseas. However, this is a busy time at your workplace.
+#task Write an email to your manager in about 150-200 words. Your email should do the following things:
+#point Explain why you need time off.
+#point Give the dates you would like to be away.
+#point Suggest how your work could be covered while you are away.
+#sample
+Dear Ms. Taylor,
+I am writing to request two weeks of vacation next month. My younger brother is getting married in Manila, the Philippines, on April 19. It is a very important family event, and my parents have asked me to give a speech at the reception. I haven't seen most of my relatives in over five years, so this trip means a great deal to me.
+I would like to be away from Monday, April 14, to Friday, April 25, and return to work on Monday, April 28. I understand that April is a busy month for our team because of the quarterly reports, so I want to make sure my absence does not cause problems.
+Before I leave, I will complete the sales report for March and prepare detailed notes for my ongoing projects. My colleague Jason has agreed to handle my client emails and urgent calls while I am away, and I will train him on our new billing system next week. I will also check my email once a day in case there is an emergency.
+Thank you for considering my request. Please let me know if you would like to discuss it.
+Best regards,
+Maria Santos
+== W2
+#title Choosing a Class Trip
+#info Your child's Grade 6 class is planning an end-of-year trip. Parents are being asked to choose between two options.
+#optA A day at a science museum with hands-on workshops.
+#optB A two-day camping trip at a provincial park with outdoor activities.
+#sample
+I would choose Option B, a two-day camping trip.
+My main reason is that a camping trip would give the students a unique experience they will remember for many years. Many children in our class have never camped before, and spending a night outdoors would teach them independence and responsibility. They would learn how to set up tents, cook simple meals, and work together as a team, which are valuable life skills.
+Second, the students spend most of their year indoors, in classrooms and in front of screens. A camping trip would give them a chance to explore nature, go hiking, canoe on a lake, and learn about plants and animals in a fun, hands-on way. This kind of learning is just as important as learning in a museum.
+I understand that some parents might be worried about safety or the cost of an overnight trip. However, the park offers supervised programs with trained staff, and the school could organize fundraisers to help with costs. A science museum is a great choice for a regular field trip, but for the end of elementary school, I believe a camping trip would be more special.
+
+== S1
+#text A friend of yours wants to reduce the amount of plastic they use. Give your friend some advice.
+#sample
+That's a great goal, and there are many simple ways to start. First, bring reusable bags whenever you go shopping. You could keep a few in your car or in your backpack, so you don't forget them. Second, buy a reusable water bottle and a travel mug for coffee. That way, you won't need plastic bottles or disposable cups. Third, try to buy products with less packaging. For example, buy fruit and vegetables loose instead of in plastic containers, and look for bulk stores where you can bring your own containers for things like rice, nuts and pasta. Fourth, replace plastic wrap with beeswax wraps or containers with lids. Fifth, say no to plastic straws and cutlery when you order takeout. And finally, don't try to change everything at once. Start with one or two changes, and once they become habits, add more.
+== S2
+#text Talk about a time when you had to work as part of a team. Describe what happened.
+#sample
+Last year, I worked on a team at my company to organize a big fundraising event for a children's hospital. There were five of us from different departments, and we had only two months to plan everything. At first, it was challenging, because we didn't know each other well and had different ideas. For example, some people wanted a formal dinner, while others preferred a fun run. After a long meeting, we decided to combine both ideas: a five-kilometre run in the morning and a barbecue in the afternoon. We divided the tasks based on our strengths. I was in charge of finding sponsors, because I have good contacts in local businesses. We met every week to share updates and solve problems. On the day of the event, more than three hundred people came, and we raised almost twenty thousand dollars. I learned that good communication and respecting each other's ideas are the keys to successful teamwork.
+== S3
+#scene bg=street
+🛒 30 60 40
+🏪 50 30 60
+👵 30 46 40
+🧑 66 56 40
+🍎 40 74 20
+🍊 48 78 20
+#sample
+This picture shows a street in front of a grocery store. In the middle, there's a small store, maybe a local market. On the left side, there's an elderly woman with a shopping cart. At the bottom of the picture, there are some apples and oranges on the ground, so it looks like her bag broke or her cart tipped over, and her fruit has rolled onto the sidewalk. On the right side, there's a young man who seems to be walking toward her, maybe to help her pick up the fruit. Overall, it looks like a kind moment between strangers. I think the young man will help the woman collect her groceries and maybe carry them home for her.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+📞 40 50 30
+🧑‍💼 50 60 46
+⏰ 80 20 30
+🏃 20 66 40
+#sample
+In this picture, a man is sitting at his desk in an office, talking on the phone. On the wall, there's a clock, and it looks like it's almost time for an important meeting. On the left side, there's a co-worker rushing toward the door, so maybe the meeting is starting now. I think the man on the phone will notice the time and realize that he's late. He'll probably end his phone call quickly, apologize to the person on the phone, and promise to call back later. Then he'll grab his laptop and some papers and run to the meeting room. He might arrive a few minutes late and feel a little embarrassed. He'll probably apologize to his manager and quickly sit down. After the meeting, he'll call back the person he was talking to and finish their conversation.
+== S5
+#scenario Your sports club is choosing how to spend extra money. Two options have been suggested. Choose the one you prefer.
+#a New Equipment | Buy new balls, nets, and training equipment for all teams.
+#b Coaching Course | Pay for three volunteer coaches to take an official coaching certification course.
+#persuade A club member prefers the other option. Persuade them that your choice is better.
+#sample
+I know new equipment sounds exciting, but I think we should pay for the coaching course. First, good coaching makes a much bigger difference to our players than new equipment. Our current equipment is old, but it still works. However, many of our volunteer coaches have never received formal training. A certification course would teach them how to plan effective practices, prevent injuries and work with players of different ages and abilities. Second, the benefits of the course would last for many years. Equipment wears out after a season or two, but the coaches' knowledge will help hundreds of players over time. Third, certified coaches could train other volunteers, so the whole club would improve. Also, some leagues now require certified coaches for tournaments, so this course would allow our teams to compete in more events. We could look for a sponsor to help buy new equipment next year.
+== S6
+#situation You recently moved into a new apartment. Your upstairs neighbour often plays loud music late at night, and you have trouble sleeping.
+#a Talk to your neighbour about the noise.
+#b Talk to your building manager about the noise.
+#sample
+Hi, I'm Kevin. I just moved into the apartment below you last month. It's nice to meet you. I hope you don't mind me coming by. I wanted to talk to you about something. I've noticed that sometimes there's loud music late at night, often after midnight, and the sound comes through my ceiling quite a lot. I work early in the morning, so I have to wake up at five, and it's been really hard to get enough sleep. I'm sure you didn't realize how much sound travels in this building. I'm not asking you to stop playing music, of course. But would it be possible to turn it down after eleven on weekdays? Maybe you could use headphones late at night. And if I ever make too much noise, please let me know too. I'd really appreciate it. Thanks for understanding.
+== S7
+#q Some people think that it is better to work for a large company. Others think it is better to work for a small company. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to work for a small company, especially early in your career. My first reason is that in a small company, you usually have more responsibilities and get to try many different tasks. For example, in a small marketing firm, you might work on social media, design and customer service at the same time. This helps you learn quickly and discover what you enjoy. Second, small companies often have a closer, friendlier atmosphere. You get to know everyone, including the owner, and your contributions are more visible and appreciated. Third, small companies can be more flexible, for example, with working hours or working from home. However, I understand that large companies have advantages, such as higher salaries, better benefits and more job security. They also offer clear career paths. So, for people who value stability, a large company might be better. But for learning and personal growth, I prefer small companies.
+== S8
+#text Your friend wants a new kitchen appliance to help them cook healthier meals. You found the appliance below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🍲 46 50 80
+🥕 78 40 26
+#sample
+Hi, it's me. I'm at the kitchen store, and I found something that could help you cook healthier meals. It's an electric pressure cooker, and it's about the size of a large pot. It's stainless steel on the outside, with a black lid and a digital screen on the front. It can do many things: pressure cook, slow cook, steam, make rice and even make yogurt. The best part is that it cooks food much faster than a regular pot. For example, you can cook dried beans in about forty minutes without soaking them overnight, and a beef stew takes only half an hour. You can also put frozen chicken directly in it. It holds six litres, so you can make enough food for the whole week. It comes with a steaming rack and a recipe book. It's normally one hundred and forty dollars, but it's on sale for ninety-nine. What do you think?

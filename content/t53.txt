@@ -1,0 +1,288 @@
+@title Practice Test 53
+@speakers Narrator:N Nurse:F Kevin:M Sofia:F Mark:M Ranger:F Reporter:M Amy:F Dev:M Lucy:F Host:M Irene:F Paul:M
+
+== L1
+#ctx You will hear a conversation between a man and a nurse at a walk-in clinic.
+#sec
+Nurse: Hello. What brings you in today?
+Kevin: I cut my hand on a broken glass while I was washing dishes. I put a bandage on it, but it's still bleeding a little.
+Nurse: Let me take a look. Hmm, it's about two centimetres long and fairly deep. When did this happen?
+Kevin: About two hours ago.
+Nurse: It will probably need a few stitches. The doctor will clean it first to make sure there's no glass inside. Have you had a tetanus shot in the last ten years?
+Kevin: I'm not sure. Maybe when I was a teenager.
+#q Why did the man come to the clinic? | He cut his hand on broken glass. | He burned his hand. | He has a fever. | He broke his finger.
+#q How long ago did the injury happen? | About two hours ago | Yesterday | About twenty minutes ago | Last week
+#q! What will the doctor do first? | Clean the cut to check for glass | Give him a pain pill | Take an X-ray | Put on a new bandage
+#sec
+Nurse: In that case, we'll give you a tetanus booster today, just to be safe. It protects against a serious infection.
+Kevin: Okay. How long will I have to wait to see the doctor?
+Nurse: There are three people ahead of you, so probably about forty-five minutes. While you wait, keep pressing on the cut with this clean gauze and hold your hand above your heart.
+Kevin: Will I be able to go to work tomorrow? I'm a cook.
+Nurse: You'll need to keep the stitches dry for a couple of days. You might want to ask the doctor for a note if you need time off.
+#q Why will the man get a tetanus booster? | He is not sure when he last had one. | He is allergic to stitches. | It is required for all patients. | He asked for it.
+#q How long will he probably wait? | About forty-five minutes | About ten minutes | About two hours | About fifteen minutes
+#q What is the man's job? | He is a cook. | He is a teacher. | He is a nurse. | He is a driver.
+#sec
+Kevin: When should the stitches come out?
+Nurse: Usually in about ten days for a hand. You can come back here or see your family doctor.
+Kevin: Thanks. I'll wait over there.
+#q What should the man do while he waits? | Press on the cut and hold his hand up | Wash the cut with water | Remove the bandage | Take a walk
+#q When will the stitches usually come out? | In about ten days | Tomorrow | In about a month | In two days
+
+== L2
+#ctx You will hear a conversation between two friends.
+Sofia: Mark, I need your advice. My company offered me a promotion to team manager, but I'm not sure if I should accept it.
+Mark: Congratulations! Why are you unsure?
+Sofia: It's a bigger salary, about fifteen percent more, but I'd have to manage eight people, and some of them are my friends.
+Mark: That can be tricky. You might have to give your friends negative feedback sometimes.
+Sofia: Exactly. And I really enjoy my current work. I'm a designer, and as a manager, I'd spend most of my time in meetings instead of designing.
+Mark: Is there another way to grow in the company without becoming a manager?
+Sofia: Actually, there's a senior designer position too. The pay is a bit lower than the manager role, but higher than what I make now.
+Mark: That sounds like it might suit you better. You'd get a raise and keep doing what you love.
+Sofia: True. But I'm worried my boss will be disappointed if I say no to the promotion.
+Mark: Just be honest. Explain why you prefer the senior designer role. A good boss will understand.
+Sofia: You're right. I'll talk to her tomorrow morning.
+#q What has Sofia been offered? | A promotion to team manager | A job at another company | A transfer to another city | A part-time position
+#q How much more would the manager role pay? | About fifteen percent more | About fifty percent more | About five percent more | The same
+#q! Why is Sofia worried about managing her team? | Some of them are her friends. | They don't like her. | She has never worked with them. | They are much older.
+#q What does Sofia enjoy about her current job? | Designing | Meetings | Training others | Travelling
+#q What will Sofia do tomorrow? | Talk to her boss | Accept the manager role | Quit her job | Apply to another company
+
+== L3
+#ctx You will hear a park ranger speaking to visitors at a lake.
+Ranger: Good morning, everyone, and welcome to Emerald Lake. I'm Ranger Claire. I'd like to share some information before you head out on the water or the trails.
+Ranger: If you're renting a canoe or kayak, life jackets are required for everyone, and children under twelve must be accompanied by an adult. The lake is very cold, even in summer, only about ten degrees. If you fall in, stay calm and hold onto your boat.
+Ranger: The trail around the lake is five kilometres long and takes about two hours. It's mostly flat, but parts can be muddy after rain, so wear good shoes.
+Ranger: This area is home to moose, elk, and occasionally bears. Never feed or approach wildlife. If you see a moose, stay at least fifty metres away. They can be dangerous, especially mothers with calves.
+Ranger: Drones are not allowed anywhere in the park, as they disturb wildlife and other visitors.
+Ranger: Finally, our visitor centre has free maps and washrooms, and the café serves hot drinks and snacks until five p.m.
+#q Who must wear life jackets? | Everyone in a canoe or kayak | Only children | Only beginners | Only swimmers
+#q How cold is the lake in summer? | About ten degrees | About twenty degrees | Below zero | About fifteen degrees
+#q! How long does the trail around the lake take? | About two hours | About thirty minutes | About five hours | All day
+#q How far should visitors stay from a moose? | At least fifty metres | At least five metres | At least one kilometre | At least ten metres
+#q What is not allowed in the park? | Drones | Bikes | Dogs | Fishing
+#q When does the café close? | At five p.m. | At noon | At eight p.m. | At three p.m.
+
+== L4
+#ctx You will hear a news report.
+Reporter: Starting next month, residents of Calgary will be able to borrow musical instruments from the public library, just like borrowing a book.
+Reporter: The new program includes more than three hundred instruments, including guitars, violins, keyboards, drums, and ukuleles. Library card holders aged twelve and older can borrow one instrument at a time for up to three weeks.
+Reporter: The program is funded by a local music foundation, which donated two hundred thousand dollars. Many of the instruments were also donated by residents.
+Reporter: Library officials say the goal is to make music more accessible, especially for families who cannot afford to buy an instrument. Each instrument comes with free online lessons and a beginner's guide.
+Reporter: Borrowers who damage an instrument will not be charged for normal wear, but they may have to pay for serious damage.
+#q What can Calgary residents borrow from the library? | Musical instruments | Sports equipment | Tools | Cameras
+#q How many instruments are in the program? | More than three hundred | About thirty | About three thousand | About one hundred
+#q! How long can people borrow an instrument? | Up to three weeks | Up to one week | Up to three months | Up to one year
+#q Who funded the program? | A local music foundation | The city government | A school board | A bank
+#q What comes with each instrument? | Free online lessons and a guide | A free concert ticket | A carrying case | A private teacher
+
+== L5
+#ctx You will hear three friends planning a fundraiser for an animal shelter.
+Amy: So, the animal shelter needs money for a new building for cats. I think we should organize a fundraiser.
+Dev: Great idea. What kind of event should we do?
+Lucy: How about a bake sale? Everyone loves cupcakes and cookies.
+Amy: Bake sales are nice, but they usually raise only a few hundred dollars. The shelter needs about five thousand.
+Dev: What about a fun run with dogs? People pay to register, and they run or walk with their dogs.
+Lucy: I love that! We could call it "Paws for a Cause." The registration fee could be twenty-five dollars per person.
+Amy: If we get two hundred people, that's five thousand dollars. And we could ask local pet stores to sponsor the event.
+Dev: We'd need a location. Riverside Park has a path that's about three kilometres long.
+Lucy: We'd also need permission from the city to use the park. I can call them tomorrow.
+Amy: I'll contact pet stores about sponsorships and prizes.
+Dev: And I'll design a website for registration and share it on social media.
+Lucy: Maybe we can still have a small bake sale at the event too. Every bit helps.
+#q What does the shelter need money for? | A new building for cats | Food for dogs | A new vehicle | Vet bills
+#q Why is Amy unsure about a bake sale? | It usually raises only a few hundred dollars. | It takes too much time. | Nobody likes baking. | It is too expensive.
+#q How much does the shelter need? | About five thousand dollars | About five hundred dollars | About fifty thousand dollars | About two hundred dollars
+#q! What event does Dev suggest? | A fun run with dogs | A dog show | A concert | An auction
+#q How much will the registration fee be? | Twenty-five dollars | Ten dollars | Fifty dollars | Five dollars
+#q How long is the path in Riverside Park? | About three kilometres | About ten kilometres | About one kilometre | About five kilometres
+#q What will Lucy do tomorrow? | Call the city for permission | Contact pet stores | Design a website | Bake cupcakes
+#q What will Dev do? | Design a registration website | Call the city | Contact sponsors | Organize the bake sale
+
+== L6
+#ctx You will hear a discussion on a radio program about whether junk food advertising to children should be banned.
+Host: Quebec has banned advertising aimed at children under thirteen for decades, and some people want the rest of Canada to do the same for junk food ads. I'm joined by Irene Walsh, a pediatric dietitian, and Paul Grant, who represents a food industry association.
+Irene: Children see thousands of food ads every year, on TV, YouTube, and games. Most of these ads are for sugary cereals, snacks, and fast food. Research shows these ads influence what children want to eat and what they ask their parents to buy.
+Paul: I agree that healthy eating is important, but parents are responsible for what their children eat. A ban would limit companies' freedom to advertise legal products.
+Irene: Parents do have a role, but they're competing against very sophisticated marketing. Ads use cartoon characters, games, and celebrities designed to appeal to children who can't yet understand that ads are trying to sell them something.
+Paul: Many companies have already reduced advertising to children voluntarily, and they've improved the nutrition of their products by reducing sugar and salt.
+Irene: Some have, but studies show that voluntary rules haven't significantly reduced how many unhealthy food ads children see, especially online.
+Paul: My concern is that a ban could be difficult to enforce online, where ads come from all over the world.
+Irene: That's true, but it's still worth trying. Quebec's ban has been linked to lower fast food spending among families there.
+#q What has Quebec banned for decades? | Advertising aimed at children under thirteen | Fast food restaurants | Sugary drinks in schools | Cartoon characters
+#q What does Irene say ads influence? | What children want to eat | How children learn | How much children sleep | What children watch
+#q! What is Paul's main argument? | Parents are responsible for what children eat. | Ads are good for children. | Junk food is healthy. | Ads are too expensive.
+#q What techniques do ads use to appeal to children? | Cartoon characters, games and celebrities | Long explanations | Scientific facts | Discounts for parents
+#q What does Irene say about voluntary rules? | They haven't significantly reduced unhealthy ads. | They have worked perfectly. | They are new. | They only apply to TV.
+#q What has Quebec's ban been linked to? | Lower fast food spending among families | Higher food prices | More online ads | Fewer restaurants
+
+== R1
+#passage
+Dear Library Members,
+We are pleased to announce that the Northside Public Library will reopen on Monday, September 8, after a six-month renovation. Thank you for your patience while the building was closed.
+The renovated library includes many new features. On the first floor, there is a larger children's area with a reading nook and a play space. The second floor now has six private study rooms, which can be booked online for up to two hours per day. We have also added a "maker space" with 3D printers, a sewing machine, and a recording booth for podcasts.
+To use the maker space, members must first attend a free one-hour orientation session. Sessions are held every Tuesday and Saturday at 10:00 a.m. Spaces are limited, so please register at the front desk or online.
+Our hours have also changed. The library will now be open from 9:00 a.m. to 9:00 p.m. Monday to Thursday, 9:00 a.m. to 6:00 p.m. on Friday and Saturday, and 12:00 p.m. to 5:00 p.m. on Sunday.
+During the renovation, all late fees were cancelled. Please return any items you borrowed before the closure as soon as possible.
+We look forward to welcoming you back!
+Northside Public Library
+#q What is the main purpose of the notice? | To announce that the library is reopening | To announce a new library card | To ask for donations | To announce that the library is closing
+#q How long was the library closed? | Six months | Six weeks | One year | Three months
+#q How long can study rooms be booked? | Up to two hours per day | Up to four hours | All day | One hour per week
+#q What must members do before using the maker space? | Attend a free orientation | Pay a fee | Bring their own materials | Get a new card
+#q What time does the library close on Fridays? | 6:00 p.m. | 9:00 p.m. | 5:00 p.m. | 8:00 p.m.
+#q What happened to late fees during the renovation? | They were cancelled. | They doubled. | They were paid by the city. | They stayed the same.
+#resp
+Dear Northside Public Library,
+Congratulations on the reopening! I visited the new children's area with my daughter yesterday, and she [7] it.
+I'm interested in using the recording booth to start a podcast about local history. I signed up for the orientation [8] on Saturday, but I'm not sure if I need to bring my own microphone. Could you please [9]?
+Also, I found two books from before the closure that I forgot to [10]. I'm very sorry. I'll [11] them this week.
+Thank you,
+James Okafor
+#b 7 | loved | hated | broke | missed
+#b 8 | session | fee | card | room
+#b 9 | clarify | refuse | charge | forget
+#b 10 | return | buy | read | write
+#b 11 | bring | sell | keep | lose
+
+== R2
+#diagram
+<div class="dg"><h3>City Pools — Drop-in Fees</h3>
+<table><tr><th>Category</th><th>Single visit</th><th>10-visit pass</th><th>Monthly pass</th></tr>
+<tr><td>Adult (19–64)</td><td>$7.50</td><td>$67</td><td>$55</td></tr>
+<tr><td>Youth (13–18)</td><td>$5.00</td><td>$45</td><td>$35</td></tr>
+<tr><td>Child (3–12)</td><td>$3.75</td><td>$33</td><td>$25</td></tr>
+<tr><td>Senior (65+)</td><td>$5.00</td><td>$45</td><td>$35</td></tr>
+</table><p>Children under 3 swim free. Children under 8 must be accompanied by an adult in the water.<br>Family swim (2 adults + up to 3 children): $18 per visit, Sundays only.</p></div>
+#email
+Hi Grandma,
+The kids and I are going swimming on Sunday! Since there are two adults and three children, we'll use the [1] option, which costs $18.
+Our youngest, Max, is only 2, so he swims [2] anyway.
+Emma is 6, so an adult needs to be [3] with her.
+I'm also thinking of buying a [4] pass for myself, since I want to swim twice a week. It costs $55.
+You should come too! As a senior, a single visit is only [5].
+Love,
+Kate
+#b 1 | family swim | adult | 10-visit | monthly
+#b 2 | free | half price | for $3.75 | for $5
+#b 3 | in the water | at the café | outside | in the car
+#b 4 | monthly | 10-visit | single | youth
+#b 5 | $5.00 | $7.50 | $3.75 | $18
+#q How much is a 10-visit pass for a youth? | $45 | $67 | $33 | $35
+#q When is family swim available? | Sundays only | Every day | Saturdays only | Weekdays
+#q How much does a single visit cost for an adult? | $7.50 | $5.00 | $3.75 | $18
+
+== R3
+#passage
+A. Every year, millions of birds migrate thousands of kilometres between their summer breeding grounds in Canada and their winter homes in the southern United States, Central America, and South America. Some species, like the Arctic tern, travel more than seventy thousand kilometres a year.
+B. Scientists are still learning exactly how birds find their way. Many birds seem to use the position of the sun and stars, as well as the Earth's magnetic field. Some species also follow coastlines, rivers, and mountain ranges.
+C. Migration is very dangerous. Birds face storms, predators, and a lack of food along the way. In cities, bright lights at night can confuse birds and cause them to crash into buildings. Millions of birds die this way in North America every year.
+D. Some cities, such as Toronto, now encourage building owners to turn off unnecessary lights during migration seasons in spring and fall. New buildings can also use special glass with patterns that birds can see, reducing collisions.
+#s Bright city lights can confuse birds. | C
+#s The Arctic tern travels over seventy thousand kilometres a year. | A
+#s Birds may use the Earth's magnetic field. | B
+#s Toronto encourages turning off lights during migration. | D
+#s Some birds follow rivers and mountain ranges. | B
+#s Special glass can reduce collisions. | D
+#s Birds face storms and a lack of food. | C
+#s Birds migrate between Canada and South America. | A
+#s Most birds migrate in the middle of summer. | E
+
+== R4
+#passage
+Is Buying Used Clothing the New Normal?
+Second-hand shopping used to be something people did mainly to save money. Today, it has become popular with shoppers of all ages and incomes. Thrift stores, consignment shops, and online resale apps are seeing record numbers of customers.
+One reason is price. With the cost of living rising, buying used clothing can save families hundreds of dollars a year. Many second-hand items are high-quality brands that sell for a fraction of their original price.
+Environmental concerns are another major factor. The fashion industry is one of the world's largest polluters, and producing new clothing uses huge amounts of water and energy. Buying used clothing extends the life of garments and keeps them out of landfills.
+Online apps have also made second-hand shopping easier. Shoppers can search for specific brands and sizes from home, and sellers can earn money from clothes they no longer wear.
+However, some people worry that the trend is changing thrift stores. "As more people buy second-hand, prices at some thrift stores have gone up," says retail analyst Jennifer Moore. "This can make it harder for low-income families, who depend on these stores, to find affordable clothing."
+#q What has happened to second-hand shopping? | It has become popular with all ages and incomes. | It has become less popular. | It is now only for students. | It is now illegal in some cities.
+#q How can buying used clothing help families? | It can save hundreds of dollars a year. | It provides free clothes. | It improves their health. | It creates jobs.
+#q Why is buying used clothing good for the environment? | It keeps clothes out of landfills. | It uses more water. | It reduces car use. | It helps farmers.
+#q How have online apps changed second-hand shopping? | They make it easier to search and sell. | They make clothes more expensive. | They only sell new clothes. | They are only for designers.
+#q What concern does Jennifer Moore raise? | Higher thrift store prices may hurt low-income families. | Online apps are unsafe. | Used clothes are dirty. | Thrift stores are closing.
+#comment
+I've been buying almost all my clothes second-hand for the past two years. At first, I did it to [6] money, but now I also do it for the environment. I've found some amazing brand-name jackets for less than twenty dollars! I also sell clothes I don't [7] anymore on a resale app, and I've earned about five hundred dollars. However, I've noticed that prices at my local thrift store have [8] a lot. I agree with Jennifer Moore that this could be a problem for families who [9] on these stores. Maybe thrift stores could offer special [10] for low-income shoppers.
+#b 6 | save | spend | lose | borrow
+#b 7 | wear | buy | wash | like
+#b 8 | increased | decreased | stopped | disappeared
+#b 9 | depend | work | shop | spend
+#b 10 | discounts | prices | sales | taxes
+
+== W1
+#title A Problem at the Gym
+#info You are a member of a local gym. Recently, several machines have been broken for weeks, and the change rooms are often dirty.
+#task Write an email to the gym manager in about 150-200 words. Your email should do the following things:
+#point Explain how long you have been a member.
+#point Describe the problems.
+#point Say what you would like the gym to do.
+#sample
+Dear Gym Manager,
+My name is Sarah Lopez, and I have been a member of FitLife Gym on Main Street for almost three years. I usually work out five times a week, and I have always been happy with the gym until recently.
+Unfortunately, over the past month, I have noticed some serious problems. First, two of the four treadmills and the leg press machine have been broken for more than three weeks. There are "Out of Order" signs on them, but nobody seems to be repairing them. Because of this, I often have to wait twenty minutes or more to use a treadmill, especially in the evening. Second, the women's change room is often dirty. The floors are wet, the garbage bins are overflowing, and the showers are not cleaned regularly.
+As a loyal member paying sixty dollars a month, I expect better service. I would like the gym to repair the broken machines as soon as possible and increase the cleaning schedule for the change rooms. I also think it would be fair to offer members a partial refund or a free month for the inconvenience.
+I look forward to your reply.
+Sincerely,
+Sarah Lopez
+== W2
+#title Community Garden or Dog Park
+#info There is an empty lot in your neighbourhood, and the city has decided to turn it into a public space. Residents are being asked to choose between two options.
+#optA A community garden where residents can rent plots to grow vegetables and flowers.
+#optB An off-leash dog park with fencing, benches, and water fountains.
+#sample
+I would choose Option A, a community garden.
+My main reason is that a community garden would benefit many different groups of people in our neighbourhood. Many residents live in apartments without balconies or yards, so they don't have anywhere to grow their own food. A community garden would give families, seniors and newcomers a chance to grow fresh vegetables, which can help them save money and eat more healthily.
+Second, a community garden brings people together. Gardeners often share tips, seeds and harvests, and it's a great way for neighbours to meet each other. The garden could also host workshops for children to learn about plants and nature, which would be both fun and educational.
+I understand that many residents have dogs and would like a safe place to let them run off-leash. However, there is already a large park with an off-leash area about ten minutes away. A community garden would offer something new to our neighbourhood, and it would make the space greener and more beautiful. For these reasons, I believe a community garden is the better choice.
+
+== S1
+#text A friend of yours has trouble falling asleep at night. Give your friend some advice.
+#sample
+I'm sorry to hear that. Not sleeping well can make everything harder. Here are a few tips that might help. First, try to go to bed and wake up at the same time every day, even on weekends. This helps your body get into a regular rhythm. Second, avoid screens for at least an hour before bed. The light from phones and laptops can keep your brain awake. Instead, you could read a book or listen to calm music. Third, avoid caffeine after lunch, including coffee, tea and energy drinks. Fourth, make your bedroom comfortable. Keep it dark, quiet and cool. You could try blackout curtains or a white noise machine. Fifth, try a relaxing routine before bed, like taking a warm shower or doing some stretching. And finally, if you still can't sleep after a few weeks, it might be a good idea to talk to your doctor.
+== S2
+#text Talk about a teacher who had a positive influence on you. Describe the teacher and explain why they were important.
+#sample
+The teacher who had the biggest influence on me was my high school English teacher, Mr. Robinson. I was a shy student, and I didn't like speaking in front of others. My English wasn't very good either, because my family had just moved to Canada. Mr. Robinson noticed that I was struggling, and he asked me to stay after class one day. Instead of criticizing me, he encouraged me to read books that I was interested in, like science fiction. He also gave me extra time on assignments and wrote helpful comments on my essays. Later, he convinced me to join the school's debate club, which was terrifying at first. But with his support, I slowly became more confident. By grade twelve, I won second place in a city debate competition. Mr. Robinson taught me that with patience and hard work, I could achieve things I thought were impossible.
+== S3
+#scene bg=office
+🎂 50 54 40
+🎉 50 20 50
+👩‍💼 26 56 40
+👨‍💼 74 56 40
+🎁 66 76 24
+#sample
+This picture shows a celebration in an office. In the middle, there's a birthday cake on a table, and at the top, there are colourful party decorations. On the left side, there's a woman, and on the right side, there's a man, both dressed in business clothes, so they're probably co-workers. At the bottom right, there's a wrapped gift. It looks like the team is celebrating someone's birthday, or maybe a co-worker's retirement or promotion. Everyone seems happy and relaxed. I imagine they'll sing "Happy Birthday," eat some cake together, and then go back to work after a short break.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🌧️ 50 10 40
+☂️ 30 40 30
+🧍 30 56 40
+🚗 70 66 50
+💧 54 76 30
+#sample
+In this picture, it's raining heavily, and a man with an umbrella is standing on the sidewalk next to the road. In front of him, there's a big puddle of water near the edge of the street. On the right side, a car is driving toward the puddle quite fast. I think the car will drive through the puddle and splash a lot of dirty water onto the man. He'll probably get completely wet, even though he has an umbrella, because the water will come from the side. He might shout at the driver or feel very frustrated, especially if he's on his way to work or an important meeting. The driver might not even notice. After that, the man will probably have to go home to change his clothes, or he might try to dry off in a nearby café.
+== S5
+#scenario Your apartment building is choosing how to improve its shared laundry room. Two options have been suggested. Choose the one you prefer.
+#a More Machines | Add two more washers and two more dryers to reduce waiting time.
+#b Smart System | Install an app that shows which machines are free and lets residents book a time.
+#persuade Your neighbour prefers the other option. Persuade them that your choice is better.
+#sample
+I know the booking app sounds convenient, but I think adding more machines would solve our problem better. First, the main issue in our laundry room is that there simply aren't enough machines for the number of residents. We have sixty apartments and only four washers and four dryers. An app can show us which machines are free, but it won't create more machines. On weekends, they'd still all be booked, and we'd still have to wait. Second, not everyone in our building uses smartphones comfortably, especially some of our elderly residents. With more machines, everyone benefits equally, without needing to learn a new app. Third, more machines mean less stress. People won't need to rush to remove their clothes or argue about who was first. If we want, we could add an app later, but more machines should come first.
+== S6
+#situation Your close friend has borrowed money from you several times and has not paid it back. You need the money now for your rent.
+#a Talk to your friend about paying back the money.
+#b Talk to your family about borrowing money for rent.
+#sample
+Hey, Daniel, do you have a few minutes to talk? I wanted to bring up something that's a bit difficult for me. Over the last few months, I've lent you money a few times, about four hundred dollars in total. I was happy to help, because you're my friend, and I know things have been tough for you. But right now, I'm in a difficult situation myself. My rent is due next week, and I'm short on money because my hours at work were reduced. I was wondering if you could pay back some of the money soon, even part of it. If it's hard to pay it all at once, we could agree on a plan, like a hundred dollars every two weeks. I don't want this to affect our friendship, so I wanted to talk to you honestly about it.
+== S7
+#q Some people believe that people should stop using cars in city centres. Others believe cars are necessary for daily life. What is your opinion? Explain your reasons.
+#sample
+In my opinion, cars should be limited in city centres, but not completely banned. My first reason is that city centres are often crowded and polluted. Reducing cars would make the air cleaner and the streets quieter and safer for pedestrians and cyclists. Many European cities, like Oslo and Madrid, have reduced traffic downtown, and their city centres have become more pleasant places to walk, shop and meet friends. Second, fewer cars would encourage people to use public transit, which is more efficient for moving large numbers of people. Third, less space for cars means more space for parks, bike lanes and outdoor cafés. However, I understand that some people need cars, such as people with disabilities, delivery drivers and emergency services. So I think cities should create car-free zones in the busiest areas while still allowing access for those who really need it.
+== S8
+#text Your friend just bought a house with a big yard and wants a lawn mower. You found the lawn mower below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🚜 46 50 80
+🌱 78 70 26
+#sample
+Hi, it's me. I'm at the hardware store, and I found a lawn mower that would be great for your new yard. It's a battery-powered push mower, so there's no gas, no oil and no loud engine. It's dark green with a black handle. It has a forty-eight-centimetre cutting width, which is good for a medium to large yard. The battery lasts about an hour, which should be enough to cut your whole lawn, and it comes with two batteries and a fast charger. You can adjust the cutting height to seven different levels. It also has a bag that collects the grass, or you can choose to mulch the grass back into the lawn. The best part is that the handle folds down, so it doesn't take much space in your garage. It costs four hundred and fifty dollars, and it has a five-year warranty. What do you think?

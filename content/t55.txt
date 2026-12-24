@@ -1,0 +1,291 @@
+@title Practice Test 55
+@speakers Narrator:N Receptionist:F Henry:M Grace:F Tim:M Speaker:F Reporter:M Priya:F Jack:M Nora:F Host:F Elaine:F Marcus:M
+
+== L1
+#ctx You will hear a conversation between a man and a receptionist at a hair salon.
+#sec
+Receptionist: Good morning, Style Studio. How can I help you?
+Henry: Hi. I'd like to book a haircut for this Saturday, if possible. My sister's getting married on Sunday.
+Receptionist: Let me check. Saturday is our busiest day. Our senior stylist, Lisa, is fully booked, but Carlos has an opening at eleven and another at three thirty.
+Henry: Eleven would be better. Is Carlos experienced?
+Receptionist: Yes, he's been with us for five years, and he's very popular with our male clients. A men's cut with Carlos is forty-five dollars, and that includes a wash.
+Henry: Great. I'll take the eleven o'clock.
+#q Why does the man want a haircut? | His sister is getting married. | He has a job interview. | He is going on vacation. | He wants a new style.
+#q Why can't he see Lisa? | She is fully booked. | She is on vacation. | She only cuts women's hair. | She is too expensive.
+#q! What time is his appointment? | Eleven o'clock | Three thirty | Ten o'clock | Noon
+#sec
+Receptionist: Can I have your name and phone number?
+Henry: Henry Wong, 604-555-0137.
+Receptionist: Thank you, Henry. Would you also like a beard trim? It's an extra fifteen dollars.
+Henry: Yes, that's a good idea for the wedding.
+Receptionist: Okay, so that's sixty dollars in total. Please note that we need twenty-four hours' notice for cancellations, or there's a twenty-dollar fee.
+Henry: Understood. Is there parking nearby?
+Receptionist: There's a public parking lot behind our building. The first hour is free with a stamp from us.
+#q How much is a beard trim? | Fifteen dollars | Forty-five dollars | Twenty dollars | Sixty dollars
+#q What is the total cost? | Sixty dollars | Forty-five dollars | Fifty dollars | Seventy-five dollars
+#q What happens if he cancels without twenty-four hours' notice? | He pays a twenty-dollar fee. | He loses his deposit. | He can't book again. | Nothing happens.
+#sec
+Henry: Perfect. One more question. Do you take credit cards?
+Receptionist: Yes, all major cards and debit. We'll send you a reminder text on Friday.
+Henry: Great, thank you.
+#q Where can he park? | In a public lot behind the building | On the street | In a garage across the street | At a shopping mall
+#q When will the salon send a reminder? | On Friday | On Saturday morning | Today | On Thursday
+
+== L2
+#ctx You will hear a conversation between two friends.
+Grace: Tim, how was your first month in the new apartment?
+Tim: It's been good, but I've realized that living alone is more expensive than I expected.
+Grace: Really? What surprised you the most?
+Tim: Groceries. I used to share food with my roommates, but now I buy everything myself, and a lot of it goes bad before I can eat it.
+Grace: I had the same problem. I started buying smaller amounts and freezing things. Bread, meat, even cooked rice can be frozen.
+Tim: That's smart. Also, my electricity bill was way higher than I expected. Almost a hundred dollars.
+Grace: Do you leave your computer on all the time? Or use a space heater?
+Tim: Yes, actually, both. My apartment is a bit cold, so I use a heater in the evenings.
+Grace: Space heaters use a lot of electricity. Maybe you could seal the windows. There might be cold air coming in. You can buy weather stripping at the hardware store for about ten dollars.
+Tim: I didn't think of that. I'll check the windows this weekend.
+Grace: And turn your computer off at night. It all adds up.
+#q How long has Tim lived in his new apartment? | One month | One year | One week | Six months
+#q What surprised Tim the most? | Groceries | Rent | Internet | Transportation
+#q! What does Grace suggest for food that goes bad? | Buying smaller amounts and freezing | Eating out more | Sharing with neighbours | Buying only canned food
+#q Why is Tim's electricity bill high? | He uses a space heater and leaves his computer on. | His landlord charges extra. | He has a big TV. | He cooks every day.
+#q How much does weather stripping cost? | About ten dollars | About one hundred dollars | About fifty dollars | It is free.
+
+== L3
+#ctx You will hear a speaker at a workshop about preparing for emergencies.
+Speaker: Good evening, everyone, and thank you for coming to tonight's workshop on emergency preparedness. I'm Megan from the city's emergency management office.
+Speaker: In Canada, we face many types of emergencies: winter storms, floods, wildfires, earthquakes, and power outages. In a major emergency, help may not reach you right away. That's why every household should be ready to take care of itself for at least seventy-two hours.
+Speaker: The first step is to make an emergency plan. Decide where your family will meet if you are separated, and choose an out-of-town contact person everyone can call.
+Speaker: The second step is to prepare an emergency kit. It should include water, at least four litres per person per day, non-perishable food, a flashlight, a battery-powered radio, extra batteries, a first-aid kit, and copies of important documents.
+Speaker: Don't forget your pets and any medications you need. Keep your kit in an easy-to-carry bag near the door.
+Speaker: Finally, check your kit every year and replace food and water before they expire. Tonight, everyone will receive a free starter kit, with a flashlight, a whistle, and an emergency blanket.
+#q How long should every household be ready to take care of itself? | At least seventy-two hours | At least one week | At least twenty-four hours | At least one month
+#q What is the first step in being prepared? | Making an emergency plan | Buying a generator | Moving to a safer area | Taking a first-aid course
+#q Why should families choose an out-of-town contact? | So everyone can call that person | To store their kit | To get emergency money | To share transportation
+#q! How much water should the kit include? | At least four litres per person per day | At least one litre per person per day | At least ten litres per family | At least two litres per day
+#q How often should people check their kit? | Every year | Every month | Every five years | Every week
+#q What will everyone receive tonight? | A free starter kit | A first-aid course | A radio | A bottle of water
+
+== L4
+#ctx You will hear a news report.
+Reporter: A Toronto restaurant is getting attention for a new policy: customers who put their phones in a locked box during their meal receive a ten percent discount.
+Reporter: The owner of Table Twelve, Maria Costa, says she noticed that many customers were spending their entire meal looking at their phones instead of talking to each other.
+Reporter: Since starting the program two months ago, about sixty percent of customers have chosen to lock away their phones. Many say they enjoyed their meal more and had better conversations.
+Reporter: The phone boxes are kept on each table, and customers can open them at any time if they need to answer an urgent call, but they lose the discount.
+Reporter: Costa says the program has also helped her business, as customers who put away their phones often order dessert and stay longer.
+#q What do customers receive for locking away their phones? | A ten percent discount | A free dessert | A free drink | A gift card
+#q Why did the owner start the policy? | Customers were spending meals looking at their phones. | Phones were being stolen. | Customers were too loud. | She wanted more reviews.
+#q! What percentage of customers have locked away their phones? | About sixty percent | About ten percent | About ninety percent | About thirty percent
+#q What happens if a customer opens the box during the meal? | They lose the discount. | They must pay a fine. | They must leave. | Nothing happens.
+#q How has the program helped the business? | Customers often order dessert and stay longer. | Fewer staff are needed. | The restaurant closes earlier. | Food costs have decreased.
+
+== L5
+#ctx You will hear three colleagues discussing how to make their office more environmentally friendly.
+Priya: Our company wants each department to suggest ways to make the office greener. Any ideas?
+Jack: Well, the first thing I notice is all the paper cups in the kitchen. We go through hundreds every week.
+Nora: We could ask everyone to bring their own mugs, and maybe the company could provide reusable mugs with the company logo.
+Priya: Good idea. What about printing? We still print a lot of documents that could be shared digitally.
+Jack: We could set all printers to print double-sided by default, and require people to use a code to print, so they think before printing.
+Nora: That's smart. Another thing is the lights. Many rooms stay lit all night, even when nobody's there.
+Priya: Motion sensors would solve that. The lights would turn off automatically when a room is empty.
+Jack: That might be expensive, though.
+Nora: Maybe, but it would save money on electricity in the long run.
+Priya: Okay, let's suggest all three: reusable mugs, printing changes, and motion sensors. I'll write the proposal.
+Jack: I'll find out how much motion sensors would cost.
+Nora: And I'll talk to the kitchen staff about collecting compost from food waste.
+#q What does Jack notice first? | Hundreds of paper cups | Too many printers | Old computers | Lights left on
+#q What does Nora suggest about mugs? | The company could provide reusable mugs. | Employees should buy paper cups. | The kitchen should close. | Only managers should get mugs.
+#q! What printer change does Jack suggest? | Double-sided printing and a print code | Removing all printers | Printing only in colour | Buying new printers
+#q What problem does Nora mention about lights? | Many rooms stay lit all night. | The lights are too dim. | The lights flicker. | The bulbs are old.
+#q What would solve the lighting problem? | Motion sensors | New bulbs | Timers | Fewer lights
+#q What is Jack's concern about motion sensors? | They might be expensive. | They might not work. | They are too bright. | They are difficult to install.
+#q What will Priya do? | Write the proposal | Find the cost of sensors | Talk to kitchen staff | Buy mugs
+#q What will Nora discuss with kitchen staff? | Collecting compost | Buying new cups | Cleaning schedules | Menu changes
+
+== L6
+#ctx You will hear a discussion on a radio program about whether dogs should be allowed in stores and restaurants.
+Host: Should dogs be allowed in stores, cafés and restaurants? Some Canadian cities are relaxing their rules. I'm joined by Elaine Chen, a café owner who welcomes dogs, and Marcus Reid, a public health inspector.
+Elaine: Since we started allowing dogs on our patio and inside our café, business has increased by about twenty percent. Dog owners love being able to bring their pets with them, and many come in after walking their dogs in the park.
+Marcus: I understand the appeal, but there are health and safety concerns. Food safety rules exist for a reason. Dogs can carry bacteria, and some may jump on tables or bark at other customers.
+Elaine: That's why we have clear rules. Dogs must be on a leash, stay on the floor, and be well-behaved. If a dog causes problems, we ask the owner to leave.
+Marcus: Another issue is allergies. Some customers have severe allergies to dogs, and others are afraid of them.
+Elaine: That's fair. That's why we have a dog-free section at the back of the café.
+Marcus: I think allowing dogs on patios is reasonable. Inside restaurants, especially near food preparation areas, I'm still not comfortable with it.
+Elaine: I agree that dogs should never be allowed in kitchens. But customers should be able to choose cafés that welcome dogs.
+#q How has business changed at Elaine's café? | It has increased by about twenty percent. | It has decreased. | It has stayed the same. | It has doubled.
+#q What health concern does Marcus mention? | Dogs can carry bacteria. | Dogs eat customers' food. | Dogs need water. | Dogs make floors slippery.
+#q! What rules does Elaine's café have for dogs? | Leashed, on the floor and well-behaved | Only small dogs allowed | Dogs must wear muzzles | Dogs must stay outside
+#q How does Elaine's café handle allergies? | It has a dog-free section. | It bans dogs on weekends. | It gives customers medicine. | It cleans every hour.
+#q Where does Marcus think dogs are reasonable? | On patios | In kitchens | In grocery stores | In hospitals
+#q What do both speakers agree on? | Dogs should never be allowed in kitchens. | Dogs should be banned everywhere. | Dogs should be allowed everywhere. | Owners should pay a fee.
+
+== R1
+#passage
+Dear Residents,
+The City of Lakewood is pleased to announce its new spring tree giveaway program. This year, we will be giving away two thousand free trees to residents to help increase the city's tree cover and reduce the effects of summer heat.
+Each household may receive up to two trees. Residents can choose from five types of trees: maple, oak, cherry, birch, and spruce. Trees are about one to two metres tall and come in a pot that is easy to carry.
+To reserve your trees, please register online starting April 1. Registration will close when all trees have been reserved, so we recommend registering early. After registering, you will receive an email with your pickup time.
+Trees can be picked up at City Hall on Saturday, May 3, or Sunday, May 4, between 9:00 a.m. and 3:00 p.m. Please bring your confirmation email and photo ID.
+Before planting, please check for underground utilities by calling 1-800-555-0110. This service is free and helps prevent damage to gas and electrical lines. Trees should be planted at least three metres away from buildings and five metres from power lines.
+City staff will be available at the pickup location to answer questions about planting and caring for your new trees.
+City of Lakewood, Parks Department
+#q What is the main purpose of the notice? | To announce a free tree giveaway | To ask residents to cut down trees | To announce new parks | To sell trees
+#q How many trees can each household receive? | Up to two | One | Up to five | As many as they want
+#q When does registration start? | April 1 | May 3 | March 1 | May 4
+#q What should residents bring to pick up their trees? | Their confirmation email and photo ID | A shovel | A tax receipt | Their library card
+#q Why should residents call before planting? | To check for underground utilities | To book a gardener | To get more trees | To confirm their address
+#q How far should trees be planted from power lines? | At least five metres | At least one metre | At least ten metres | At least three metres
+#resp
+Dear Parks Department,
+I'm very [7] about the tree giveaway program. I registered online yesterday and [8] two maple trees.
+However, I have a question. I'll be out of town on May 3 and 4 for a family event. Could my neighbour [9] the trees up for me? She could bring my confirmation email, but she would not have my photo ID.
+Also, my backyard is quite small, and I'm not sure if two maple trees would have enough [10] to grow. Would a smaller tree, like a cherry, be a better choice? If so, could I [11] my order?
+Thank you,
+Linda Kowalski
+#b 7 | excited | worried | bored | angry
+#b 8 | reserved | planted | cut | sold
+#b 9 | pick | give | throw | look
+#b 10 | space | water | sunlight | money
+#b 11 | change | cancel | repeat | forget
+
+== R2
+#diagram
+<div class="dg"><h3>Riverside Community Centre — Summer Camps</h3>
+<table><tr><th>Camp</th><th>Ages</th><th>Dates</th><th>Price/week</th></tr>
+<tr><td>Adventure Camp</td><td>6–9</td><td>July 7–Aug 15</td><td>$220</td></tr>
+<tr><td>Art &amp; Drama Camp</td><td>8–12</td><td>July 7–Aug 1</td><td>$240</td></tr>
+<tr><td>Sports Camp</td><td>10–14</td><td>July 14–Aug 22</td><td>$260</td></tr>
+<tr><td>Science Camp</td><td>9–13</td><td>July 21–Aug 8</td><td>$280</td></tr>
+</table><p>Camp hours: 9 a.m.–4 p.m. Extended care (8–9 a.m. and 4–6 p.m.): $50/week.<br>Siblings save 10%. Bring a lunch, water bottle, and sunscreen every day.</p></div>
+#email
+Hi Mark,
+I signed up the kids for summer camp! Sophie is 11, so she'll go to [1], which costs $240 a week.
+Leo is 7, so he'll go to Adventure Camp. Since they're siblings, we'll save [2] on the second camp.
+I work until 5:30, so I'll also pay for [3] care, which is $50 per week.
+I wanted Sophie to try Science Camp, but it costs [4] per week, which is a bit expensive.
+Remember, they need to bring a lunch, a water bottle, and [5] every day.
+Love,
+Jenna
+#b 1 | Art & Drama Camp | Sports Camp | Adventure Camp | Science Camp
+#b 2 | 10% | 20% | $50 | half
+#b 3 | extended | weekend | morning | overnight
+#b 4 | $280 | $260 | $220 | $240
+#b 5 | sunscreen | money | a phone | a hat
+#q Which camp is for children aged 10 to 14? | Sports Camp | Adventure Camp | Art & Drama Camp | Science Camp
+#q What time does the regular camp day end? | 4 p.m. | 6 p.m. | 3 p.m. | 5 p.m.
+#q Which camp runs the longest into August? | Sports Camp | Adventure Camp | Science Camp | Art & Drama Camp
+
+== R3
+#passage
+A. Volunteering is an important part of Canadian life. According to recent surveys, more than twelve million Canadians volunteer each year, giving their time to charities, community groups, schools, hospitals, and sports organizations.
+B. Volunteering benefits communities in many ways. Volunteers help provide services that might not otherwise exist, such as food banks, youth sports programs, and visits to isolated seniors. Without volunteers, many non-profit organizations would not be able to operate.
+C. Volunteering also benefits the volunteers themselves. Research shows that people who volunteer regularly often feel happier and less stressed. Volunteering can also help people build new skills, make friends, and gain experience that is useful for finding a job.
+D. For newcomers to Canada, volunteering can be especially valuable. It offers a chance to practise English or French, learn about Canadian workplace culture, and build a network of contacts. Many newcomers say volunteering helped them find their first job in Canada.
+#s More than twelve million Canadians volunteer each year. | A
+#s Volunteering can help newcomers practise English or French. | D
+#s People who volunteer often feel happier. | C
+#s Many non-profits could not operate without volunteers. | B
+#s Volunteers help with youth sports programs. | B
+#s Volunteering can help people gain job experience. | C
+#s Volunteers work in schools and hospitals. | A
+#s Newcomers can learn about workplace culture. | D
+#s Volunteers in Canada are usually paid a small salary. | E
+
+== R4
+#passage
+Why Are More Young Canadians Living with Their Parents?
+In recent years, the number of young adults living with their parents has increased significantly in Canada. According to census data, more than a third of Canadians aged twenty to thirty-four now live with at least one parent, compared to about a quarter in the early 2000s.
+The main reason is the high cost of housing. In cities like Toronto and Vancouver, average rent for a one-bedroom apartment can be more than two thousand five hundred dollars per month, which is difficult for many young people to afford, especially those with student loans.
+Other factors include longer periods of education and difficulty finding stable, well-paid jobs. Many young people now stay in school longer, and some work in contract or part-time positions.
+Living with parents can have benefits. Young adults can save money for a down payment on a home, pay off student debt, and enjoy family support. In some cultures, multi-generational living is also traditional and valued.
+However, some young adults say living at home can delay their independence and make it harder to start their own families. "It's important to have clear expectations," says family counsellor Dr. Sarah Lin. "Discuss responsibilities like chores, rent contributions, and privacy."
+#q How many Canadians aged 20 to 34 live with a parent? | More than a third | About a quarter | About half | About ten percent
+#q What is the main reason for this trend? | The high cost of housing | Parents need help | Young people prefer it | Universities require it
+#q What is one benefit of living with parents? | Saving for a down payment | Having more privacy | Living closer to work | Avoiding chores
+#q What challenge do some young adults mention? | It can delay their independence. | It is more expensive. | Their parents move often. | They cannot find jobs.
+#q What does Dr. Lin recommend? | Discussing clear expectations | Moving out quickly | Paying full rent | Avoiding family conflict
+#comment
+I'm twenty-seven, and I moved back in with my parents last year after finishing my master's degree. At first, I felt a little [6], because most of my friends live on their own. But I've been able to pay off almost half of my student [7], and I'm saving for a down payment. My parents and I agreed on some [8]: I pay a small amount of rent, cook dinner twice a week, and do my own laundry. It's not always easy, but having clear expectations has [9] a lot. I plan to [10] out in about two years.
+#b 6 | embarrassed | proud | excited | relaxed
+#b 7 | loans | grades | friends | bills
+#b 8 | rules | gifts | trips | jobs
+#b 9 | helped | hurt | stopped | changed
+#b 10 | move | stay | look | work
+
+== W1
+#title Problem with a New Phone
+#info You bought a new smartphone from an electronics store two weeks ago. Since then, the battery drains very quickly, and the phone sometimes turns off by itself.
+#task Write an email to the store's customer service department in about 150-200 words. Your email should do the following things:
+#point Give details about your purchase.
+#point Describe the problems with the phone.
+#point Explain what you want the store to do.
+#sample
+Dear Customer Service,
+I am writing about a smartphone I purchased from your store, TechWorld, at the Metrotown location on May 2. It is a Galaxy S25 in black, and I paid $1,150, including tax. I also bought a two-year protection plan. My receipt number is TW-882314.
+Unfortunately, I have had serious problems with the phone since the first week. The battery drains extremely quickly. Even when I am not using the phone, the battery goes from full to empty in about six hours. In addition, the phone often turns off by itself, sometimes during important phone calls. Yesterday, it turned off three times while I was talking to a client, which was very embarrassing.
+I have already tried restarting the phone and updating the software, as suggested on your website, but the problems have not improved.
+Since the phone is only two weeks old and still within your thirty-day return period, I would like to exchange it for a new one of the same model. If that is not possible, I would like a full refund. Please let me know when I can bring the phone to the store.
+Thank you for your help.
+Sincerely,
+Ahmed Hassan
+== W2
+#title Choosing a Neighbourhood Festival Theme
+#info Your neighbourhood is organizing its first summer festival. Residents are being asked to choose between two themes.
+#optA A multicultural food festival with food stalls from different countries.
+#optB A music and arts festival featuring local bands, artists, and craft vendors.
+#sample
+I would choose Option A, a multicultural food festival.
+My main reason is that our neighbourhood is very diverse, with families from many different countries. A food festival would be a wonderful way to celebrate this diversity. Residents could share traditional dishes from their cultures, and neighbours could learn about each other's backgrounds through food. Food has a special way of bringing people together and starting conversations.
+Second, a food festival would appeal to people of all ages and interests. Everyone enjoys eating, from young children to seniors. Families could spend the whole afternoon trying different dishes, and many people who might not be interested in music or art would still come.
+I understand that a music and arts festival would support local artists and create a fun, lively atmosphere. However, we could include some music and cultural performances, like traditional dances, at the food festival too. This way, the festival would have both food and entertainment. For these reasons, I believe a multicultural food festival is the best choice for our neighbourhood.
+
+== S1
+#text A friend of yours is moving to a city where it snows a lot in winter, and they have never experienced snow before. Give your friend some advice.
+#sample
+That's exciting! Winter can be fun if you're prepared. Here's my advice. First, buy a good winter coat that's warm and waterproof, and make sure it has a hood. Also, get winter boots with good grip, because sidewalks can be very icy. Second, dress in layers. Wear a thermal shirt, a sweater and your coat, so you can remove layers when you go inside. Don't forget a hat, gloves and a scarf. Third, if you drive, get winter tires. They make a huge difference on snow and ice. Keep a snow brush and a small shovel in your car. Fourth, walk carefully on icy sidewalks. Take small steps and don't rush. And finally, try to enjoy winter activities, like skating, skiing or building a snowman. If you stay active and go outside, the winter will feel shorter and more enjoyable.
+== S2
+#text Talk about a time when you tried something you were afraid of. Describe what happened and how you felt.
+#sample
+A few years ago, I went zip-lining for the first time, even though I'm afraid of heights. My friends had planned a trip to Whistler, and they wanted to try a zip-line tour over a forest. I didn't want to be the only one who stayed behind, so I agreed to go. When we got to the first platform, I looked down and saw how high we were, about fifty metres above the trees. My legs were shaking, and my heart was beating really fast. The guide was very kind. He checked my harness twice and told me to look at the mountains, not down. When I finally jumped off, I screamed at first, but after a few seconds, I started to enjoy it. The view was amazing. By the end of the tour, I had done eight zip-lines, and I felt so proud of myself. It taught me that sometimes facing your fears can lead to great experiences.
+== S3
+#scene bg=street
+🚌 50 50 70
+🧑‍🦯 20 60 40
+🐕‍🦺 30 70 30
+👩 76 60 40
+🚏 80 36 30
+#sample
+This picture shows a street with a bus stop. In the middle, there's a large city bus that has stopped. On the left side, there's a person who seems to be visually impaired, because they're walking with a guide dog. On the right side, there's a woman standing near the bus stop. It looks like the person with the guide dog is about to get on the bus. Maybe the woman is going to help them, or perhaps the bus driver will lower the steps to make it easier. Overall, this picture shows how public transit can be accessible for everyone. I think the person will get on the bus safely with their dog, and the bus will continue on its route.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=beach
+🏐 50 30 24
+👨 30 56 40
+👩 70 56 40
+🌊 80 76 40
+🥪 50 80 24
+#sample
+In this picture, two people are playing beach volleyball, and the ball is high in the air. At the bottom of the picture, there's a sandwich lying on a towel, probably their lunch. On the right side, I can see waves coming toward the beach. I think the man will jump to hit the ball, but he might miss it, and the ball will land right on their picnic, maybe on the sandwich. Or the woman might run backward to catch the ball and step on their lunch by accident. They'll probably laugh about it, although they might be a little disappointed that their sandwich is ruined. Then they'll probably move their towel and food farther away from where they're playing, and maybe go to a nearby café to buy something else to eat.
+== S5
+#scenario Your community centre is choosing a new weekly class for teenagers. Two options have been suggested. Choose the one you prefer.
+#a Cooking Class | Teens learn to cook simple, healthy meals on a budget.
+#b Driving Theory Class | Teens prepare for the written driver's licence test.
+#persuade Another committee member prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a driving theory class would be popular, but I believe a cooking class would be more valuable for our teenagers. First, cooking is a life skill that everyone needs, every single day. Many teenagers don't know how to make even a simple meal, so when they move out for university or work, they often depend on fast food, which is expensive and unhealthy. A cooking class would teach them how to plan meals, shop on a budget and eat well. Second, driving theory can easily be learned at home, because the official driver's handbook and practice tests are free online. Cooking, on the other hand, requires hands-on practice and a proper kitchen, which our community centre has. Third, a cooking class is social and fun. Teens can work in teams, share meals together and even learn recipes from different cultures.
+== S6
+#situation Your elderly neighbour has asked you to help with grocery shopping every week. You are happy to help, but recently your work schedule has become very busy.
+#a Talk to your neighbour about the situation.
+#b Talk to your neighbour's daughter, who lives in another city.
+#sample
+Hi, Mr. Thompson, how are you today? I wanted to talk to you about our weekly grocery trips. First, I really enjoy helping you, and I'll still be happy to help when I can. But my work schedule has changed recently, and I'm now working on Saturdays, which is when we usually go shopping. So it's going to be difficult for me to take you every week. I've been thinking about some other options. Many grocery stores now offer online ordering with home delivery, and I'd be happy to help you set it up on your tablet. I could also help you on Sunday evenings or every second week. The community centre also has a volunteer program that helps seniors with shopping. Would you like me to call them for you? I want to make sure you still get everything you need.
+== S7
+#q Some people think that it is important to save money for the future. Others think it is better to spend money and enjoy life now. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's important to find a balance, but saving for the future should be a priority. My first reason is that life is unpredictable. People can lose their jobs, get sick or face unexpected expenses, like car repairs or medical bills. Having savings provides a safety net and reduces stress. Second, saving early allows money to grow over time through interest and investments. If you start saving in your twenties, you'll have much more for retirement than if you start in your forties. Third, savings give you freedom, for example, to change careers, start a business or travel later in life. However, I also believe that we shouldn't save every dollar. It's important to enjoy life now, such as spending time with friends, taking vacations and enjoying hobbies. So I think the best approach is to save a fixed percentage of income each month and enjoy the rest.
+== S8
+#text Your friend wants a good chair for their balcony. You found the chair below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🪑 46 50 80
+🌻 78 40 26
+#sample
+Hi, I'm at the garden store, and I found a chair that would be perfect for your balcony. It's a folding lounge chair made of teak wood, which is a hardwood that resists rain and sun, so you can leave it outside all summer. It has a natural light brown colour, and it comes with a thick, dark green cushion that's water-resistant and easy to clean. The backrest can be adjusted to four different positions, from sitting up straight to almost lying down, so you could read or even take a nap. There's also a small side tray that folds out, where you could put a drink or your phone. The best part is that it folds completely flat, so you can store it easily in winter. It's not too heavy, about eight kilograms. It costs one hundred and seventy-five dollars, and the cushion is included. What do you think?
