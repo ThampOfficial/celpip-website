@@ -129,9 +129,9 @@
         tot += items[P.k].length; got += g;
         rows += `<tr><td>${P.name}</td><td>${g} / ${items[P.k].length}</td><td><button class="btn ghost sm" data-rv="${i}">Review answers</button></td></tr>`;
       });
-      if (!saved) { saved = true; save({ module: 'reading', score: got, total: tot, level: scoreBand(got, tot), detail: { answers: ans } }); }
+      if (!saved) { saved = true; save({ module: 'reading', score: got, total: tot, level: scoreBand(got, tot, 'reading'), detail: { answers: ans } }); }
       const b = body(`<div class="center"><div class="card"><h2>Reading results</h2><div class="big">${got} / ${tot}</div>
-        <div class="muted">Estimated CELPIP level: <b>${scoreBand(got, tot)}</b> <small>(estimate based on your raw score, not an official conversion)</small></div>
+        <div class="muted">Estimated CELPIP level: <b>${scoreBand(got, tot, 'reading')}</b> <small>(estimate based on Paragon's approximate chart, not an official result)</small></div>
         <table class="tbl"><tr><th>Part</th><th>Score</th><th></th></tr>${rows}</table></div></div>`);
       $$('[data-rv]', b).forEach((x) => (x.onclick = () => review(+x.dataset.rv)));
       setNext('Done', () => exit(true)); setBack(null);
@@ -246,10 +246,10 @@
         rows += `<tr><td>${x.P.n}.${x.n}</td><td>${esc(x.q.q)}</td><td>${ans[x.key] !== undefined ? esc(x.q.opts[ans[x.key]]) : '—'}</td><td>${ok ? '<span class="pill ok">Correct</span>' : `<span class="pill bad">Wrong</span> ${esc(x.q.opts[x.q.ans])}`}</td></tr>`;
       });
       const tot = allQ.length;
-      if (!saved) { saved = true; save({ module: 'listening', score: got, total: tot, level: scoreBand(got, tot), detail: { answers: ans } }); }
+      if (!saved) { saved = true; save({ module: 'listening', score: got, total: tot, level: scoreBand(got, tot, 'listening'), detail: { answers: ans } }); }
       const transcript = (L.parts || []).map((P) => `<h4>Part ${P.n}</h4>` + P.sections.map((S, i) => (P.sections.length > 1 ? `<p class="muted">Section ${i + 1}</p>` : '') + S.lines.map((l) => `<p><b>${esc(l[0])}:</b> ${esc(l[1])}</p>`).join('')).join('')).join('');
       body(`<div class="pane single"><h2>Listening results</h2><div class="big">${got} / ${tot}</div>
-        <div class="muted">Estimated CELPIP level: <b>${scoreBand(got, tot)}</b> <small>(estimate)</small></div>
+        <div class="muted">Estimated CELPIP level: <b>${scoreBand(got, tot, 'listening')}</b> <small>(estimate based on Paragon's approximate chart, not an official result)</small></div>
         <div class="tblwrap"><table class="tbl"><tr><th>#</th><th>Question</th><th>Your answer</th><th>Result</th></tr>${rows}</table></div>
         <details class="tscript"><summary>Show transcript</summary>${transcript}</details></div>`);
       setNext('Done', () => exit(true));

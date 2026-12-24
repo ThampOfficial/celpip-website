@@ -1,0 +1,7 @@
+# Search engines and AI assistants may read every public page.
+# Note: crawlers only read robots.txt at the root of a domain. While this site lives at
+# thampofficial.github.io/celpip-website/, this file starts working once the site has its own domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://thampofficial.github.io/celpip-website/sitemap.xml

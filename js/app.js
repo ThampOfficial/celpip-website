@@ -5,7 +5,7 @@
   const S = window.Supa;
   const state = { tests: null, attempts: [], status: null, aiLevels: {} };
   const MODS = [['listening', 'Listening'], ['reading', 'Reading'], ['writing', 'Writing'], ['speaking', 'Speaking']];
-  const views = ['auth', 'home', 'test', 'page'];
+  const views = ['landing', 'auth', 'home', 'test', 'page'];
   function view(v) { views.forEach((x) => $('#' + x).classList.toggle('hidden', x !== v)); document.body.dataset.view = v; }
 
   // ---------- data ----------
@@ -230,6 +230,7 @@
     view('page'); $('#page').innerHTML = header() + `<main class="wrap narrow"><h1>Something went wrong</h1><p>${esc(e && e.message)}</p><p><a href="#/">Back to tests</a></p></main>`; bindHeader($('#page'));
   }
 
+  const LANDING_TITLE = document.title;
   // ---------- router ----------
   async function route() {
     if (!S.configured()) { view('page'); $('#page').innerHTML = '<main class="wrap narrow"><h1>Setup needed</h1><p>Add your Supabase URL and anon key to <code>js/config.js</code>. See SETUP.md.</p></main>'; return; }
@@ -237,7 +238,9 @@
     const parts = path.split('/').filter(Boolean);
     window.Speech && window.Speech.cancel();
     if (['login', 'signup', 'forgot'].includes(parts[0])) { if (S.session) { location.hash = '#/'; return; } return authView(parts[0]); }
-    if (!S.session) { return authView('login'); }
+    document.documentElement.classList.remove('has-session');
+    // Signed-out visitors on the home URL see the public landing page (static HTML in index.html).
+    if (!S.session) { if (!parts.length) { view('landing'); document.title = LANDING_TITLE; return; } return authView('login'); }
     if (parts[0] === 'reset') return authView('reset');
     if (parts[0] === 'test') return runTest(parts[1], parts[2]);
     if (parts[0] === 'pricing') return pricing();

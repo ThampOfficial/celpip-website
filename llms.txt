@@ -1,0 +1,30 @@
+# CELPIP Mock
+
+> Free, full-length CELPIP-General practice tests in the browser: 50 complete tests covering Listening, Reading, Writing and Speaking,
+> with real timing, recorded Listening audio and instant estimated levels for Listening and Reading.
+> Optional paid AI feedback for Writing and Speaking. Independent; not affiliated with Paragon Testing Enterprises.
+
+## Key facts
+- Practice tests: 50 full CELPIP-General practice tests, free with an account (email and password).
+- Each test: Listening 6 parts (38 questions), Reading 4 parts (38 questions), Writing 2 tasks, Speaking 8 tasks.
+- Listening and Reading are scored instantly; the level shown is an estimate based on Paragon's published approximate raw-score charts.
+- AI feedback on Writing and Speaking: $4.99 CAD for 10 scorings (credits do not expire), or $9.99 CAD per month (fair use: up to 200 scorings per 30 days). A failed scoring does not use a credit.
+- Refunds: unused credits can be refunded within 14 days of purchase. Monthly plans can be cancelled any time and stay active until the end of the paid month.
+- Language: the practice tests are in English (like the real test). Guides are available in English and Thai.
+- Made by Thamp in Vancouver, British Columbia, Canada. Contact: thamp.official@hotmail.com
+
+## Pages
+- [Free CELPIP Practice Tests: 50 Full Mock Tests | CELPIP Mock](https://thampofficial.github.io/celpip-website/): Take 50 full CELPIP-General practice tests free: real timing, recorded Listening audio and instant Listening and Reading levels. Made in Vancouver.
+- [50 free CELPIP-General practice tests](https://thampofficial.github.io/celpip-website/practice-tests/): The full list of 50 free CELPIP-General practice tests: every test has Listening, Reading, Writing and Speaking. See the topics, then start free.
+- [CELPIP test format: the four sections explained](https://thampofficial.github.io/celpip-website/celpip-guide/): How the CELPIP-General test works: the four sections, number of questions, time limits, how it is scored, and how to prepare. With links to free practice.
+- [CELPIP Listening: the 6 parts, tips and a free practice question](https://thampofficial.github.io/celpip-website/celpip-listening/): The CELPIP Listening test has 6 parts and 38 questions, and each recording plays once. Learn every part, then try a free practice conversation with audio.
+- [CELPIP Reading: the 4 parts, timing and a free practice passage](https://thampofficial.github.io/celpip-website/celpip-reading/): CELPIP Reading has 4 parts and 38 questions, each part with its own timer. Learn what each part asks, how to pace it, and try a free practice passage.
+- [CELPIP Writing: email and survey tasks, with sample answers](https://thampofficial.github.io/celpip-website/celpip-writing/): CELPIP Writing has two tasks: an email in 27 minutes and a survey response in 26 minutes, about 150-200 words each. Structures, a time plan and sample answers.
+- [CELPIP Speaking: all 8 tasks with timing and sample answers](https://thampofficial.github.io/celpip-website/celpip-speaking/): CELPIP Speaking has 8 tasks in about 15 minutes, each with 30-60 seconds to prepare and 60-90 seconds to speak. See every task, tips and sample answers.
+- [CELPIP scores and CLB levels: what you need and how scoring works](https://thampofficial.github.io/celpip-website/celpip-scores/): How CELPIP scores work: levels M to 12, how they match CLB levels, the CLB you need for Express Entry and citizenship, and approximate raw-score charts.
+- [Pricing](https://thampofficial.github.io/celpip-website/pricing/): All CELPIP practice tests are free. AI feedback on Writing and Speaking costs $4.99 CAD for 10 scorings or $9.99 CAD a month. Credits never expire.
+- [About CELPIP Mock](https://thampofficial.github.io/celpip-website/about/): CELPIP Mock is made by Thamp, a CELPIP test-taker in Vancouver. How the practice tests are written, how scores are estimated, and how to get in touch.
+- [Privacy policy](https://thampofficial.github.io/celpip-website/privacy/): What personal information CELPIP Mock collects, why, which service providers process it, how long it is kept, and how to see or delete your data.
+- [Terms of use and refund policy](https://thampofficial.github.io/celpip-website/terms/): The rules for using CELPIP Mock: free practice tests, paid AI feedback credits and the monthly plan, refunds within 14 days, and what the scores mean.
+- [ข้อสอบ CELPIP ฟรี 50 ชุด ฝึกทำเหมือนสอบจริง | CELPIP Mock](https://thampofficial.github.io/celpip-website/th/): ฝึกทำข้อสอบ CELPIP-General ฟรี 50 ชุดเต็ม ครบ 4 ทักษะ จับเวลาเหมือนจริง มีไฟล์เสียง Listening ตรวจ Listening และ Reading ให้ทันที
+- [CELPIP คืออะไร สอบอะไรบ้าง ต้องได้คะแนนเท่าไหร่ และเตรียมตัวยังไง](https://thampofficial.github.io/celpip-website/th/celpip-guide/): คู่มือ CELPIP ภาษาไทย: ข้อสอบมี 4 ส่วน แต่ละส่วนกี่ข้อ ใช้เวลาเท่าไหร่ คะแนนเทียบ CLB ต้องได้เท่าไหร่สำหรับ Express Entry และสัญชาติ พร้อมวิธีเตรียมตัว

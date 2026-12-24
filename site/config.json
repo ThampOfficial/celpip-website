@@ -1,0 +1,15 @@
+{
+  "base": "https://thampofficial.github.io/celpip-website/",
+  "brand": "CELPIP Mock",
+  "owner": "Thamp",
+  "city": "Vancouver, British Columbia, Canada",
+  "email": "thamp.official@hotmail.com",
+  "live_tests": 50,
+  "price_credits": "$4.99",
+  "credits_count": 10,
+  "price_sub": "$9.99",
+  "cap": 200,
+  "currency": "CAD",
+  "published": "2026-12-24",
+  "updated": "2026-12-24"
+}

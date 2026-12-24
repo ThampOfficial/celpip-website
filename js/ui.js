@@ -49,10 +49,16 @@
   const fmtDate = (d) => { const x = new Date(d); return x.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) + ' ' + x.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }); };
   const money = (cents, cur = 'cad') => (cents / 100).toLocaleString(undefined, { style: 'currency', currency: (cur || 'cad').toUpperCase() });
 
-  // Rough CELPIP level from a raw score (unofficial estimate).
-  function scoreBand(raw, total) {
-    const p = total ? raw / total : 0;
-    for (const [th, lv] of [[0.89, '10–12'], [0.82, '9'], [0.72, '8'], [0.6, '7'], [0.47, '6'], [0.33, '5'], [0.2, '4'], [0, 'M–3']]) if (p >= th) return lv;
+  // Estimated CELPIP level from a raw score out of 38 (unofficial). Cut-offs follow Paragon's published
+  // approximate charts (Listening/Reading Pro study packs). Their ranges overlap by a point or two, so each
+  // cut-off sits in the middle of the overlap. Scores on other totals are scaled to 38 first.
+  const BANDS = {
+    listening: [[35, '10–12'], [33, '9'], [31, '8'], [28, '7'], [23, '6'], [18, '5'], [12, '4'], [7, '3'], [0, 'M']],
+    reading: [[33, '10–12'], [31, '9'], [28, '8'], [25, '7'], [20, '6'], [16, '5'], [11, '4'], [8, '3'], [0, 'M']],
+  };
+  function scoreBand(raw, total, mod) {
+    const r = total ? Math.round((raw / total) * 38) : 0;
+    for (const [th, lv] of BANDS[mod] || BANDS.reading) if (r >= th) return lv;
   }
 
   // Emoji scene used for Speaking tasks 3, 4 and 8.

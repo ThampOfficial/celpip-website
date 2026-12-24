@@ -91,11 +91,15 @@ async def main():
         pg.on('pageerror', lambda e: errs.append(str(e) + ' @ ' + (e.stack or '').split(chr(10))[1:3].__str__() + ' url=' + pg.url))
         pg.on('console', lambda m: m.type == 'error' and 'Failed to load resource' not in m.text and errs.append(m.text))
 
-        # 1. not signed in → login page; sign up → 10 tests
-        await pg.goto(BASE + '/'); await pg.wait_for_selector('#af')
-        check(await pg.locator('text=Sign in').count() > 0, 'visitors must sign in first')
+        # 1. not signed in → public landing page (no app data); sign up → all tests
+        await pg.goto(BASE + '/'); await pg.wait_for_selector('#landing h1')
+        check(await pg.locator('#landing h1').is_visible() and not await pg.locator('#auth').is_visible() and await pg.locator('.set').count() == 0,
+              'visitors see the public landing page, not the tests')
+        await pg.click('#landing .hero a[href="#/login"]'); await pg.wait_for_selector('#af')
+        check(not await pg.locator('#landing').is_visible(), 'Sign in opens the login form and hides the landing page')
         await signup(pg, 'alice@test.com')
         n = await pg.locator('.set').count(); check(n == TOTAL, f'home lists {TOTAL} tests (got {n})')
+        check(not await pg.locator('#landing').is_visible(), 'signed-in users do not see the landing page')
         await pg.screenshot(path=str(SHOTS / 'e2e_home.png'))
 
         # 2. full 4-section run of test 1
