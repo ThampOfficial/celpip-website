@@ -1,0 +1,1263 @@
+{
+ "id": "t67",
+ "title": "Practice Test 67",
+ "speakers": {
+  "Narrator": "N",
+  "Photographer": "M",
+  "Yuki": "F",
+  "Carlos": "M",
+  "Fatima": "F",
+  "Instructor": "M",
+  "Reporter": "F",
+  "Mia": "F",
+  "Jordan": "M",
+  "Priya": "F",
+  "Host": "F",
+  "Helen": "F",
+  "Raj": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and a photographer.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Photographer",
+        "Hi, thanks for calling Bright Light Studio. How can I help?"
+       ],
+       [
+        "Yuki",
+        "Hi. I'm planning a family photo session. It's my parents' thirtieth wedding anniversary, and we'd like a nice portrait of the whole family."
+       ],
+       [
+        "Photographer",
+        "Congratulations to them! How many people will be in the photo?"
+       ],
+       [
+        "Yuki",
+        "Nine, including my two nephews, who are four and six years old."
+       ],
+       [
+        "Photographer",
+        "Got it. For larger groups with young kids, I'd recommend an outdoor session. Children are usually more relaxed outside, and there's more space."
+       ],
+       [
+        "Yuki",
+        "That sounds good. Where would you suggest?"
+       ],
+       [
+        "Photographer",
+        "Queen Elizabeth Park is beautiful, especially in early October when the leaves are changing colour."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is the woman booking a photo session?",
+        "opts": [
+         "For a graduation",
+         "For a new baby",
+         "For her parents' anniversary",
+         "For her wedding"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many people will be in the photo?",
+        "opts": [
+         "Six",
+         "Four",
+         "Nine",
+         "Thirty"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does the photographer recommend an outdoor session?",
+        "opts": [
+         "The studio is closed.",
+         "The light is better indoors.",
+         "It is cheaper.",
+         "Children are more relaxed outside and there's more space."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Yuki",
+        "How long does a session take?"
+       ],
+       [
+        "Photographer",
+        "About one hour. I'd suggest booking it in the late afternoon, around an hour before sunset. The light is soft and warm, which makes everyone look great."
+       ],
+       [
+        "Yuki",
+        "And how much does it cost?"
+       ],
+       [
+        "Photographer",
+        "The outdoor family package is four hundred and fifty dollars. That includes thirty edited digital photos and one large printed portrait."
+       ],
+       [
+        "Yuki",
+        "That's reasonable. Can we get extra prints?"
+       ],
+       [
+        "Photographer",
+        "Yes, additional prints start at twenty-five dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When does the photographer suggest booking the session?",
+        "opts": [
+         "After dark",
+         "Early in the morning",
+         "At noon",
+         "About an hour before sunset"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does the package include?",
+        "opts": [
+         "Thirty edited photos and one large print",
+         "A video",
+         "Frames for every photo",
+         "Fifty photos"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much do additional prints cost?",
+        "opts": [
+         "Ten dollars each",
+         "Starting at twenty-five dollars",
+         "They are free.",
+         "Fifty dollars each"
+        ],
+        "ans": 1
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Photographer",
+        "One tip: ask everyone to wear coordinating colours, but not identical outfits. Soft blues, greys, and creams work well with autumn leaves."
+       ],
+       [
+        "Yuki",
+        "Great idea. My mom will love planning that."
+       ],
+       [
+        "Photographer",
+        "I'll send you a booking link and a deposit form. The deposit is one hundred dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What clothing advice does the photographer give?",
+        "opts": [
+         "Wear formal suits",
+         "Wear bright red",
+         "Wear coordinating colours, not identical outfits",
+         "Wear all white"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much is the deposit?",
+        "opts": [
+         "Fifty dollars",
+         "Four hundred and fifty dollars",
+         "One hundred dollars",
+         "Twenty-five dollars"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Carlos",
+        "Fatima, I heard you're taking parental leave next month. Congratulations!"
+       ],
+       [
+        "Fatima",
+        "Thanks, Carlos. I'm excited, but I'm also worried about my projects. I'll be away for a whole year."
+       ],
+       [
+        "Carlos",
+        "Have you decided who will take over?"
+       ],
+       [
+        "Fatima",
+        "My manager wants you to take over the website redesign. Would that be okay?"
+       ],
+       [
+        "Carlos",
+        "Sure. I'd be happy to. But I'll need a good handover."
+       ],
+       [
+        "Fatima",
+        "Of course. I'm writing a document with everything: deadlines, contacts, passwords, and the budget. I'll share it next week."
+       ],
+       [
+        "Carlos",
+        "Could we also schedule a meeting with the design agency, so they can meet me before you leave?"
+       ],
+       [
+        "Fatima",
+        "Great idea. I'll set that up for the week after next."
+       ],
+       [
+        "Carlos",
+        "And will you be checking email while you're away?"
+       ],
+       [
+        "Fatima",
+        "No, I'd like to fully disconnect. But my manager has my personal number for real emergencies."
+       ],
+       [
+        "Carlos",
+        "Fair enough. Enjoy every moment with your baby."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why is Fatima taking leave?",
+        "opts": [
+         "She is having a baby.",
+         "She is travelling.",
+         "She is going back to school.",
+         "She is sick."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long will Fatima be away?",
+        "opts": [
+         "Three months",
+         "A whole year",
+         "Six months",
+         "Two weeks"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Carlos take over?",
+        "opts": [
+         "The website redesign",
+         "The hiring process",
+         "The budget planning",
+         "Customer service"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Fatima share next week?",
+        "opts": [
+         "A new schedule",
+         "Her personal phone number",
+         "Her passwords by email",
+         "A handover document"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Will Fatima check email while she is away?",
+        "opts": [
+         "Once a month.",
+         "Yes, every day.",
+         "Only on weekends.",
+         "No, she wants to fully disconnect."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear an instructor speaking at the beginning of a winter driving course.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Instructor",
+        "Good morning, everyone. Welcome to Winter Driving Safety. I'm Mike, and I've been teaching driving for twenty years. Today's course has two parts: a one-hour classroom session, and then practice on our closed track, which is covered in ice."
+       ],
+       [
+        "Instructor",
+        "Let's start with the most important tip. Install winter tires. In British Columbia, they're required on many highways from October first to April thirtieth. Winter tires use a special rubber that stays soft in the cold, so they grip the road much better than all-season tires."
+       ],
+       [
+        "Instructor",
+        "Second, slow down and leave more space. On icy roads, it can take up to ten times longer to stop. I recommend leaving at least six seconds between you and the car in front."
+       ],
+       [
+        "Instructor",
+        "If your car starts to skid, don't slam on the brakes. Take your foot off the gas and steer gently in the direction you want to go."
+       ],
+       [
+        "Instructor",
+        "Always keep an emergency kit in your car, including a blanket, a flashlight, a small shovel, and some snacks."
+       ],
+       [
+        "Instructor",
+        "On the track, you'll practise braking on ice and recovering from a skid. Don't worry. Our cars are equipped with extra safety features, and I'll be in the passenger seat."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What are the two parts of the course?",
+        "opts": [
+         "A written test and a road test",
+         "A video and a quiz",
+         "A classroom session and practice on an icy track",
+         "Two classroom sessions"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why do winter tires grip better?",
+        "opts": [
+         "The rubber stays soft in the cold.",
+         "They are larger.",
+         "They have metal studs.",
+         "They are filled with special air."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much longer can it take to stop on ice?",
+        "opts": [
+         "It is the same.",
+         "Three times longer",
+         "Twice as long",
+         "Up to ten times longer"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much space does the instructor recommend leaving?",
+        "opts": [
+         "At least two seconds",
+         "At least six seconds",
+         "At least one car length",
+         "At least ten metres"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should drivers do if the car starts to skid?",
+        "opts": [
+         "Speed up",
+         "Slam on the brakes",
+         "Turn the wheel quickly",
+         "Take their foot off the gas and steer gently"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What should an emergency kit include?",
+        "opts": [
+         "A blanket, flashlight, shovel, and snacks",
+         "Jumper cables only",
+         "A spare key",
+         "Extra tires"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A university in Ontario has launched a new program that allows students to pay part of their tuition by volunteering in the community."
+       ],
+       [
+        "Reporter",
+        "Under the program at Trent University, students can earn up to one thousand dollars per year in tuition credits by completing one hundred hours of volunteer work with approved local organizations, such as food banks, seniors' homes, and environmental groups."
+       ],
+       [
+        "Reporter",
+        "University officials say the program is designed to help students facing rising costs while also strengthening ties with the community. Nearly four hundred students signed up in the first month."
+       ],
+       [
+        "Reporter",
+        "Local organizations say they are grateful for the extra help. One seniors' home director said students have started a weekly games night that residents love."
+       ],
+       [
+        "Reporter",
+        "Some critics argue that the credit is too small to make a big difference, since annual tuition at the university is more than seven thousand dollars. The university says it hopes to increase the amount in future years."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the new program allow students to do?",
+        "opts": [
+         "Study for free",
+         "Take online courses",
+         "Work on campus",
+         "Pay part of their tuition by volunteering"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much can students earn in tuition credits per year?",
+        "opts": [
+         "Up to one thousand dollars",
+         "Up to one hundred dollars",
+         "Up to seven thousand dollars",
+         "Up to four hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many hours of volunteer work are required?",
+        "opts": [
+         "Four hundred hours",
+         "Fifty hours",
+         "Ten hours",
+         "One hundred hours"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What did students start at a seniors' home?",
+        "opts": [
+         "A garden",
+         "A weekly games night",
+         "A music class",
+         "A reading club"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do critics say about the program?",
+        "opts": [
+         "Students don't want to volunteer.",
+         "It takes too much time.",
+         "It is unfair to local workers.",
+         "The credit is too small to make a big difference."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a camping trip.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Mia",
+        "So, are we still going camping at Golden Ears Park next month?"
+       ],
+       [
+        "Jordan",
+        "Yes! I checked, and the reservations open next Monday at seven a.m. The popular sites sell out in minutes."
+       ],
+       [
+        "Priya",
+        "Wow. Should we all try to book at the same time to increase our chances?"
+       ],
+       [
+        "Jordan",
+        "Good idea. Whoever gets a site first, the others stop trying."
+       ],
+       [
+        "Mia",
+        "Which site should we try for? I'd love one near the lake."
+       ],
+       [
+        "Priya",
+        "The lakeside sites are beautiful, but they're also the busiest and noisiest. What about the walk-in sites in the forest? They're quieter."
+       ],
+       [
+        "Jordan",
+        "Walk-in sites mean we'd have to carry everything about two hundred metres from the parking lot."
+       ],
+       [
+        "Mia",
+        "That's not too bad if we pack light. And it would feel more like real camping."
+       ],
+       [
+        "Priya",
+        "Exactly. Now, what about food? Should we each cook one meal?"
+       ],
+       [
+        "Jordan",
+        "Sure. I'll do breakfast, since I have a camping stove."
+       ],
+       [
+        "Mia",
+        "I'll make dinner on the first night. Maybe chili. And Priya, could you bring snacks and drinks?"
+       ],
+       [
+        "Priya",
+        "Sure. Also, remember there's a fire ban if it's very dry, so we shouldn't plan on a campfire."
+       ],
+       [
+        "Jordan",
+        "Good point. I'll check the fire status the day before."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When do reservations open?",
+        "opts": [
+         "Next Monday at seven a.m.",
+         "Next month",
+         "Tomorrow at noon",
+         "This evening"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why should they all try to book at the same time?",
+        "opts": [
+         "To book several sites",
+         "To increase their chances",
+         "To get a discount",
+         "Because it's required"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why does Priya prefer the walk-in sites?",
+        "opts": [
+         "They are closer to the lake.",
+         "They are cheaper.",
+         "They have electricity.",
+         "They are quieter."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How far would they need to carry their things?",
+        "opts": [
+         "About two kilometres",
+         "About fifty metres",
+         "About five hundred metres",
+         "About two hundred metres"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Jordan cook?",
+        "opts": [
+         "Breakfast",
+         "Lunch",
+         "Dessert",
+         "Dinner"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Mia make on the first night?",
+        "opts": [
+         "Chili",
+         "Hamburgers",
+         "Pasta",
+         "Soup"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why shouldn't they plan on a campfire?",
+        "opts": [
+         "There may be a fire ban.",
+         "It's too hot.",
+         "They don't have wood.",
+         "Campfires aren't allowed in walk-in sites."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Jordan check the day before?",
+        "opts": [
+         "The road conditions",
+         "Their reservation",
+         "The weather",
+         "The fire status"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether museums should be free.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some countries, like the United Kingdom, offer free entry to national museums. Should Canada do the same? I'm joined by Helen Martin, a museum director, and Raj Singh, an economist."
+       ],
+       [
+        "Helen",
+        "I strongly believe museums should be free or at least very affordable. Museums are public treasures that tell the story of our country. When the UK made national museums free, the number of visitors increased by more than fifty percent, and many of those new visitors were families with lower incomes."
+       ],
+       [
+        "Raj",
+        "That's impressive, but someone still has to pay for the museums. If tickets are free, the money must come from taxes, and that means less money for other services like health care or schools."
+       ],
+       [
+        "Helen",
+        "That's true, but the cost is quite small compared to the overall budget. And museums bring economic benefits. They attract tourists, who spend money in hotels, restaurants, and shops nearby."
+       ],
+       [
+        "Raj",
+        "Tourists can afford to pay, though. Maybe a better approach is free entry for residents and a fee for tourists."
+       ],
+       [
+        "Helen",
+        "That's an option, but it can be complicated to check who is a resident. Another option is to offer free evenings once a week, which many Canadian museums already do."
+       ],
+       [
+        "Raj",
+        "I think free evenings are a good compromise. They make museums accessible without losing too much revenue."
+       ],
+       [
+        "Helen",
+        "I agree they help, but evenings aren't always convenient for families with young children."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened when the UK made national museums free?",
+        "opts": [
+         "The number of visitors increased by more than fifty percent.",
+         "Museums lost all their funding.",
+         "Museums closed earlier.",
+         "Fewer tourists visited."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What concern does Raj have?",
+        "opts": [
+         "People would damage exhibits.",
+         "Museums would lose staff.",
+         "Museums would be too crowded.",
+         "The money would come from taxes."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What economic benefit does Helen mention?",
+        "opts": [
+         "Museums attract tourists who spend money nearby.",
+         "Museums sell expensive souvenirs.",
+         "Museums reduce taxes.",
+         "Museums create factory jobs."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Raj suggest?",
+        "opts": [
+         "Closing some museums",
+         "Free entry only for children",
+         "Higher prices for everyone",
+         "Free entry for residents and a fee for tourists"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What do many Canadian museums already offer?",
+        "opts": [
+         "Discounts for tourists",
+         "Free entry every day",
+         "Free evenings once a week",
+         "Free parking"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is Helen's concern about free evenings?",
+        "opts": [
+         "They are too crowded.",
+         "Staff don't want to work.",
+         "They cost too much.",
+         "They aren't convenient for families with young children."
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Customer,",
+    "Thank you for choosing Pacific Air. We are writing to inform you that your flight PA 702 from Vancouver to Montreal, scheduled for Friday, November 14, has been cancelled due to a mechanical issue with the aircraft.",
+    "We have automatically rebooked you on flight PA 706, which departs Vancouver at 3:15 p.m. on the same day and arrives in Montreal at 10:58 p.m. local time. Your seat and baggage allowance remain the same. If you checked in online for your original flight, you will need to check in again for your new flight.",
+    "If the new flight does not suit your plans, you may choose to change to another Pacific Air flight within seven days at no extra cost, or request a full refund to your original form of payment.",
+    "Because this cancellation was within our control, you may also be eligible for compensation of up to $400 under Canada's air passenger protection rules. To request compensation, please complete the online form on our website within one year of your travel date.",
+    "If your new arrival time causes you to need a hotel room or meals, please keep your receipts. Reasonable expenses may be reimbursed.",
+    "We sincerely apologize for the inconvenience.",
+    "Pacific Air Customer Relations"
+   ],
+   "resp": [
+    "Dear Pacific Air Customer Relations,",
+    "I received your message about the cancellation of my flight PA 702. Unfortunately, the new arrival time [7] work for me.",
+    "I'm travelling to Montreal for a job interview at 9:00 a.m. on Saturday morning. If I arrive at almost 11:00 p.m., I'll be very [8] for the interview. Could you please change my flight to Thursday evening instead? I'm [9] to pay for one extra night in a hotel myself.",
+    "Also, I would like to request compensation for the [10]. Could you please confirm that the form on your website is the correct way to [11]?",
+    "Thank you,",
+    "Grace Okafor"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To request a payment",
+      "To advertise a new route",
+      "To inform the customer about a cancelled flight",
+      "To confirm a hotel booking"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Why was the flight cancelled?",
+     "opts": [
+      "Because of a mechanical issue",
+      "Because too few people booked",
+      "Because of bad weather",
+      "Because of a strike"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What must the customer do if they checked in online?",
+     "opts": [
+      "Call the airline",
+      "Check in again for the new flight",
+      "Go to the airport early",
+      "Nothing"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one option if the new flight doesn't work?",
+     "opts": [
+      "Receive a travel voucher only",
+      "Get a free upgrade",
+      "Fly a different airline for free",
+      "Request a full refund"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How much compensation might the customer receive?",
+     "opts": [
+      "Nothing",
+      "Up to $400",
+      "Up to $100",
+      "Up to $1,000"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What should the customer do if they need a hotel?",
+     "opts": [
+      "Call the hotel",
+      "Keep their receipts",
+      "Pay nothing",
+      "Ask the airline to book it"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "will",
+      "doesn't",
+      "does",
+      "can"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "tired",
+      "happy",
+      "rested",
+      "early"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "unable",
+      "afraid",
+      "willing",
+      "angry"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "seat",
+      "cancellation",
+      "hotel",
+      "interview"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "apply",
+      "travel",
+      "complain",
+      "cancel"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Riverside Community Garden — Plot Rentals</h3>\n<table><tr><th>Plot type</th><th>Size</th><th>Yearly fee</th><th>Notes</th></tr>\n<tr><td>Standard plot</td><td>3 m × 3 m</td><td>$60</td><td>Ground level</td></tr>\n<tr><td>Large plot</td><td>3 m × 6 m</td><td>$100</td><td>Ground level</td></tr>\n<tr><td>Raised bed</td><td>1 m × 2 m</td><td>$45</td><td>Waist height, wheelchair accessible</td></tr>\n<tr><td>Shared family plot</td><td>3 m × 3 m</td><td>$40</td><td>For families with children under 12</td></tr>\n</table><p>All gardeners must volunteer 6 hours per season. Water and basic tools included.<br>Applications open February 1. Waiting list priority for residents within 2 km.</p></div>",
+   "email": [
+    "Hi Dad,",
+    "I found out about the community garden near my place. Since your knees are sore, I think a [1] would be perfect for you, because it's at waist height.",
+    "It costs only [2] per year, and the water and [3] are included.",
+    "You'd also need to volunteer [4] during the season, but they have easy jobs like watering.",
+    "Applications open on [5], so I'll help you apply then.",
+    "Love,",
+    "Rachel"
+   ],
+   "qs": [
+    {
+     "q": "How big is a large plot?",
+     "opts": [
+      "6 m × 6 m",
+      "3 m × 3 m",
+      "1 m × 2 m",
+      "3 m × 6 m"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Who can rent a shared family plot?",
+     "opts": [
+      "Anyone",
+      "Families with children under 12",
+      "Seniors",
+      "Schools"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who gets priority on the waiting list?",
+     "opts": [
+      "Families",
+      "Residents within 2 km",
+      "Seniors",
+      "Experienced gardeners"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "raised bed",
+      "standard plot",
+      "large plot",
+      "shared family plot"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$45",
+      "$60",
+      "$100",
+      "$40"
+     ],
+     "ans": 0
+    },
+    "3": {
+     "opts": [
+      "soil",
+      "seeds",
+      "fertilizer",
+      "basic tools"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "one day",
+      "6 hours",
+      "10 hours",
+      "2 hours"
+     ],
+     "ans": 1
+    },
+    "5": {
+     "opts": [
+      "January 1",
+      "March 1",
+      "April 1",
+      "February 1"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Daylight saving time, when clocks move forward one hour in the spring and back one hour in the fall, was introduced in Canada during the First World War. The idea was to save energy by making better use of natural daylight in the evening.",
+    "B. Today, many people question whether the practice still makes sense. Studies suggest that the energy savings are now very small, because modern homes use electricity for many things besides lighting, such as air conditioning and electronics.",
+    "C. Changing the clocks can also affect health. In the days after clocks move forward in spring, researchers have found a small increase in heart attacks and car accidents, likely because people lose an hour of sleep.",
+    "D. Some provinces have considered ending the clock changes. Saskatchewan already stays on the same time all year, and other provinces, such as British Columbia, have passed laws to stay on permanent daylight time, but only if neighbouring US states do the same."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Saskatchewan does not change its clocks.",
+     "ans": "D"
+    },
+    {
+     "s": "Car accidents increase after the spring change.",
+     "ans": "C"
+    },
+    {
+     "s": "Daylight saving time began during the First World War.",
+     "ans": "A"
+    },
+    {
+     "s": "Energy savings are now very small.",
+     "ans": "B"
+    },
+    {
+     "s": "BC wants to follow neighbouring US states.",
+     "ans": "D"
+    },
+    {
+     "s": "People lose an hour of sleep in spring.",
+     "ans": "C"
+    },
+    {
+     "s": "Modern homes use electricity for many things besides lighting.",
+     "ans": "B"
+    },
+    {
+     "s": "The goal was to save energy.",
+     "ans": "A"
+    },
+    {
+     "s": "Daylight saving time was invented in 2005.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is It Time to Repair Instead of Replace?",
+    "When a phone screen cracks or a washing machine stops working, many people simply buy a new one. However, a growing \"right to repair\" movement is encouraging consumers to fix their belongings instead.",
+    "Supporters say that repairing products saves money and reduces waste. Electronic waste is one of the fastest-growing types of garbage in the world, and much of it contains toxic materials. Repairing a phone instead of replacing it can also reduce the demand for mining the metals used to make new devices.",
+    "However, repairing products is not always easy. Some companies make it difficult by using special screws, gluing batteries in place, or refusing to sell spare parts. In some cases, a repair costs almost as much as a new product.",
+    "Community repair cafés have become popular as a solution. At these events, volunteers with technical skills help people fix items such as toasters, lamps, bicycles, and clothing for free. Participants often learn how to do simple repairs themselves.",
+    "\"Many things that people throw away only need a small, inexpensive repair,\" says repair café organizer Tom Becker. \"Last month, we fixed more than eighty items and kept them out of the landfill.\""
+   ],
+   "comment": [
+    "Last month, my favourite lamp stopped working, and I was about to [6] it away. Then a friend told me about the repair café at our community centre. I [7] it with me on a Saturday, and a retired electrician fixed it in about fifteen minutes. The problem was just a [8] wire! He even showed me how to do it myself next time. I was so [9] that I went back the following month with a torn jacket. Now I [10] the repair café to everyone I know."
+   ],
+   "qs": [
+    {
+     "q": "What does the \"right to repair\" movement encourage?",
+     "opts": [
+      "Buying new products more often",
+      "Renting products",
+      "Recycling all electronics",
+      "Fixing belongings instead of replacing them"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What is one environmental benefit of repairing phones?",
+     "opts": [
+      "It creates new jobs.",
+      "It reduces demand for mining metals.",
+      "It saves water.",
+      "It reduces air travel."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How do some companies make repairs difficult?",
+     "opts": [
+      "By selling cheap parts",
+      "By using special screws and refusing to sell parts",
+      "By making products too simple",
+      "By offering free repairs"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What happens at repair cafés?",
+     "opts": [
+      "Experts give lectures.",
+      "Volunteers help people fix items for free.",
+      "People buy new products.",
+      "People sell used items."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How many items did Tom Becker's café fix last month?",
+     "opts": [
+      "About twenty",
+      "More than eight hundred",
+      "About eight",
+      "More than eighty"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "sell",
+      "put",
+      "give",
+      "throw"
+     ],
+     "ans": 3
+    },
+    "7": {
+     "opts": [
+      "left",
+      "lost",
+      "bought",
+      "brought"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "loose",
+      "long",
+      "heavy",
+      "new"
+     ],
+     "ans": 0
+    },
+    "9": {
+     "opts": [
+      "bored",
+      "impressed",
+      "worried",
+      "angry"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "close",
+      "ignore",
+      "avoid",
+      "recommend"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain when and where you met the driver.",
+    "Describe what the driver did.",
+    "Explain why it was important to you."
+   ],
+   "title": "Feedback About a Bus Driver",
+   "info": "You take the same bus to work every day. Recently, one bus driver did something very kind that helped you. You want to thank the driver and let the transit company know.",
+   "task": "Write an email to the transit company's customer service department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service,\nI am writing to share some positive feedback about one of your bus drivers. I take the number 99 bus from Commercial Drive to UBC every weekday morning. On Monday, December 8, at around 7:45 a.m., I was on a bus driven by a man whose name tag said \"Marcus.\"\nThat morning, I was very stressed because I had an important exam at 8:30, and I realized on the bus that I had left my wallet, with my transit pass, at home. I didn't know what to do. Marcus noticed I was upset and asked if I was okay. When I explained, he kindly let me stay on the bus and told me not to worry. He also gave me directions to the nearest exit for my exam building and wished me luck.\nThis small act of kindness meant a lot to me. I was able to arrive on time and stay calm, and I passed the exam. Marcus showed real care for his passengers, and I think he deserves to be recognized. Please pass on my thanks to him.\nSincerely,\nJi-woo Park"
+  },
+  "t2": {
+   "title": "Celebrating Seniors",
+   "info": "Your city wants to do something to honour seniors in the community. Residents are asked to choose between two options.",
+   "options": [
+    "A free monthly social event for seniors, with music, food, and activities.",
+    "Free transportation for seniors to medical appointments and grocery stores."
+   ],
+   "sample": "I would choose Option B, free transportation for seniors.\nMy main reason is that many seniors in our city struggle to get to medical appointments and grocery stores, especially those who no longer drive. Taxis are expensive, and the bus can be difficult for people with mobility problems, especially in winter when the sidewalks are icy. Free transportation would help seniors stay healthy, independent and able to live in their own homes longer. This is a practical way to show that we truly value them.\nSecond, transportation would also reduce loneliness, because getting out of the house regularly helps seniors stay connected. Drivers could become familiar faces, and seniors could combine trips with visits to friends or the library.\nI understand that monthly social events would be fun and would help seniors meet each other, which is also important. However, a social event only helps those who are able to get there. Without transportation, many isolated seniors would not be able to attend. Perhaps in the future, the transportation service could also bring seniors to social events. For these reasons, I believe free transportation is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to start a small online business selling handmade jewellery. Give your friend some advice.",
+   "sample": "That's a great idea! Your jewellery is beautiful, so I think people will love it. Here's some advice. First, take good photos. Online customers can't touch the products, so clear, bright photos with natural light are really important. Show the jewellery from different angles and on a model if possible. Second, choose the right platform. Etsy is a good place to start because many people already shop there for handmade items. Later, you could build your own website. Third, price your items carefully. Include the cost of materials, your time, packaging and shipping, and the platform fees. Don't price them too low, or you won't make a profit. Fourth, use social media, especially Instagram, to show your work and the process of making it. And finally, provide excellent customer service. Answer messages quickly and include a small thank-you note in each package. Happy customers will leave good reviews and come back."
+  },
+  "t2": {
+   "text": "Talk about a time when you took a risk. Describe what happened and what you learned.",
+   "sample": "The biggest risk I've ever taken was leaving a stable job to move to Canada. I was working as an engineer in my home country, and I had a good salary and a comfortable life. But I always dreamed of living abroad and experiencing a different culture. When I was twenty-nine, I applied for a work permit, and when it was approved, I had to decide quickly. My family was worried, and many friends said I was crazy to leave everything. I was scared too, because I didn't have a job waiting for me here. When I arrived, the first six months were very difficult. I worked in a coffee shop while studying for my Canadian engineering certification. But eventually, I found a job in my field. I learned that taking risks can be scary, but it can also lead to growth. Now I'm proud that I followed my dream."
+  },
+  "t3": {
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "👨‍🏫",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "📊",
+      "x": 30.0,
+      "y": 24.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👩‍💻",
+      "x": 60.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍💻",
+      "x": 80.0,
+      "y": 66.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "☕",
+      "x": 70.0,
+      "y": 80.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a meeting or a training session in an office. On the left side, there's a man standing in front of a chart, probably presenting some information or teaching something. At the top left, there's the chart, which might show sales or project progress. On the right side, there are two people, a woman and a man, sitting at their laptops. They seem to be listening and maybe taking notes. At the bottom, there's a cup of coffee. Overall, it looks like a typical work meeting. I think the presenter is explaining results or a new plan, and the others are focused on understanding it. It seems like a productive and professional environment."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚗",
+      "x": 40.0,
+      "y": 60.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🛞",
+      "x": 46.0,
+      "y": 74.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👨",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 78.0,
+      "y": 46.0,
+      "s": 16.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, there's a car on the side of the road, and it looks like one of the tires is flat. On the right side, there's a man who seems to be the driver, and he's holding his phone. I think he's going to call for help, maybe roadside assistance or a friend. While he waits, he might try to change the tire himself, if he has a spare tire and the tools in the trunk. If he doesn't know how, he'll probably look up a video on his phone. Eventually, either a tow truck will arrive or he'll manage to put on the spare. Then he'll drive slowly to a tire shop to get the flat tire repaired or replaced. He'll probably be late for wherever he was going, so he might also call to let someone know."
+  },
+  "t5": {
+   "scenario": "Your family is choosing how to spend a long weekend. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Camping Trip",
+    "desc": "Three days camping in a provincial park, hiking and cooking outdoors. About $150."
+   },
+   "b": {
+    "name": "City Hotel",
+    "desc": "Three days in a hotel in a nearby city, visiting museums and restaurants. About $900."
+   },
+   "persuade": "Your partner prefers the other option. Persuade your partner that your choice is better.",
+   "sample": "I know a city hotel sounds comfortable, but I really think a camping trip would be better for our family this weekend. First, it's much cheaper, about a hundred and fifty dollars compared to nine hundred. We've been trying to save money for a new car, and this would help a lot. Second, camping would give us real quality time together. In the city, we'd be busy rushing between museums and restaurants, and the kids would probably be on their phones. At the campsite, there's no Wi-Fi, so we'd play games, hike and cook together. Third, the kids love nature, and it would be a great chance for them to learn new skills, like setting up a tent and making a campfire. I know you're worried about bad weather, but I checked the forecast, and it looks sunny. And if it rains, we can go to the visitor centre or drive to the nearby town for lunch."
+  },
+  "t6": {
+   "situation": "You have been working at a company for two years and believe you deserve a raise because your responsibilities have increased a lot.",
+   "a": "Talk to your manager about a raise.",
+   "b": "Talk to a friend about whether to look for a new job.",
+   "sample": "Hi, Laura, thank you for meeting with me today. I wanted to talk to you about my role and my salary. I've really enjoyed working here for the past two years, and I'm proud of what I've accomplished. Since I started, my responsibilities have grown a lot. I now manage three of our biggest clients, and I've been training all the new team members. Last quarter, I also led the project that brought in the Henderson account, which increased our revenue by about fifteen percent. I did some research, and the average salary for this type of position in our city is about ten percent higher than what I currently earn. Because of my increased responsibilities and results, I'd like to ask for a raise to bring my salary in line with the market. I'm very committed to the company, and I'd love to keep growing here. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think it is better to live in a house with a yard. Others prefer living in an apartment. Which do you prefer? Explain your reasons.",
+   "sample": "I prefer living in an apartment, at least at this stage of my life. My first reason is convenience. Apartments are usually located closer to the city centre, public transit, shops and restaurants, so I can walk or take the bus everywhere. This saves time and money on transportation. Second, apartments need much less maintenance. I don't have to mow the lawn, shovel snow or fix the roof, because the building manager takes care of those things. I can spend my free time doing things I enjoy instead. Third, apartments are generally cheaper to rent or buy than houses, which is important with today's high housing costs. However, I understand why families prefer houses with yards. Children have space to play, and you have more privacy and room for pets. Maybe in the future, when I have kids, I'll want a house. But for now, an apartment suits my lifestyle better."
+  },
+  "t8": {
+   "text": "Your friend loves cooking and wants a new kitchen gadget. You found the product below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🍲",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "⏲️",
+      "x": 78.0,
+      "y": 30.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi! I'm at the kitchen store, and I found something I think you'd love. It's a multi-cooker, the kind that works as a pressure cooker, slow cooker, rice cooker and even a yogurt maker, all in one. It's stainless steel and holds about six litres, which is enough for a big family meal. On the front, there's a digital screen with buttons for different programs, like soup, stew, rice and beans. You can also set a timer so it starts cooking while you're at work. The pressure cooker setting is amazing. It can make a beef stew in about forty minutes instead of three hours. It comes with a steaming rack, a measuring cup and a recipe book with a hundred recipes. The inner pot is dishwasher-safe, so it's easy to clean. It's normally one hundred and fifty dollars, but it's on sale for one hundred and nine. What do you think?"
+  }
+ }
+}

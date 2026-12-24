@@ -1,0 +1,291 @@
+@title Practice Test 68
+@speakers Narrator:N Advisor:F Kevin:M Sofia:F Daniel:M Curator:F Reporter:M Leo:M Nina:F Omar:M Host:F Anna:F Mark:M
+
+== L1
+#ctx You will hear a conversation between a man and an advisor at a government service office.
+#sec
+Advisor: Good morning. How can I help you?
+Kevin: Hi. I recently moved to British Columbia from Ontario, and I need to get a BC driver's licence.
+Advisor: Welcome to BC. When did you move here?
+Kevin: About two months ago.
+Advisor: Okay. New residents must switch their licence within ninety days of moving, so you still have time. Since you have a full Ontario licence, you won't need to take a road test. You'll just need a vision test and to exchange your old licence.
+Kevin: That's a relief. What documents do I need?
+Advisor: Your current Ontario licence, one piece of secondary ID, like a credit card or passport, and proof of your BC address, such as a lease or a utility bill.
+#q Why is the man at the office? | To get a BC driver's licence | To register his car | To renew his passport | To apply for health insurance
+#q! How long do new residents have to switch their licence? | Ninety days | Two months | One year | Thirty days
+#q Why doesn't he need a road test? | He has a full Ontario licence. | He drove in BC before. | He is a professional driver. | He took a course.
+#sec
+Kevin: I have my passport and a copy of my lease. Will I get the new licence today?
+Advisor: You'll get a temporary paper licence today, and the plastic card will be mailed to you within three weeks.
+Kevin: Do I also need to change my car insurance?
+Advisor: Yes. In BC, car insurance is provided by ICBC, the provincial insurance company. You'll need to get BC insurance and register your car here too. You can do that at any insurance broker's office.
+Kevin: Okay. How much is the licence?
+Advisor: Thirty-one dollars for a five-year licence.
+#q What will he receive today? | A temporary paper licence | A plastic card | A road test date | A new passport
+#q When will the plastic card arrive? | Within three weeks | Tomorrow | In five years | Within three months
+#q Where can he get BC car insurance? | At any insurance broker's office | Only online | At the licence office | At a car dealership
+#sec
+Advisor: Please take a seat. When your number is called, go to counter five for the vision test. Do you wear glasses?
+Kevin: Only for reading.
+Advisor: That's fine. The vision test checks distance vision, so you won't need them.
+#q How much is the licence? | Thirty-one dollars for five years | Thirty-one dollars per year | Five dollars | Fifty dollars
+#q Why won't he need his glasses for the vision test? | The test checks distance vision. | He wears contact lenses. | The test is optional. | He has a doctor's note.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Sofia: Daniel, I'm thinking about getting a dog, but I live in an apartment. Do you think it's a bad idea?
+Daniel: Not necessarily. It depends on the dog. Some breeds are fine in apartments, especially smaller or calmer ones.
+Sofia: I was thinking of adopting from the shelter. They have an older greyhound.
+Daniel: Greyhounds are actually great apartment dogs. They're fast, but they're also very lazy. They sleep most of the day.
+Sofia: Really? I thought they'd need a lot of running.
+Daniel: They like a short run once in a while, but they're happy with a couple of walks a day. My cousin has one.
+Sofia: That's good to know. The other thing is my lease. I need to check if pets are allowed.
+Daniel: Definitely check. Some buildings have size limits or require a pet deposit.
+Sofia: And what about when I'm at work? I'm gone for nine hours.
+Daniel: That's a long time. You could hire a dog walker for midday, or come home at lunch if you can.
+Sofia: My office is only ten minutes away. I could walk home at lunch some days.
+#q What is Sofia thinking about doing? | Getting a dog | Moving to a house | Changing jobs | Buying a cat
+#q! What surprising fact does Daniel share about greyhounds? | They sleep most of the day. | They need to run for hours. | They don't like people. | They are very loud.
+#q Who has a greyhound? | Daniel's cousin | Daniel | Sofia's neighbour | Sofia's boss
+#q What might some buildings require? | A pet deposit | A dog trainer | A garden | A special door
+#q How far is Sofia's office from her home? | Ten minutes away | One hour away | Thirty minutes away | Next door
+
+== L3
+#ctx You will hear a curator speaking at a museum of Indigenous art.
+Curator: Good afternoon, everyone, and welcome to the Bill Reid Gallery. I'm Lena, one of the curators here. This gallery celebrates the art of the Northwest Coast, especially the work of Haida artist Bill Reid and the many artists he inspired.
+Curator: In the main hall, you'll see bentwood boxes, masks, and jewellery made of silver and gold. Many of these pieces feature crests such as the raven, the eagle, and the killer whale. These crests represent family lineages and tell stories that have been passed down for generations.
+Curator: Please don't use flash photography, as the bright light can damage the colours of some older works. Photos without flash are welcome.
+Curator: Upstairs, there's a special exhibit by young Indigenous artists who combine traditional designs with modern materials, like skateboards and street art.
+Curator: At two o'clock, a master carver will give a live demonstration in the workshop, where you can see how a cedar mask is carved.
+Curator: Finally, many of the artworks in our gift shop are made by local Indigenous artists, and the money goes directly to them.
+#q What does the gallery celebrate? | Art of the Northwest Coast | European paintings | Modern sculpture | Ancient Egyptian art
+#q What do the crests represent? | Family lineages | Different seasons | Famous artists | Different cities
+#q! Why is flash photography not allowed? | It can damage the colours of older works. | It disturbs other visitors. | It is a cultural rule. | The gallery sells photos.
+#q What is special about the upstairs exhibit? | Young artists combine traditional designs with modern materials. | It shows only ancient works. | It features European artists. | It is closed today.
+#q What will happen at two o'clock? | A live carving demonstration | A music performance | A guided tour | A film screening
+#q Where does the money from the gift shop artworks go? | Directly to the artists | To the museum | To the government | To a school
+
+== L4
+#ctx You will hear a news report.
+Reporter: A coffee shop in Halifax is getting attention for hiring only workers with developmental disabilities, such as autism and Down syndrome.
+Reporter: The café, called Common Ground, opened two years ago and now employs fourteen people. Each employee receives job training and works with a support coach during their first few months.
+Reporter: The owner, Linda Burke, started the café after her son, who has autism, struggled to find work after finishing high school. She says that about seventy percent of Canadians with developmental disabilities are unemployed.
+Reporter: The café has become one of the most popular in the neighbourhood, with customers praising the friendly service and excellent coffee.
+Reporter: Burke now plans to open a second location next year and has been invited to share her business model with other employers across the province.
+#q What is special about the café? | It hires workers with developmental disabilities. | It is open twenty-four hours. | It serves only local food. | It has no staff.
+#q How many people does the café employ? | Fourteen | Seventy | Four | Forty
+#q What do employees receive at the start? | Job training and a support coach | A free coffee machine | A university course | A car
+#q! Why did Linda Burke start the café? | Her son struggled to find work. | She wanted to retire. | She won a business award. | The government asked her.
+#q What does Burke plan to do next year? | Open a second location | Sell the café | Close the café | Move to another city
+
+== L5
+#ctx You will hear three colleagues discussing how to reduce paper use in their office.
+Leo: Our office used over sixty thousand sheets of paper last year. That's a lot of trees.
+Nina: Wow. Where does it all go?
+Omar: Mostly printing meeting agendas, reports, and invoices. People print things they read once and throw away.
+Leo: I think we could stop printing meeting agendas. Everyone has a laptop or tablet in meetings anyway.
+Nina: Agreed. And we could switch to digital invoices. Most of our clients prefer email now.
+Omar: What about forms that need signatures? Like contracts and expense forms.
+Leo: We could use electronic signature software. It's legal and much faster than printing, signing, and scanning.
+Nina: Good idea. We should also set all printers to print double-sided by default. That alone could cut paper use almost in half.
+Omar: Some people will still need to print. Maybe we track how much each department prints, and share the numbers every month.
+Leo: A little friendly competition could help. The department that reduces the most could win a team lunch.
+Nina: I like that. I'll talk to IT about changing the printer settings this week.
+Omar: And I'll research electronic signature software and costs.
+#q How much paper did the office use last year? | Over sixty thousand sheets | About six thousand sheets | Over six hundred thousand sheets | About sixteen thousand sheets
+#q What do people print most? | Meeting agendas, reports, and invoices | Photos | Personal documents | Posters
+#q Why can they stop printing meeting agendas? | Everyone has a laptop or tablet in meetings. | Meetings are cancelled. | Agendas are not important. | The printer is broken.
+#q! What does Leo suggest for forms that need signatures? | Electronic signature software | Faxing them | Signing them in person only | Removing signatures
+#q What printer setting does Nina suggest? | Double-sided printing by default | Black-and-white only | Smaller fonts | Lower quality
+#q How much could double-sided printing reduce paper use? | Almost in half | By ten percent | Completely | By a quarter
+#q What could the winning department receive? | A team lunch | Extra vacation | A bonus | New laptops
+#q What will Omar research? | Electronic signature software and costs | New printers | Recycling companies | Paper suppliers
+
+== L6
+#ctx You will hear a discussion on a radio program about whether children should be paid for good grades.
+Host: Some parents give their children money for good report cards. Is this a good way to motivate kids? I'm joined by Anna Kowalski, a parent of three, and Mark Stevens, an educational psychologist.
+Anna: In our family, we give our kids twenty dollars for every A on their report card. It's been very motivating. My son used to have trouble with math, but he worked hard last term to earn that reward, and his grade went from a C to an A.
+Mark: I'm glad it worked for your son. But research suggests that paying for grades can sometimes reduce children's natural interest in learning. They start to focus on the reward instead of on understanding and enjoying the subject.
+Anna: That's a fair concern. But in real life, adults work for money too. Isn't it good to teach kids that effort leads to rewards?
+Mark: There's some truth to that. But learning is different from a job. If kids only study for money, what happens when the money stops? Some studies show their motivation drops.
+Anna: So what would you suggest instead?
+Mark: Rewarding effort rather than grades, and using non-financial rewards, like praise, extra time for a hobby, or a special outing. Also, helping children see how what they learn connects to their interests.
+Anna: Those are good ideas. Maybe a mix of approaches would work best.
+#q How much does Anna give her children for each A? | Twenty dollars | Ten dollars | Fifty dollars | Five dollars
+#q What happened to Anna's son's math grade? | It went from a C to an A. | It stayed the same. | It went down. | It went from a B to an A.
+#q! What concern does Mark raise? | Paying for grades can reduce children's natural interest in learning. | Children will spend money badly. | Parents can't afford it. | Teachers don't like it.
+#q What argument does Anna make? | Adults work for money too. | Children need money for school. | Grades are not important. | Rewards are required at school.
+#q What does Mark say can happen when the money stops? | Children's motivation may drop. | Children become more motivated. | Grades improve. | Nothing changes.
+#q What does Mark suggest instead? | Rewarding effort with non-financial rewards | Giving more money | Punishing bad grades | Ignoring grades
+
+== R1
+#passage
+Dear Resident,
+The City of Lakeview is introducing a new curbside collection schedule beginning Monday, January 6.
+Garbage will now be collected every two weeks instead of every week. Recycling will continue to be collected every week, and food scraps and yard waste in your green bin will also be collected every week. Your new collection day is shown on the enclosed calendar.
+Please place your carts at the curb by 7:00 a.m. on your collection day, with the handles facing your house. Carts should be at least one metre apart and away from parked cars, so the automated trucks can pick them up.
+Each household may place one garbage cart per collection. Extra garbage must be placed in a bag with a city tag attached. Tags can be purchased for $3 each at City Hall, community centres, and most grocery stores.
+Large items, such as furniture and mattresses, are not collected at the curb. Residents can book a free large-item pickup up to four times per year by calling 311 or using the city app.
+During the winter, please make sure carts are not placed on top of snowbanks, as trucks may not be able to reach them.
+For more information, visit our website or download the Lakeview Waste app, which can send you a reminder the night before collection.
+City of Lakeview, Waste Services
+#q What is the main purpose of the letter? | To explain a new garbage collection schedule | To announce new taxes | To ask residents to recycle | To introduce a new mayor
+#q How often will garbage be collected? | Every two weeks | Every week | Once a month | Twice a week
+#q How should carts be placed at the curb? | With handles facing the house | With lids open | Next to parked cars | Touching each other
+#q How can residents put out extra garbage? | In a bag with a city tag | In a second cart | Beside the cart without a bag | In the recycling bin
+#q How many free large-item pickups can residents book per year? | Up to four | One | Unlimited | Two
+#q What can the Lakeview Waste app do? | Send a reminder the night before collection | Pay for tags | Book a road repair | Report noise
+#resp
+Dear Waste Services,
+Thank you for the information about the new collection schedule. I have a few [7].
+I live in a house with my parents, my wife, and our three children, so we produce a lot of garbage. I'm worried that every two weeks will not be [8]. Is it possible to request a larger garbage cart?
+Also, I'm [9] to see that yard waste will be collected every week. We have many trees, and in the fall, we fill several bags of leaves. Can I put the extra leaves in paper bags [10] the green bin?
+Finally, I would like to book a large-item pickup for an old sofa. Is it possible to [11] it online, or only by phone?
+Thank you,
+Hamid Rahimi
+#b 7 | questions | answers | problems | tags
+#b 8 | enough | late | early | possible
+#b 9 | happy | angry | sorry | afraid
+#b 10 | beside | inside | under | instead
+#b 11 | book | buy | cancel | throw
+
+== R2
+#diagram
+<div class="dg"><h3>Mountain View Ski School — Lessons</h3>
+<table><tr><th>Lesson</th><th>Ages</th><th>Length</th><th>Price</th></tr>
+<tr><td>Little Snowflakes (group)</td><td>3–5</td><td>1 hour</td><td>$55</td></tr>
+<tr><td>Kids Ski Camp (group)</td><td>6–12</td><td>Full day, lunch included</td><td>$160</td></tr>
+<tr><td>Adult Beginner (group)</td><td>13+</td><td>2 hours</td><td>$95</td></tr>
+<tr><td>Private lesson</td><td>Any age</td><td>2 hours</td><td>$230 (up to 3 people)</td></tr>
+</table><p>Equipment rental not included ($45/day adults, $30/day children). Helmets required for all lessons.<br>Book 48 hours in advance. Free lesson credit if cancelled due to weather.</p></div>
+#email
+Hi Kate,
+I booked ski lessons for the family. Our son Max is 8, so he'll do the [1], which lasts all day and includes lunch.
+That costs $160, and we'll need to rent equipment for him, which is [2] per day.
+I'm a beginner too, so I'll take the [3] group lesson for $95.
+Don't forget, everyone must wear a [4] during lessons.
+If the lesson is cancelled because of [5], we get a free lesson credit.
+See you soon,
+Paul
+#b 1 | Kids Ski Camp | Little Snowflakes | Adult Beginner | private lesson
+#b 2 | $30 | $45 | $55 | $95
+#b 3 | Adult Beginner | private | Kids Ski Camp | Little Snowflakes
+#b 4 | helmet | jacket | goggles | name tag
+#b 5 | weather | illness | traffic | low snow
+#q How long is the Little Snowflakes lesson? | 1 hour | 2 hours | Full day | 30 minutes
+#q How many people can join a private lesson? | Up to 3 | Only 1 | Up to 5 | Up to 10
+#q How far in advance must lessons be booked? | 48 hours | 24 hours | One week | Same day
+
+== R3
+#passage
+A. Sleep is essential for good health, but many Canadians don't get enough of it. Experts recommend that adults sleep seven to nine hours per night, yet about one in three adults regularly sleeps less than seven hours.
+B. Lack of sleep affects more than just energy levels. Research shows that people who don't get enough sleep are more likely to gain weight, catch colds, and have trouble concentrating. Over the long term, poor sleep is linked to heart disease and diabetes.
+C. One common cause of poor sleep is screen use before bed. The blue light from phones, tablets, and computers can reduce the body's production of melatonin, a hormone that helps us feel sleepy. Checking emails or social media can also keep the mind active.
+D. To sleep better, experts suggest going to bed and waking up at the same time every day, even on weekends. They also recommend keeping the bedroom cool and dark, and avoiding caffeine in the afternoon and evening.
+#s Blue light reduces melatonin production. | C
+#s About one in three adults sleeps less than seven hours. | A
+#s People should keep the same sleep schedule on weekends. | D
+#s Lack of sleep can make people more likely to catch colds. | B
+#s Checking social media can keep the mind active. | C
+#s The bedroom should be cool and dark. | D
+#s Adults should sleep seven to nine hours. | A
+#s Poor sleep is linked to heart disease. | B
+#s Children need less sleep than adults. | E
+
+== R4
+#passage
+The Rise of Electric Bicycles
+Electric bicycles, or e-bikes, have become one of the fastest-growing forms of transportation in Canada. These bikes have a small battery-powered motor that helps riders pedal, making it easier to climb hills and travel longer distances without getting exhausted.
+For many people, e-bikes offer a practical alternative to driving. Commuters can arrive at work without being sweaty, and older adults or people with physical limitations can enjoy cycling again. Some families even use cargo e-bikes to take children to school and carry groceries.
+E-bikes are also much cheaper to operate than cars. Charging an e-bike battery costs only a few cents, and there are no costs for gas, parking, or insurance in most provinces.
+However, there are concerns. E-bikes can reach speeds of up to thirty-two kilometres per hour, which can be dangerous on crowded paths shared with pedestrians. There have also been cases of e-bike batteries catching fire, especially cheap batteries or ones that are charged incorrectly.
+"E-bikes are a fantastic tool for reducing traffic and emissions," says transportation planner Dr. Sara Lim. "But cities need to build more protected bike lanes, and riders need to buy certified batteries and follow charging instructions carefully."
+#q What helps e-bike riders pedal? | A small battery-powered motor | A gas engine | Special tires | A lighter frame
+#q Who can benefit from e-bikes, according to the article? | Older adults and commuters | Only athletes | Only children | Only delivery workers
+#q Why are e-bikes cheap to operate? | Charging costs only a few cents. | They never need repairs. | The government pays for them. | Parking is expensive.
+#q What safety concern is mentioned? | Batteries catching fire | E-bikes are too slow | E-bikes are too heavy | E-bikes break easily
+#q What does Dr. Lim say cities need to do? | Build more protected bike lanes | Ban e-bikes | Lower speed limits for cars | Sell e-bikes
+#comment
+I bought an e-bike last spring, and it has completely [6] the way I get around. My office is fifteen kilometres from my home, and there's a big hill on the way. Before, I always drove, but now I [7] most days, even in light rain. I arrive at work feeling [8] instead of stressed from traffic. I agree with Dr. Lim about batteries, though. I spent a bit more to buy a [9] battery from a good brand, and I never leave it charging overnight. The only thing I wish is that our city had more [10] bike lanes.
+#b 6 | changed | stopped | repeated | ruined
+#b 7 | cycle | drive | walk | fly
+#b 8 | energized | exhausted | angry | late
+#b 9 | certified | cheap | used | broken
+#b 10 | protected | narrow | crowded | dangerous
+
+== W1
+#title A Problem with a New Laptop
+#info You bought a new laptop online two weeks ago. It has started overheating and shutting down by itself.
+#task Write an email to the company's customer support department in about 150-200 words. Your email should do the following things:
+#point Give details about your purchase.
+#point Describe the problem.
+#point Say what you want the company to do.
+#sample
+Dear Customer Support,
+I am writing about a problem with a laptop I purchased from your website on March 3. The model is the TechPro X15, and I paid $1,299 for it. My order number is TP-482193.
+For the first few days, the laptop worked well. However, during the past week, it has been overheating, even when I am only using a web browser or word processor. The bottom of the laptop becomes very hot, and the fan is extremely loud. Several times, the laptop has suddenly shut down without warning, and I have lost work that I had not saved. I have tried the suggestions on your support page, such as updating the software and using the laptop on a hard, flat surface, but the problem continues.
+I use this laptop for my online university courses, so I need it to work reliably. Since the laptop is only two weeks old and is still under warranty, I would like you to replace it with a new one as soon as possible. Alternatively, I would accept a full refund. Please let me know how to return the laptop and whether you will provide a prepaid shipping label.
+Thank you for your help.
+Sincerely,
+Ahmed Karimi
+== W2
+#title Improving School Lunches
+#info Your local school board wants to improve students' lunches. Parents are asked to choose between two options.
+#optA A free hot lunch program for all students, paid for by the school board.
+#optB Teaching students to cook healthy meals in a weekly cooking class.
+#sample
+I would choose Option A, a free hot lunch program for all students.
+My main reason is that many children come to school hungry, and hunger makes it very difficult to learn. With the rising cost of food, many families struggle to pack a healthy lunch every day. A free hot lunch would ensure that every child gets at least one nutritious meal a day. Research shows that school meal programs improve students' concentration, behaviour and grades.
+Second, offering lunch to all students, not just those from low-income families, means no child would feel embarrassed. Everyone would eat the same meal together, which builds a sense of community.
+I understand that a cooking class would teach valuable life skills, and students could learn about nutrition and how to prepare healthy food. This is important too. However, a weekly class would not solve the immediate problem of hungry children. Perhaps the school could include cooking activities in the future, or invite students to help plan the lunch menus. For these reasons, I believe a free hot lunch program is the better choice.
+
+== S1
+#text A friend of yours wants to save money on groceries. Give your friend some advice.
+#sample
+That's a great goal, because grocery prices have gone up so much. Here are a few tips that really help me. First, plan your meals for the week before you go shopping, and make a list. Only buy what's on the list, so you don't waste money on things you don't need. Second, check the store flyers or apps for weekly sales, and plan your meals around what's on sale. Third, buy store brands instead of name brands. They're usually much cheaper, and the quality is often the same. Fourth, buy rice, pasta and frozen vegetables in larger amounts, because they last a long time. Fifth, cook at home more often and bring your lunch to work. Leftovers make great lunches. And finally, don't go grocery shopping when you're hungry. You'll end up buying snacks and treats you don't really need.
+== S2
+#text Talk about a person who inspires you. Describe who they are and why they inspire you.
+#sample
+The person who inspires me most is my grandmother. She grew up in a small village and only went to school until she was twelve, because she had to help her family on the farm. When she was in her forties, she moved to the city with my grandfather and started a small sewing business from home. At first, she only had one old sewing machine, but she worked very hard, and her customers loved her work. Eventually, she opened a small shop and hired three other women from her village. Even though she didn't have much education, she taught herself to read better and to manage the business accounts. She always told me that it's never too late to learn something new. She inspires me because she was brave, hardworking and generous. Whenever I face challenges, I think of her and remember not to give up.
+== S3
+#scene bg=park
+🧘 30 60 40
+🧘‍♀️ 50 60 40
+🧘‍♂️ 70 60 40
+🌅 50 14 40
+🌳 88 40 50
+#sample
+This picture shows an outdoor yoga class in a park, early in the morning. At the top, the sun is rising, so it's probably quite early. In the middle of the picture, there are three people doing yoga. They seem to be sitting in a meditation position, with their eyes closed. On the right side, there's a large tree. The atmosphere looks very peaceful and calm. I imagine this might be a free community yoga class held in the park on summer mornings. The participants seem relaxed and focused, enjoying the fresh air and quiet before the busy day begins.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=office
+☕ 50 60 30
+💻 30 56 40
+👩 70 50 40
+🐶 50 76 30
+#sample
+In this picture, a woman seems to be working from home, because there's a dog on the floor next to her desk. On the desk, there's a laptop and a cup of coffee near the edge. The dog looks excited, maybe because it wants to play or go for a walk. I think the dog will jump up toward the woman and accidentally knock the desk, and the coffee will spill all over the desk, maybe even onto the laptop. The woman will quickly grab the laptop to protect it and use some paper towels to clean up the coffee. She might be in the middle of a video call, so her co-workers might see what happens and laugh. After that, she'll probably take the dog for a short walk to calm it down.
+== S5
+#scenario Your company is choosing how to celebrate the end of a successful year. Two options have been suggested. Choose the one you prefer.
+#a Holiday Party | An evening party at a restaurant with dinner, music, and awards.
+#b Extra Day Off | Every employee gets one extra paid vacation day.
+#persuade Your manager prefers the other option. Persuade your manager that your choice is better.
+#sample
+I know a holiday party is a fun tradition, but I think an extra day off would be a better way to thank employees this year. First, everyone would benefit equally. Some people can't attend evening parties because they have young children, long commutes or other responsibilities. An extra day off is something every employee can enjoy, whatever their situation. Second, after such a busy year, what people really need is rest. An extra day would let them spend time with their families, relax or take care of personal errands, which would help them return to work feeling refreshed. Third, it might actually cost the company less than renting a restaurant, food and entertainment for a hundred people. If we still want to celebrate together, we could have a simple lunch in the office and give out the awards there, so we'd have both.
+== S6
+#situation Your roommate often has friends over late at night, and the noise is making it hard for you to sleep before work.
+#a Talk to your roommate about the problem.
+#b Talk to your landlord about the problem.
+#sample
+Hey, Chris, do you have a few minutes? There's something I wanted to talk to you about. I really like living with you, and I'm glad you have a great group of friends. But I've noticed that your friends have been coming over quite late, sometimes until one or two in the morning, especially on weeknights. Because the walls are thin, I can hear everything, and I've had trouble sleeping. I have to wake up at six for work, so I've been really tired lately. I don't want you to stop having friends over. Maybe we could agree on some simple rules, like keeping it quieter after eleven on weeknights? On Fridays and Saturdays, it's fine to stay up later. Or maybe you could hang out in the living room instead of the kitchen, since it's farther from my room. Would that work for you?
+== S7
+#q Some people believe that it is better to have a few close friends. Others believe it is better to have many friends. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's better to have a few close friends than many casual friends. My first reason is trust. With close friends, you can share your problems, fears and secrets, knowing they won't judge you or tell others. These kinds of deep relationships take time to build, and it's hard to have that level of trust with many people. Second, close friends support you during difficult times. When I lost my job last year, it was my two closest friends who helped me with my resume and checked on me every week. Third, maintaining friendships takes time and energy. If you have too many friends, you can't give each friendship enough attention. However, I think having a wider social circle can also be useful, for example, for networking or meeting people with different interests. But for happiness and support, a few close friends are the most important.
+== S8
+#text Your friend is looking for a comfortable pair of shoes for walking during a trip to Europe. You found the shoes below in a store. Call your friend and describe them in detail. Your friend cannot see them.
+#scene bg=plain
+👟 46 50 80
+🗺️ 78 30 26
+#sample
+Hi, it's me! I'm at the shoe store, and I think I found the perfect walking shoes for your trip to Europe. They're lightweight sneakers in a neutral grey colour, so they'll go with all your outfits, whether you're wearing jeans or a dress. The upper part is made of a breathable knit fabric, so your feet won't get too hot during long days of sightseeing. The sole is thick and cushioned, and the salesperson said they're designed for walking all day on hard surfaces, like cobblestone streets. They have a removable insole with arch support, and you can even put your own orthotics in if you need to. They're also water-resistant, which is great if it rains. And they're machine-washable! They cost one hundred and thirty dollars, and they have a thirty-day comfort guarantee, so you can return them if they're not comfortable. What do you think?

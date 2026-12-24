@@ -1,0 +1,288 @@
+@title Practice Test 70
+@speakers Narrator:N Agent:M Hannah:F Tyler:M Jasmine:F Ranger:F Reporter:M Lisa:F Kai:M Nora:F Host:M Elena:F James:M
+
+== L1
+#ctx You will hear a conversation between a woman and an agent at a travel insurance company.
+#sec
+Agent: Good morning, TravelSafe Insurance. How can I help you?
+Hannah: Hi. I'm going on a two-week trip to Thailand next month, and I'd like to buy travel medical insurance.
+Agent: Great. Do you have any coverage through your work or your credit card?
+Hannah: My credit card has some travel insurance, but I'm not sure what it covers.
+Agent: Many credit cards only cover the first fifteen days of a trip and may not include activities like scuba diving. You should check the details. Are you planning any adventure activities?
+Hannah: Yes, I'd like to go scuba diving and maybe ride an elephant.
+Agent: Scuba diving is covered under our Adventure Plus plan, but riding elephants is not covered by most insurers.
+#q Where is the woman travelling? | Thailand | Japan | Mexico | Italy
+#q How long is her trip? | Two weeks | One month | Ten days | One week
+#q! What does the agent say about many credit card plans? | They may only cover the first fifteen days and exclude some activities. | They cover everything. | They are better than travel insurance. | They don't cover medical costs.
+#sec
+Hannah: How much is the Adventure Plus plan?
+Agent: For a two-week trip and someone your age, it's ninety-five dollars. It covers emergency medical care up to five million dollars, including medical evacuation by helicopter if needed.
+Hannah: That sounds good. What about if my flight is cancelled?
+Agent: Trip cancellation is a separate plan. It costs about five percent of the trip price. Since your trip costs around four thousand dollars, that would be about two hundred dollars.
+Hannah: Hmm. I'll think about that one. I'll buy the medical plan now.
+#q How much is the Adventure Plus plan? | Ninety-five dollars | Two hundred dollars | Five hundred dollars | Forty dollars
+#q What is included in the medical coverage? | Medical evacuation by helicopter | Lost luggage | Hotel costs | Car rental
+#q How much would trip cancellation insurance cost? | About two hundred dollars | About ninety-five dollars | About four thousand dollars | About fifty dollars
+#sec
+Agent: Perfect. One important thing: if you have a medical emergency, call our twenty-four-hour helpline before going to a private hospital, if possible. We'll pay the hospital directly.
+Hannah: Good to know. I'll save the number in my phone.
+#q What should she do in a medical emergency? | Call the helpline before going to a private hospital | Pay the hospital and send receipts later | Go home immediately | Call the embassy
+#q What will she do with the helpline number? | Save it in her phone | Write it on her hand | Email it to her family | Print it out
+
+== L2
+#ctx You will hear a conversation between two friends.
+Tyler: Jasmine, are you still learning Spanish?
+Jasmine: Yes! I've been using an app for six months, but I feel like I'm not improving much anymore.
+Tyler: What's the problem?
+Jasmine: I can read and understand a lot, but when I try to speak, I freeze. I don't get any practice talking.
+Tyler: Have you tried a conversation exchange? You meet with a Spanish speaker who wants to practise English. You speak Spanish for half an hour, then English for half an hour.
+Jasmine: That sounds fun. Where do I find someone?
+Tyler: There are websites for that, or check the community centre. They run a language café every Thursday evening.
+Jasmine: Oh, I've seen posters for that. I'll go this week.
+Tyler: Also, try watching Spanish shows with Spanish subtitles. It helps your listening.
+Jasmine: Good idea. I'm going to Mexico in March, so I really want to be able to talk to people.
+#q How long has Jasmine been learning Spanish with an app? | Six months | Two years | One month | One year
+#q! What is Jasmine's main problem? | She freezes when she tries to speak. | She can't read Spanish. | She doesn't have time. | The app is too expensive.
+#q How does a conversation exchange work? | Each person practises the other's language for half an hour. | A teacher gives lessons. | You only speak Spanish. | You write letters.
+#q When is the language café? | Every Thursday evening | Every Saturday morning | Every Monday | Once a month
+#q Why does Jasmine want to improve her speaking? | She is going to Mexico in March. | She has a job interview. | She is taking an exam. | Her partner speaks Spanish.
+
+== L3
+#ctx You will hear a park ranger speaking to visitors at a beach.
+Ranger: Good morning, everyone! I'm Ranger Kate, and welcome to Long Beach in Pacific Rim National Park. I'd like to share some important safety information before you enjoy the beach today.
+Ranger: First, the ocean here is very powerful. Rip currents are strong channels of water that pull swimmers away from the shore. If you're caught in one, don't try to swim straight back to the beach. Swim parallel to the shore until you're out of the current, then swim back.
+Ranger: Second, always check the tide times. The tide comes in quickly here, and people walking around the rocky points have been trapped. Tide charts are posted at the main entrance.
+Ranger: Third, be careful of logs on the beach. When waves wash over them, they can roll and cause serious injuries. Never sit or climb on logs near the water.
+Ranger: We often see grey whales from the beach in spring, and sometimes black bears searching for food along the shore. If you see a bear, keep your distance and report it to a ranger.
+Ranger: Finally, campfires are only allowed below the high-tide line, and they must be put out completely with water before you leave.
+#q What are rip currents? | Strong channels of water that pull swimmers away from shore | Large waves | Underwater rocks | Cold water areas
+#q! What should you do if you're caught in a rip current? | Swim parallel to the shore | Swim straight back to the beach | Wave for help and stop swimming | Dive under the water
+#q Why should visitors check tide times? | People walking around the rocky points have been trapped. | Swimming is only allowed at high tide. | The beach closes at high tide. | Tides affect whale watching.
+#q Why should visitors avoid sitting on logs near the water? | Waves can make them roll and cause injuries. | They are home to animals. | They are slippery. | They belong to the park.
+#q What animals are often seen from the beach in spring? | Grey whales | Dolphins | Sea turtles | Penguins
+#q Where are campfires allowed? | Below the high-tide line | Anywhere on the beach | Only in the forest | Nowhere
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new study has found that Canadians are throwing away more food than ever, costing the average household more than one thousand three hundred dollars per year.
+Reporter: The study, conducted by researchers at Dalhousie University, found that the most commonly wasted foods are fresh vegetables, fruit, bread, and leftovers. Many people buy more food than they need or forget about items in the back of the fridge.
+Reporter: Researchers also found that confusion about "best before" dates leads to unnecessary waste. Many foods are still safe to eat after their best-before date, which refers to quality, not safety.
+Reporter: To reduce waste, experts recommend planning meals, making a shopping list, and storing food properly. Freezing bread and leftovers can also keep them fresh much longer.
+Reporter: Several grocery chains have started selling "imperfect" fruits and vegetables at lower prices, which helps reduce waste at the farm level as well.
+#q How much does the average household lose to wasted food per year? | More than one thousand three hundred dollars | About three hundred dollars | About thirteen thousand dollars | About one hundred dollars
+#q Which foods are most commonly wasted? | Vegetables, fruit, bread, and leftovers | Meat and fish | Canned food | Snacks and drinks
+#q! What do "best before" dates refer to? | Quality, not safety | Safety | When food must be thrown away | The date food was made
+#q What do experts recommend? | Planning meals and making a shopping list | Buying more food | Eating out more | Shopping every day
+#q What are some grocery chains selling at lower prices? | "Imperfect" fruits and vegetables | Expired food | Frozen meals | Organic food
+
+== L5
+#ctx You will hear three neighbours discussing how to organize a block party.
+Lisa: Our street hasn't had a block party in years. I think we should organize one this summer.
+Kai: Great idea. A lot of new families have moved in, and I don't even know their names.
+Nora: Me neither. When should we have it?
+Lisa: Maybe the last Saturday in July? School will be out, and most people won't be on vacation yet.
+Kai: Do we need permission to close the street?
+Lisa: Yes, we need a permit from the city. It's free, but we have to apply at least thirty days in advance, and we need signatures from at least half the households on the street.
+Nora: I can collect the signatures. I'll go door to door and introduce myself at the same time.
+Kai: What about food? Should we do a potluck?
+Lisa: A potluck would be easy. And maybe a few people with barbecues could grill hot dogs and veggie burgers.
+Nora: We should also have activities for kids, like chalk drawing, a bouncy castle, or games.
+Kai: A bouncy castle costs about two hundred dollars to rent. Maybe each household could contribute ten dollars.
+Lisa: Good idea. I'll apply for the permit this week.
+Kai: And I'll look into renting the bouncy castle.
+#q Why does Kai like the idea of a block party? | Many new families have moved in. | He wants to sell things. | It's his birthday. | He wants to raise money.
+#q When do they plan to have the party? | The last Saturday in July | The first Saturday in June | In August | On Canada Day
+#q! How far in advance must they apply for the permit? | At least thirty days | At least one week | At least three months | At least two days
+#q How many households must sign? | At least half | All of them | At least ten | At least seventy percent
+#q What will Nora do? | Collect the signatures | Apply for the permit | Rent the bouncy castle | Cook hot dogs
+#q What food plan do they discuss? | A potluck plus some grilling | Hiring a caterer | Ordering pizza | Food trucks
+#q How much does a bouncy castle cost to rent? | About two hundred dollars | About ten dollars | About five hundred dollars | About fifty dollars
+#q What will Lisa do this week? | Apply for the permit | Collect signatures | Rent the bouncy castle | Make flyers
+
+== L6
+#ctx You will hear a discussion on a radio program about whether employers should allow employees to bring their dogs to work.
+Host: Some companies now allow employees to bring their dogs to the office. Is this a good idea? I'm joined by Elena Ruiz, who manages a tech company with a dog-friendly policy, and James Walker, a workplace health and safety consultant.
+Elena: We've allowed dogs at our office for three years, and it's been very positive. Employees say they feel less stressed, and they don't have to rush home at lunch or pay for dog walkers. It's also helped us attract new employees.
+James: I understand the benefits, but there are also risks. Some people are allergic to dogs, and others are afraid of them. A workplace should be comfortable and safe for everyone.
+Elena: That's why we have clear rules. Dogs must be well-trained and vaccinated, and we have dog-free zones, like the kitchen and some meeting rooms. Employees with allergies can sit in a separate area.
+James: Those rules help. But there's still the possibility of a dog biting someone or damaging property. Who is responsible if that happens?
+Elena: The owner is responsible, and they have to sign an agreement before bringing their dog. If a dog causes problems more than once, it isn't allowed back.
+James: That's a reasonable approach. I'd suggest that any company thinking about this should survey employees first and start with a trial period.
+Elena: I agree. That's exactly what we did.
+#q How long has Elena's company allowed dogs? | Three years | One year | Five years | Six months
+#q What benefit does Elena mention? | Employees feel less stressed. | Productivity doubles. | The office is cleaner. | Customers prefer it.
+#q! What concerns does James raise first? | Allergies and fear of dogs | Noise | Costs | Insurance
+#q What rule does Elena's company have? | Dogs must be well-trained and vaccinated. | Only small dogs are allowed. | Dogs can only come on Fridays. | Dogs must stay outside.
+#q Who is responsible if a dog causes damage? | The owner | The company | The manager | Nobody
+#q What does James suggest companies do first? | Survey employees and start with a trial period | Ban all dogs | Hire a dog trainer | Build a dog park
+
+== R1
+#passage
+Dear Students,
+Welcome to the fall semester at Pacific Coast College! We are pleased to introduce the new Student Wellness Centre, located on the second floor of the Student Union Building.
+The Wellness Centre offers free, confidential services to all registered students. These include short-term counselling, workshops on stress management and study skills, and a quiet room for relaxation and meditation. Appointments with counsellors can be booked online or in person. Same-day appointments are also available for urgent situations.
+This year, we are also offering free group fitness classes, including yoga, Zumba, and spin, in the new gym next door. No registration is required; just show up with your student ID card. Classes are limited to 25 students, so we recommend arriving early.
+Our peer support program connects new students with trained senior students who can help them adjust to college life. If you would like to be matched with a peer mentor, please fill out the form on our website by September 20.
+In addition, our nutrition team will hold free cooking workshops every Wednesday evening, where students can learn to make healthy meals on a budget.
+We hope you take advantage of these services. Your well-being matters to us!
+Student Wellness Team
+#q What is the main purpose of the letter? | To introduce the Student Wellness Centre and its services | To announce new tuition fees | To advertise a sports team | To invite students to a party
+#q Where is the Wellness Centre located? | On the second floor of the Student Union Building | In the library | In the gym | Off campus
+#q What do students need for fitness classes? | Their student ID card | A registration form | A fee | A doctor's note
+#q How many students can join each fitness class? | 25 | 20 | 50 | 15
+#q What is the deadline to request a peer mentor? | September 20 | September 1 | October 1 | The end of the semester
+#q What happens every Wednesday evening? | Free cooking workshops | Counselling sessions | Fitness classes | Study groups
+#resp
+Dear Student Wellness Team,
+I am a first-year international student from Brazil, and I'm very [7] to see all the services you offer.
+I would like to [8] for the peer mentor program. I've been feeling a bit lonely since I arrived, because I don't know many people yet. I think talking to a senior student would really [9] me adjust.
+I'm also interested in the cooking workshops. I've never cooked much before, and I've been eating fast food almost every day. Do I need to [10] my own ingredients?
+Finally, could you tell me if counselling is available in [11]? I sometimes find it easier to express my feelings in my first language.
+Thank you,
+Lucas Oliveira
+#b 7 | happy | sorry | angry | worried
+#b 8 | apply | pay | wait | look
+#b 9 | help | stop | cost | change
+#b 10 | bring | sell | cook | throw
+#b 11 | Portuguese | English | writing | groups
+
+== R2
+#diagram
+<div class="dg"><h3>Bay City Rentals — Moving Truck Prices</h3>
+<table><tr><th>Truck size</th><th>Best for</th><th>Daily rate</th><th>Per kilometre</th></tr>
+<tr><td>Cargo van</td><td>Studio, small moves</td><td>$40</td><td>$0.59</td></tr>
+<tr><td>12-foot truck</td><td>1-bedroom</td><td>$60</td><td>$0.69</td></tr>
+<tr><td>16-foot truck</td><td>2-bedroom</td><td>$80</td><td>$0.79</td></tr>
+<tr><td>26-foot truck</td><td>3+ bedrooms</td><td>$120</td><td>$0.99</td></tr>
+</table><p>Dollies and moving blankets: $15 each per day. Return with the same fuel level or pay $5 per litre.<br>Drivers must be 21+ with a valid licence. Reserve 2 weeks ahead on weekends.</p></div>
+#email
+Hi Mark,
+We're moving into our new 2-bedroom apartment next Saturday, so I'm going to rent a [1] truck.
+The daily rate is $80, plus [2] for every kilometre.
+I'll also rent a [3] and some moving blankets to protect the furniture.
+I need to remember to return the truck with the [4], or they'll charge $5 per litre.
+Since it's a weekend, I should reserve it at least [5] ahead.
+Can you help us carry boxes?
+Tim
+#b 1 | 16-foot | 12-foot | 26-foot | cargo van
+#b 2 | $0.79 | $0.69 | $0.99 | $0.59
+#b 3 | dolly | trailer | car | truck
+#b 4 | same fuel level | keys | blankets | full tank only
+#b 5 | 2 weeks | 1 week | 2 days | 1 month
+#q Which vehicle is best for a studio apartment? | Cargo van | 12-foot truck | 16-foot truck | 26-foot truck
+#q How old must drivers be? | 21 or older | 18 or older | 25 or older | 19 or older
+#q How much is the daily rate for the largest truck? | $120 | $80 | $99 | $150
+
+== R3
+#passage
+A. Ice hockey is often thought of as a Canadian sport, but curling also has deep roots in Canada. The sport was brought to Canada by Scottish immigrants in the early 1800s, and today Canada has more curlers than any other country in the world.
+B. In curling, two teams of four players take turns sliding heavy granite stones across a sheet of ice toward a target called the "house." Players use brooms to sweep the ice in front of the moving stone, which helps it travel farther and straighter.
+C. Curling is sometimes called "chess on ice" because it requires a lot of strategy. Teams must plan their shots carefully, deciding whether to place a stone in a good position or knock an opponent's stone out of the house.
+D. Curling clubs can be found in towns and cities across the country, and they are important social centres, especially in rural communities during the long winter months. Many clubs offer beginner lessons and leagues for all ages.
+#s Players sweep the ice in front of the stone. | B
+#s Curling is called "chess on ice." | C
+#s Scottish immigrants brought curling to Canada. | A
+#s Curling clubs are important social centres. | D
+#s Canada has more curlers than any other country. | A
+#s Each team has four players. | B
+#s Teams may try to knock out an opponent's stone. | C
+#s Many clubs offer beginner lessons. | D
+#s Curling was invented in Canada in the 1950s. | E
+
+== R4
+#passage
+The Growing Popularity of Tiny Homes
+As housing prices continue to rise, some Canadians are choosing to live in "tiny homes," small houses that are usually between ten and forty square metres. Many are built on wheels, so they can be moved from one location to another.
+Supporters say tiny homes offer an affordable path to home ownership. A tiny home can cost between fifty thousand and one hundred and fifty thousand dollars, much less than a typical house. Owners also save money on heating, electricity, and property taxes.
+Living in a tiny home also encourages a simpler lifestyle. Owners must carefully choose what to keep, since there is very little storage space. Many say this helps them focus on experiences rather than possessions.
+However, there are challenges. In many Canadian cities, zoning laws do not allow people to live permanently in tiny homes, especially those on wheels. Finding land to park a tiny home can be difficult and expensive. Some owners also find the small space difficult, especially with a partner or children.
+"Tiny homes aren't for everyone," says housing researcher Dr. Lisa Chen. "But if cities update their rules, they could be part of the solution to the housing crisis."
+#q How big are tiny homes usually? | Between ten and forty square metres | Between one hundred and two hundred square metres | About five square metres | About sixty square metres
+#q How much can a tiny home cost? | Between fifty thousand and one hundred and fifty thousand dollars | About one million dollars | About ten thousand dollars | About five hundred thousand dollars
+#q What lifestyle benefit do owners mention? | Focusing on experiences rather than possessions | Having more space | Living closer to the city | Owning more furniture
+#q What is one challenge for tiny home owners? | Zoning laws often don't allow living in them permanently. | They are too expensive to heat. | They are too large. | They can't be moved.
+#q What does Dr. Chen say? | Tiny homes could help with the housing crisis if rules change. | Everyone should live in a tiny home. | Tiny homes should be banned. | Tiny homes are too expensive.
+#comment
+Two years ago, my husband and I sold our condo and moved into a tiny home on my parents' farm. It was a big [6], and some of our friends thought we were crazy. We had to [7] most of our furniture and clothes, but honestly, I don't miss any of it. We now spend much less on bills, and we've been able to [8] almost half of our income. The hardest part is when it rains for days, and we both work from home in such a small space. But overall, we're very [9]. I agree with Dr. Chen that cities should [10] their rules so more people can try this lifestyle.
+#b 6 | decision | mistake | house | problem
+#b 7 | give away | buy | build | keep
+#b 8 | save | spend | lose | borrow
+#b 9 | happy | sorry | crowded | poor
+#b 10 | update | remove | ignore | follow
+
+== W1
+#title A Problem with a Neighbour's Dog
+#info Your neighbour's dog barks loudly for many hours every day while the owner is at work. You have spoken to your neighbour once, but nothing has changed.
+#task Write an email to your building manager in about 150-200 words. Your email should do the following things:
+#point Describe the problem.
+#point Explain how it is affecting you.
+#point Say what you would like the manager to do.
+#sample
+Dear Ms. Clarke,
+My name is Sarah Nguyen, and I live in unit 402. I am writing about a noise problem with my neighbour's dog in unit 404.
+For the past two months, the dog has been barking very loudly for several hours every weekday, usually from around 8:30 a.m. until 5:00 p.m., while the owner is at work. Sometimes the barking stops for a few minutes, but then it starts again. Three weeks ago, I spoke to my neighbour politely about the problem, and he said he would try to fix it, but nothing has changed.
+This situation is affecting me a lot, because I work from home. I often have video calls with clients, and the barking can be heard clearly on the calls, which is very embarrassing. I also find it difficult to concentrate, and I have started to feel stressed and tired.
+I would appreciate it if you could speak with my neighbour and remind him of the building's rules about noise. Perhaps he could consider hiring a dog walker or using a doggy daycare during the day. Thank you for your help with this matter.
+Sincerely,
+Sarah Nguyen
+== W2
+#title Improving a Local Beach
+#info Your town has money to improve the public beach. Residents are asked to choose between two options.
+#optA Hire lifeguards for the beach every day during the summer.
+#optB Build new washrooms, showers, and a covered picnic area.
+#sample
+I would choose Option A, hiring lifeguards for the summer.
+My main reason is safety. Every summer, many families with young children swim at our beach, and there are also strong currents near the rocks at the north end. Last year, two teenagers had to be rescued by other swimmers, and it could have ended very badly. Having trained lifeguards on duty every day would prevent accidents and could save lives. Parents would feel more relaxed, knowing that professionals are watching the water.
+Second, lifeguards can do more than rescue people. They can teach visitors about water safety, give first aid for minor injuries like cuts or jellyfish stings, and make sure people follow the beach rules.
+I understand that new washrooms and a picnic area would make the beach more comfortable and enjoyable, especially for families who spend the whole day there. However, comfort should not come before safety. The current washrooms are old, but they still work. Perhaps the town could improve the facilities next year. For these reasons, I believe hiring lifeguards is the most important choice.
+
+== S1
+#text A friend of yours is preparing for their first marathon. Give your friend some advice.
+#sample
+That's amazing! Running a marathon is a huge achievement. Here's some advice to help you prepare. First, follow a training plan, usually about sixteen to twenty weeks long. Increase your distance slowly, no more than ten percent each week, to avoid injuries. Second, do one long run every weekend, and make sure you run at least thirty kilometres a few weeks before the race. Third, practise your nutrition during training. Try energy gels or snacks on your long runs, so you know what works for your stomach. Don't try anything new on race day! Fourth, get good running shoes and replace them every six to eight hundred kilometres. Fifth, make sure you rest. Your body needs recovery days to get stronger. And finally, on race day, start slowly. Many people start too fast because they're excited, and then they get tired halfway through. Enjoy the experience!
+== S2
+#text Talk about a time when you learned something new outside of school. Describe what you learned and how.
+#sample
+Last year, I learned how to bake bread, and it became one of my favourite hobbies. It started during a long winter when I was looking for something new to do on the weekends. I watched some online videos, and I decided to try making sourdough bread. At first, it was much harder than I expected. I had to create a sourdough starter, which is a mix of flour and water that needs to be fed every day for about a week. My first few loaves were flat and hard, and I was disappointed. But I kept trying, and I joined an online baking group where people shared tips. Slowly, my bread got better. After about two months, I made a perfect loaf with a crispy crust and a soft inside. I felt so proud! Now I bake bread every weekend, and I often give loaves to my neighbours and friends.
+== S3
+#scene bg=beach
+⛵ 40 40 50
+🌊 50 60 60
+🐬 70 50 30
+👨‍👩‍👦 30 70 40
+☀️ 86 10 26
+#sample
+This picture shows a family enjoying a day by the ocean. In the middle, there's a sailboat on the water, and on the right side, a dolphin is jumping out of the waves. In the bottom left corner, there's a family, a mother, a father and a son, who seem to be watching from the shore. The sun is shining brightly in the top right corner, so it looks like a beautiful summer day. The family looks excited, probably because they've just spotted the dolphin. I imagine the son is pointing at it and asking questions. It's a special moment, and they'll probably remember it for a long time.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=park
+🪁 50 20 40
+🌳 70 40 60
+👧 40 66 40
+👨 24 66 40
+#sample
+In this picture, a young girl is flying a kite in the park with her father. The kite is high in the sky, but it's very close to a big tree on the right side. I think a strong wind will blow the kite into the tree, and the string will get caught in the branches. The girl will probably be upset, and she might start crying because she loves her kite. Her father will try to pull the string gently to free it, but it might not work. Then he might try to reach it with a long stick, or even climb a little way up the tree. Hopefully, he'll be able to get it down without breaking it. If not, he'll probably promise to buy her a new kite, and they'll go to a more open area of the park next time.
+== S5
+#scenario Your sports team needs to choose how to raise money for new equipment. Two options have been suggested. Choose the one you prefer.
+#a Car Wash | A weekend car wash at a local gas station. Low cost, but depends on weather.
+#b Online Raffle | Sell raffle tickets online for prizes donated by local businesses.
+#persuade A teammate prefers the other option. Persuade them that your choice is better.
+#sample
+I understand why a car wash is popular, but I think an online raffle would be a better way to raise money for our team. First, an online raffle can reach many more people. We can share the link on social media, and friends and family who live far away can still support us. A car wash only reaches people who drive by that gas station on one weekend. Second, a raffle isn't affected by the weather. If it rains on the day of the car wash, we could raise almost nothing. Third, prizes donated by local businesses would encourage people to buy more tickets, and businesses would get free advertising, so it benefits them too. Last year, another club in our league raised over three thousand dollars with an online raffle, compared to about five hundred from a car wash. And it requires fewer volunteers, so it's easier to organize.
+== S6
+#situation You have been asked by your company to relocate to another city for a new position. It's a great career opportunity, but your partner has a good job in your current city.
+#a Talk to your partner about the opportunity.
+#b Talk to your manager about delaying the decision.
+#sample
+Honey, can we talk? I have some news, and I want to discuss it with you before I make any decision. My manager offered me the regional manager position in the Calgary office. It's a big promotion, with a twenty percent raise, and it's the kind of opportunity I've been working toward for years. But I know this affects you too. You love your job, and you've worked so hard to get where you are. I don't want you to feel like you have to give that up for me. So I wanted to hear what you think. Maybe your company has an office in Calgary, or you could work remotely for a while. We could also visit Calgary together first, to see if we'd like living there. And if it doesn't feel right for both of us, I'll say no. Our relationship is more important to me than any job. What are your thoughts?
+== S7
+#q Some people think that it is important to keep up with the news every day. Others think it is better to avoid the news. What is your opinion? Explain your reasons.
+#sample
+In my opinion, it's important to stay informed about the news, but people shouldn't check it all the time. My first reason is that knowing what's happening in the world helps us make better decisions. For example, news about the economy, weather or health can affect our daily lives, and as citizens, we need information to vote responsibly. Second, staying informed helps us understand other people and cultures, and it gives us topics to discuss with friends and co-workers. However, I also believe that constantly checking the news can be harmful. Much of the news focuses on negative events, like wars, disasters and crime, which can increase stress and anxiety. That's why I think the best approach is to check the news once a day from reliable sources, rather than scrolling through headlines all day long. This way, we stay informed without feeling overwhelmed.
+== S8
+#text Your friend wants to buy a good desk lamp for studying. You found the lamp below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🔦 46 50 80
+📖 78 60 26
+#sample
+Hi! I'm at the office supply store, and I found a desk lamp that I think would be perfect for studying. It's an LED lamp with a modern design. It's white, with a slim arm that you can bend and turn in different directions, so you can point the light exactly where you need it. It has five brightness levels and three colour temperatures, from warm yellow to cool daylight, which is good for reading late at night without hurting your eyes. The base is round and heavy, so it won't tip over, and the best part is that it has a wireless charging pad on top for your phone. There's also a USB port on the back. It has a timer that turns the light off automatically after an hour, which is handy if you fall asleep studying. It costs fifty-five dollars. What do you think?

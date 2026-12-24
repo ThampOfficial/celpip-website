@@ -1,0 +1,1251 @@
+{
+ "id": "t69",
+ "title": "Practice Test 69",
+ "speakers": {
+  "Narrator": "N",
+  "Manager": "F",
+  "Brian": "M",
+  "Lucy": "F",
+  "Ahmed": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Zoe": "F",
+  "Eric": "M",
+  "Maya": "F",
+  "Host": "M",
+  "Diana": "F",
+  "Frank": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a manager at a storage facility.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Manager",
+        "Good afternoon. Welcome to SafeKeep Storage. How can I help you?"
+       ],
+       [
+        "Brian",
+        "Hi. I'm going to be working overseas for six months, and I need to store the furniture from my one-bedroom apartment."
+       ],
+       [
+        "Manager",
+        "Okay. For a one-bedroom apartment, most people need a unit that's about three metres by three metres. That fits a bed, a sofa, a small dining set, and about twenty boxes."
+       ],
+       [
+        "Brian",
+        "That sounds right. Are the units heated? I have a wooden piano that belonged to my grandmother."
+       ],
+       [
+        "Manager",
+        "Good question. We have climate-controlled units that stay between fifteen and twenty-five degrees all year. For a piano, I'd definitely recommend one of those. Changes in temperature and humidity can damage wood."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man need storage?",
+        "opts": [
+         "He will work overseas for six months.",
+         "He is selling his apartment.",
+         "He is moving in with family.",
+         "He is renovating his home."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How big a unit do most people need for a one-bedroom apartment?",
+        "opts": [
+         "About one metre by two metres",
+         "About six metres by six metres",
+         "About two metres by three metres",
+         "About three metres by three metres"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why does the manager recommend a climate-controlled unit?",
+        "opts": [
+         "It is cheaper.",
+         "It has better security.",
+         "It is closer to the entrance.",
+         "Temperature and humidity changes can damage wood."
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Brian",
+        "How much is a climate-controlled unit of that size?"
+       ],
+       [
+        "Manager",
+        "It's one hundred and sixty dollars a month. If you pay for six months in advance, you get the first month free."
+       ],
+       [
+        "Brian",
+        "That's a good deal. What about security?"
+       ],
+       [
+        "Manager",
+        "The building has video cameras, and each customer has a personal access code for the gate. You'll also need to put your own lock on the unit. We sell disc locks for twenty dollars."
+       ],
+       [
+        "Brian",
+        "I'll take one. And do I need insurance?"
+       ],
+       [
+        "Manager",
+        "Your home insurance might already cover items in storage. If not, we offer protection plans starting at twelve dollars a month."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happens if he pays for six months in advance?",
+        "opts": [
+         "He gets the first month free.",
+         "He pays no deposit.",
+         "He gets a larger unit.",
+         "He gets a free lock."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does each customer have for the gate?",
+        "opts": [
+         "A key card",
+         "A remote control",
+         "A personal access code",
+         "A fingerprint scan"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What should he check about insurance?",
+        "opts": [
+         "Whether his car insurance covers it",
+         "Whether the piano is insured",
+         "Whether his home insurance already covers items in storage",
+         "Whether the facility has insurance"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Brian",
+        "Can I come and go at any time?"
+       ],
+       [
+        "Manager",
+        "The gate is open from six a.m. to ten p.m., seven days a week. The office is only open until six, though."
+       ],
+       [
+        "Brian",
+        "Perfect. I'll move everything in this Saturday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When is the gate open?",
+        "opts": [
+         "Twenty-four hours",
+         "Only on weekdays",
+         "From six a.m. to ten p.m.",
+         "From nine a.m. to six p.m."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When will he move his things in?",
+        "opts": [
+         "This Saturday",
+         "Next month",
+         "Tomorrow",
+         "Today"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Lucy",
+        "Ahmed, I'm thinking about going back to school part-time for an MBA. Do you think it's worth it?"
+       ],
+       [
+        "Ahmed",
+        "It depends on your goals. What do you want to do after?"
+       ],
+       [
+        "Lucy",
+        "I'd like to move into a management role in the next few years."
+       ],
+       [
+        "Ahmed",
+        "In that case, it could really help. I did my MBA part-time while working, and I was promoted a year after I finished."
+       ],
+       [
+        "Lucy",
+        "How did you manage the workload?"
+       ],
+       [
+        "Ahmed",
+        "Honestly, it was tough. Classes were two evenings a week, plus a lot of reading on weekends. I didn't have much free time for three years."
+       ],
+       [
+        "Lucy",
+        "Three years? That's a long time."
+       ],
+       [
+        "Ahmed",
+        "Some programs are faster, but then you need to take more courses at once. Also, check if the company will help pay. Our company covers up to five thousand dollars a year for job-related courses."
+       ],
+       [
+        "Lucy",
+        "Really? I didn't know that. That would make a big difference."
+       ],
+       [
+        "Ahmed",
+        "Talk to HR. You usually have to stay with the company for at least two years after you finish, or you'll have to pay some of it back."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Lucy thinking about doing?",
+        "opts": [
+         "Moving to another city",
+         "Taking a year off",
+         "Changing companies",
+         "Studying for an MBA part-time"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What happened to Ahmed after his MBA?",
+        "opts": [
+         "He changed careers.",
+         "He moved abroad.",
+         "He started his own company.",
+         "He was promoted a year after he finished."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How long did Ahmed's part-time MBA take?",
+        "opts": [
+         "Three years",
+         "One year",
+         "Five years",
+         "Two years"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much does the company cover for job-related courses?",
+        "opts": [
+         "Up to five thousand dollars a year",
+         "Up to five hundred dollars",
+         "Nothing",
+         "All costs"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What condition is usually attached to the company's support?",
+        "opts": [
+         "Staying with the company for at least two years after finishing",
+         "Working overtime",
+         "Getting high grades",
+         "Studying only on weekends"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at a seminar about protecting yourself from online scams.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good evening, everyone, and thank you for coming to tonight's seminar on avoiding online scams. I'm David, and I work with the Canadian Anti-Fraud Centre. Last year, Canadians reported losing more than five hundred million dollars to fraud, and experts believe that's only a small portion of the real number."
+       ],
+       [
+        "Speaker",
+        "One of the most common scams right now is the fake delivery text. You receive a message saying a package couldn't be delivered, with a link to pay a small fee. When you click the link and enter your credit card information, the scammers steal it."
+       ],
+       [
+        "Speaker",
+        "Another common one is the \"grandparent scam.\" Someone calls an older person, pretending to be their grandchild in trouble, and asks for money urgently. They often say, \"Please don't tell Mom and Dad.\""
+       ],
+       [
+        "Speaker",
+        "Here are a few important rules. Never click links in unexpected messages. If you're not sure, contact the company directly using the phone number on their official website. And remember, government agencies like the Canada Revenue Agency will never ask you to pay with gift cards or cryptocurrency."
+       ],
+       [
+        "Speaker",
+        "If you think you've been scammed, contact your bank immediately and report it to the police and to our centre."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much did Canadians report losing to fraud last year?",
+        "opts": [
+         "About fifty million dollars",
+         "More than five hundred million dollars",
+         "More than five billion dollars",
+         "About five million dollars"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What happens in the fake delivery text scam?",
+        "opts": [
+         "Scammers steal credit card information.",
+         "The victim's phone is damaged.",
+         "Someone delivers a fake product.",
+         "A package is stolen."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do scammers often say in the grandparent scam?",
+        "opts": [
+         "Visit me tomorrow.",
+         "Please don't tell Mom and Dad.",
+         "Call the police.",
+         "Send a letter."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What should you do if you're unsure about a message?",
+        "opts": [
+         "Contact the company using the number on its official website",
+         "Click the link to check",
+         "Ignore all messages",
+         "Reply to the message"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How will government agencies never ask you to pay?",
+        "opts": [
+         "With gift cards or cryptocurrency",
+         "Online",
+         "By cheque",
+         "In person"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What should you do first if you think you've been scammed?",
+        "opts": [
+         "Contact your bank immediately",
+         "Wait and see",
+         "Delete your email",
+         "Change your phone number"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A city in Alberta has started using goats to control weeds in its parks instead of chemical sprays."
+       ],
+       [
+        "Reporter",
+        "The City of Lethbridge hired a herd of about three hundred goats for the summer. The goats eat invasive plants, such as thistle and leafy spurge, which spread quickly and push out native plants."
+       ],
+       [
+        "Reporter",
+        "City officials say the goats are effective, environmentally friendly, and popular with residents. Families have been visiting the parks just to watch the goats at work. A shepherd and trained dogs watch the herd at all times."
+       ],
+       [
+        "Reporter",
+        "The program costs about the same as using herbicides, but it avoids putting chemicals into the soil and water."
+       ],
+       [
+        "Reporter",
+        "Because of its success, the city plans to expand the program next year, and several other municipalities have asked for advice about starting their own."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the city using goats for?",
+        "opts": [
+         "Attracting tourists",
+         "Cleaning rivers",
+         "Producing milk",
+         "Controlling weeds in parks"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many goats did the city hire?",
+        "opts": [
+         "About three hundred",
+         "About one hundred",
+         "About three thousand",
+         "About thirty"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What kind of plants do the goats eat?",
+        "opts": [
+         "Invasive plants like thistle",
+         "Flowers in gardens",
+         "Grass on sports fields",
+         "Trees"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who watches the goats?",
+        "opts": [
+         "Police officers",
+         "Volunteers",
+         "City workers",
+         "A shepherd and trained dogs"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How does the cost compare to herbicides?",
+        "opts": [
+         "It costs about the same.",
+         "It is much cheaper.",
+         "It is much more expensive.",
+         "It is free."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends discussing how to celebrate a friend's graduation.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Zoe",
+        "So, Sam is finally graduating from nursing school next month! We need to celebrate."
+       ],
+       [
+        "Eric",
+        "Absolutely. After four years of studying and night shifts at the hospital, she deserves something special."
+       ],
+       [
+        "Maya",
+        "What does she like? She's always so busy, I'm not even sure what she does for fun anymore."
+       ],
+       [
+        "Zoe",
+        "She loves Korean food and karaoke. She's been talking about going to a karaoke room for months."
+       ],
+       [
+        "Eric",
+        "How about a dinner at that Korean barbecue place downtown, and then karaoke after?"
+       ],
+       [
+        "Maya",
+        "That sounds perfect. Should we invite other people from her class?"
+       ],
+       [
+        "Zoe",
+        "Maybe a few close friends. Not too many, though. She gets tired in big groups."
+       ],
+       [
+        "Eric",
+        "Okay, maybe eight people total. The karaoke rooms fit up to ten."
+       ],
+       [
+        "Maya",
+        "And a gift? Maybe something useful for her new job."
+       ],
+       [
+        "Zoe",
+        "Nurses always need good shoes. She complained that her feet hurt after long shifts."
+       ],
+       [
+        "Eric",
+        "Good idea. There's a brand that's popular with nurses. They're about one hundred and fifty dollars. If we split it, it's not too bad."
+       ],
+       [
+        "Maya",
+        "I'll call the restaurant and book a table for eight."
+       ],
+       [
+        "Zoe",
+        "And I'll book the karaoke room and create a group chat for everyone."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is Sam graduating from?",
+        "opts": [
+         "Business school",
+         "Nursing school",
+         "Law school",
+         "High school"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Sam enjoy?",
+        "opts": [
+         "Movies and bowling",
+         "Hiking and camping",
+         "Korean food and karaoke",
+         "Cooking and baking"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why don't they want to invite too many people?",
+        "opts": [
+         "The restaurant is small.",
+         "Sam gets tired in big groups.",
+         "Sam doesn't have many friends.",
+         "It would be too expensive."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many people will they invite in total?",
+        "opts": [
+         "About four",
+         "About ten",
+         "About eight",
+         "About twenty"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What gift do they choose?",
+        "opts": [
+         "A watch",
+         "Flowers",
+         "A gift card",
+         "Good shoes for work"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why did they choose that gift?",
+        "opts": [
+         "It was on sale.",
+         "Sam's feet hurt after long shifts.",
+         "Sam asked for it.",
+         "Everyone gives that gift."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who will book the restaurant?",
+        "opts": [
+         "Sam",
+         "Maya",
+         "Zoe",
+         "Eric"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Zoe create?",
+        "opts": [
+         "A cake",
+         "A card",
+         "A group chat",
+         "A slideshow"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether cities should put speed cameras in school zones.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Several Canadian cities have installed speed cameras in school zones. Supporters say they save lives, but critics say they are just a way to make money. I'm joined by Diana Lee, a parent and road-safety advocate, and Frank Morrison, a representative of a drivers' association."
+       ],
+       [
+        "Diana",
+        "The evidence is clear. In Toronto, after cameras were installed in school zones, speeding dropped by about forty-five percent in those areas. When a child is hit by a car going thirty kilometres an hour, they're much more likely to survive than at fifty."
+       ],
+       [
+        "Frank",
+        "I agree that children's safety is the most important thing. But many drivers feel that cameras are placed where they'll generate the most money, not where they're most needed."
+       ],
+       [
+        "Diana",
+        "Cities can avoid that problem by being transparent. They should publish where cameras are placed and why, and use the money for road-safety improvements, like crosswalks and better lighting."
+       ],
+       [
+        "Frank",
+        "That would help build trust. But I also think cameras aren't enough on their own. Better street design, like narrower lanes and speed bumps, naturally makes people slow down."
+       ],
+       [
+        "Diana",
+        "I completely agree. Cameras should be one part of a bigger plan."
+       ],
+       [
+        "Frank",
+        "Another concern is that tickets are mailed weeks later, so drivers don't connect them with their behaviour. Signs that show drivers their speed in real time can be very effective."
+       ],
+       [
+        "Diana",
+        "Those signs are great, especially near schools. I'd like to see both."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What happened to speeding in Toronto school zones after cameras were installed?",
+        "opts": [
+         "It stayed the same.",
+         "It dropped by about forty-five percent.",
+         "It stopped completely.",
+         "It increased."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern does Frank mention?",
+        "opts": [
+         "Cameras don't work in winter.",
+         "Cameras are placed to make money, not where they're needed.",
+         "Cameras are too expensive.",
+         "Cameras invade privacy."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How does Diana suggest building trust?",
+        "opts": [
+         "Hiring more police",
+         "Publishing where and why cameras are placed",
+         "Removing all cameras",
+         "Lowering fines"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What does Frank say naturally slows drivers down?",
+        "opts": [
+         "Higher fines",
+         "More police",
+         "Advertising",
+         "Better street design like narrower lanes and speed bumps"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What problem does Frank mention about tickets?",
+        "opts": [
+         "They are often wrong.",
+         "They are too expensive.",
+         "They are sent to the wrong address.",
+         "They are mailed weeks later."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does Frank say can be very effective?",
+        "opts": [
+         "Radio ads",
+         "Driving lessons",
+         "Billboards",
+         "Signs showing drivers their speed in real time"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Hotel Guest,",
+    "Welcome to the Harbour View Hotel. We hope you enjoy your stay with us. Here is some information to help make your visit comfortable.",
+    "Breakfast is served daily in the Lighthouse Restaurant on the ground floor from 6:30 to 10:30 a.m. It is included in your room rate. If you have to leave early, you can order a free breakfast bag from the front desk the night before.",
+    "Our fitness centre and indoor pool on the third floor are open from 6:00 a.m. to 10:00 p.m. Children under 14 must be accompanied by an adult in the pool area. Towels are provided.",
+    "Check-out time is 11:00 a.m. If you need a late check-out, please ask at the front desk. Late check-out until 1:00 p.m. is free, depending on availability. After that, a fee of $50 applies. We are happy to store your luggage after check-out at no charge.",
+    "The hotel is a non-smoking property. A cleaning fee of $250 will be charged if smoking is detected in your room.",
+    "Free Wi-Fi is available throughout the hotel. The network name and password are on the card next to your phone.",
+    "If you need anything during your stay, please dial 0 to reach the front desk, which is open 24 hours.",
+    "Enjoy your stay!",
+    "Harbour View Hotel Guest Services"
+   ],
+   "resp": [
+    "Dear Front Desk,",
+    "My husband and I are staying in room 812 until Sunday. We are really [7] our stay so far.",
+    "I have a few questions. Our flight home leaves at 9:00 p.m. on Sunday, so we would like to [8] late check-out. Would it be possible to stay until 3:00 p.m. if we pay the fee?",
+    "Also, our grandson will [9] us on Saturday. He is twelve years old and loves swimming. Is it okay if he swims while one of us [10] him from the side of the pool?",
+    "Finally, could you please [11] a taxi to the airport for Sunday at 6:00 p.m.?",
+    "Thank you,",
+    "Margaret Lee"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To give guests information about the hotel",
+      "To advertise a special offer",
+      "To announce renovations",
+      "To ask guests for feedback"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What can guests order if they need to leave early?",
+     "opts": [
+      "A taxi",
+      "Room service",
+      "A free breakfast bag",
+      "A late check-out"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who must be accompanied by an adult in the pool area?",
+     "opts": [
+      "Children under 14",
+      "Non-swimmers",
+      "Guests over 65",
+      "All children"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "When is late check-out free?",
+     "opts": [
+      "Never",
+      "Always",
+      "Until 3:00 p.m.",
+      "Until 1:00 p.m., depending on availability"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What happens if smoking is detected in a room?",
+     "opts": [
+      "A warning is given.",
+      "A $250 cleaning fee is charged.",
+      "The guest must leave.",
+      "The police are called."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Where can guests find the Wi-Fi password?",
+     "opts": [
+      "On the hotel website",
+      "At the restaurant",
+      "On the card next to the phone",
+      "In the elevator"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "cancelling",
+      "avoiding",
+      "missing",
+      "enjoying"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "forget",
+      "cancel",
+      "request",
+      "refuse"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "join",
+      "call",
+      "pay",
+      "leave"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "ignores",
+      "teaches",
+      "calls",
+      "watches"
+     ],
+     "ans": 3
+    },
+    "11": {
+     "opts": [
+      "book",
+      "drive",
+      "cancel",
+      "pay"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Sunrise Dental Clinic — Services and Fees</h3>\n<table><tr><th>Service</th><th>Adult fee</th><th>Child fee (under 14)</th><th>Time</th></tr>\n<tr><td>Check-up and cleaning</td><td>$220</td><td>$150</td><td>60 min</td></tr>\n<tr><td>X-rays (full set)</td><td>$140</td><td>$90</td><td>20 min</td></tr>\n<tr><td>Filling (one tooth)</td><td>$180–$280</td><td>$120–$200</td><td>45 min</td></tr>\n<tr><td>Teeth whitening</td><td>$450</td><td>Not offered</td><td>90 min</td></tr>\n</table><p>New patients: free first consultation. We bill most insurance companies directly.<br>Evening appointments Tue &amp; Thu until 8 p.m. Cancel at least 24 hours ahead to avoid a $50 fee.</p></div>",
+   "email": [
+    "Hi Jen,",
+    "I booked a dental check-up for my son, Ethan. Since he's 10, the check-up and cleaning costs [1].",
+    "The dentist might also take X-rays, which would be another [2].",
+    "Because we're new patients, our first consultation is [3].",
+    "I work late, so I chose an [4] appointment on Thursday.",
+    "I have to remember to cancel at least [5] ahead if something comes up, or I'll pay $50.",
+    "Talk soon,",
+    "Amy"
+   ],
+   "qs": [
+    {
+     "q": "How long does teeth whitening take?",
+     "opts": [
+      "60 minutes",
+      "45 minutes",
+      "20 minutes",
+      "90 minutes"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Which service is not offered to children?",
+     "opts": [
+      "Teeth whitening",
+      "Cleaning",
+      "X-rays",
+      "Fillings"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much can an adult filling cost?",
+     "opts": [
+      "$140",
+      "$120–$200",
+      "$180–$280",
+      "$450"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "$90",
+      "$150",
+      "$220",
+      "$120"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "$150",
+      "$50",
+      "$140",
+      "$90"
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "$50",
+      "half price",
+      "$150",
+      "free"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "early morning",
+      "weekend",
+      "evening",
+      "lunchtime"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "48 hours",
+      "24 hours",
+      "2 hours",
+      "one week"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The monarch butterfly is one of the most recognizable insects in North America, with its bright orange wings and black and white markings. Each fall, millions of monarchs from Canada and the northern United States make an incredible journey of up to four thousand kilometres to central Mexico.",
+    "B. What makes this migration so remarkable is that no single butterfly completes the full round trip. The monarchs that fly south in the fall are the great-grandchildren of those that left Mexico the previous spring. Scientists are still trying to understand how they find their way to the same forests.",
+    "C. Monarch populations have declined dramatically in recent decades. The main causes are the loss of milkweed, the only plant monarch caterpillars can eat, as well as pesticide use and the destruction of their winter forests in Mexico.",
+    "D. People can help by planting milkweed and other native flowers in their gardens. Several Canadian cities have created \"butterfly-friendly\" programs, encouraging residents to plant pollinator gardens and avoid pesticides."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "No single butterfly completes the full round trip.",
+     "ans": "B"
+    },
+    {
+     "s": "Monarch caterpillars can only eat milkweed.",
+     "ans": "C"
+    },
+    {
+     "s": "Monarchs travel up to four thousand kilometres.",
+     "ans": "A"
+    },
+    {
+     "s": "Some cities encourage pollinator gardens.",
+     "ans": "D"
+    },
+    {
+     "s": "Scientists don't fully understand how monarchs find their way.",
+     "ans": "B"
+    },
+    {
+     "s": "Winter forests in Mexico have been destroyed.",
+     "ans": "C"
+    },
+    {
+     "s": "Monarchs have orange, black, and white wings.",
+     "ans": "A"
+    },
+    {
+     "s": "Residents can help by planting native flowers.",
+     "ans": "D"
+    },
+    {
+     "s": "Monarchs spend the winter in northern Canada.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Should Students Have Part-Time Jobs?",
+    "Many high school students in Canada work part-time, often in restaurants, stores, or as babysitters. While some parents worry that a job will distract from schoolwork, research suggests that a small amount of work can actually be beneficial.",
+    "Part-time jobs teach young people valuable skills, such as time management, responsibility, and communication. Students learn how to work with customers and co-workers, follow instructions, and manage their own money. These experiences can also help them decide what kind of career they might enjoy.",
+    "However, the number of hours matters. Studies show that students who work more than fifteen to twenty hours per week often have lower grades, less sleep, and higher stress levels. Working late at night on school days can make it hard to concentrate in class.",
+    "Experts recommend that students limit their work hours during the school year, especially before exams. Summer jobs can be a good alternative, allowing students to gain experience without affecting their studies.",
+    "\"A part-time job can be a great learning experience,\" says school counsellor Paul Nguyen. \"But school should always come first. If grades start to drop, it's time to reduce the hours.\""
+   ],
+   "comment": [
+    "When I was sixteen, I got a job at a coffee shop, and I worked about ten hours a week. It taught me so much. I learned how to [6] my time between school, work, and soccer practice. I also became more [7] talking to strangers, which really helped when I started university. But in my last year of high school, my manager asked me to work more shifts, and my grades started to [8]. I talked to my parents, and we decided I should [9] my hours before exams. I agree with Mr. Nguyen that school should always come [10]."
+   ],
+   "qs": [
+    {
+     "q": "What does research suggest about part-time jobs?",
+     "opts": [
+      "A small amount of work can be beneficial.",
+      "Jobs have no effect.",
+      "All jobs are harmful.",
+      "Students should work full-time."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What skill can students learn from part-time jobs?",
+     "opts": [
+      "Computer programming",
+      "Foreign languages",
+      "Time management",
+      "Advanced mathematics"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What happens to students who work too many hours?",
+     "opts": [
+      "They often have lower grades and more stress.",
+      "They get better grades.",
+      "They sleep more.",
+      "They make more friends."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What alternative do experts suggest?",
+     "opts": [
+      "Working at night",
+      "Online jobs",
+      "Volunteering only",
+      "Summer jobs"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What does Paul Nguyen say students should do if grades drop?",
+     "opts": [
+      "Work more",
+      "Reduce their work hours",
+      "Get a tutor",
+      "Quit school"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "waste",
+      "forget",
+      "balance",
+      "lose"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "rude",
+      "confident",
+      "quiet",
+      "nervous"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "rise",
+      "stay",
+      "drop",
+      "improve"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "reduce",
+      "keep",
+      "double",
+      "increase"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "last",
+      "second",
+      "late",
+      "first"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain what happened.",
+    "Describe your doctor's advice.",
+    "Suggest how your work could be adjusted."
+   ],
+   "title": "Requesting Accommodation at Work",
+   "info": "You have recently injured your back and your doctor has told you not to lift heavy objects for two months. Your job usually involves some heavy lifting.",
+   "task": "Write an email to your manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Fraser,\nI am writing to let you know about an injury that will affect my work for the next two months. Last Saturday, I hurt my back while helping my brother move furniture into his new apartment. I went to see my doctor on Monday, and she told me that I have a muscle strain in my lower back.\nMy doctor has advised me not to lift anything heavier than five kilograms for at least two months, and to avoid bending repeatedly. She has also recommended physiotherapy twice a week. I have attached a note from her with these details.\nAs you know, my job in the warehouse usually involves unloading delivery trucks and moving boxes. During the next two months, I would be happy to take on other tasks that don't require heavy lifting. For example, I could work at the front counter, help with inventory tracking on the computer, or train new employees. I could also schedule my physiotherapy appointments early in the morning, so they don't affect my shifts too much.\nThank you for your understanding. Please let me know if you would like to meet to discuss this further.\nSincerely,\nRafael Gomez"
+  },
+  "t2": {
+   "title": "Library Technology",
+   "info": "Your local library has money to spend on technology. Library members are asked to choose between two options.",
+   "options": [
+    "Buy 30 laptops that members can borrow and take home for two weeks.",
+    "Build a computer lab with 20 computers and free help from staff."
+   ],
+   "sample": "I would choose Option B, building a computer lab with free help from staff.\nMy main reason is that many people who don't have computers at home also need help using them. Seniors, newcomers and people with low digital skills often struggle with tasks like applying for jobs online, filling out government forms or using email. Simply lending them a laptop wouldn't solve the problem if they don't know how to use it. In a computer lab, library staff could answer questions and guide them step by step.\nSecond, a computer lab would serve many more people. Thirty laptops would only help thirty people every two weeks, while twenty computers in the library could be used by dozens of people every day. The lab could also host free classes, such as basic computer skills or online safety.\nI understand that borrowing laptops would be convenient, especially for students who need to do homework in the evening. However, laptops could be lost or damaged, and replacing them would be expensive. For these reasons, I believe a computer lab with staff support is the better choice for our community."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to start hiking but has no experience. Give your friend some advice.",
+   "sample": "That's great! Hiking is a wonderful way to enjoy nature and stay fit. Here's some advice for beginners. First, start with short, easy trails, maybe two or three kilometres on mostly flat ground. You can look for beginner trails on apps like AllTrails, which show the distance, difficulty and reviews. Second, wear proper footwear. You don't need expensive hiking boots right away, but you should wear comfortable shoes with good grip. Third, always bring the essentials, like water, snacks, a light jacket, sunscreen and a fully charged phone. Fourth, tell someone where you're going and when you expect to be back, especially if you hike alone. Fifth, check the weather before you go, because conditions in the mountains can change quickly. And finally, stay on the marked trail and respect nature. Don't leave any garbage behind. If you want, I'd be happy to go with you on your first hike!"
+  },
+  "t2": {
+   "text": "Talk about a memorable holiday or celebration you spent with your family. Describe what happened.",
+   "sample": "One of my most memorable celebrations was my grandparents' fiftieth wedding anniversary. It took place three years ago in my home country, and our whole family came together for the first time in many years. My cousins flew in from Australia and the United States, and I came from Canada. We rented a large hall and decorated it with photos from my grandparents' life together, from their wedding day to the birth of their great-grandchildren. My aunt organized a surprise video with messages from friends and relatives around the world. When my grandparents watched it, they both started crying. In the evening, we had a big dinner, and my grandfather gave a short speech about how he met my grandmother. Then the whole family danced until midnight. It was special because it reminded me how important family is, and how love can last a lifetime."
+  },
+  "t3": {
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "👨‍👩‍👧‍👦",
+      "x": 50.0,
+      "y": 50.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "🍝",
+      "x": 30.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🥗",
+      "x": 50.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🍞",
+      "x": 70.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🕯️",
+      "x": 50.0,
+      "y": 34.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a family having dinner together at home. In the middle of the picture, there's a whole family, a mother, a father and two children, sitting around the table. On the table, there's a plate of pasta, a salad and some bread. There's also a candle in the middle, which makes the atmosphere feel warm and cozy. It looks like they're enjoying a relaxed meal together, maybe on a weekend or for a special occasion. I imagine they're talking about their day and laughing. It's a nice family moment, and it shows how important it is to spend time together without phones or TV."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "☔",
+      "x": 50.0,
+      "y": 20.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚌",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 60.0,
+      "label": ""
+     },
+     {
+      "e": "💦",
+      "x": 50.0,
+      "y": 76.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧍",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, it's raining heavily, and there's a person standing on the edge of the sidewalk, probably waiting for the bus. On the street, there's a big puddle right next to the sidewalk, and a bus is approaching quickly on the right side. I think the bus will drive through the puddle and splash water all over the person. They'll be completely soaked, and they'll probably be shocked and upset, especially if they're on their way to work or an important meeting. They might try to wipe off their clothes, but it won't help much. They might decide to go home to change, or they'll have to go to work in wet clothes. Next time, they'll probably stand farther back from the edge of the sidewalk when it's raining."
+  },
+  "t5": {
+   "scenario": "Your local community centre is choosing a new program for children during the summer. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Nature Camp",
+    "desc": "Children explore parks, learn about plants and animals, and do outdoor activities."
+   },
+   "b": {
+    "name": "Coding Camp",
+    "desc": "Children learn to make simple video games and apps on computers."
+   },
+   "persuade": "A committee member prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know coding is an important skill, but I believe a nature camp would be much better for children this summer. First, children already spend so much time on screens during the school year, with computers, tablets and phones. Summer is a chance for them to be active outside, get fresh air and exercise. Research shows that time in nature improves children's mood, focus and physical health. Second, a nature camp teaches valuable lessons about the environment, like how plants grow, how animals live, and why we need to protect nature. These lessons help children care about the world around them. Third, outdoor activities encourage teamwork and creativity, as children build shelters, go on scavenger hunts and play games together. Coding can easily be learned online or in school, while many children in our area don't have many chances to explore nature. Maybe we could offer a coding workshop during rainy days."
+  },
+  "t6": {
+   "situation": "A co-worker has asked you to cover their shift this weekend for the third time this month. You already have plans with your family.",
+   "a": "Talk to your co-worker and decline politely.",
+   "b": "Talk to your manager about the schedule.",
+   "sample": "Hi, Jason. Thanks for asking me about this weekend. I know you've been dealing with a lot lately, and I've been happy to help you out the last couple of times. But this weekend, I already have plans with my family. My parents are visiting from out of town, and we've been planning it for weeks. So unfortunately, I can't cover your shift this time. I hope you understand. Maybe you could ask Emily or Kevin, because I think they mentioned they wanted extra hours. If you're having trouble with your schedule in general, it might help to talk to our manager, so she can adjust your shifts in the future. I'm still happy to help sometimes, but I also need to keep my weekends free for my family. I hope everything works out for you."
+  },
+  "t7": {
+   "q": "Some people think that public parks should allow dogs to be off-leash. Others think dogs should always be on a leash in parks. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, dogs should be on a leash in most areas of public parks, but cities should create special off-leash areas. My first reason is safety. Not everyone is comfortable around dogs. Some children and adults are afraid of them, and even friendly dogs can jump on people or knock over small children. Second, off-leash dogs can disturb wildlife, such as birds and ducks, and damage plants and gardens. Third, some dogs don't get along with other dogs, and fights can happen when they're not on a leash. However, I understand that dogs need space to run and play freely to stay healthy and happy. That's why I think fenced off-leash areas are the best solution. They give dogs freedom to exercise, while keeping other park users safe and comfortable. Many cities already have successful dog parks like this."
+  },
+  "t8": {
+   "text": "Your friend has a new baby and needs a good stroller. You found the stroller below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "👶",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🛒",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the baby store, and I found a stroller that I think would be perfect for you and the baby. It's a lightweight stroller, only about eight kilograms, so it's easy to lift into your car. It's dark grey with black handles, so it won't show dirt easily. The seat can lie almost completely flat, which is great for newborns, and later it can be turned to face either you or forward. It has a large sun canopy with a little window so you can check on the baby. The best part is that it folds with one hand, which is really useful when you're holding the baby. There's also a big storage basket underneath for diapers and shopping bags, and a cup holder for your coffee. It has good suspension, so it's smooth on bumpy sidewalks. It's three hundred and ninety dollars, but they're offering a free rain cover. What do you think?"
+  }
+ }
+}

@@ -1,0 +1,288 @@
+@title Practice Test 67
+@speakers Narrator:N Photographer:M Yuki:F Carlos:M Fatima:F Instructor:M Reporter:F Mia:F Jordan:M Priya:F Host:F Helen:F Raj:M
+
+== L1
+#ctx You will hear a conversation between a woman and a photographer.
+#sec
+Photographer: Hi, thanks for calling Bright Light Studio. How can I help?
+Yuki: Hi. I'm planning a family photo session. It's my parents' thirtieth wedding anniversary, and we'd like a nice portrait of the whole family.
+Photographer: Congratulations to them! How many people will be in the photo?
+Yuki: Nine, including my two nephews, who are four and six years old.
+Photographer: Got it. For larger groups with young kids, I'd recommend an outdoor session. Children are usually more relaxed outside, and there's more space.
+Yuki: That sounds good. Where would you suggest?
+Photographer: Queen Elizabeth Park is beautiful, especially in early October when the leaves are changing colour.
+#q Why is the woman booking a photo session? | For her parents' anniversary | For her wedding | For a graduation | For a new baby
+#q How many people will be in the photo? | Nine | Four | Six | Thirty
+#q! Why does the photographer recommend an outdoor session? | Children are more relaxed outside and there's more space. | It is cheaper. | The studio is closed. | The light is better indoors.
+#sec
+Yuki: How long does a session take?
+Photographer: About one hour. I'd suggest booking it in the late afternoon, around an hour before sunset. The light is soft and warm, which makes everyone look great.
+Yuki: And how much does it cost?
+Photographer: The outdoor family package is four hundred and fifty dollars. That includes thirty edited digital photos and one large printed portrait.
+Yuki: That's reasonable. Can we get extra prints?
+Photographer: Yes, additional prints start at twenty-five dollars.
+#q When does the photographer suggest booking the session? | About an hour before sunset | Early in the morning | At noon | After dark
+#q What does the package include? | Thirty edited photos and one large print | Fifty photos | A video | Frames for every photo
+#q How much do additional prints cost? | Starting at twenty-five dollars | Ten dollars each | Fifty dollars each | They are free.
+#sec
+Photographer: One tip: ask everyone to wear coordinating colours, but not identical outfits. Soft blues, greys, and creams work well with autumn leaves.
+Yuki: Great idea. My mom will love planning that.
+Photographer: I'll send you a booking link and a deposit form. The deposit is one hundred dollars.
+#q What clothing advice does the photographer give? | Wear coordinating colours, not identical outfits | Wear all white | Wear bright red | Wear formal suits
+#q How much is the deposit? | One hundred dollars | Fifty dollars | Four hundred and fifty dollars | Twenty-five dollars
+
+== L2
+#ctx You will hear a conversation between two co-workers.
+Carlos: Fatima, I heard you're taking parental leave next month. Congratulations!
+Fatima: Thanks, Carlos. I'm excited, but I'm also worried about my projects. I'll be away for a whole year.
+Carlos: Have you decided who will take over?
+Fatima: My manager wants you to take over the website redesign. Would that be okay?
+Carlos: Sure. I'd be happy to. But I'll need a good handover.
+Fatima: Of course. I'm writing a document with everything: deadlines, contacts, passwords, and the budget. I'll share it next week.
+Carlos: Could we also schedule a meeting with the design agency, so they can meet me before you leave?
+Fatima: Great idea. I'll set that up for the week after next.
+Carlos: And will you be checking email while you're away?
+Fatima: No, I'd like to fully disconnect. But my manager has my personal number for real emergencies.
+Carlos: Fair enough. Enjoy every moment with your baby.
+#q Why is Fatima taking leave? | She is having a baby. | She is going back to school. | She is sick. | She is travelling.
+#q How long will Fatima be away? | A whole year | Six months | Three months | Two weeks
+#q! What will Carlos take over? | The website redesign | The budget planning | The hiring process | Customer service
+#q What will Fatima share next week? | A handover document | Her personal phone number | A new schedule | Her passwords by email
+#q Will Fatima check email while she is away? | No, she wants to fully disconnect. | Yes, every day. | Only on weekends. | Once a month.
+
+== L3
+#ctx You will hear an instructor speaking at the beginning of a winter driving course.
+Instructor: Good morning, everyone. Welcome to Winter Driving Safety. I'm Mike, and I've been teaching driving for twenty years. Today's course has two parts: a one-hour classroom session, and then practice on our closed track, which is covered in ice.
+Instructor: Let's start with the most important tip. Install winter tires. In British Columbia, they're required on many highways from October first to April thirtieth. Winter tires use a special rubber that stays soft in the cold, so they grip the road much better than all-season tires.
+Instructor: Second, slow down and leave more space. On icy roads, it can take up to ten times longer to stop. I recommend leaving at least six seconds between you and the car in front.
+Instructor: If your car starts to skid, don't slam on the brakes. Take your foot off the gas and steer gently in the direction you want to go.
+Instructor: Always keep an emergency kit in your car, including a blanket, a flashlight, a small shovel, and some snacks.
+Instructor: On the track, you'll practise braking on ice and recovering from a skid. Don't worry. Our cars are equipped with extra safety features, and I'll be in the passenger seat.
+#q What are the two parts of the course? | A classroom session and practice on an icy track | Two classroom sessions | A written test and a road test | A video and a quiz
+#q! Why do winter tires grip better? | The rubber stays soft in the cold. | They are larger. | They have metal studs. | They are filled with special air.
+#q How much longer can it take to stop on ice? | Up to ten times longer | Twice as long | Three times longer | It is the same.
+#q How much space does the instructor recommend leaving? | At least six seconds | At least two seconds | At least one car length | At least ten metres
+#q What should drivers do if the car starts to skid? | Take their foot off the gas and steer gently | Slam on the brakes | Turn the wheel quickly | Speed up
+#q What should an emergency kit include? | A blanket, flashlight, shovel, and snacks | Extra tires | A spare key | Jumper cables only
+
+== L4
+#ctx You will hear a news report.
+Reporter: A university in Ontario has launched a new program that allows students to pay part of their tuition by volunteering in the community.
+Reporter: Under the program at Trent University, students can earn up to one thousand dollars per year in tuition credits by completing one hundred hours of volunteer work with approved local organizations, such as food banks, seniors' homes, and environmental groups.
+Reporter: University officials say the program is designed to help students facing rising costs while also strengthening ties with the community. Nearly four hundred students signed up in the first month.
+Reporter: Local organizations say they are grateful for the extra help. One seniors' home director said students have started a weekly games night that residents love.
+Reporter: Some critics argue that the credit is too small to make a big difference, since annual tuition at the university is more than seven thousand dollars. The university says it hopes to increase the amount in future years.
+#q What does the new program allow students to do? | Pay part of their tuition by volunteering | Study for free | Work on campus | Take online courses
+#q How much can students earn in tuition credits per year? | Up to one thousand dollars | Up to one hundred dollars | Up to seven thousand dollars | Up to four hundred dollars
+#q! How many hours of volunteer work are required? | One hundred hours | Fifty hours | Four hundred hours | Ten hours
+#q What did students start at a seniors' home? | A weekly games night | A garden | A music class | A reading club
+#q What do critics say about the program? | The credit is too small to make a big difference. | Students don't want to volunteer. | It is unfair to local workers. | It takes too much time.
+
+== L5
+#ctx You will hear three friends planning a camping trip.
+Mia: So, are we still going camping at Golden Ears Park next month?
+Jordan: Yes! I checked, and the reservations open next Monday at seven a.m. The popular sites sell out in minutes.
+Priya: Wow. Should we all try to book at the same time to increase our chances?
+Jordan: Good idea. Whoever gets a site first, the others stop trying.
+Mia: Which site should we try for? I'd love one near the lake.
+Priya: The lakeside sites are beautiful, but they're also the busiest and noisiest. What about the walk-in sites in the forest? They're quieter.
+Jordan: Walk-in sites mean we'd have to carry everything about two hundred metres from the parking lot.
+Mia: That's not too bad if we pack light. And it would feel more like real camping.
+Priya: Exactly. Now, what about food? Should we each cook one meal?
+Jordan: Sure. I'll do breakfast, since I have a camping stove.
+Mia: I'll make dinner on the first night. Maybe chili. And Priya, could you bring snacks and drinks?
+Priya: Sure. Also, remember there's a fire ban if it's very dry, so we shouldn't plan on a campfire.
+Jordan: Good point. I'll check the fire status the day before.
+#q When do reservations open? | Next Monday at seven a.m. | Tomorrow at noon | Next month | This evening
+#q Why should they all try to book at the same time? | To increase their chances | To get a discount | To book several sites | Because it's required
+#q! Why does Priya prefer the walk-in sites? | They are quieter. | They are closer to the lake. | They are cheaper. | They have electricity.
+#q How far would they need to carry their things? | About two hundred metres | About two kilometres | About fifty metres | About five hundred metres
+#q What will Jordan cook? | Breakfast | Dinner | Lunch | Dessert
+#q What will Mia make on the first night? | Chili | Pasta | Hamburgers | Soup
+#q Why shouldn't they plan on a campfire? | There may be a fire ban. | They don't have wood. | Campfires aren't allowed in walk-in sites. | It's too hot.
+#q What will Jordan check the day before? | The fire status | The weather | The road conditions | Their reservation
+
+== L6
+#ctx You will hear a discussion on a radio program about whether museums should be free.
+Host: Some countries, like the United Kingdom, offer free entry to national museums. Should Canada do the same? I'm joined by Helen Martin, a museum director, and Raj Singh, an economist.
+Helen: I strongly believe museums should be free or at least very affordable. Museums are public treasures that tell the story of our country. When the UK made national museums free, the number of visitors increased by more than fifty percent, and many of those new visitors were families with lower incomes.
+Raj: That's impressive, but someone still has to pay for the museums. If tickets are free, the money must come from taxes, and that means less money for other services like health care or schools.
+Helen: That's true, but the cost is quite small compared to the overall budget. And museums bring economic benefits. They attract tourists, who spend money in hotels, restaurants, and shops nearby.
+Raj: Tourists can afford to pay, though. Maybe a better approach is free entry for residents and a fee for tourists.
+Helen: That's an option, but it can be complicated to check who is a resident. Another option is to offer free evenings once a week, which many Canadian museums already do.
+Raj: I think free evenings are a good compromise. They make museums accessible without losing too much revenue.
+Helen: I agree they help, but evenings aren't always convenient for families with young children.
+#q What happened when the UK made national museums free? | The number of visitors increased by more than fifty percent. | Museums lost all their funding. | Fewer tourists visited. | Museums closed earlier.
+#q What concern does Raj have? | The money would come from taxes. | Museums would be too crowded. | People would damage exhibits. | Museums would lose staff.
+#q! What economic benefit does Helen mention? | Museums attract tourists who spend money nearby. | Museums create factory jobs. | Museums reduce taxes. | Museums sell expensive souvenirs.
+#q What does Raj suggest? | Free entry for residents and a fee for tourists | Higher prices for everyone | Closing some museums | Free entry only for children
+#q What do many Canadian museums already offer? | Free evenings once a week | Free entry every day | Discounts for tourists | Free parking
+#q What is Helen's concern about free evenings? | They aren't convenient for families with young children. | They are too crowded. | They cost too much. | Staff don't want to work.
+
+== R1
+#passage
+Dear Customer,
+Thank you for choosing Pacific Air. We are writing to inform you that your flight PA 702 from Vancouver to Montreal, scheduled for Friday, November 14, has been cancelled due to a mechanical issue with the aircraft.
+We have automatically rebooked you on flight PA 706, which departs Vancouver at 3:15 p.m. on the same day and arrives in Montreal at 10:58 p.m. local time. Your seat and baggage allowance remain the same. If you checked in online for your original flight, you will need to check in again for your new flight.
+If the new flight does not suit your plans, you may choose to change to another Pacific Air flight within seven days at no extra cost, or request a full refund to your original form of payment.
+Because this cancellation was within our control, you may also be eligible for compensation of up to $400 under Canada's air passenger protection rules. To request compensation, please complete the online form on our website within one year of your travel date.
+If your new arrival time causes you to need a hotel room or meals, please keep your receipts. Reasonable expenses may be reimbursed.
+We sincerely apologize for the inconvenience.
+Pacific Air Customer Relations
+#q What is the main purpose of the letter? | To inform the customer about a cancelled flight | To confirm a hotel booking | To advertise a new route | To request a payment
+#q Why was the flight cancelled? | Because of a mechanical issue | Because of bad weather | Because of a strike | Because too few people booked
+#q What must the customer do if they checked in online? | Check in again for the new flight | Call the airline | Go to the airport early | Nothing
+#q What is one option if the new flight doesn't work? | Request a full refund | Get a free upgrade | Fly a different airline for free | Receive a travel voucher only
+#q How much compensation might the customer receive? | Up to $400 | Up to $100 | Up to $1,000 | Nothing
+#q What should the customer do if they need a hotel? | Keep their receipts | Ask the airline to book it | Pay nothing | Call the hotel
+#resp
+Dear Pacific Air Customer Relations,
+I received your message about the cancellation of my flight PA 702. Unfortunately, the new arrival time [7] work for me.
+I'm travelling to Montreal for a job interview at 9:00 a.m. on Saturday morning. If I arrive at almost 11:00 p.m., I'll be very [8] for the interview. Could you please change my flight to Thursday evening instead? I'm [9] to pay for one extra night in a hotel myself.
+Also, I would like to request compensation for the [10]. Could you please confirm that the form on your website is the correct way to [11]?
+Thank you,
+Grace Okafor
+#b 7 | doesn't | does | can | will
+#b 8 | tired | rested | early | happy
+#b 9 | willing | angry | afraid | unable
+#b 10 | cancellation | interview | hotel | seat
+#b 11 | apply | complain | travel | cancel
+
+== R2
+#diagram
+<div class="dg"><h3>Riverside Community Garden — Plot Rentals</h3>
+<table><tr><th>Plot type</th><th>Size</th><th>Yearly fee</th><th>Notes</th></tr>
+<tr><td>Standard plot</td><td>3 m × 3 m</td><td>$60</td><td>Ground level</td></tr>
+<tr><td>Large plot</td><td>3 m × 6 m</td><td>$100</td><td>Ground level</td></tr>
+<tr><td>Raised bed</td><td>1 m × 2 m</td><td>$45</td><td>Waist height, wheelchair accessible</td></tr>
+<tr><td>Shared family plot</td><td>3 m × 3 m</td><td>$40</td><td>For families with children under 12</td></tr>
+</table><p>All gardeners must volunteer 6 hours per season. Water and basic tools included.<br>Applications open February 1. Waiting list priority for residents within 2 km.</p></div>
+#email
+Hi Dad,
+I found out about the community garden near my place. Since your knees are sore, I think a [1] would be perfect for you, because it's at waist height.
+It costs only [2] per year, and the water and [3] are included.
+You'd also need to volunteer [4] during the season, but they have easy jobs like watering.
+Applications open on [5], so I'll help you apply then.
+Love,
+Rachel
+#b 1 | raised bed | standard plot | large plot | shared family plot
+#b 2 | $45 | $60 | $100 | $40
+#b 3 | basic tools | seeds | soil | fertilizer
+#b 4 | 6 hours | 2 hours | 10 hours | one day
+#b 5 | February 1 | January 1 | March 1 | April 1
+#q How big is a large plot? | 3 m × 6 m | 3 m × 3 m | 1 m × 2 m | 6 m × 6 m
+#q Who can rent a shared family plot? | Families with children under 12 | Seniors | Anyone | Schools
+#q Who gets priority on the waiting list? | Residents within 2 km | Experienced gardeners | Seniors | Families
+
+== R3
+#passage
+A. Daylight saving time, when clocks move forward one hour in the spring and back one hour in the fall, was introduced in Canada during the First World War. The idea was to save energy by making better use of natural daylight in the evening.
+B. Today, many people question whether the practice still makes sense. Studies suggest that the energy savings are now very small, because modern homes use electricity for many things besides lighting, such as air conditioning and electronics.
+C. Changing the clocks can also affect health. In the days after clocks move forward in spring, researchers have found a small increase in heart attacks and car accidents, likely because people lose an hour of sleep.
+D. Some provinces have considered ending the clock changes. Saskatchewan already stays on the same time all year, and other provinces, such as British Columbia, have passed laws to stay on permanent daylight time, but only if neighbouring US states do the same.
+#s Saskatchewan does not change its clocks. | D
+#s Car accidents increase after the spring change. | C
+#s Daylight saving time began during the First World War. | A
+#s Energy savings are now very small. | B
+#s BC wants to follow neighbouring US states. | D
+#s People lose an hour of sleep in spring. | C
+#s Modern homes use electricity for many things besides lighting. | B
+#s The goal was to save energy. | A
+#s Daylight saving time was invented in 2005. | E
+
+== R4
+#passage
+Is It Time to Repair Instead of Replace?
+When a phone screen cracks or a washing machine stops working, many people simply buy a new one. However, a growing "right to repair" movement is encouraging consumers to fix their belongings instead.
+Supporters say that repairing products saves money and reduces waste. Electronic waste is one of the fastest-growing types of garbage in the world, and much of it contains toxic materials. Repairing a phone instead of replacing it can also reduce the demand for mining the metals used to make new devices.
+However, repairing products is not always easy. Some companies make it difficult by using special screws, gluing batteries in place, or refusing to sell spare parts. In some cases, a repair costs almost as much as a new product.
+Community repair cafés have become popular as a solution. At these events, volunteers with technical skills help people fix items such as toasters, lamps, bicycles, and clothing for free. Participants often learn how to do simple repairs themselves.
+"Many things that people throw away only need a small, inexpensive repair," says repair café organizer Tom Becker. "Last month, we fixed more than eighty items and kept them out of the landfill."
+#q What does the "right to repair" movement encourage? | Fixing belongings instead of replacing them | Buying new products more often | Recycling all electronics | Renting products
+#q What is one environmental benefit of repairing phones? | It reduces demand for mining metals. | It saves water. | It reduces air travel. | It creates new jobs.
+#q How do some companies make repairs difficult? | By using special screws and refusing to sell parts | By offering free repairs | By making products too simple | By selling cheap parts
+#q What happens at repair cafés? | Volunteers help people fix items for free. | People sell used items. | People buy new products. | Experts give lectures.
+#q How many items did Tom Becker's café fix last month? | More than eighty | About twenty | About eight | More than eight hundred
+#comment
+Last month, my favourite lamp stopped working, and I was about to [6] it away. Then a friend told me about the repair café at our community centre. I [7] it with me on a Saturday, and a retired electrician fixed it in about fifteen minutes. The problem was just a [8] wire! He even showed me how to do it myself next time. I was so [9] that I went back the following month with a torn jacket. Now I [10] the repair café to everyone I know.
+#b 6 | throw | give | sell | put
+#b 7 | brought | bought | left | lost
+#b 8 | loose | new | long | heavy
+#b 9 | impressed | angry | bored | worried
+#b 10 | recommend | avoid | ignore | close
+
+== W1
+#title Feedback About a Bus Driver
+#info You take the same bus to work every day. Recently, one bus driver did something very kind that helped you. You want to thank the driver and let the transit company know.
+#task Write an email to the transit company's customer service department in about 150-200 words. Your email should do the following things:
+#point Explain when and where you met the driver.
+#point Describe what the driver did.
+#point Explain why it was important to you.
+#sample
+Dear Customer Service,
+I am writing to share some positive feedback about one of your bus drivers. I take the number 99 bus from Commercial Drive to UBC every weekday morning. On Monday, December 8, at around 7:45 a.m., I was on a bus driven by a man whose name tag said "Marcus."
+That morning, I was very stressed because I had an important exam at 8:30, and I realized on the bus that I had left my wallet, with my transit pass, at home. I didn't know what to do. Marcus noticed I was upset and asked if I was okay. When I explained, he kindly let me stay on the bus and told me not to worry. He also gave me directions to the nearest exit for my exam building and wished me luck.
+This small act of kindness meant a lot to me. I was able to arrive on time and stay calm, and I passed the exam. Marcus showed real care for his passengers, and I think he deserves to be recognized. Please pass on my thanks to him.
+Sincerely,
+Ji-woo Park
+== W2
+#title Celebrating Seniors
+#info Your city wants to do something to honour seniors in the community. Residents are asked to choose between two options.
+#optA A free monthly social event for seniors, with music, food, and activities.
+#optB Free transportation for seniors to medical appointments and grocery stores.
+#sample
+I would choose Option B, free transportation for seniors.
+My main reason is that many seniors in our city struggle to get to medical appointments and grocery stores, especially those who no longer drive. Taxis are expensive, and the bus can be difficult for people with mobility problems, especially in winter when the sidewalks are icy. Free transportation would help seniors stay healthy, independent and able to live in their own homes longer. This is a practical way to show that we truly value them.
+Second, transportation would also reduce loneliness, because getting out of the house regularly helps seniors stay connected. Drivers could become familiar faces, and seniors could combine trips with visits to friends or the library.
+I understand that monthly social events would be fun and would help seniors meet each other, which is also important. However, a social event only helps those who are able to get there. Without transportation, many isolated seniors would not be able to attend. Perhaps in the future, the transportation service could also bring seniors to social events. For these reasons, I believe free transportation is the better choice.
+
+== S1
+#text A friend of yours wants to start a small online business selling handmade jewellery. Give your friend some advice.
+#sample
+That's a great idea! Your jewellery is beautiful, so I think people will love it. Here's some advice. First, take good photos. Online customers can't touch the products, so clear, bright photos with natural light are really important. Show the jewellery from different angles and on a model if possible. Second, choose the right platform. Etsy is a good place to start because many people already shop there for handmade items. Later, you could build your own website. Third, price your items carefully. Include the cost of materials, your time, packaging and shipping, and the platform fees. Don't price them too low, or you won't make a profit. Fourth, use social media, especially Instagram, to show your work and the process of making it. And finally, provide excellent customer service. Answer messages quickly and include a small thank-you note in each package. Happy customers will leave good reviews and come back.
+== S2
+#text Talk about a time when you took a risk. Describe what happened and what you learned.
+#sample
+The biggest risk I've ever taken was leaving a stable job to move to Canada. I was working as an engineer in my home country, and I had a good salary and a comfortable life. But I always dreamed of living abroad and experiencing a different culture. When I was twenty-nine, I applied for a work permit, and when it was approved, I had to decide quickly. My family was worried, and many friends said I was crazy to leave everything. I was scared too, because I didn't have a job waiting for me here. When I arrived, the first six months were very difficult. I worked in a coffee shop while studying for my Canadian engineering certification. But eventually, I found a job in my field. I learned that taking risks can be scary, but it can also lead to growth. Now I'm proud that I followed my dream.
+== S3
+#scene bg=office
+👨‍🏫 30 50 50
+📊 30 24 40
+👩‍💻 60 66 40
+👨‍💻 80 66 40
+☕ 70 80 20
+#sample
+This picture shows a meeting or a training session in an office. On the left side, there's a man standing in front of a chart, probably presenting some information or teaching something. At the top left, there's the chart, which might show sales or project progress. On the right side, there are two people, a woman and a man, sitting at their laptops. They seem to be listening and maybe taking notes. At the bottom, there's a cup of coffee. Overall, it looks like a typical work meeting. I think the presenter is explaining results or a new plan, and the others are focused on understanding it. It seems like a productive and professional environment.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🚗 40 60 50
+🛞 46 74 26
+👨 70 56 40
+📱 78 46 16
+#sample
+In this picture, there's a car on the side of the road, and it looks like one of the tires is flat. On the right side, there's a man who seems to be the driver, and he's holding his phone. I think he's going to call for help, maybe roadside assistance or a friend. While he waits, he might try to change the tire himself, if he has a spare tire and the tools in the trunk. If he doesn't know how, he'll probably look up a video on his phone. Eventually, either a tow truck will arrive or he'll manage to put on the spare. Then he'll drive slowly to a tire shop to get the flat tire repaired or replaced. He'll probably be late for wherever he was going, so he might also call to let someone know.
+== S5
+#scenario Your family is choosing how to spend a long weekend. Two options have been suggested. Choose the one you prefer.
+#a Camping Trip | Three days camping in a provincial park, hiking and cooking outdoors. About $150.
+#b City Hotel | Three days in a hotel in a nearby city, visiting museums and restaurants. About $900.
+#persuade Your partner prefers the other option. Persuade your partner that your choice is better.
+#sample
+I know a city hotel sounds comfortable, but I really think a camping trip would be better for our family this weekend. First, it's much cheaper, about a hundred and fifty dollars compared to nine hundred. We've been trying to save money for a new car, and this would help a lot. Second, camping would give us real quality time together. In the city, we'd be busy rushing between museums and restaurants, and the kids would probably be on their phones. At the campsite, there's no Wi-Fi, so we'd play games, hike and cook together. Third, the kids love nature, and it would be a great chance for them to learn new skills, like setting up a tent and making a campfire. I know you're worried about bad weather, but I checked the forecast, and it looks sunny. And if it rains, we can go to the visitor centre or drive to the nearby town for lunch.
+== S6
+#situation You have been working at a company for two years and believe you deserve a raise because your responsibilities have increased a lot.
+#a Talk to your manager about a raise.
+#b Talk to a friend about whether to look for a new job.
+#sample
+Hi, Laura, thank you for meeting with me today. I wanted to talk to you about my role and my salary. I've really enjoyed working here for the past two years, and I'm proud of what I've accomplished. Since I started, my responsibilities have grown a lot. I now manage three of our biggest clients, and I've been training all the new team members. Last quarter, I also led the project that brought in the Henderson account, which increased our revenue by about fifteen percent. I did some research, and the average salary for this type of position in our city is about ten percent higher than what I currently earn. Because of my increased responsibilities and results, I'd like to ask for a raise to bring my salary in line with the market. I'm very committed to the company, and I'd love to keep growing here. What do you think?
+== S7
+#q Some people think it is better to live in a house with a yard. Others prefer living in an apartment. Which do you prefer? Explain your reasons.
+#sample
+I prefer living in an apartment, at least at this stage of my life. My first reason is convenience. Apartments are usually located closer to the city centre, public transit, shops and restaurants, so I can walk or take the bus everywhere. This saves time and money on transportation. Second, apartments need much less maintenance. I don't have to mow the lawn, shovel snow or fix the roof, because the building manager takes care of those things. I can spend my free time doing things I enjoy instead. Third, apartments are generally cheaper to rent or buy than houses, which is important with today's high housing costs. However, I understand why families prefer houses with yards. Children have space to play, and you have more privacy and room for pets. Maybe in the future, when I have kids, I'll want a house. But for now, an apartment suits my lifestyle better.
+== S8
+#text Your friend loves cooking and wants a new kitchen gadget. You found the product below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🍲 46 50 80
+⏲️ 78 30 26
+#sample
+Hi! I'm at the kitchen store, and I found something I think you'd love. It's a multi-cooker, the kind that works as a pressure cooker, slow cooker, rice cooker and even a yogurt maker, all in one. It's stainless steel and holds about six litres, which is enough for a big family meal. On the front, there's a digital screen with buttons for different programs, like soup, stew, rice and beans. You can also set a timer so it starts cooking while you're at work. The pressure cooker setting is amazing. It can make a beef stew in about forty minutes instead of three hours. It comes with a steaming rack, a measuring cup and a recipe book with a hundred recipes. The inner pot is dishwasher-safe, so it's easy to clean. It's normally one hundred and fifty dollars, but it's on sale for one hundred and nine. What do you think?

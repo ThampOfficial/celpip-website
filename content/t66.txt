@@ -1,0 +1,289 @@
+@title Practice Test 66
+@speakers Narrator:N Repairer:M Nicole:F Aisha:F Ben:M Guide:F Reporter:M Kayla:F Dev:M Ruth:F Host:M Sonia:F Gary:M
+
+== L1
+#ctx You will hear a conversation between a woman and a man at a shoe repair shop.
+#sec
+Repairer: Hello there. What can I do for you?
+Nicole: Hi. These are my favourite leather boots, but the heel on the left one is completely worn down, and the zipper on the right one is broken.
+Repairer: Let me see. Yes, the heels are worn down to the wood. I'd recommend replacing both heels, not just one, so you walk evenly.
+Nicole: That makes sense. Can the zipper be fixed?
+Repairer: The zipper teeth are fine, but the slider is broken. I can replace just the slider, which is cheaper than a whole new zipper.
+Nicole: Great. I bought these boots five years ago, and I really don't want to replace them.
+#q What is wrong with the left boot? | The heel is worn down. | The zipper is broken. | The sole has a hole. | The leather is torn.
+#q! Why does the repairer recommend replacing both heels? | So she walks evenly | Because it's cheaper | Because both are broken | Because it's faster
+#q What will he replace on the zipper? | Only the slider | The whole zipper | The zipper teeth | Nothing
+#sec
+Nicole: How much will it cost?
+Repairer: Both heels are forty dollars, and the zipper slider is twenty-five. I'd also suggest a leather conditioning treatment for fifteen dollars. The leather is quite dry.
+Nicole: Sure, let's do all three. When will they be ready?
+Repairer: I'm a bit busy this week. They'll be ready next Wednesday after two o'clock.
+Nicole: That's fine. It's not winter yet.
+#q How much will the heels cost? | Forty dollars | Twenty-five dollars | Fifteen dollars | Eighty dollars
+#q Why does he suggest a conditioning treatment? | The leather is quite dry. | The boots are dirty. | The colour has faded. | It protects from snow.
+#q When will the boots be ready? | Next Wednesday after two o'clock | Tomorrow morning | This Friday | In two weeks
+#sec
+Repairer: Here's your ticket. Please bring it when you pick them up. We hold items for ninety days.
+Nicole: What happens after ninety days?
+Repairer: Unclaimed shoes are donated to a local shelter.
+#q What should she bring when she picks up the boots? | Her ticket | Her receipt from the store | Her ID | The old heels
+#q What happens to shoes not picked up after ninety days? | They are donated to a shelter. | They are thrown away. | They are sold. | The owner is charged a fee.
+
+== L2
+#ctx You will hear a conversation between two friends.
+Aisha: Ben, I signed up for swimming lessons for adults. I'm so nervous.
+Ben: Really? I didn't know you couldn't swim.
+Aisha: I never learned as a child. And I'm a little afraid of deep water.
+Ben: Good for you for trying. Lots of adults never learn. Where are the lessons?
+Aisha: At the community pool on Tuesday evenings. The class is only for beginners, and there are just six people.
+Ben: That sounds perfect. A small class means more attention from the instructor.
+Aisha: That's what I thought. The first lesson is just about getting comfortable in the water, like floating and breathing.
+Ben: Breathing is the most important part. When I was learning, I kept holding my breath and getting tired.
+Aisha: The instructor said the same thing. She said we'll practise blowing bubbles in the water.
+Ben: You'll do great. Maybe in the summer we can go to the lake together.
+Aisha: Let's not get too excited. First, the shallow end.
+#q Why is Aisha nervous? | She can't swim and is afraid of deep water. | She has never been to a pool. | Her instructor is strict. | She is the oldest in the class.
+#q When are the lessons? | Tuesday evenings | Saturday mornings | Every weekday | Monday afternoons
+#q! How many people are in the class? | Six | Ten | Twelve | Two
+#q What problem did Ben have when he was learning? | He kept holding his breath. | He was afraid of water. | He couldn't float. | He swallowed water.
+#q What does Ben suggest for the summer? | Going to the lake together | Taking advanced lessons | Joining a swim team | Buying a pool pass
+
+== L3
+#ctx You will hear a guide speaking to visitors at a science centre.
+Guide: Hi, everyone, and welcome to the Science World Discovery Hall! I'm Chloe, and I'll tell you a bit about what you can do here today.
+Guide: On this floor, we have our new exhibit about the human body. You can walk through a giant model of a heart and see how blood flows. There's also a station where you can test your reaction time and compare it with your friends.
+Guide: Upstairs, the space gallery has a real meteorite that you're allowed to touch. It's about four billion years old, so it's older than the Earth's oldest rocks.
+Guide: At eleven and at two, we have live science shows in the theatre. Today's show is about electricity, and our presenter will make a volunteer's hair stand straight up. The shows fill up fast, so I'd suggest arriving ten minutes early.
+Guide: For younger children under six, there's a special play area on the ground floor with water tables and building blocks.
+Guide: Our café is on the second floor. You're welcome to bring your own lunch and eat in the picnic room next to the gift shop, but please don't eat in the exhibit halls.
+#q What can visitors walk through in the human body exhibit? | A giant model of a heart | A model of a brain | A tunnel of bones | A model of lungs
+#q What can visitors do at one station? | Test their reaction time | Check their blood pressure | Measure their height | Take a hearing test
+#q! What is special about the meteorite? | Visitors are allowed to touch it. | It glows in the dark. | It came from Mars. | It is only one year old.
+#q What is today's science show about? | Electricity | Space | Chemistry | Animals
+#q Why should people arrive early for the shows? | They fill up fast. | They start late. | Tickets are sold at the door. | Seats are assigned.
+#q Where can visitors eat their own lunch? | In the picnic room next to the gift shop | In the exhibit halls | In the theatre | Only outside
+
+== L4
+#ctx You will hear a news report.
+Reporter: Starting next year, the province of Nova Scotia will offer rebates of up to five thousand dollars to homeowners who replace oil furnaces with electric heat pumps.
+Reporter: Heat pumps work by moving heat from the outside air into a home in winter and removing heat from the home in summer, so they can also cool homes. Newer models can work efficiently even when the temperature drops to minus twenty-five degrees.
+Reporter: About one-third of homes in Nova Scotia still use heating oil, which is expensive and produces high greenhouse gas emissions. The government says a typical family could save around one thousand five hundred dollars a year on heating costs after switching.
+Reporter: Low-income households will be eligible for a heat pump installed at no cost.
+Reporter: Installers say they are already receiving many more calls, and some warn that customers may have to wait several months for an installation.
+#q What will the rebate help homeowners replace? | Oil furnaces | Windows | Roofs | Water heaters
+#q What can heat pumps also do in summer? | Cool homes | Heat swimming pools | Produce electricity | Clean the air
+#q! How cold can newer heat pumps work efficiently? | Down to minus twenty-five degrees | Down to zero degrees | Down to minus forty degrees | Down to minus ten degrees
+#q How much could a typical family save each year? | Around one thousand five hundred dollars | Around five thousand dollars | Around five hundred dollars | Around three thousand dollars
+#q What do installers warn about? | Customers may wait several months. | Prices will increase. | Heat pumps are noisy. | The rebate will end soon.
+
+== L5
+#ctx You will hear three roommates planning a garage sale.
+Kayla: Okay, we're moving out at the end of the month, and we have way too much stuff. Should we have a garage sale?
+Dev: Definitely. I have a bike, a desk, and a lot of kitchen things I don't need.
+Ruth: I have clothes and books. When should we do it?
+Kayla: This Saturday? The weather looks sunny.
+Dev: Saturday's good. Garage sales usually get the most people early in the morning, like from eight o'clock.
+Ruth: That's early, but okay. How do we tell people about it?
+Kayla: We could post it on Facebook Marketplace and on the neighbourhood group. And put up a few signs at the corners.
+Dev: We should list the bigger items online with photos, like my bike and the desk. People will come just for those.
+Ruth: What about prices? I never know what to charge.
+Kayla: Keep it simple. Books for one dollar, clothes for three, and bigger items we can price individually. People like to negotiate, so start a little high.
+Dev: And whatever doesn't sell, we can donate to the thrift store on Sunday.
+Ruth: Good plan. I'll make the signs, and I'll ask my neighbour if we can borrow her folding tables.
+Kayla: I'll post the ads tonight.
+#q Why are they having a garage sale? | They are moving out and have too much stuff. | They need money for a trip. | They are raising money for charity. | They are redecorating.
+#q What does Dev want to sell? | A bike, a desk, and kitchen things | Clothes and books | A sofa | A TV
+#q! When do garage sales usually get the most people? | Early in the morning | At noon | In the evening | On Sundays
+#q Why will they post bigger items online with photos? | People will come just for those items. | It is required. | They don't have signs. | They want to sell them before Saturday.
+#q How much will books cost? | One dollar | Three dollars | Fifty cents | Five dollars
+#q What will they do with unsold items? | Donate them to the thrift store | Throw them away | Take them to the new place | Sell them online later
+#q What will Ruth borrow from her neighbour? | Folding tables | A car | Signs | A cash box
+#q What will Kayla do tonight? | Post the ads | Make the signs | Price the items | Clean the garage
+
+== L6
+#ctx You will hear a discussion on a radio program about whether grocery stores should stop selling food in plastic packaging.
+Host: Some grocery stores in Europe now have entire aisles where nothing is wrapped in plastic. Should Canadian stores do the same? I'm joined by Sonia Rivera, who runs a zero-waste grocery store, and Gary Thompson, a food packaging engineer.
+Sonia: In my store, customers bring their own containers and buy exactly the amount they need, whether it's rice, pasta, spices, or cleaning products. This cuts plastic waste and also food waste, because people don't buy more than they'll use.
+Gary: That's a good model for dry goods. But for fresh food like meat, cheese, and some vegetables, plastic packaging actually protects the food and helps it last longer. A cucumber wrapped in plastic stays fresh for about two weeks, compared to three days without it.
+Sonia: That's true for some products, but many items, like bananas and oranges, already have natural packaging. There's no reason to put them in plastic trays.
+Gary: I agree with you there. Unnecessary packaging should be removed. But we have to be careful. If removing plastic causes more food to spoil, the environmental impact can be worse, because producing food uses a lot of water and energy.
+Sonia: That's a fair point. Maybe the answer is better packaging, like compostable materials.
+Gary: Exactly. Researchers are developing packaging made from plant materials and even edible coatings. These could protect food without creating plastic waste.
+Sonia: And customers can do their part by bringing reusable bags and buying loose produce whenever possible.
+#q How do customers shop at Sonia's store? | They bring their own containers. | They buy only packaged food. | They order online. | They use store-provided plastic bags.
+#q According to Gary, what does plastic packaging do for fresh food? | Protects it and helps it last longer | Makes it taste better | Makes it cheaper | Keeps it warm
+#q! How long does a cucumber stay fresh without plastic, according to Gary? | About three days | About two weeks | About one month | About one day
+#q Which foods does Sonia say don't need plastic? | Bananas and oranges | Meat and cheese | Bread and milk | Fish and chicken
+#q Why does Gary say removing plastic could be worse for the environment? | More food could spoil. | Paper is more polluting. | Stores would use more energy. | Customers would drive more.
+#q What new packaging are researchers developing? | Packaging from plant materials and edible coatings | Thicker plastic | Glass containers | Metal boxes
+
+== R1
+#passage
+Dear Library Member,
+We are pleased to announce that the Westwood Public Library will reopen on Monday, September 8, after six months of renovations.
+The renovated library includes a larger children's area, a new teen zone with gaming stations, and ten private study rooms that can be booked online for up to three hours per day. We have also added a "makerspace" with a 3D printer, a sewing machine, and a recording studio. To use the makerspace equipment, members must first attend a free thirty-minute safety training session.
+During the renovation, books borrowed from other branches were given extended due dates. All of these items must now be returned by September 30. Late fees will not be charged until October 1.
+Our opening hours have also changed. The library will now be open from 9:00 a.m. to 9:00 p.m. on weekdays and from 10:00 a.m. to 5:00 p.m. on weekends. We will be closed on statutory holidays.
+To celebrate the reopening, we will hold a community open house on Saturday, September 13, with free activities for all ages, including a magic show, face painting, and a book sale.
+We look forward to welcoming you back!
+Westwood Public Library
+#q What is the main purpose of the letter? | To announce the library's reopening after renovations | To announce new late fees | To ask for donations | To close the library permanently
+#q How long can study rooms be booked? | Up to three hours per day | Up to one hour per day | All day | Up to two hours per week
+#q What must members do before using the makerspace? | Attend a safety training session | Pay a fee | Bring their own materials | Get a new card
+#q By when must books with extended due dates be returned? | September 30 | September 8 | October 1 | September 13
+#q What are the new weekend hours? | 10:00 a.m. to 5:00 p.m. | 9:00 a.m. to 9:00 p.m. | Noon to 5:00 p.m. | Closed
+#q What will happen on September 13? | A community open house | The library will close | A book donation day | A staff training
+#resp
+Dear Westwood Public Library,
+I'm very excited about the reopening. My daughter and I can't wait to [7] the new children's area.
+I have a question about the makerspace. I'm a hobby designer, and I'd like to use the 3D printer to make small parts for my model trains. How often is the safety training [8], and do I need to book it in advance?
+Also, I have six books that I borrowed from the Eastgate branch during the renovation. Can I [9] them at Westwood, or do I need to take them back to Eastgate?
+Finally, are you looking for [10] for the open house? I'd be happy to help with the book sale. I have a lot of [11] organizing events.
+Best regards,
+Philip Grant
+#b 7 | explore | close | build | clean
+#b 8 | offered | cancelled | paid | ended
+#b 9 | return | keep | sell | copy
+#b 10 | volunteers | books | donations | prizes
+#b 11 | experience | trouble | money | time
+
+== R2
+#diagram
+<div class="dg"><h3>City Animal Shelter — Adoption Fees</h3>
+<table><tr><th>Animal</th><th>Age</th><th>Fee</th><th>Includes</th></tr>
+<tr><td>Dog</td><td>Under 1 year</td><td>$350</td><td>Vaccines, microchip, spay/neuter</td></tr>
+<tr><td>Dog</td><td>1–7 years</td><td>$275</td><td>Vaccines, microchip, spay/neuter</td></tr>
+<tr><td>Dog or cat</td><td>8 years +</td><td>$75</td><td>Vaccines, microchip, senior health check</td></tr>
+<tr><td>Cat</td><td>Any age under 8</td><td>$150</td><td>Vaccines, microchip, spay/neuter</td></tr>
+</table><p>Adopt two cats together: 50% off the second cat. All adopters must be 19+.<br>A home visit may be required for dogs. Adoption counsellors available daily 11 a.m.–6 p.m.</p></div>
+#email
+Hi Grandma,
+You mentioned you'd like a calm companion. The shelter has some lovely older cats. Since they're over 8, the fee is only [1].
+It includes vaccines, a microchip, and a [2] health check.
+If you decide to adopt two cats together, the second cat is [3] off, but that only applies to cats under 8.
+If you'd prefer a dog, they might do a [4] visit first.
+We could go together on Saturday. The adoption counsellors are there from [5].
+Love,
+Emily
+#b 1 | $75 | $150 | $275 | $350
+#b 2 | senior | free | monthly | dental
+#b 3 | 50% | 25% | $75 | 10%
+#b 4 | home | vet | shelter | follow-up
+#b 5 | 11 a.m. to 6 p.m. | 9 a.m. to 5 p.m. | noon to 8 p.m. | 10 a.m. to 4 p.m.
+#q How much does it cost to adopt a 3-year-old dog? | $275 | $350 | $150 | $75
+#q How old must adopters be? | 19 or older | 18 or older | 21 or older | 16 or older
+#q What is included for a puppy? | Vaccines, microchip, spay/neuter | Food and toys | Training classes | Pet insurance
+
+== R3
+#passage
+A. Many people believe that sitting is harmless, but research shows that sitting for long periods each day can increase the risk of heart disease, diabetes, and back pain. This is true even for people who exercise regularly.
+B. The average Canadian adult sits for about ten hours a day, including time at work, in the car, and in front of the TV. Office workers often sit for six or seven hours without a long break.
+C. Experts recommend breaking up sitting time every thirty to sixty minutes. Simple actions, such as standing during phone calls, walking to a co-worker's desk instead of sending an email, or taking the stairs, can make a difference.
+D. Some workplaces now offer standing desks or "walking meetings," where colleagues talk while walking outside. However, standing all day isn't healthy either. The best approach is to change positions often and move throughout the day.
+#s Some workplaces offer standing desks. | D
+#s Experts suggest breaking up sitting every thirty to sixty minutes. | C
+#s Sitting can harm people who exercise regularly. | A
+#s The average adult sits about ten hours a day. | B
+#s Standing all day is not healthy either. | D
+#s Long sitting can increase the risk of diabetes. | A
+#s Office workers may sit for hours without a long break. | B
+#s Taking the stairs can help. | C
+#s Sitting is healthier than standing in all cases. | E
+
+== R4
+#passage
+The Comeback of Vinyl Records
+Twenty years ago, vinyl records seemed to be disappearing. Most people listened to CDs or downloaded music, and later, streaming services made it possible to listen to almost any song instantly. Yet today, vinyl record sales are at their highest level in more than thirty years.
+Many fans say vinyl offers a warmer, richer sound than digital music. Others enjoy the ritual of choosing a record, placing it on the turntable, and listening to an entire album from beginning to end, rather than skipping between songs.
+Vinyl is also popular as a collectible. Large album covers feature artwork, photos, and lyrics, and many artists release special coloured or limited-edition records for their fans. Interestingly, studies show that about half of people who buy vinyl records also stream music, and some don't even own a record player.
+However, vinyl has disadvantages. Records are expensive, often costing thirty to fifty dollars each, and they can scratch easily. Production has also faced delays, as there are only a few factories in the world that still make records.
+"Streaming is convenient, but vinyl gives people a physical connection to the music they love," says music store owner Rachel Kim. "It's more than just listening; it's an experience."
+#q What has happened to vinyl record sales? | They are at their highest level in over thirty years. | They have stopped completely. | They are slowly decreasing. | They are only popular among older people.
+#q What do many fans say about vinyl's sound? | It is warmer and richer. | It is louder. | It is clearer than digital music. | It is the same as streaming.
+#q What is surprising about some vinyl buyers? | Some don't own a record player. | They don't listen to music. | They only buy old records. | They never stream music.
+#q What is one disadvantage of vinyl? | Records can scratch easily. | Records are too small. | Records are hard to find in stores. | Records don't include artwork.
+#q What does Rachel Kim say vinyl offers? | A physical connection to music | Cheaper music | Better quality than live music | More songs than streaming
+#comment
+My dad gave me his old record player when I moved into my first apartment, and now I'm [6] on vinyl. Every Saturday, I go to the used record store downtown and [7] through the boxes. It's like a treasure hunt. Records are [8], so I usually buy used ones for about ten dollars. I still stream music on my phone when I'm on the bus, but at home, I love [9] an album from start to finish without my phone. I agree with the article. It feels more [10] than just pressing play.
+#b 6 | hooked | bored | tired | lost
+#b 7 | search | throw | cook | walk
+#b 8 | expensive | cheap | tiny | light
+#b 9 | listening to | talking to | paying for | looking at
+#b 10 | meaningful | expensive | noisy | difficult
+
+== W1
+#title Damage After a Move
+#info You hired a moving company to move your belongings to a new home. After the move, you discovered that several items were damaged.
+#task Write an email to the moving company's manager in about 150-200 words. Your email should do the following things:
+#point Give details about your move.
+#point Describe the damaged items.
+#point Say what you want the company to do.
+#sample
+Dear Ms. Hughes,
+I am writing about the move that your company, Swift Movers, completed for me on Saturday, October 4. Your team moved my belongings from my apartment at 120 King Street to my new house at 45 Oak Lane in Burnaby. My booking number is SM-30872, and I paid $1,450 for the move, including packing services for the kitchen.
+When I unpacked over the following days, I discovered several damaged items. A glass coffee table now has a large crack across the top, and one leg of my dining table is broken. In addition, four plates and two wine glasses were broken inside a box that your staff packed. I took photos of all the damage on the day I found it, and I have attached them to this email.
+I was very careful to choose a company with good reviews, and the crew was friendly, but I am disappointed that my belongings were not handled more carefully. According to your contract, the company is responsible for items damaged during the move. I would like you to pay for the repair of the dining table and to replace the coffee table, plates, and glasses, or provide compensation of $620.
+I look forward to hearing from you within the next week.
+Sincerely,
+Megan Liu
+== W2
+#title Improving Neighbourhood Streets
+#info Your city has money to improve the streets in your neighbourhood. Residents are asked to choose between two options.
+#optA Plant trees along all the streets to provide shade.
+#optB Repair and widen the sidewalks so they are safer for walking.
+#sample
+I would choose Option B, repairing and widening the sidewalks.
+My main reason is safety. Many sidewalks in our neighbourhood are cracked and uneven, and some are so narrow that two people can't walk side by side. Last winter, my elderly neighbour tripped on a broken section and hurt her wrist. Parents with strollers and people in wheelchairs often have to walk on the road because the sidewalks are in such poor condition. Wider, smoother sidewalks would make it safe for everyone to walk, including seniors, children and people with disabilities.
+Second, better sidewalks would encourage more people to walk instead of driving short distances. This is good for health and reduces traffic and pollution.
+I understand that trees are also very valuable. They provide shade on hot days, clean the air and make the street more beautiful. However, trees take many years to grow, while the sidewalk problems are causing injuries right now. Perhaps the city could plant trees in a future project, or plant some trees at the same time as the sidewalk repairs. For these reasons, I believe fixing the sidewalks is the most urgent priority.
+
+== S1
+#text Your friend has been feeling lonely since moving to a new city. Give your friend some advice.
+#sample
+I'm sorry you're feeling lonely. It's really common after moving, and it usually gets better. Here are a few ideas. First, join a group based on something you enjoy, like a running club, a book club or a cooking class. It's much easier to make friends when you share an interest and see the same people every week. Second, try volunteering. Places like food banks or animal shelters always need help, and you'll meet kind people while doing something meaningful. Third, say yes to invitations, even if you feel tired or shy. Your co-workers might invite you for lunch or drinks, and those small moments can turn into friendships. Fourth, use apps like Meetup to find events in your area. And finally, stay in touch with your old friends and family through video calls. They can support you while you build your new social life. Give it time, and be patient with yourself.
+== S2
+#text Talk about a time when you received good news. Describe what happened and how you felt.
+#sample
+One of the best moments of my life was when I received my Canadian permanent residence approval. I had applied almost a year earlier, and the waiting was very stressful because I couldn't make long-term plans. I checked my email every morning. One Tuesday, I was at work having lunch when I got a notification on my phone. When I opened it and saw the word "approved," I couldn't believe it. I read it three times to make sure. My hands were shaking, and I started crying in the lunch room. My co-workers came over to see what was wrong, and when I told them, they all cheered and hugged me. That evening, I called my parents back home, and they were so happy too. I felt a huge sense of relief and gratitude. It meant I could finally build a stable future here, and I'll never forget that day.
+== S3
+#scene bg=street
+🚲 30 60 40
+🛍️ 60 50 30
+🏪 76 30 50
+👩 60 60 40
+🐕 40 74 26
+#sample
+This picture shows a street scene in front of some shops. On the right side, there's a store, maybe a bakery or a clothing shop. In front of it, there's a woman carrying shopping bags, so she's probably been shopping. On the left side, there's a bicycle parked near the sidewalk, and at the bottom, there's a small dog, perhaps belonging to the woman or another person walking by. Overall, it looks like a relaxed weekend afternoon in a neighbourhood shopping area. I imagine the woman is running errands, and she might stop at a café before going home. It seems like a friendly, busy street where people like to walk and shop.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=kitchen
+🥛 40 40 30
+🐈 60 40 40
+🧹 20 70 40
+👦 80 60 40
+#sample
+In this picture, there's a glass of milk on the edge of the kitchen counter, and right next to it, there's a cat who looks very curious. On the right side, there's a boy who seems to be walking toward the counter, and in the bottom left corner, there's a broom. I think the cat will touch the glass with its paw, like cats often do, and push it off the counter. The glass will fall and break, and milk will spill all over the floor. The boy will probably shout, and the cat will run away. Then the boy will have to clean up the mess. He'll use the broom to carefully sweep up the broken glass and then wipe the floor. Next time, he'll probably keep his drinks away from the edge of the counter.
+== S5
+#scenario Your company is choosing a new perk for employees. Two options have been suggested. Choose the one you prefer.
+#a Free Lunch on Fridays | Catered lunch for all staff every Friday.
+#b Gym Membership | A free membership at a gym near the office for every employee.
+#persuade Your co-worker prefers the other option. Persuade them that your choice is better.
+#sample
+I know a gym membership sounds healthy, but I think free lunch on Fridays would be a better perk for our team. First, everyone would benefit from it. Not everyone wants to go to the gym, and many people already have memberships near their homes or prefer to exercise outdoors. But everyone eats lunch. Second, a Friday lunch would bring people together. Right now, most of us eat quickly at our desks, and we rarely talk to people from other departments. A weekly shared lunch would give us a chance to relax, chat and build stronger relationships, which helps teamwork. Third, it's a nice way to end the week and would really boost morale. The company could also choose healthy options, like salads and wraps, so it still supports our health. And if people want to exercise, they could organize lunchtime walking groups.
+== S6
+#situation You have been asked to give a speech at your best friend's wedding, but you are very nervous about speaking in public.
+#a Talk to your friend about how you feel.
+#b Talk to a family member about getting help with the speech.
+#sample
+Hey, Sara, I need to tell you something. First, I'm so honoured that you asked me to give a speech at your wedding. You're my best friend, and I want to make your day perfect. But I have to be honest, I'm really nervous about public speaking. Just thinking about standing up in front of a hundred and fifty people makes my heart race. I definitely still want to do it, because I want to share how special you are. But I was wondering if I could keep it short, maybe two or three minutes? I'm also thinking of practising it with you or with my sister beforehand, so I feel more confident. And would it be okay if I read from cards instead of memorizing it? I just want to make sure I don't freeze. I promise it'll come from the heart.
+== S7
+#q Some people believe that children should be allowed to have a smartphone before age twelve. Others think they should wait until they are older. What is your opinion? Explain your reasons.
+#sample
+In my opinion, children should wait until they're at least twelve, or even thirteen, before having their own smartphone. My first reason is that smartphones can be very distracting and addictive. Young children may spend hours on games, videos and social media instead of playing outside, reading or spending time with family. Second, social media can be harmful for young children. They might see inappropriate content or experience cyberbullying, and they may not have the maturity to deal with it. Third, research shows that too much screen time can affect children's sleep and attention. However, I understand that some parents want to be able to contact their children, especially if they walk to school alone. In that case, a simple phone that can only call and text would be a good solution. That way, children are safe without the risks of a full smartphone.
+== S8
+#text Your friend wants to buy a good suitcase for an upcoming trip. You found the suitcase below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🧳 46 50 80
+✈️ 78 30 26
+#sample
+Hi, it's me. I'm at the luggage store, and I found a suitcase that I think would be perfect for your trip to Europe. It's a medium-size hard-shell suitcase, so it's big enough for two weeks of clothes, but it's not too heavy, only about three kilograms empty. It's dark green, which is nice because it'll be easy to spot at baggage claim. It has four spinner wheels that roll really smoothly in any direction, and a handle that extends to three different heights. Inside, there are two sections with zippered dividers, so your clothes stay organized. It also has a built-in lock that's approved for airport security, so they can open it without breaking it. And it's expandable, which means you'll have extra room for souvenirs. It normally costs two hundred and twenty dollars, but it's thirty percent off this weekend. What do you think?
