@@ -1,0 +1,1253 @@
+{
+ "id": "t85",
+ "title": "Practice Test 85",
+ "speakers": {
+  "Narrator": "N",
+  "Officer": "M",
+  "Yuki": "F",
+  "Leo": "M",
+  "Carmen": "F",
+  "Speaker": "F",
+  "Reporter": "M",
+  "Amir": "M",
+  "Beth": "F",
+  "Chris": "M",
+  "Host": "F",
+  "Helen": "F",
+  "Victor": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and an officer at a passport office.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Officer",
+        "Good afternoon. How can I help you?"
+       ],
+       [
+        "Yuki",
+        "Hi. I need to renew my passport. It expires next month, and I'm travelling to Japan in six weeks."
+       ],
+       [
+        "Officer",
+        "Okay. Did you bring your renewal application form?"
+       ],
+       [
+        "Yuki",
+        "Yes, I filled it out online and printed it."
+       ],
+       [
+        "Officer",
+        "Great. I'll also need your current passport and two new passport photos."
+       ],
+       [
+        "Yuki",
+        "Here's my passport, and here are the photos. I had them taken at the pharmacy yesterday."
+       ],
+       [
+        "Officer",
+        "Let me check them. Hmm, I'm sorry, but these photos won't be accepted. You're smiling with your teeth showing. Passport photos require a neutral expression."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the woman need to renew her passport?",
+        "opts": [
+         "Her name changed.",
+         "It was damaged.",
+         "She lost it.",
+         "It expires next month."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where is the woman travelling?",
+        "opts": [
+         "Japan",
+         "Australia",
+         "Mexico",
+         "England"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why won't the photos be accepted?",
+        "opts": [
+         "She is smiling with her teeth showing.",
+         "They are the wrong size.",
+         "They are too old.",
+         "They are in black and white."
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Yuki",
+        "Oh no. Where can I get new photos quickly?"
+       ],
+       [
+        "Officer",
+        "There's a photo shop on the second floor of this building. It only takes about ten minutes."
+       ],
+       [
+        "Yuki",
+        "Okay. How long does the renewal take?"
+       ],
+       [
+        "Officer",
+        "Regular service takes about ten business days. Since you're travelling in six weeks, that should be fine."
+       ],
+       [
+        "Yuki",
+        "How much does it cost?"
+       ],
+       [
+        "Officer",
+        "A ten-year passport is one hundred and sixty dollars, and a five-year passport is one hundred and twenty dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where can she get new photos?",
+        "opts": [
+         "At the airport",
+         "On the second floor of the building",
+         "Online",
+         "At a pharmacy downtown"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long does regular service take?",
+        "opts": [
+         "About one month",
+         "About two days",
+         "About six weeks",
+         "About ten business days"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much is a ten-year passport?",
+        "opts": [
+         "One hundred and twenty dollars",
+         "Sixty dollars",
+         "One hundred and sixty dollars",
+         "Two hundred dollars"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Yuki",
+        "I'll take the ten-year passport. Do I need to come back to pick it up?"
+       ],
+       [
+        "Officer",
+        "You can choose. We can mail it to your home, or you can pick it up here. Mailing takes a few extra days."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Which passport does the woman choose?",
+        "opts": [
+         "She hasn't decided.",
+         "A temporary passport",
+         "The five-year passport",
+         "The ten-year passport"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What can she choose?",
+        "opts": [
+         "To have it mailed or pick it up",
+         "The photo background",
+         "The passport colour",
+         "Express or regular service"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two friends.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Leo",
+        "Carmen, how was your first week at your new job?"
+       ],
+       [
+        "Carmen",
+        "It was good, but really tiring. There's so much to learn."
+       ],
+       [
+        "Leo",
+        "What's the hardest part?"
+       ],
+       [
+        "Carmen",
+        "Remembering everyone's names! There are about forty people in my department."
+       ],
+       [
+        "Leo",
+        "Ha! That's a lot. Do you like your manager?"
+       ],
+       [
+        "Carmen",
+        "Yes, she's very supportive. She gave me a list of people to meet in my first month, and she's set up weekly check-ins with me."
+       ],
+       [
+        "Leo",
+        "That's great. How's the commute?"
+       ],
+       [
+        "Carmen",
+        "It's a bit long. It takes about fifty minutes by train. But I use the time to read, so I don't mind."
+       ],
+       [
+        "Leo",
+        "Are you allowed to work from home?"
+       ],
+       [
+        "Carmen",
+        "After my three-month probation period, I can work from home two days a week."
+       ],
+       [
+        "Leo",
+        "That's not bad. Let's celebrate your new job this weekend."
+       ],
+       [
+        "Carmen",
+        "Sure! How about trying that new Korean restaurant on Saturday?"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How was Carmen's first week?",
+        "opts": [
+         "Boring",
+         "Stressful and terrible",
+         "Good but tiring",
+         "Very easy"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Carmen find hardest?",
+        "opts": [
+         "Getting to work on time",
+         "Talking to her manager",
+         "Remembering everyone's names",
+         "Using the computer system"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What has Carmen's manager set up?",
+        "opts": [
+         "Weekly check-ins",
+         "Daily meetings",
+         "Training courses",
+         "Monthly reviews"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Carmen do during her commute?",
+        "opts": [
+         "Works",
+         "Sleeps",
+         "Listens to music",
+         "Reads"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "When can Carmen work from home?",
+        "opts": [
+         "After her three-month probation",
+         "Starting next week",
+         "After one year",
+         "Never"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at a library introducing a program for newcomers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Hello, everyone, and welcome to the Central Library's Newcomer Services program. My name is Fatima, and I came to Canada as a newcomer myself eight years ago. I know how overwhelming it can feel at first."
+       ],
+       [
+        "Speaker",
+        "The library offers many free services to help you settle in. First, we have English conversation circles every Tuesday and Thursday evening. These are informal groups where you can practise speaking English with volunteers and other newcomers."
+       ],
+       [
+        "Speaker",
+        "Second, we offer one-on-one help with job searching. Our career advisors can help you write a Canadian-style resume and prepare for job interviews. You need to book an appointment at the information desk."
+       ],
+       [
+        "Speaker",
+        "Third, our computers and Wi-Fi are free to use. You can also borrow laptops and Wi-Fi hotspots to use at home for up to two weeks."
+       ],
+       [
+        "Speaker",
+        "We also have books, movies, and magazines in more than forty languages, so you can enjoy materials in your first language."
+       ],
+       [
+        "Speaker",
+        "Finally, getting a library card is free. You just need a piece of ID and proof of your address, such as a lease or a utility bill."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long ago did Fatima come to Canada?",
+        "opts": [
+         "Two years ago",
+         "Eighteen years ago",
+         "Eight years ago",
+         "Four years ago"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "When are the English conversation circles held?",
+        "opts": [
+         "Monday and Wednesday afternoons",
+         "Tuesday and Thursday evenings",
+         "Weekends only",
+         "Every morning"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What can career advisors help with?",
+        "opts": [
+         "Opening a bank account",
+         "Finding housing",
+         "Writing a resume and preparing for interviews",
+         "Getting a driver's licence"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long can people borrow laptops and hotspots?",
+        "opts": [
+         "One day",
+         "Up to two weeks",
+         "Up to one week",
+         "Up to one month"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "In how many languages are materials available?",
+        "opts": [
+         "More than one hundred",
+         "About ten",
+         "More than forty",
+         "About twenty"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do people need to get a library card?",
+        "opts": [
+         "A credit card",
+         "A piece of ID and proof of address",
+         "A job letter",
+         "A passport only"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A group of high school students in Saskatoon has invented a device that could help prevent children from being left in hot cars."
+       ],
+       [
+        "Reporter",
+        "The device is a small sensor that attaches to a child's car seat. If the car is turned off and the sensor detects that a child is still in the seat, it sends an alert to the parent's phone. If the parent doesn't respond within two minutes, the device sends alerts to other family members."
+       ],
+       [
+        "Reporter",
+        "The students, who are all in Grade 11, designed the device for a national science competition, where they won first place and a prize of ten thousand dollars."
+       ],
+       [
+        "Reporter",
+        "The idea came after one student read a news story about a child who was injured after being left in a car on a hot summer day."
+       ],
+       [
+        "Reporter",
+        "The students are now working with a local engineering company to develop the device further, and they hope it could be available in stores within two years at a price of about forty dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the device help prevent?",
+        "opts": [
+         "Car accidents",
+         "Children being left in hot cars",
+         "Car theft",
+         "Speeding"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Where does the sensor attach?",
+        "opts": [
+         "To a child's car seat",
+         "To the car door",
+         "To the parent's keys",
+         "To the steering wheel"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What happens if the parent doesn't respond within two minutes?",
+        "opts": [
+         "Alerts are sent to other family members.",
+         "The car starts automatically.",
+         "An alarm sounds.",
+         "The police are called."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What did the students win?",
+        "opts": [
+         "A trip abroad",
+         "Second place",
+         "First place and ten thousand dollars",
+         "A scholarship"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much might the device cost in stores?",
+        "opts": [
+         "About four hundred dollars",
+         "About one hundred dollars",
+         "About ten dollars",
+         "About forty dollars"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three neighbours discussing a problem in their apartment building.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Amir",
+        "Thanks for coming, everyone. I wanted to talk about the laundry room. It's become a real problem."
+       ],
+       [
+        "Beth",
+        "I agree. Last week, I found someone's wet clothes sitting in the washing machine for two days!"
+       ],
+       [
+        "Chris",
+        "And the dryers are always full of lint. One of them even stopped working last month, and it still hasn't been fixed."
+       ],
+       [
+        "Amir",
+        "Exactly. With only two washers and two dryers for forty apartments, it's hard to find a free machine."
+       ],
+       [
+        "Beth",
+        "Maybe we could create a schedule. Each floor could have specific days to use the laundry room."
+       ],
+       [
+        "Chris",
+        "That could work, but some people work shifts, so a fixed schedule might be difficult for them."
+       ],
+       [
+        "Amir",
+        "What about an online sign-up sheet? People could book a one-and-a-half-hour slot whenever they want."
+       ],
+       [
+        "Beth",
+        "I like that idea. And we should post a sign asking people to remove their clothes within ten minutes after the cycle ends."
+       ],
+       [
+        "Chris",
+        "We also need to talk to the building manager about fixing the broken dryer. Maybe we could ask for one more washer, too."
+       ],
+       [
+        "Amir",
+        "Good idea. I'll write a letter to the manager and ask everyone to sign it."
+       ],
+       [
+        "Beth",
+        "I'll set up the online sign-up sheet."
+       ],
+       [
+        "Chris",
+        "And I'll make the sign for the laundry room."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What problem are they discussing?",
+        "opts": [
+         "The elevator",
+         "The laundry room",
+         "The parking lot",
+         "Noise from neighbours"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What did Beth find last week?",
+        "opts": [
+         "A broken washing machine",
+         "Someone's lost wallet",
+         "A flooded room",
+         "Wet clothes left in a machine for two days"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many washers and dryers are there?",
+        "opts": [
+         "Four washers and two dryers",
+         "One washer and one dryer",
+         "Three washers and three dryers",
+         "Two washers and two dryers"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many apartments are in the building?",
+        "opts": [
+         "Forty",
+         "Sixty",
+         "Fourteen",
+         "Twenty"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why might a fixed schedule be difficult?",
+        "opts": [
+         "Some people don't speak English.",
+         "Some people have children.",
+         "Some people work shifts.",
+         "The machines are broken."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How long would each booking slot be?",
+        "opts": [
+         "One and a half hours",
+         "Thirty minutes",
+         "One hour",
+         "Two hours"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Amir do?",
+        "opts": [
+         "Set up the sign-up sheet",
+         "Write a letter to the manager",
+         "Make a sign",
+         "Fix the dryer"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What will Chris do?",
+        "opts": [
+         "Set up the sign-up sheet",
+         "Make the sign for the laundry room",
+         "Write a letter",
+         "Buy a new washer"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether public libraries are still needed in the digital age.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "With so much information available online, some people question whether public libraries are still necessary. I'm joined by Helen Brooks, a librarian, and Victor Shaw, a technology writer."
+       ],
+       [
+        "Victor",
+        "I love books, but I think libraries need to face reality. Most people now read e-books, listen to podcasts, and find information online. Library visits have been declining in many cities. Maybe governments should reduce library funding and invest more in online services."
+       ],
+       [
+        "Helen",
+        "Actually, many libraries have seen visits increase in recent years. Libraries are no longer just about books. They offer free internet access, computer classes, job search help, children's programs, and quiet spaces to study."
+       ],
+       [
+        "Victor",
+        "That's true, but many of those services could be provided online."
+       ],
+       [
+        "Helen",
+        "Not for everyone. Many low-income families, seniors, and newcomers don't have reliable internet or computers at home. For them, the library is essential. It's also one of the few public spaces where you can spend time without having to buy anything."
+       ],
+       [
+        "Victor",
+        "That's a good point. I hadn't thought about the role of libraries as community spaces."
+       ],
+       [
+        "Helen",
+        "And libraries also lend e-books and audiobooks for free, so they're part of the digital world, too."
+       ],
+       [
+        "Victor",
+        "I suppose libraries are adapting more than I realized. Maybe the key is to keep investing in both physical and digital services."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Victor suggest at first?",
+        "opts": [
+         "Closing all libraries",
+         "Charging library fees",
+         "Reducing library funding",
+         "Building more libraries"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Helen say about library visits?",
+        "opts": [
+         "Visits have stayed the same.",
+         "Libraries don't track visits.",
+         "Visits have dropped everywhere.",
+         "Many libraries have seen visits increase."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What services do libraries offer besides books?",
+        "opts": [
+         "Banking services",
+         "Internet, classes, job help, and children's programs",
+         "Only magazines",
+         "Medical care"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who does Helen say especially needs libraries?",
+        "opts": [
+         "Low-income families, seniors, and newcomers",
+         "Business owners",
+         "University students only",
+         "Tourists"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Helen say libraries lend for free?",
+        "opts": [
+         "Laptops only",
+         "Musical instruments",
+         "E-books and audiobooks",
+         "Cars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Victor conclude?",
+        "opts": [
+         "Charge for e-books",
+         "Close physical libraries",
+         "Stop buying books",
+         "Keep investing in both physical and digital services"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Tenant,",
+    "This letter is to inform you that our building's annual fire alarm and safety inspection will take place on Wednesday, October 8, between 9:00 a.m. and 4:00 p.m. This inspection is required by the city's fire code.",
+    "During the inspection, a certified technician will need to enter every unit to test the smoke alarms and check the fire sprinklers. Each inspection will take about ten minutes. If you are not home, the building manager will let the technician into your unit using the master key. Please make sure that any pets are secured in a separate room or in a carrier.",
+    "You will hear the building's fire alarm several times throughout the day as it is tested. You do not need to leave the building when you hear the alarm during this time. However, if the alarm sounds after 4:00 p.m., please evacuate immediately, as it may be a real emergency.",
+    "Please also make sure that the area around your smoke alarm is clear, and that nothing is hanging from the sprinkler heads, such as clothes hangers or decorations, as this can stop them from working properly.",
+    "If you have any questions or need to arrange a specific time, please contact the building office at 604-555-0182.",
+    "Thank you for your cooperation.",
+    "Building Management"
+   ],
+   "resp": [
+    "Dear Building Management,",
+    "Thank you for letting us know about the fire [7] on October 8.",
+    "I work from home, so I will be in my apartment all day. However, I have an [8] video meeting with clients from 10:00 a.m. to noon. Would it be possible for the technician to [9] my unit in the afternoon instead?",
+    "I also have a [10] cat who gets very scared of loud noises. Is there a time when the fire alarm will be tested most often? If so, I might take her to a friend's place [11] that time.",
+    "Thank you,",
+    "Daniel Kim"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To inform tenants about a fire safety inspection",
+      "To announce a rent increase",
+      "To ask tenants to move out",
+      "To warn about a recent fire"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How long will each unit inspection take?",
+     "opts": [
+      "About ten minutes",
+      "About one hour",
+      "All day",
+      "About thirty minutes"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What will happen if the tenant is not home?",
+     "opts": [
+      "The inspection will be cancelled.",
+      "The technician will come back another day.",
+      "The building manager will let the technician in.",
+      "The tenant will be fined."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What should tenants do with their pets?",
+     "opts": [
+      "Leave them with a neighbour",
+      "Secure them in a separate room or carrier",
+      "Take them outside",
+      "Nothing"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What should tenants do if the alarm sounds after 4:00 p.m.?",
+     "opts": [
+      "Ignore it",
+      "Wait for instructions",
+      "Call the office",
+      "Evacuate immediately"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should not hang from sprinkler heads?",
+     "opts": [
+      "Smoke alarms",
+      "Lights",
+      "Plants",
+      "Clothes hangers or decorations"
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "meeting",
+      "inspection",
+      "party",
+      "renovation"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "old",
+      "important",
+      "short",
+      "easy"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "close",
+      "visit",
+      "clean",
+      "leave"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "nervous",
+      "quiet",
+      "brave",
+      "lazy"
+     ],
+     "ans": 0
+    },
+    "11": {
+     "opts": [
+      "without",
+      "before",
+      "since",
+      "during"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Harbourview Ferries — Summer Schedule</h3>\n<table><tr><th>Route</th><th>Departures</th><th>Travel time</th><th>Adult fare</th></tr>\n<tr><td>Harbour → Pine Island</td><td>7:00, 10:00, 13:00, 16:00</td><td>40 min</td><td>$12</td></tr>\n<tr><td>Harbour → Cedar Point</td><td>8:30, 12:30, 17:30</td><td>1 hr 15 min</td><td>$18</td></tr>\n<tr><td>Pine Island → Cedar Point</td><td>11:00, 15:00</td><td>35 min</td><td>$9</td></tr>\n</table><p>Children (5–12): half price. Under 5: free. Bicycles: $4. Cars: $35 (reservations required).<br>Last return ferries depart islands at 18:00. Arrive 20 minutes before departure.</p></div>",
+   "email": [
+    "Hi Sophie,",
+    "For our day trip on Saturday, let's take the 10:00 ferry from the harbour to [1].",
+    "The trip takes only [2], so we'll arrive before 11.",
+    "In the afternoon, we can take the 15:00 ferry to Cedar Point, which costs [3] for adults.",
+    "We need to be at the terminal [4] before each departure.",
+    "And remember, the last ferry back leaves the islands at [5], so we can't stay too late.",
+    "See you,",
+    "Hannah"
+   ],
+   "qs": [
+    {
+     "q": "How much does it cost to bring a bicycle?",
+     "opts": [
+      "$9",
+      "$4",
+      "$12",
+      "Free"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is required for cars?",
+     "opts": [
+      "Nothing",
+      "A discount card",
+      "Reservations",
+      "A special licence"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How much does a child aged 8 pay from the Harbour to Pine Island?",
+     "opts": [
+      "$6",
+      "Free",
+      "$12",
+      "$9"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Pine Island",
+      "Green Bay",
+      "Cedar Point",
+      "the harbour"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "20 minutes",
+      "35 minutes",
+      "40 minutes",
+      "1 hour 15 minutes"
+     ],
+     "ans": 2
+    },
+    "3": {
+     "opts": [
+      "$12",
+      "$9",
+      "$18",
+      "$4"
+     ],
+     "ans": 1
+    },
+    "4": {
+     "opts": [
+      "10 minutes",
+      "1 hour",
+      "20 minutes",
+      "40 minutes"
+     ],
+     "ans": 2
+    },
+    "5": {
+     "opts": [
+      "17:30",
+      "20:00",
+      "16:00",
+      "18:00"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. The Canadian Rockies are home to some of the most famous lakes in the world, known for their stunning turquoise colour. Lake Louise and Moraine Lake in Banff National Park attract millions of visitors each year.",
+    "B. The bright colour of these lakes comes from \"rock flour,\" which is very fine rock dust created when glaciers grind against the mountains. When the glacier ice melts, the rock flour flows into the lakes and stays suspended in the water. It reflects sunlight, giving the lakes their unique colour.",
+    "C. Because of their popularity, visiting these lakes has become more difficult. Since 2023, private vehicles are no longer allowed to drive to Moraine Lake. Visitors must take a shuttle bus, a commercial tour, or ride a bicycle.",
+    "D. The best time to see the turquoise colour is from late June to September. Before that, the lakes are usually still frozen. In winter, Lake Louise becomes a popular spot for ice skating, with a famous ice castle built on the frozen lake."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "The colour comes from rock flour.",
+     "ans": "B"
+    },
+    {
+     "s": "Private vehicles can't drive to Moraine Lake.",
+     "ans": "C"
+    },
+    {
+     "s": "Lake Louise is popular for ice skating in winter.",
+     "ans": "D"
+    },
+    {
+     "s": "Millions of people visit the lakes every year.",
+     "ans": "A"
+    },
+    {
+     "s": "Rock flour reflects sunlight.",
+     "ans": "B"
+    },
+    {
+     "s": "The lakes are usually frozen before late June.",
+     "ans": "D"
+    },
+    {
+     "s": "Visitors can take a shuttle bus.",
+     "ans": "C"
+    },
+    {
+     "s": "The lakes are in Banff National Park.",
+     "ans": "A"
+    },
+    {
+     "s": "Swimming is very popular because the water is warm.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Can Napping Make You More Productive?",
+    "Many people feel tired in the early afternoon, and some workplaces are now encouraging employees to take short naps during the workday. Some companies have even created special \"nap rooms\" with comfortable chairs and quiet lighting.",
+    "Research suggests that a short nap of about twenty minutes can improve alertness, memory, and mood. A famous study by NASA found that pilots who took a forty-minute nap improved their performance by thirty-four percent.",
+    "However, the length of the nap is important. Naps longer than thirty minutes can lead to \"sleep inertia,\" a feeling of grogginess that can last for some time after waking up. Long naps late in the day can also make it harder to fall asleep at night.",
+    "Despite the benefits, napping at work is still uncommon in Canada. Many employees worry that their bosses or co-workers will think they're lazy. Others simply don't have a quiet place to rest.",
+    "\"A short nap isn't a sign of laziness,\" says sleep researcher Dr. Paul Grant. \"It's a simple way to recharge. But if you're always exhausted, you may need to look at your sleep habits at night.\""
+   ],
+   "comment": [
+    "At my company, we have a small nap room, and I use it almost every day after lunch. I [6] that just fifteen minutes of rest helps me focus much better in the afternoon. At first, I was [7] that my co-workers would judge me. But now, many of them use the room too. I set an alarm, so I don't sleep too [8]. My manager has even said that our team's work [9] has improved. I think more companies should [10] this idea."
+   ],
+   "qs": [
+    {
+     "q": "What have some companies created?",
+     "opts": [
+      "Gyms",
+      "Cafeterias",
+      "Game rooms",
+      "Nap rooms"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "How long should a short nap be to improve alertness?",
+     "opts": [
+      "About one hour",
+      "About five minutes",
+      "About two hours",
+      "About twenty minutes"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What did the NASA study find?",
+     "opts": [
+      "Pilots slept less.",
+      "Pilots improved performance by thirty-four percent.",
+      "Pilots made more mistakes.",
+      "Napping had no effect."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is \"sleep inertia\"?",
+     "opts": [
+      "A feeling of grogginess after waking up",
+      "A type of dream",
+      "Snoring",
+      "Difficulty falling asleep"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why is napping at work still uncommon in Canada?",
+     "opts": [
+      "It's illegal.",
+      "Employees don't feel tired.",
+      "It's too expensive.",
+      "Employees worry others will think they're lazy."
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "find",
+      "forget",
+      "lose",
+      "doubt"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "worried",
+      "happy",
+      "proud",
+      "excited"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "short",
+      "fast",
+      "early",
+      "long"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "noise",
+      "time",
+      "cost",
+      "quality"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "reject",
+      "stop",
+      "forget",
+      "consider"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain your situation.",
+    "Describe the schedule problem.",
+    "Suggest a solution."
+   ],
+   "title": "Request for a Schedule Change",
+   "info": "You work part-time at a store while studying at college. Next semester, your class schedule conflicts with your work shifts.",
+   "task": "Write an email to your manager in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Ms. Robinson,\nI hope you are doing well. As you know, I have been working part-time at the store for almost two years while studying business at Westside College. I really enjoy my job and would like to continue working here next semester.\nHowever, I recently received my class schedule for the winter semester, which starts on January 8, and there is a problem. I now have classes on Monday and Wednesday afternoons from 1:00 to 5:00 p.m. Unfortunately, these times conflict with my current shifts, which are Monday and Wednesday from 12:00 to 6:00 p.m. These classes are required for my program, so I can't change them.\nI would like to suggest a solution. I could work on Tuesday and Thursday evenings from 4:00 to 9:00 p.m., as well as Saturday mornings. That way, I would still work the same number of hours each week. I also know that Kevin has mentioned that he would like more weekday afternoon shifts, so he might be able to cover my current shifts.\nPlease let me know if this would work for you. I'm happy to discuss other options as well.\nBest regards,\nLaura Chen"
+  },
+  "t2": {
+   "title": "Improving Public Transit",
+   "info": "Your city has money to improve public transit. Residents are asked to choose between two options.",
+   "options": [
+    "Make buses more frequent on existing routes.",
+    "Create new bus routes to areas that currently don't have service."
+   ],
+   "sample": "I would choose Option B, creating new bus routes to areas that don't have service.\nMy main reason is that people living in areas without bus service have no choice but to drive, take expensive taxis, or walk long distances. This is especially difficult for seniors, students and low-income families who may not own a car. New routes would give these residents access to jobs, schools, shopping and medical appointments, which would greatly improve their quality of life.\nSecond, new routes would encourage more people to use public transit, which would reduce traffic and air pollution. Many residents in new neighbourhoods drive simply because there is no bus nearby. Providing them with an option could take many cars off the road.\nI understand that more frequent buses on existing routes would make transit more convenient and reduce waiting times. However, people who already have bus service can still get around, even if they sometimes have to wait. People without any service can't use transit at all. For these reasons, I believe creating new bus routes is the better and fairer choice for our city."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours is moving to a new city where they don't know anyone. Give your friend some advice on making new friends.",
+   "sample": "Moving to a new city can feel lonely at first, but here are some ways to meet people. First, join a club or class based on your interests. For example, if you like hiking, join a hiking group, or if you enjoy art, take a painting class. You'll meet people who share your interests, which makes it easier to start conversations. Second, try volunteering. It's a great way to meet kind people while helping your community. Third, use apps or websites that organize local events and meet-ups. There are groups for almost everything, like board games, languages and sports. Fourth, get to know your neighbours and co-workers. Say hello, and don't be afraid to invite someone for coffee. Fifth, say yes to invitations, even if you feel a little shy. And finally, be patient. Making real friends takes time, so don't give up if it doesn't happen right away."
+  },
+  "t2": {
+   "text": "Talk about a time when you received good news. Describe what happened and how you felt.",
+   "sample": "One of the happiest moments of my life was when I found out that I had been accepted into my dream university program. I had applied to a nursing program, which is very competitive, and I had been waiting for the results for almost three months. I checked my email every day, and I was getting really nervous. One evening, while I was having dinner with my family, my phone made a sound, and I saw an email from the university. My hands were shaking as I opened it. The first word I saw was \"Congratulations!\" I screamed so loudly that my family thought something bad had happened. When I told them the news, my mother started crying, and my father hugged me. We went out for ice cream to celebrate. I felt so proud and relieved, because I had worked very hard for this. It's a moment I'll never forget."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🚌",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍🦯",
+      "x": 60.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 76.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🚏",
+      "x": 50.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a scene at a bus stop. On the left side, there's a bus arriving, and in the middle, there's a bus stop sign. On the right side, there's a person who appears to be visually impaired, using a white cane, and next to them, there's a woman. It looks like the woman might be helping the person get to the bus. She could be a friend, a family member or a kind stranger. Overall, it seems like a busy street in the city. The picture shows a nice moment of people helping each other. I imagine the woman will help the person get on the bus safely."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🍳",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🔥",
+      "x": 40.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "📱",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 70.0,
+      "y": 46.0,
+      "s": 46.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is cooking something in a frying pan, but he's looking at his phone instead of the stove. There's a big flame coming from the pan, so the food is probably burning. I think the smoke alarm will go off very soon, and the man will be surprised. He will quickly put down his phone and turn off the stove. If the flames are big, he might cover the pan with a lid to put out the fire, which is the safe thing to do. He shouldn't use water, because that could make the fire worse if it's an oil fire. After this, the man will probably open the windows to let the smoke out. He'll likely have to start cooking again, and next time, he'll probably keep his phone away while he's cooking."
+  },
+  "t5": {
+   "scenario": "Your workplace is planning a team-building activity. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Cooking Class",
+    "desc": "The team takes a cooking class together and eats the meal they make."
+   },
+   "b": {
+    "name": "Escape Room",
+    "desc": "The team works together to solve puzzles and escape from a themed room."
+   },
+   "persuade": "A co-worker prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why an escape room sounds exciting, but I think a cooking class would be a better team-building activity for us. First, a cooking class gives everyone a chance to participate. In an escape room, the most confident people often take control and solve most of the puzzles, while quieter team members might feel left out. In a cooking class, each person has a task, like chopping vegetables or making sauce, so everyone contributes. Second, cooking together encourages communication and cooperation in a relaxed way. We'd have time to chat and get to know each other better, without the stress of a timer. Third, at the end of the class, we'd sit down and enjoy the meal together, which is a great way to bond. Also, some co-workers might feel anxious in small, enclosed spaces, so an escape room might not be comfortable for everyone."
+  },
+  "t6": {
+   "situation": "Your teenage child wants to get a part-time job during the school year. You're worried that it will affect their grades.",
+   "a": "Talk to your child about waiting until summer to get a job.",
+   "b": "Talk to your child about getting a job with limited hours.",
+   "sample": "Hi, sweetheart. I've been thinking about what you said about getting a part-time job, and I want to talk about it with you. I'm really proud that you want to earn your own money and be more independent. That shows a lot of maturity. But I'm a little worried about how a job might affect your schoolwork. This is your final year of high school, and your grades are very important for your university applications. You already have a lot of homework, and you're on the basketball team, too. What if you waited until summer to start working? That way, you could work full-time and save even more money, without the stress of balancing work and school. In the meantime, if you need some extra money, you could do small jobs for our neighbours, like babysitting or shovelling snow. What do you think?"
+  },
+  "t7": {
+   "q": "Some people think that children should be allowed to have their own phones at a young age. Others think they should wait until they are older. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, children should wait until they are at least thirteen years old to have their own smartphones. My first reason is that smartphones can be very addictive. Young children may spend hours playing games or watching videos, instead of playing outside, reading or spending time with family. Second, smartphones can expose children to inappropriate content and online dangers, like cyberbullying or strangers who want to harm them. Younger children often don't understand these risks. Third, too much screen time can affect children's sleep, concentration and mental health. However, I understand that parents sometimes want to contact their children, especially when they start going to school or activities on their own. In this case, a basic phone that can only make calls and send text messages would be a good solution. Overall, I believe that children benefit from waiting until they are older and more responsible."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good tent for camping with their family. You found the tent below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "⛺",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🌲",
+      "x": 78.0,
+      "y": 36.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the outdoor store, and I found a tent that I think would be perfect for your family camping trips. It's a six-person tent, so there's plenty of room for you, your husband and the three kids, plus some space for your bags. It's dark green and grey. Inside, there's a divider, so you can create two separate rooms, which is great for privacy. The tent is tall enough to stand up in the middle, at about two metres high. It has two doors, one on each side, so no one has to climb over anyone at night. It also has large mesh windows for air, and a rain cover that's fully waterproof. The best part is that it's easy to set up. The poles are colour-coded, and the salesperson said it takes about fifteen minutes. It costs two hundred and fifty dollars. What do you think?"
+  }
+ }
+}

@@ -1,0 +1,1257 @@
+{
+ "id": "t81",
+ "title": "Practice Test 81",
+ "speakers": {
+  "Narrator": "N",
+  "Agent": "M",
+  "Linda": "F",
+  "Marcus": "M",
+  "Elena": "F",
+  "Coach": "M",
+  "Reporter": "F",
+  "Bea": "F",
+  "Jay": "M",
+  "Kara": "F",
+  "Host": "F",
+  "Patrick": "M",
+  "Mira": "F"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a woman and an agent at a car insurance office.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Agent",
+        "Good afternoon. How can I help you?"
+       ],
+       [
+        "Linda",
+        "Hi. I just bought my first car, and I need to get insurance before I can drive it."
+       ],
+       [
+        "Agent",
+        "Congratulations! What kind of car is it?"
+       ],
+       [
+        "Linda",
+        "It's a 2019 Honda Civic. I bought it used from a dealership."
+       ],
+       [
+        "Agent",
+        "Great choice. They're very reliable. Have you had a licence for long?"
+       ],
+       [
+        "Linda",
+        "About three years, but I've never owned a car until now. I used to borrow my parents' car sometimes."
+       ],
+       [
+        "Agent",
+        "Okay. Since you're a newer driver, your rates will be a bit higher at first. But they'll go down each year if you don't have any accidents or tickets."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the woman need insurance?",
+        "opts": [
+         "Her old insurance expired.",
+         "She just bought her first car.",
+         "She is moving to a new province.",
+         "She had an accident."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What kind of car did she buy?",
+        "opts": [
+         "A used truck",
+         "A 2019 Honda Civic",
+         "A new Toyota",
+         "An electric car"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why will her rates be higher at first?",
+        "opts": [
+         "Her car is expensive.",
+         "She lives downtown.",
+         "She is a newer driver.",
+         "She had a ticket."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Linda",
+        "How much will it cost?"
+       ],
+       [
+        "Agent",
+        "For basic coverage, it would be about one hundred and sixty dollars a month. If you add collision coverage, which pays for damage to your own car if you cause an accident, it would be about two hundred and ten dollars."
+       ],
+       [
+        "Linda",
+        "That's a lot. Is collision coverage necessary?"
+       ],
+       [
+        "Agent",
+        "It's optional, but since your car is only a few years old, I'd recommend it. Without it, you'd have to pay for repairs yourself."
+       ],
+       [
+        "Linda",
+        "Is there any way to lower the cost?"
+       ],
+       [
+        "Agent",
+        "Yes. If you take an approved defensive driving course, you can save ten percent. And if you park in a garage at night, that also helps."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is basic coverage per month?",
+        "opts": [
+         "About two hundred and ten dollars",
+         "About fifty dollars",
+         "About one hundred and sixty dollars",
+         "About three hundred dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does collision coverage pay for?",
+        "opts": [
+         "Stolen items",
+         "Medical bills",
+         "Damage to her own car if she causes an accident",
+         "Towing only"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How can she save ten percent?",
+        "opts": [
+         "By taking a defensive driving course",
+         "By buying a newer car",
+         "By paying for a full year",
+         "By driving less"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Linda",
+        "I'll look into the course. Can I get the insurance started today?"
+       ],
+       [
+        "Agent",
+        "Absolutely. I'll just need your driver's licence and the car's registration papers."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the agent need to start the insurance?",
+        "opts": [
+         "Her bank statement",
+         "Her driver's licence and the car's registration",
+         "Her passport",
+         "A letter from her parents"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What else can help lower the cost?",
+        "opts": [
+         "Buying winter tires",
+         "Driving only on weekends",
+         "Parking in a garage at night",
+         "Washing the car often"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Marcus",
+        "Elena, have you heard that the company is moving to a new office downtown next year?"
+       ],
+       [
+        "Elena",
+        "Really? Our current office is so close to my home. I can walk here in ten minutes."
+       ],
+       [
+        "Marcus",
+        "I know. The new office will be near the main SkyTrain station, so it'll be easier for most people."
+       ],
+       [
+        "Elena",
+        "That's true. But for me, the commute will be about forty minutes each way."
+       ],
+       [
+        "Marcus",
+        "Have you thought about asking to work from home a few days a week? The company is introducing a hybrid policy with the move."
+       ],
+       [
+        "Elena",
+        "A hybrid policy? I didn't know that."
+       ],
+       [
+        "Marcus",
+        "Yes. Employees can work from home up to two days a week. I heard it in our team meeting yesterday."
+       ],
+       [
+        "Elena",
+        "That would help a lot. I could do three days in the office and two from home."
+       ],
+       [
+        "Marcus",
+        "Also, the new office will have a gym and a rooftop patio. Apparently, it's really nice."
+       ],
+       [
+        "Elena",
+        "A gym would be great. I could work out before starting work."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Where is the company moving?",
+        "opts": [
+         "To a home office",
+         "To a new office downtown",
+         "To another city",
+         "To a smaller building nearby"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How long is Elena's current walk to work?",
+        "opts": [
+         "Twenty minutes",
+         "Forty minutes",
+         "Ten minutes",
+         "Five minutes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the new office be near?",
+        "opts": [
+         "The main SkyTrain station",
+         "Elena's home",
+         "The airport",
+         "A park"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How many days can employees work from home under the new policy?",
+        "opts": [
+         "Up to two days a week",
+         "Three days a week",
+         "Every day",
+         "One day a month"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What features will the new office have?",
+        "opts": [
+         "A daycare and a pool",
+         "A gym and a rooftop patio",
+         "A cafeteria and a library",
+         "Free parking and a garden"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a coach speaking to parents at a children's swimming club meeting.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Coach",
+        "Good evening, everyone, and welcome to the Seahawks Swim Club's first parent meeting of the season. I'm Coach Daniel. Thank you for trusting us with your children."
+       ],
+       [
+        "Coach",
+        "This season, we have about sixty swimmers, aged seven to fourteen, in four groups based on their skill level. Practices are held three times a week at the Hillside Aquatic Centre."
+       ],
+       [
+        "Coach",
+        "Please make sure your child arrives at least ten minutes before practice. We start with a warm-up on the pool deck, and late arrivals miss important stretching."
+       ],
+       [
+        "Coach",
+        "Each swimmer needs a club swimsuit, a swim cap, goggles, and a water bottle. Swimsuits and caps can be ordered through our website, and the deadline is September 30."
+       ],
+       [
+        "Coach",
+        "We'll attend four competitions this season. Participation in competitions is optional, but we encourage everyone to try at least one. It's a great experience for kids to set goals and see their progress."
+       ],
+       [
+        "Coach",
+        "Finally, we need parent volunteers to help as timekeepers at competitions. No experience is needed. We'll provide a short training session."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How many swimmers are in the club this season?",
+        "opts": [
+         "About sixty",
+         "About thirty",
+         "About fourteen",
+         "About one hundred"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How are the groups organized?",
+        "opts": [
+         "By age only",
+         "Randomly",
+         "By school",
+         "By skill level"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should children arrive ten minutes early?",
+        "opts": [
+         "To find parking",
+         "To get changed",
+         "To meet the coach",
+         "So they don't miss the warm-up and stretching"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What is the deadline to order swimsuits and caps?",
+        "opts": [
+         "September 30",
+         "October 1",
+         "The first practice",
+         "September 1"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does the coach say about competitions?",
+        "opts": [
+         "Only advanced swimmers can compete.",
+         "There are no competitions this year.",
+         "Participation is optional, but he encourages everyone to try one.",
+         "All swimmers must compete."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What do volunteers need to be timekeepers?",
+        "opts": [
+         "No experience; training is provided",
+         "A coaching certificate",
+         "Swimming experience",
+         "Their own stopwatch"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A new study from McGill University has found that spending time in nature can significantly reduce stress levels in children."
+       ],
+       [
+        "Reporter",
+        "Researchers followed more than five hundred children aged eight to twelve for one year. Children who spent at least two hours a week in parks, forests, or other natural areas reported lower stress and anxiety and better sleep than those who spent less time outdoors."
+       ],
+       [
+        "Reporter",
+        "The study also found that children who spent time in nature had better concentration in school."
+       ],
+       [
+        "Reporter",
+        "Researchers say the benefits were seen even in cities, as long as children had access to green spaces like parks or community gardens."
+       ],
+       [
+        "Reporter",
+        "Based on the findings, the researchers are recommending that schools include more outdoor learning time and that cities invest in parks in neighbourhoods that currently have few green spaces."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Which university conducted the study?",
+        "opts": [
+         "University of Toronto",
+         "Queen's University",
+         "McGill University",
+         "University of British Columbia"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many children did researchers follow?",
+        "opts": [
+         "About fifty",
+         "About two hundred",
+         "About five thousand",
+         "More than five hundred"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much time in nature was linked to lower stress?",
+        "opts": [
+         "At least two hours a week",
+         "At least one hour a month",
+         "At least two hours a day",
+         "At least ten hours a week"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What other benefit did the study find?",
+        "opts": [
+         "Higher grades in math",
+         "More friendships",
+         "Better eating habits",
+         "Better concentration in school"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What do researchers recommend for schools?",
+        "opts": [
+         "Fewer recess breaks",
+         "More outdoor learning time",
+         "Longer school days",
+         "More homework"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning to start a book club.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Bea",
+        "I've been thinking about starting a book club. I miss talking about books with people."
+       ],
+       [
+        "Jay",
+        "That's a great idea! I'd love to join. How often would we meet?"
+       ],
+       [
+        "Kara",
+        "Maybe once a month? That gives everyone enough time to finish the book."
+       ],
+       [
+        "Bea",
+        "Once a month sounds good. Where should we meet?"
+       ],
+       [
+        "Jay",
+        "We could take turns hosting at each other's homes. Whoever hosts provides snacks."
+       ],
+       [
+        "Kara",
+        "I like that, but some people might have small apartments. What about meeting at a café?"
+       ],
+       [
+        "Bea",
+        "There's a quiet café near the library that has a big table in the back. I'm sure they'd let us use it if we buy drinks."
+       ],
+       [
+        "Jay",
+        "Perfect. How will we choose books?"
+       ],
+       [
+        "Kara",
+        "We could take turns choosing. Each month, a different person picks the book."
+       ],
+       [
+        "Bea",
+        "And we should try to read different types of books, like novels, biographies, and maybe some books by Canadian authors."
+       ],
+       [
+        "Jay",
+        "I like that. How many people should we invite?"
+       ],
+       [
+        "Kara",
+        "Maybe six to eight people. That's enough for good discussion, but not so many that people can't talk."
+       ],
+       [
+        "Bea",
+        "Great. I'll create a group chat and invite some friends."
+       ],
+       [
+        "Jay",
+        "And I'll talk to the café owner this week."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Bea want to start a book club?",
+        "opts": [
+         "She misses talking about books with people.",
+         "She is a writer.",
+         "Her friend asked her to.",
+         "She wants to sell books."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How often will they meet?",
+        "opts": [
+         "Twice a month",
+         "Every two months",
+         "Once a month",
+         "Once a week"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why does Kara prefer meeting at a café?",
+        "opts": [
+         "Some people might have small apartments.",
+         "It's cheaper.",
+         "It's closer to the library.",
+         "Cafés have better snacks."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where is the café?",
+        "opts": [
+         "Near the library",
+         "Near Bea's home",
+         "In a shopping mall",
+         "Downtown"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How will they choose books?",
+        "opts": [
+         "They will follow a bestseller list.",
+         "Each month a different person picks the book.",
+         "They will vote.",
+         "Bea will choose all the books."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What kinds of books does Bea suggest reading?",
+        "opts": [
+         "Only mysteries",
+         "Only non-fiction",
+         "Different types, including Canadian authors",
+         "Only novels"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How many people do they plan to invite?",
+        "opts": [
+         "Six to eight",
+         "Ten to twelve",
+         "Twenty",
+         "Three to four"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Jay do this week?",
+        "opts": [
+         "Buy snacks",
+         "Talk to the café owner",
+         "Create a group chat",
+         "Choose the first book"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether cities should offer free public Wi-Fi in parks.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Some cities now offer free Wi-Fi in public parks. Supporters say it helps people stay connected, while critics say parks should be places to disconnect. I'm joined by Patrick O'Neill, a city councillor, and Mira Shah, a family therapist."
+       ],
+       [
+        "Patrick",
+        "I support free Wi-Fi in parks. Not everyone can afford a home internet connection or a mobile data plan. Free Wi-Fi helps students do homework, job seekers apply for jobs, and tourists find information. It also encourages people to spend more time outdoors, even if they need to work or study."
+       ],
+       [
+        "Mira",
+        "I understand those benefits, especially for low-income families. But I worry that Wi-Fi in parks will encourage people to spend even more time on their phones. Parks are one of the few places where people can disconnect, relax, and enjoy nature."
+       ],
+       [
+        "Patrick",
+        "People can still choose not to use it. We're not forcing anyone to connect."
+       ],
+       [
+        "Mira",
+        "That's true, but research shows that when Wi-Fi is available, people tend to use it. Families might spend time in the park looking at their phones instead of playing together."
+       ],
+       [
+        "Patrick",
+        "That's a fair point. Maybe Wi-Fi could be limited to certain areas, like near the entrance or the community centre, but not in playgrounds or nature areas."
+       ],
+       [
+        "Mira",
+        "That's a reasonable compromise. It would keep some spaces free from screens."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Patrick support free Wi-Fi in parks?",
+        "opts": [
+         "It attracts more tourists only.",
+         "It replaces libraries.",
+         "Not everyone can afford internet at home.",
+         "It makes money for the city."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What is Mira's main concern?",
+        "opts": [
+         "It's dangerous for children.",
+         "It's too slow.",
+         "People will spend even more time on their phones.",
+         "Wi-Fi is too expensive."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Patrick say people can do?",
+        "opts": [
+         "Use it only for work",
+         "Pay for faster Wi-Fi",
+         "Only use it at night",
+         "Choose not to use the Wi-Fi"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What does research show, according to Mira?",
+        "opts": [
+         "Children prefer playgrounds.",
+         "Wi-Fi improves family time.",
+         "People tend to use Wi-Fi when it's available.",
+         "People don't use park Wi-Fi."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What compromise does Patrick suggest?",
+        "opts": [
+         "Turning off Wi-Fi on weekends",
+         "Only allowing adults to use it",
+         "Charging for Wi-Fi",
+         "Limiting Wi-Fi to certain areas"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Where should Wi-Fi not be available?",
+        "opts": [
+         "In parking lots",
+         "Near the entrance",
+         "At the community centre",
+         "In playgrounds and nature areas"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Customer,",
+    "Thank you for purchasing a ChillMaster refrigerator from Home Appliance Depot. We hope you enjoy your new appliance. Please read the following information about delivery and installation.",
+    "Your refrigerator will be delivered on Thursday, March 13, between 8:00 a.m. and 12:00 p.m. You will receive a phone call from our delivery team about thirty minutes before they arrive. An adult aged eighteen or older must be home to accept the delivery.",
+    "Before delivery day, please measure the doorways and hallways in your home to make sure the refrigerator will fit. The refrigerator is 91 centimetres wide and 178 centimetres tall. Please also clear a path from your front door to the kitchen.",
+    "Our delivery team will install your new refrigerator and connect the water line for the ice maker. Removal of your old refrigerator is included at no extra cost. Please empty and unplug your old refrigerator at least twenty-four hours before delivery, so it can defrost.",
+    "After installation, wait at least four hours before putting food in the new refrigerator, to allow it to reach the correct temperature.",
+    "If you need to reschedule your delivery, please call us at least forty-eight hours in advance.",
+    "Home Appliance Depot"
+   ],
+   "resp": [
+    "Dear Home Appliance Depot,",
+    "Thank you for the information about my refrigerator delivery. I have a few [7].",
+    "First, I measured the doorway to my kitchen, and it is only 88 centimetres wide. I'm [8] that the refrigerator won't fit. Is it possible for your team to remove the refrigerator doors to [9] it through?",
+    "Second, I work on Thursday mornings, but my eighteen-year-old daughter will be home to [10] the delivery. Is that okay?",
+    "Finally, my old refrigerator is in the basement, not the kitchen. Will your team still be able to [11] it?",
+    "Thank you,",
+    "Robert Hall"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To offer a warranty",
+      "To give delivery and installation information for a refrigerator",
+      "To request payment",
+      "To advertise a new refrigerator"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "When will customers receive a phone call?",
+     "opts": [
+      "After delivery",
+      "One hour before",
+      "The day before",
+      "About thirty minutes before the team arrives"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What should customers measure before delivery?",
+     "opts": [
+      "The old refrigerator",
+      "The ceiling",
+      "Doorways and hallways",
+      "The kitchen floor"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What should customers do with their old refrigerator?",
+     "opts": [
+      "Sell it",
+      "Clean it",
+      "Empty and unplug it 24 hours before delivery",
+      "Move it to the garage"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How long should customers wait before putting food in the new refrigerator?",
+     "opts": [
+      "At least four hours",
+      "At least one day",
+      "Thirty minutes",
+      "One week"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How far in advance must customers call to reschedule?",
+     "opts": [
+      "One week",
+      "At least 48 hours",
+      "At least 24 hours",
+      "On the same day"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "problems",
+      "complaints",
+      "questions",
+      "answers"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "happy",
+      "proud",
+      "sure",
+      "worried"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "fit",
+      "pull",
+      "lift",
+      "push"
+     ],
+     "ans": 0
+    },
+    "10": {
+     "opts": [
+      "sell",
+      "cancel",
+      "accept",
+      "refuse"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "repair",
+      "clean",
+      "remove",
+      "buy"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Mountain Bike Park — Trail Passes</h3>\n<table><tr><th>Pass</th><th>Adult</th><th>Youth (13–18)</th><th>Child (5–12)</th></tr>\n<tr><td>Day pass</td><td>$65</td><td>$50</td><td>$35</td></tr>\n<tr><td>Afternoon pass (from 2 p.m.)</td><td>$45</td><td>$35</td><td>$25</td></tr>\n<tr><td>Season pass</td><td>$650</td><td>$480</td><td>$320</td></tr>\n</table><p>Bike rental: $95/day (full suspension), $60/day (kids). Helmets required; free helmet rental.<br>Lessons for beginners: 2 hours, $90. Under 5 ride free with an adult.</p></div>",
+   "email": [
+    "Hi Josh,",
+    "Let's go to the bike park next Saturday! Since we'll arrive after lunch, we can buy the [1] pass, which starts at 2 p.m.",
+    "For me, it's $45, and for your son, who is 15, it's [2].",
+    "I don't have a mountain bike, so I'll rent a full suspension bike for [3].",
+    "Don't worry about a helmet. Helmet rental is [4].",
+    "Since I'm a beginner, I might take a [5] lesson first.",
+    "See you then,",
+    "Mike"
+   ],
+   "qs": [
+    {
+     "q": "How much is a season pass for an adult?",
+     "opts": [
+      "$480",
+      "$650",
+      "$65",
+      "$320"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How much is a beginner lesson?",
+     "opts": [
+      "$95",
+      "$90",
+      "$45",
+      "$65"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who rides for free?",
+     "opts": [
+      "Children under 5 with an adult",
+      "Beginners",
+      "Seniors",
+      "Youth"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "youth",
+      "afternoon",
+      "season",
+      "day"
+     ],
+     "ans": 1
+    },
+    "2": {
+     "opts": [
+      "$50",
+      "$45",
+      "$25",
+      "$35"
+     ],
+     "ans": 3
+    },
+    "3": {
+     "opts": [
+      "$65",
+      "$60",
+      "$95",
+      "$90"
+     ],
+     "ans": 2
+    },
+    "4": {
+     "opts": [
+      "free",
+      "not available",
+      "$10",
+      "required"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "full-day",
+      "2-hour",
+      "1-hour",
+      "private"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every year, thousands of people visit the town of Churchill, Manitoba, but not only to see polar bears. In the summer, Churchill is also one of the best places in the world to see beluga whales up close.",
+    "B. Between July and August, about sixty thousand beluga whales gather in the warm, shallow waters where the Churchill River meets Hudson Bay. The whales come to feed, give birth to their calves, and rub against the gravel on the river bottom to remove old skin.",
+    "C. Belugas are sometimes called \"canaries of the sea\" because of the many sounds they make, including whistles, clicks, and squeaks. Visitors on boat tours can sometimes hear these sounds through underwater microphones.",
+    "D. Some tour companies even offer the chance to snorkel or kayak with the belugas. The whales are curious and often swim close to visitors. However, strict rules are in place to protect the whales, and visitors must not touch or chase them."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "About sixty thousand belugas gather in summer.",
+     "ans": "B"
+    },
+    {
+     "s": "Visitors must not touch the whales.",
+     "ans": "D"
+    },
+    {
+     "s": "Churchill is famous for more than polar bears.",
+     "ans": "A"
+    },
+    {
+     "s": "Belugas make whistles and clicks.",
+     "ans": "C"
+    },
+    {
+     "s": "Whales rub against gravel to remove old skin.",
+     "ans": "B"
+    },
+    {
+     "s": "Visitors can hear sounds through underwater microphones.",
+     "ans": "C"
+    },
+    {
+     "s": "Some companies offer snorkelling with belugas.",
+     "ans": "D"
+    },
+    {
+     "s": "Churchill is a good place to see belugas up close.",
+     "ans": "A"
+    },
+    {
+     "s": "Belugas only visit Churchill in winter.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Why Are Escape Rooms So Popular?",
+    "Escape rooms have become one of the most popular group activities in Canada. In an escape room, a group of players is locked in a themed room and must solve a series of puzzles and find clues to \"escape\" within a time limit, usually sixty minutes.",
+    "Part of the appeal is the teamwork. Players must communicate, share ideas, and use each person's strengths to solve the puzzles. For this reason, many companies use escape rooms for team-building activities.",
+    "Escape rooms also offer an exciting break from screens. Unlike video games, players physically search the room, open locks, and handle real objects. The themes, which range from haunted houses to bank robberies, add to the excitement.",
+    "However, escape rooms are not for everyone. Some people find the time pressure stressful, and others may feel uncomfortable in small spaces. Most escape rooms allow players to leave the room at any time if they need to, and game hosts can provide hints if a team gets stuck.",
+    "\"The best escape room experiences are about working together and having fun,\" says escape room owner Michael Chen. \"Even if you don't escape in time, you'll leave with great memories.\""
+   ],
+   "comment": [
+    "Last month, my co-workers and I did an escape room for a team-building event. I was a bit [6] at first, because I'm not good at puzzles. But it turned out to be a lot of fun! Our team had to [7] a bank robbery mystery. Our manager, who is usually very quiet, [8] most of the clues. We didn't escape in time, but we only needed one more clue. Since then, our team has been [9] better together at work. I'd definitely [10] escape rooms for any group."
+   ],
+   "qs": [
+    {
+     "q": "What do players do in an escape room?",
+     "opts": [
+      "Solve puzzles to escape within a time limit",
+      "Play video games",
+      "Build furniture",
+      "Watch a movie"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why do many companies use escape rooms?",
+     "opts": [
+      "For training new managers",
+      "For team-building activities",
+      "For marketing",
+      "For job interviews"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How are escape rooms different from video games?",
+     "opts": [
+      "They are cheaper.",
+      "Players physically search the room and handle real objects.",
+      "They last longer.",
+      "They are played online."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What can players do if they feel uncomfortable?",
+     "opts": [
+      "Ask for a refund",
+      "Switch teams",
+      "Leave the room at any time",
+      "Turn off the lights"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What does Michael Chen say about escape rooms?",
+     "opts": [
+      "Winning is the most important thing.",
+      "They are only for experts.",
+      "They are about working together and having fun.",
+      "They are too difficult."
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "nervous",
+      "tired",
+      "angry",
+      "excited"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "create",
+      "watch",
+      "solve",
+      "avoid"
+     ],
+     "ans": 2
+    },
+    "8": {
+     "opts": [
+      "broke",
+      "found",
+      "hid",
+      "lost"
+     ],
+     "ans": 1
+    },
+    "9": {
+     "opts": [
+      "leaving",
+      "working",
+      "sleeping",
+      "fighting"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "avoid",
+      "recommend",
+      "forget",
+      "close"
+     ],
+     "ans": 1
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Introduce yourself.",
+    "Describe the problems.",
+    "Suggest how the problems could be solved."
+   ],
+   "title": "A Problem with a Neighbour's Renovation",
+   "info": "Your neighbour is renovating their house. The construction workers start very early in the morning and often block your driveway with their trucks.",
+   "task": "Write an email to your neighbour in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Mr. Chen,\nMy name is Sarah Wilson, and I live next door to you at 25 Birch Street. I hope your home renovation is going well. I know these projects can be stressful, and I'm sure your house will look great when it's finished.\nI wanted to let you know about a couple of problems I've been having since the work started three weeks ago. First, the construction workers often arrive before 7:00 a.m. and start using loud tools right away. I work night shifts at the hospital, so I usually sleep in the morning, and the noise has made it very difficult for me to rest. Second, on several days, the workers' trucks have blocked my driveway. Last Tuesday, I couldn't get my car out, and I was late for an appointment.\nI would really appreciate it if you could ask the workers to start using loud tools after 8:00 a.m., which is also the time allowed by the city's noise bylaw. It would also be helpful if they could park on the other side of the street, so my driveway stays clear.\nThank you for understanding. Please feel free to knock on my door if you'd like to talk.\nBest regards,\nSarah Wilson"
+  },
+  "t2": {
+   "title": "Supporting Young Families",
+   "info": "Your city wants to help young families with children. The city council is asking residents to choose between two options.",
+   "options": [
+    "Build a new indoor play centre with free admission for families.",
+    "Offer free drop-in childcare for two hours a day at community centres."
+   ],
+   "sample": "I would choose Option B, offering free drop-in childcare at community centres.\nMy main reason is that many parents, especially those with young children, rarely get time for themselves. Two hours of free childcare would allow parents to run errands, go to medical appointments, attend job interviews or simply rest. This could make a huge difference in their well-being. Parents who are less stressed are better able to care for their children.\nSecond, drop-in childcare would also help children. They would have the chance to play with other kids, develop social skills and learn new things with trained early childhood educators. This is especially helpful for children who don't attend daycare.\nI understand that a new indoor play centre would be fun for families, especially during long, rainy winters. However, it would only help parents who have time to go there with their children. It wouldn't give parents a break. Also, the city already has several indoor play areas in libraries and community centres. For these reasons, I believe free drop-in childcare is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to make a good impression at their first day of a new job. Give your friend some advice.",
+   "sample": "Congratulations on the new job! Here's some advice to help you make a great first impression. First, plan your route the night before and leave early, so you arrive about ten minutes before your start time. Being on time shows that you're reliable. Second, dress appropriately. If you're not sure about the dress code, it's better to dress a little more formally on the first day. Third, be friendly and introduce yourself to your new co-workers. Try to remember their names, and smile. Fourth, bring a notebook and take notes when people explain things. This shows that you're interested and want to learn. Fifth, don't be afraid to ask questions. Everyone knows you're new, so it's normal to need help. And finally, be positive and open to learning. Even if things are done differently than at your old job, try to understand why before suggesting changes."
+  },
+  "t2": {
+   "text": "Talk about a time when you were very happy. Describe what happened.",
+   "sample": "One of the happiest moments of my life was when my sister got married last summer. The wedding took place in a beautiful garden near the lake, and our whole family was there, including relatives who had travelled from other countries. I hadn't seen some of them in more than ten years. I was the maid of honour, so I helped my sister get ready in the morning. When she walked down the aisle, everyone was crying, including me. During the reception, I gave a speech about our childhood memories, and everyone laughed and cheered. Later, we danced until midnight under the stars. I felt so happy because my sister had found someone who truly loves her, and because our family was finally all together. It was a day full of love and joy that I'll never forget."
+  },
+  "t3": {
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "🧑‍🍳",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👨‍👩‍👧‍👦",
+      "x": 70.0,
+      "y": 56.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🍕",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧀",
+      "x": 40.0,
+      "y": 70.0,
+      "s": 20.0,
+      "label": ""
+     },
+     {
+      "e": "🍅",
+      "x": 60.0,
+      "y": 70.0,
+      "s": 20.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a family making pizza together in the kitchen. On the left side, there's a person wearing a chef's hat, maybe a parent, who seems to be leading the cooking. On the right side, there's the rest of the family, including two children, who look excited. In the middle, there's a pizza, and below it, there's some cheese and tomatoes, so they're probably adding toppings. Overall, it looks like a fun family activity, maybe on a Friday night. I imagine each child will choose their favourite toppings, and then they'll all eat the pizza together while watching a movie."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "🎈",
+      "x": 50.0,
+      "y": 20.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👧",
+      "x": 50.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🌬️",
+      "x": 80.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🌳",
+      "x": 20.0,
+      "y": 40.0,
+      "s": 60.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a little girl is holding a red balloon in the park. On the right side, there's a strong wind blowing. I think the wind will pull the balloon, and the girl might accidentally let go of the string. The balloon will fly up into the sky, or it might get stuck in the big tree on the left side. The girl will probably be very sad and might start crying. Her parents will come over to comfort her. If the balloon is stuck in the tree, they might try to reach it with a stick. If it flew away, they might promise to buy her a new one. Next time, her parents might tie the string around her wrist, so she can't lose it."
+  },
+  "t5": {
+   "scenario": "Your school is choosing how to use a donation of $10,000. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "New Library Books",
+    "desc": "Buy hundreds of new books for the school library."
+   },
+   "b": {
+    "name": "Music Instruments",
+    "desc": "Buy instruments to start a school band."
+   },
+   "persuade": "Another parent prefers the other option. Persuade them that your choice is better.",
+   "sample": "I know a school band would be exciting, but I believe new library books would be a better use of the donation. First, books would benefit every student in the school, from kindergarten to Grade 7. A band would only involve a small group of students who are interested in music. Second, reading is the foundation of all learning. Students who read regularly do better in every subject, not just language arts. Our library has many old, damaged books, and the librarian told me that students often can't find books they're interested in. New books, especially diverse and modern ones, would encourage more children to read for fun. Third, ten thousand dollars would buy hundreds of books, but it would only buy a small number of instruments, and a band also needs a music teacher, which would cost more money every year. Perhaps we could look for a separate grant to start a band in the future."
+  },
+  "t6": {
+   "situation": "You recently joined a gym, and a personal trainer keeps pressuring you to buy expensive training sessions that you don't want.",
+   "a": "Talk to the trainer about the situation.",
+   "b": "Talk to the gym manager about the situation.",
+   "sample": "Hi, Jason. Do you have a minute? I wanted to talk to you about the training sessions. I really appreciate your advice, and I can see that you're very knowledgeable. But I wanted to be clear that I'm not interested in buying personal training sessions right now. I've already explained that I'm on a tight budget, and I joined the gym mainly to use the equipment and attend group classes. Every time I come in, you ask me about the sessions again, and it's starting to make me feel uncomfortable. I'd like to enjoy my workouts without feeling pressure. If I decide I'd like personal training in the future, I'll definitely come to you first. I hope you understand. Thanks for respecting my decision."
+  },
+  "t7": {
+   "q": "Some people think that it is better to celebrate birthdays with a big party. Others prefer a quiet celebration with close family. Which do you prefer? Explain your reasons.",
+   "sample": "I prefer a quiet celebration with close family or a few friends. My first reason is that a small celebration feels more personal and meaningful. Instead of trying to talk to many people for just a few minutes each, I can spend quality time with the people I love most and have real conversations. Second, big parties can be stressful and expensive to organize. You have to plan the food, decorations and activities, and make sure everyone is having a good time. A quiet dinner is much more relaxing, and I can actually enjoy my birthday. Third, as I get older, I appreciate simple moments more, like a home-cooked meal and a few heartfelt words. However, I understand that some people love big parties, especially for special milestones like a thirtieth or fiftieth birthday. For those occasions, I might also enjoy a bigger celebration. But for most birthdays, I prefer something quiet."
+  },
+  "t8": {
+   "text": "Your friend is looking for a good jacket for winter. You found the jacket below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🧥",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "❄️",
+      "x": 78.0,
+      "y": 30.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the outdoor clothing store, and I found a winter jacket that would be perfect for you. It's a long parka that goes down to your knees, so it'll keep your legs warm too. It's dark green, which I know is your favourite colour. It's filled with down feathers, and the tag says it's rated for minus thirty degrees, so it's perfect for those really cold days. It's also waterproof on the outside, so you'll stay dry in snow and rain. The hood has a removable fur trim, and there are lots of pockets, including two big pockets inside for your phone and wallet. The cuffs are elastic, so cold air won't get in. It's three hundred and fifty dollars, but it's thirty percent off this week. What do you think? Should I buy it for you?"
+  }
+ }
+}

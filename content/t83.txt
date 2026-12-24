@@ -1,0 +1,289 @@
+@title Practice Test 83
+@speakers Narrator:N Vet:M Jasmine:F Kurt:M Sana:F Guide:F Reporter:M Hugo:M Iris:F Jon:M Host:F Mei:F Brad:M
+
+== L1
+#ctx You will hear a conversation between a woman and a veterinarian.
+#sec
+Vet: Good morning. What brings you and your cat in today?
+Jasmine: Hi. This is Luna. She's eleven years old, and she's been drinking a lot more water than usual. She's also lost some weight, even though she's eating normally.
+Vet: Thank you for bringing her in. Those can be signs of a few different health problems in older cats, like kidney disease, diabetes, or a thyroid problem.
+Jasmine: Oh no. Is it serious?
+Vet: Many of these conditions can be managed well if we catch them early. I'd like to do a blood test and a urine test to find out what's going on.
+Jasmine: Okay. How long will it take to get the results?
+Vet: We'll send the samples to the lab today, and the results should be ready in about two days.
+#q How old is the cat? | Eleven years old | Five years old | Two years old | Fifteen years old
+#q! What symptoms does the cat have? | Drinking more water and losing weight | Coughing and sneezing | Not eating | Limping
+#q When will the test results be ready? | In about two days | Today | In one week | In one hour
+#sec
+Jasmine: How much will the tests cost?
+Vet: The blood and urine tests together are about two hundred and twenty dollars.
+Jasmine: That's okay. She's part of the family.
+Vet: In the meantime, make sure she always has fresh water available. Don't limit her water, even if she's drinking a lot.
+Jasmine: Should I change her food?
+Vet: Not yet. Let's wait for the results first. Some conditions require special diets, but it depends on the diagnosis.
+#q How much will the tests cost? | About two hundred and twenty dollars | About one hundred dollars | About fifty dollars | About five hundred dollars
+#q What should Jasmine do in the meantime? | Make sure fresh water is always available | Limit the cat's water | Change the cat's food | Keep the cat outside
+#q Why shouldn't she change the cat's food yet? | It depends on the diagnosis. | The cat doesn't like new food. | Special food is expensive. | The vet doesn't sell food.
+#sec
+Vet: I'll call you as soon as the results come in. If Luna stops eating or seems very weak before then, bring her in right away.
+Jasmine: Thank you so much.
+#q How will the vet share the results? | By calling her | By email | By mail | In person only
+#q When should she bring the cat back right away? | If the cat stops eating or seems very weak | If the cat sleeps a lot | If the cat drinks more water | If the cat goes outside
+
+== L2
+#ctx You will hear a conversation between two friends.
+Kurt: Sana, I've been thinking about selling my car.
+Sana: Really? Why?
+Kurt: I hardly use it anymore. I work from home now, and I take the bus or walk most places. But I still pay for insurance, parking, and maintenance every month.
+Sana: How much does it cost you?
+Kurt: About four hundred dollars a month, including insurance and parking.
+Sana: Wow, that's a lot for something you don't use. What would you do when you need a car?
+Kurt: I could use a car-sharing service. There are cars parked all over my neighbourhood. You book one with an app and pay by the hour.
+Sana: That's a good idea. My sister uses car-sharing, and she says it's really convenient.
+Kurt: And for longer trips, like visiting my parents, I could rent a car for the weekend.
+Sana: It sounds like you'd save a lot of money. What would you do with the money from selling your car?
+Kurt: I'd probably put it toward a new bike and save the rest.
+#q Why is Kurt thinking about selling his car? | He hardly uses it anymore. | It's too old. | He's moving abroad. | It keeps breaking down.
+#q! How much does his car cost him each month? | About four hundred dollars | About one hundred dollars | About eight hundred dollars | About two hundred dollars
+#q How does car-sharing work? | You book a car with an app and pay by the hour. | You share rides with strangers. | You rent a car for a month. | You borrow a friend's car.
+#q What would Kurt do for longer trips? | Rent a car for the weekend | Take the train | Fly | Ask his parents to visit him
+#q What would Kurt buy with the money? | A new bike | A new car | A plane ticket | Furniture
+
+== L3
+#ctx You will hear a guide speaking to visitors at a maple syrup farm.
+Guide: Welcome to Sugar Bush Farm! I'm Claire, and my family has been making maple syrup here for four generations. Today, I'll show you how we turn tree sap into delicious maple syrup.
+Guide: Maple syrup season happens in early spring, usually in March and April. During this time, the nights are below freezing and the days are above freezing. These temperature changes cause the sap to flow inside the maple trees.
+Guide: We collect the sap through small tubes connected to the trees. In the old days, people used metal buckets, and we still have some buckets on display for you to see.
+Guide: The sap is mostly water, so we boil it in our sugar shack for many hours. It takes about forty litres of sap to make just one litre of syrup! That's why real maple syrup is so expensive.
+Guide: At the end of the tour, you'll get to try "maple taffy," which is hot syrup poured onto fresh snow and rolled onto a wooden stick. It's a favourite treat for kids and adults.
+Guide: Our gift shop sells maple syrup, maple candy, and maple butter. Please don't climb on the maple trees or touch the collection tubes.
+#q How long has Claire's family been making maple syrup? | Four generations | Forty years | Ten years | Two generations
+#q When does maple syrup season happen? | In early spring | In summer | In autumn | In winter
+#q! Why does the sap flow during this season? | Temperatures change between freezing nights and warmer days. | It rains a lot. | The trees are cut. | The leaves fall.
+#q How much sap does it take to make one litre of syrup? | About forty litres | About four litres | About one hundred litres | About ten litres
+#q What is maple taffy? | Hot syrup poured onto snow and rolled onto a stick | Maple candy in a box | Maple-flavoured ice cream | Maple butter on bread
+#q What are visitors asked not to do? | Climb on the trees or touch the tubes | Eat maple taffy | Take photos | Visit the gift shop
+
+== L4
+#ctx You will hear a news report.
+Reporter: A new program in Quebec is encouraging people to repair their clothes instead of throwing them away by offering free sewing workshops at public libraries.
+Reporter: The program, called Fix It, Wear It, began in Montreal last fall and has now expanded to twenty libraries across the province. Each workshop teaches basic skills, such as sewing on buttons, fixing holes, and hemming pants.
+Reporter: The libraries provide sewing machines, needles, and thread for free. Participants simply bring the clothes they want to repair.
+Reporter: Organizers say the program aims to reduce clothing waste. Canadians throw away an average of thirty-seven kilograms of clothing per person each year, and most of it ends up in landfills.
+Reporter: The workshops have been very popular, with many sessions fully booked weeks in advance. Organizers are now looking for volunteer instructors to add more sessions.
+#q What does the program offer? | Free sewing workshops at libraries | Free clothes | Discounts at clothing stores | Free dry cleaning
+#q How many libraries now offer the program? | Twenty | Two | Two hundred | Twelve
+#q What do participants need to bring? | The clothes they want to repair | Their own sewing machine | Thread and needles | A registration fee
+#q! How much clothing does the average Canadian throw away each year? | About thirty-seven kilograms | About seven kilograms | About one hundred kilograms | About three kilograms
+#q What are organizers looking for? | Volunteer instructors | Donations of clothes | New libraries | Sewing machines
+
+== L5
+#ctx You will hear three friends planning a weekend hiking trip.
+Hugo: So, are we still doing the hiking trip to Garibaldi Lake next weekend?
+Iris: Yes! I've been looking forward to it all month.
+Jon: Me too. But have you checked the weather forecast? I heard it might rain on Saturday.
+Hugo: I just checked. It says sixty percent chance of rain on Saturday, but Sunday looks sunny.
+Iris: Maybe we should go on Sunday instead. The trail can be muddy and slippery when it rains.
+Jon: Good idea. It's about nine kilometres each way, so it's a long day. We should start early.
+Hugo: Let's meet at six a.m. That way we can find parking. The lot fills up quickly on weekends.
+Iris: Do we need a day pass? I think the park requires reservations now.
+Jon: Yes, you need a free day-use pass. I'll book it online tonight.
+Hugo: What about food? Should we each bring our own lunch?
+Iris: Yes, and lots of snacks and water. There's nowhere to buy food on the trail.
+Jon: And don't forget bear spray. There have been bear sightings recently.
+Hugo: Good point. I have one, and I'll bring it.
+#q Where are they going hiking? | Garibaldi Lake | Grouse Mountain | Stanley Park | Joffre Lakes
+#q! Why do they decide to go on Sunday? | Saturday might be rainy. | They are busy on Saturday. | The park is closed on Saturday. | Sunday is cheaper.
+#q How long is the hike each way? | About nine kilometres | About five kilometres | About twenty kilometres | About two kilometres
+#q What time will they meet? | Six a.m. | Eight a.m. | Five a.m. | Seven a.m.
+#q Why should they arrive early? | The parking lot fills up quickly. | It gets dark early. | The trail closes at noon. | It is cooler in the morning.
+#q What does Jon say they need? | A free day-use pass | A camping permit | A paid ticket | A guide
+#q Why should they bring lots of food? | There's nowhere to buy food on the trail. | They will camp overnight. | The hike is very short. | They will share with others.
+#q What will Hugo bring? | Bear spray | The day pass | Extra water | A first-aid kit
+
+== L6
+#ctx You will hear a discussion on a radio program about whether grocery stores should be required to donate unsold food.
+Host: In France, large grocery stores are required by law to donate unsold food to charities instead of throwing it away. Should Canada pass a similar law? I'm joined by Mei Wong, who runs a food bank, and Brad Hughes, a grocery store manager.
+Mei: I strongly support such a law. Every year, Canadian grocery stores throw away huge amounts of food that is still safe to eat. At the same time, food bank use has reached record levels. Donating this food would help families in need and reduce waste.
+Brad: Many grocery stores, including mine, already donate food voluntarily. But a law could create problems. For example, stores might worry about being held responsible if someone gets sick from donated food.
+Mei: That's a common concern, but Canada already has laws in most provinces that protect businesses that donate food in good faith from being sued.
+Brad: That's true. Another challenge is logistics. Food banks need trucks, refrigerators, and staff to collect and store fresh food, especially dairy and meat.
+Mei: Yes, and that's where governments could help, by funding food banks to expand their storage and transportation.
+Brad: If food banks had more resources, I think more stores would donate. I'd support a law if it included that kind of funding.
+Mei: That sounds like a good compromise.
+#q What does the law in France require? | Large grocery stores must donate unsold food. | Stores must lower prices. | Stores must close earlier. | Stores must sell only local food.
+#q Why does Mei support such a law? | It would help families in need and reduce waste. | It would increase store profits. | It would create jobs. | It would lower taxes.
+#q! What concern does Brad mention first? | Stores might worry about being held responsible if someone gets sick. | Food banks don't want donations. | It's too expensive. | Customers would complain.
+#q What protects businesses that donate food? | Laws in most provinces | Insurance companies | Food banks | Federal tax rules
+#q What logistics challenge does Brad mention? | Food banks need trucks, refrigerators, and staff. | Stores don't have enough food. | Food banks are too far away. | Donations take too long to process.
+#q What would make Brad support the law? | Government funding for food banks | Tax reductions for stores | Fewer inspections | Higher food prices
+
+== R1
+#passage
+Dear Resident,
+The City of Maple Grove will be upgrading the water pipes on your street starting Monday, May 5. This work is part of our plan to replace old pipes and improve water quality across the city. The project is expected to take about six weeks.
+During construction, there will be some disruptions. Your street will be closed to through traffic from 7:00 a.m. to 5:00 p.m., Monday to Friday. Residents will still be able to access their homes, but please expect delays. Street parking will not be available during work hours, so please use your driveway or nearby streets.
+Your water will be temporarily shut off a few times during the project, usually for no more than four hours. You will receive a notice on your door at least forty-eight hours before each shutoff.
+While the work is being done, you will be connected to a temporary water line above ground. This water is safe to drink. Please do not drive over or move the temporary pipes.
+Garbage and recycling collection will continue as usual, but please place your bins at the end of the street on collection days.
+We apologize for the inconvenience and thank you for your patience.
+City of Maple Grove Engineering Department
+#q What is the main purpose of the letter? | To inform residents about water pipe construction | To announce higher water bills | To ask residents to save water | To announce a new park
+#q How long is the project expected to take? | About six weeks | About six months | About one week | About two weeks
+#q When will the street be closed to through traffic? | From 7:00 a.m. to 5:00 p.m. on weekdays | All day every day | Only on weekends | At night
+#q How much notice will residents receive before a water shutoff? | At least 48 hours | At least one week | At least one hour | No notice
+#q What should residents not do with the temporary pipes? | Drive over or move them | Drink the water | Touch them | Look at them
+#q Where should residents place their garbage bins? | At the end of the street | In their driveway | In front of their house | At the city hall
+#resp
+Dear Engineering Department,
+Thank you for the [7] about the water pipe construction on our street. I understand that this work is important.
+However, I have a [8] concern. My elderly mother lives with me, and she has a medical condition that requires her to use a home dialysis machine, which needs a [9] water supply. A four-hour water shutoff could be a serious problem for her.
+Could you please let me know the exact dates and times of the shutoffs as early as possible, so we can [10] ahead? If possible, I would also appreciate it if the shutoffs could be [11] in the late afternoon, after her treatment.
+Thank you,
+Ahmed Hassan
+#b 7 | information | complaint | payment | invitation
+#b 8 | serious | small | funny | happy
+#b 9 | steady | cold | expensive | dirty
+#b 10 | plan | complain | travel | move
+#b 11 | scheduled | cancelled | ignored | paid
+
+== R2
+#diagram
+<div class="dg"><h3>Riverside Rowing Club — Programs</h3>
+<table><tr><th>Program</th><th>Ages</th><th>Schedule</th><th>Fee</th></tr>
+<tr><td>Learn to Row (adults)</td><td>18+</td><td>Sat 8–10 a.m., 6 weeks</td><td>$240</td></tr>
+<tr><td>Junior Rowing</td><td>13–17</td><td>Mon &amp; Wed 4–6 p.m.</td><td>$180/month</td></tr>
+<tr><td>Masters Team</td><td>27+</td><td>Tue, Thu 6–7:30 a.m.</td><td>$95/month</td></tr>
+<tr><td>Summer Camp</td><td>11–15</td><td>Weekdays 9 a.m.–3 p.m., 1 week</td><td>$350</td></tr>
+</table><p>All rowers must pass a swim test. Life jackets provided for beginners.<br>Equipment included. Register online; 10% off for members' family.</p></div>
+#email
+Hi Lisa,
+Your son Noah is 12, right? He could join the [1] at the rowing club this summer.
+It runs on weekdays from 9 a.m. to 3 p.m. for [2].
+It costs $350, and the [3] is included.
+Before he starts, he'll need to pass a [4].
+Since I'm already a member, you'd get [5] off the price.
+Talk soon,
+Karen
+#b 1 | Summer Camp | Junior Rowing | Masters Team | Learn to Row
+#b 2 | one week | six weeks | one month | two weeks
+#b 3 | equipment | lunch | transportation | uniform
+#b 4 | swim test | rowing test | medical exam | interview
+#b 5 | 10% | 20% | $50 | 5%
+#q When does the Masters Team practise? | Tuesday and Thursday mornings | Saturday mornings | Monday and Wednesday afternoons | Every weekday
+#q Who provides life jackets? | The club, for beginners | Each rower | The city | Parents
+#q How much is the Junior Rowing program? | $180 per month | $95 per month | $240 | $350
+
+== R3
+#passage
+A. Snowshoeing is one of the oldest forms of winter travel. Indigenous peoples in North America have used snowshoes for thousands of years to hunt and travel across deep snow. Traditional snowshoes were made from wood and animal skin.
+B. Modern snowshoes are made from lightweight materials, such as aluminum and plastic. They have metal teeth on the bottom, called crampons, which help walkers grip icy or steep surfaces.
+C. Snowshoeing has become a popular winter activity in Canada because it's easy to learn and affordable. Unlike skiing, it doesn't require lessons or expensive lift tickets. If you can walk, you can snowshoe.
+D. It is also excellent exercise. Snowshoeing can burn up to twice as many calories as walking at the same speed, because walkers have to lift their feet higher and push through snow. Many people enjoy it as a way to stay active and enjoy nature during the long winter months.
+#s Modern snowshoes have crampons. | B
+#s Snowshoeing burns more calories than walking. | D
+#s Indigenous peoples used snowshoes for thousands of years. | A
+#s Snowshoeing doesn't require expensive lift tickets. | C
+#s Traditional snowshoes were made from wood and skin. | A
+#s Modern snowshoes are made from aluminum and plastic. | B
+#s If you can walk, you can snowshoe. | C
+#s Walkers have to lift their feet higher. | D
+#s Snowshoeing was invented in the 1990s. | E
+
+== R4
+#passage
+Should Schools Ban Smartphones?
+Several provinces in Canada, including Ontario and Quebec, have introduced rules limiting the use of smartphones in schools. In many schools, students must now keep their phones in their lockers or backpacks during class time.
+Supporters of the bans say that smartphones are a major distraction in the classroom. Notifications from social media, games, and messaging apps make it difficult for students to concentrate. Some teachers report that students are more focused and participate more in class since the rules were introduced.
+Supporters also say that limiting phone use can improve students' mental health. Research has linked heavy social media use among teenagers to anxiety, depression, and poor sleep. Removing phones during the school day may also reduce cyberbullying.
+However, some parents and students disagree with the bans. They say that phones can be useful learning tools, for example, for research or educational apps. Some parents also want to be able to contact their children in case of an emergency.
+"The goal isn't to punish students," says school principal Jennifer Adams. "It's to help them focus on learning and connect with each other face to face. Students can still use their phones during lunch or in emergencies."
+#q What do students in many schools now have to do? | Keep their phones in lockers or backpacks during class | Leave their phones at home | Give their phones to teachers every morning | Use phones only for homework
+#q What have some teachers reported? | Students are more focused and participate more. | Students are less interested. | Students' grades have decreased. | Students are more stressed.
+#q What has research linked to heavy social media use? | Anxiety, depression, and poor sleep | Better grades | More friendships | Better communication
+#q Why do some parents disagree with the bans? | They want to contact their children in emergencies. | They think phones are cheap. | They don't trust teachers. | They want children to play games.
+#q When can students still use their phones, according to Jennifer Adams? | During lunch or in emergencies | During class | Only after school | Never
+#comment
+I'm a high school teacher, and our school introduced a phone ban this year. At first, many students [6] about it, and some even tried to hide their phones in class. But after a few weeks, I noticed a big [7]. Students now talk to each other during breaks instead of looking at their screens, and they seem more [8] in class discussions. Of course, there are still some challenges, but overall, I think the ban has been a [9]. I hope other schools [10] the same thing.
+#b 6 | complained | laughed | forgot | agreed
+#b 7 | difference | problem | mistake | noise
+#b 8 | engaged | bored | tired | confused
+#b 9 | success | failure | joke | waste
+#b 10 | try | stop | avoid | ban
+
+== W1
+#title Asking for a Refund for a Cancelled Event
+#info You bought tickets for a music festival. The festival was cancelled, but you have not yet received a refund.
+#task Write an email to the festival organizers in about 150-200 words. Your email should do the following things:
+#point Give details about your purchase.
+#point Explain what has happened since the cancellation.
+#point Say what you want the organizers to do.
+#sample
+Dear Festival Organizers,
+I am writing about the Summer Sound Festival, which was scheduled to take place on July 12 and 13 in Kelowna. On March 5, I bought two weekend passes on your website for a total of $480, including fees. My order number is SSF-62019.
+On June 20, I received an email informing me that the festival had been cancelled because of wildfire risks in the area. The email said that all ticket holders would receive a full refund within fourteen business days. However, it has now been more than six weeks, and I still haven't received my refund. I have sent three emails to your customer service address and called the phone number on your website twice, but I have not received any reply.
+I understand that cancelling a festival must be difficult, but I am disappointed by the lack of communication. I would like you to process my full refund of $480 immediately. I would also appreciate an email confirming when the money will be returned to my credit card. If I don't hear from you within one week, I will contact my credit card company to dispute the charge.
+Sincerely,
+James Morrison
+== W2
+#title Improving Community Safety
+#info Your neighbourhood has had several car break-ins recently. The neighbourhood association is asking residents to choose between two options.
+#optA Install better lighting on all streets and in parks.
+#optB Start a neighbourhood watch program where residents patrol the area at night.
+#sample
+I would choose Option A, installing better lighting on streets and in parks.
+My main reason is that good lighting is one of the most effective ways to prevent crime. Thieves prefer dark areas where they can't be seen easily. Bright streetlights would make it more difficult for them to break into cars without being noticed. Studies from several cities have shown that improved lighting can reduce crime significantly.
+Second, better lighting would benefit everyone in the community, not just car owners. People would feel safer walking home at night, especially women, seniors and children. It would also reduce accidents, as drivers and cyclists could see pedestrians more clearly.
+I understand that a neighbourhood watch program would help neighbours get to know each other and look out for each other. However, it depends on volunteers, and many residents work long hours or have young children, so they might not have time to patrol at night. Volunteer programs often lose energy after a few months. In contrast, lighting is a permanent solution that works every night. For these reasons, I believe better lighting is the better choice.
+
+== S1
+#text A friend of yours wants to start exercising regularly but always loses motivation. Give your friend some advice.
+#sample
+I understand. It can be really hard to stay motivated. Here are some tips that have helped me. First, choose an activity that you actually enjoy. If you hate running, don't force yourself to run. Try dancing, swimming, cycling or a sport instead. Second, start small. Begin with just twenty minutes, three times a week, and increase slowly. If you try to do too much too soon, you'll get tired and give up. Third, find a workout buddy. When you have a friend waiting for you, you're much less likely to skip a workout. Fourth, schedule your workouts like appointments and put them in your calendar. Fifth, track your progress, for example with an app. Seeing how far you've come can be very motivating. And finally, don't be too hard on yourself if you miss a day. Just get back on track the next day.
+== S2
+#text Talk about a time when you took part in a community event. Describe what happened.
+#sample
+Last spring, I volunteered at a community clean-up event in my neighbourhood. It was organized by the local community centre, and about fifty people joined, including families with young children and seniors. We met at the park at nine in the morning, and the organizers gave us gloves, garbage bags and litter pickers. I was assigned to clean the area along the creek with a small group. I was shocked by how much garbage we found, like plastic bottles, food wrappers and even an old bicycle tire. After three hours, we had filled more than eighty garbage bags. At the end, the organizers provided a free lunch, and everyone sat together on the grass, sharing stories. I met several neighbours I had never spoken to before, and one of them is now a good friend. The event made me feel proud of my community and more connected to the people around me.
+== S3
+#scene bg=office
+👩‍🏫 30 50 50
+🧑‍🎓 60 60 40
+👩‍🎓 80 60 40
+📚 40 76 26
+🖥️ 30 24 40
+#sample
+This picture shows a classroom or a training session. On the left side, there's a teacher standing near a screen, and she seems to be explaining something. On the right side, there are two students, a young man and a young woman, who are listening carefully. At the bottom, there are some books on the table. Overall, it looks like an adult education class, maybe a language course or a professional training program. The students seem interested and focused. I imagine they might be preparing for an exam, and the teacher is reviewing important topics with them.
+== S4
+#text In this picture, what do you think will most probably happen next?
+#scene bg=street
+🐕 40 66 40
+🦮 30 56 30
+👴 30 46 40
+🐿️ 70 50 30
+🌳 80 40 50
+#sample
+In this picture, an elderly man is walking his dog down the street. On the right side, there's a squirrel near a tree. I think the dog will see the squirrel and suddenly run toward it, pulling hard on the leash. The elderly man might lose his balance and fall, or he might drop the leash. If he falls, he could get hurt, and someone nearby might come to help him. The squirrel will probably run up the tree to escape. If the man drops the leash, the dog might chase the squirrel into the street, which would be dangerous. Hopefully, someone will catch the dog. After this, the man might decide to use a shorter leash or train his dog not to chase animals.
+== S5
+#scenario Your company wants to reduce its environmental impact. Two options have been suggested. Choose the one you prefer.
+#a Electric Company Cars | Replace the company's gas-powered cars with electric vehicles.
+#b Work From Home Days | Allow employees to work from home two days a week to reduce commuting.
+#persuade Your manager prefers the other option. Persuade your manager that your choice is better.
+#sample
+I understand why electric company cars are appealing, but I believe allowing employees to work from home two days a week would have a much bigger impact. First, our company only has about ten company cars, but we have over two hundred employees, and most of them drive to work every day. If everyone works from home two days a week, that would eliminate hundreds of car trips every week, which would greatly reduce greenhouse gas emissions. Second, working from home would also save the company money on electricity, heating and office supplies, while buying new electric cars would cost hundreds of thousands of dollars. Third, employees would be happier, because they would save time and money on commuting. This could improve morale and help us keep talented staff. We could still replace company cars with electric ones gradually, as the old cars need to be replaced.
+== S6
+#situation Your elderly neighbour often asks you to help with small tasks, like carrying groceries and changing light bulbs. You're happy to help, but recently it's become almost every day, and you're very busy.
+#a Talk to your neighbour about the situation.
+#b Talk to your neighbour's family about getting help.
+#sample
+Hi, Mrs. Henderson. How are you today? I wanted to talk to you about something. You know I'm always happy to help you, and I really enjoy our chats. But recently, my job has become very busy, and I've also started taking evening classes, so I don't have as much free time as before. I've noticed that you've been asking for help almost every day, and sometimes it's hard for me to find the time. I still want to help you, so I was wondering if we could plan a regular time, like Saturday mornings, when I could help with groceries and any small jobs around your home. I could also help you look into services for seniors, like grocery delivery or volunteer programs. I want to make sure you have the support you need. What do you think?
+== S7
+#q Some people believe that young people today have an easier life than their parents did. Others think their life is more difficult. What is your opinion? Explain your reasons.
+#sample
+In my opinion, young people today face more difficult challenges than their parents did, even though some things are easier. My first reason is the cost of living. Housing prices have increased much faster than salaries, so many young people can't afford to buy a home, even with a good job. Their parents often bought homes in their twenties. Second, many young people graduate with large student loans, which take years to pay off. Third, the job market is less stable, with more short-term contracts and fewer long-term positions with good benefits. However, I admit that some things are easier today. Technology makes it easier to learn new skills, communicate with family around the world, and find information. Young people also have more freedom to choose their careers and lifestyles. Overall, though, I believe the financial challenges make life more difficult for young people today.
+== S8
+#text Your friend wants to buy a good rain jacket for walking their dog. You found the jacket below in a store. Call your friend and describe it in detail. Your friend cannot see it.
+#scene bg=plain
+🧥 46 50 80
+🐕 78 60 26
+#sample
+Hi, it's me! I'm at the outdoor store, and I found a rain jacket that would be perfect for your morning dog walks. It's completely waterproof and has sealed seams, so no water will get in, even in heavy rain. It's bright yellow, which is great for visibility when it's dark and rainy. It also has reflective strips on the back and sleeves. The hood is adjustable and has a small brim to keep the rain off your face. There are two big front pockets with zippers, where you can keep dog treats and poop bags, and one inside pocket for your phone. Under the arms, there are zippers you can open for air, so you won't get too hot. It's also lightweight and packs into its own pocket. It's one hundred and forty dollars, but they're having a sale this weekend. What do you think?

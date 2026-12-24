@@ -1,0 +1,1253 @@
+{
+ "id": "t84",
+ "title": "Practice Test 84",
+ "speakers": {
+  "Narrator": "N",
+  "Agent": "F",
+  "Raj": "M",
+  "Nina": "F",
+  "Oscar": "M",
+  "Speaker": "M",
+  "Reporter": "F",
+  "Pablo": "M",
+  "Rosa": "F",
+  "Ken": "M",
+  "Host": "M",
+  "Diane": "F",
+  "Marcus": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a travel agent.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Agent",
+        "Hello, Sunway Travel. How can I help you?"
+       ],
+       [
+        "Raj",
+        "Hi. I'd like to book a vacation for my family to Mexico during the March school break."
+       ],
+       [
+        "Agent",
+        "Wonderful. How many people will be travelling?"
+       ],
+       [
+        "Raj",
+        "Four. My wife, me, and our two kids. They're eight and twelve."
+       ],
+       [
+        "Agent",
+        "And where in Mexico are you interested in going?"
+       ],
+       [
+        "Raj",
+        "Somewhere with a nice beach, but not too crowded. We've been to Cancun before, and it was too busy."
+       ],
+       [
+        "Agent",
+        "In that case, I'd suggest Puerto Vallarta or Huatulco. Huatulco is quieter and has beautiful bays, but there are fewer direct flights."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When does the man want to travel?",
+        "opts": [
+         "In the summer",
+         "At Christmas",
+         "During the March school break",
+         "In the fall"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How old are the children?",
+        "opts": [
+         "Five and nine",
+         "Twelve and fourteen",
+         "Six and ten",
+         "Eight and twelve"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why doesn't the man want to go to Cancun?",
+        "opts": [
+         "The beaches are not nice.",
+         "It's too far.",
+         "It was too busy.",
+         "It's too expensive."
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Raj",
+        "Huatulco sounds perfect. What kind of package do you have?"
+       ],
+       [
+        "Agent",
+        "We have a seven-night all-inclusive package at a family resort. It includes flights from Toronto, meals, drinks, and a kids' club."
+       ],
+       [
+        "Raj",
+        "How much would that be?"
+       ],
+       [
+        "Agent",
+        "For two adults and two children, it's about five thousand eight hundred dollars, including taxes."
+       ],
+       [
+        "Raj",
+        "That's a bit more than I expected. Is there anything cheaper?"
+       ],
+       [
+        "Agent",
+        "If you're flexible, flying on a Tuesday instead of a Saturday would save you about six hundred dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does the all-inclusive package include?",
+        "opts": [
+         "Flights, meals, drinks, and a kids' club",
+         "Only flights and hotel",
+         "Flights and car rental",
+         "Hotel and tours"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much is the package?",
+        "opts": [
+         "About five thousand eight hundred dollars",
+         "About three thousand dollars",
+         "About six hundred dollars",
+         "About eight thousand dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How can the man save money?",
+        "opts": [
+         "By flying on a Tuesday",
+         "By staying fewer nights",
+         "By booking a smaller room",
+         "By flying from another city"
+        ],
+        "ans": 0
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Raj",
+        "Let's do the Tuesday flight. Do I need to pay everything now?"
+       ],
+       [
+        "Agent",
+        "No, you only need a deposit of five hundred dollars today. The rest is due forty-five days before departure."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much is the deposit?",
+        "opts": [
+         "Five hundred dollars",
+         "One thousand dollars",
+         "Two hundred dollars",
+         "Six hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When is the rest of the payment due?",
+        "opts": [
+         "Forty-five days before departure",
+         "Seven days before departure",
+         "On the day of travel",
+         "After the trip"
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two co-workers.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Nina",
+        "Oscar, are you going to the company's charity run next month?"
+       ],
+       [
+        "Oscar",
+        "I'm thinking about it, but I'm not really a runner. How long is it?"
+       ],
+       [
+        "Nina",
+        "There's a five-kilometre run and a ten-kilometre run. You can also walk the five-kilometre route if you want."
+       ],
+       [
+        "Oscar",
+        "Oh, walking sounds more my speed. What's the charity?"
+       ],
+       [
+        "Nina",
+        "This year, the money goes to the children's hospital. Last year, our company raised over twenty thousand dollars."
+       ],
+       [
+        "Oscar",
+        "That's amazing. Do we need to raise money ourselves?"
+       ],
+       [
+        "Nina",
+        "Each participant is asked to raise at least one hundred dollars from friends and family. The company will match every dollar we raise."
+       ],
+       [
+        "Oscar",
+        "That's a great incentive. I'll ask my family to sponsor me."
+       ],
+       [
+        "Nina",
+        "There's also a team prize for the department that raises the most money. Our team came second last year."
+       ],
+       [
+        "Oscar",
+        "Then we have to win this year! I'll sign up today."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What event are they talking about?",
+        "opts": [
+         "A company party",
+         "A company charity run",
+         "A training course",
+         "A sports competition"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What option does Oscar like?",
+        "opts": [
+         "Walking the five-kilometre route",
+         "Donating money only",
+         "Volunteering at the event",
+         "Running ten kilometres"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where does the money go this year?",
+        "opts": [
+         "A food bank",
+         "A school",
+         "The children's hospital",
+         "An animal shelter"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will the company do?",
+        "opts": [
+         "Give each participant a day off",
+         "Pay the registration fees",
+         "Pay for running shoes",
+         "Match every dollar raised"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How did their team do last year?",
+        "opts": [
+         "They came second.",
+         "They didn't participate.",
+         "They came last.",
+         "They won first place."
+        ],
+        "ans": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker giving a talk about saving energy at home.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good evening, everyone. I'm Ben from the city's energy efficiency program. Tonight, I'll share some simple ways to reduce your energy use at home and lower your bills."
+       ],
+       [
+        "Speaker",
+        "First, let's talk about heating, which is the biggest energy cost for most Canadian homes. Lowering your thermostat by just two degrees at night or when you're away can reduce your heating bill by up to ten percent. A programmable or smart thermostat can do this automatically."
+       ],
+       [
+        "Speaker",
+        "Second, check for drafts around windows and doors. You can seal small gaps with weather stripping, which costs only a few dollars at a hardware store."
+       ],
+       [
+        "Speaker",
+        "Third, switch to LED light bulbs. They use about seventy-five percent less energy than traditional bulbs and last much longer."
+       ],
+       [
+        "Speaker",
+        "Fourth, wash your clothes in cold water. Most of the energy used by a washing machine goes to heating the water. Modern detergents work very well in cold water."
+       ],
+       [
+        "Speaker",
+        "Finally, the city offers free home energy assessments. An expert will visit your home and recommend improvements. You may also qualify for rebates on new windows, insulation, or heat pumps."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is the biggest energy cost for most Canadian homes?",
+        "opts": [
+         "Lighting",
+         "Cooking",
+         "Laundry",
+         "Heating"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How much can lowering the thermostat by two degrees save?",
+        "opts": [
+         "Up to fifty percent",
+         "Up to seventy-five percent",
+         "Up to ten percent",
+         "Up to two percent"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What can people use to seal small gaps?",
+        "opts": [
+         "Plastic bags",
+         "Weather stripping",
+         "Paint",
+         "Glue"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How much less energy do LED bulbs use?",
+        "opts": [
+         "About ten percent less",
+         "About half",
+         "About seventy-five percent less",
+         "About twenty-five percent less"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Why should people wash clothes in cold water?",
+        "opts": [
+         "Detergents don't work in hot water.",
+         "Clothes last longer.",
+         "Most energy goes to heating the water.",
+         "It's faster."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does the city offer for free?",
+        "opts": [
+         "Smart thermostats",
+         "LED light bulbs",
+         "New windows",
+         "Home energy assessments"
+        ],
+        "ans": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A small town in Nova Scotia is getting international attention after residents built a public \"library\" for tools, where people can borrow everything from drills to lawnmowers for free."
+       ],
+       [
+        "Reporter",
+        "The Lunenburg Tool Library opened six months ago in an old fire station. It now has more than eight hundred tools, all donated by local residents and businesses."
+       ],
+       [
+        "Reporter",
+        "Members can borrow up to five tools at a time for one week. Membership is free, but members must attend a short safety session before borrowing power tools."
+       ],
+       [
+        "Reporter",
+        "The organizers say the library helps people save money and reduces waste, since most people only use tools like ladders or saws a few times a year."
+       ],
+       [
+        "Reporter",
+        "The project has been so successful that the organizers have received requests from more than thirty communities across Canada asking for advice on starting their own tool libraries."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What can people borrow from the library?",
+        "opts": [
+         "Tools",
+         "Books",
+         "Kitchen equipment",
+         "Bicycles"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where is the tool library located?",
+        "opts": [
+         "In a school",
+         "In an old fire station",
+         "In a church",
+         "In a shopping mall"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "How many tools can members borrow at a time?",
+        "opts": [
+         "Up to five",
+         "Up to eight",
+         "Up to ten",
+         "Only one"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What must members do before borrowing power tools?",
+        "opts": [
+         "Attend a short safety session",
+         "Pay a deposit",
+         "Show a licence",
+         "Take a test online"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What have more than thirty communities asked for?",
+        "opts": [
+         "Money",
+         "Advice on starting their own tool libraries",
+         "Tours of the library",
+         "Donations of tools"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three family members discussing whether to get a dog.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Pablo",
+        "Mom, Dad, can we please get a dog? All my friends have dogs."
+       ],
+       [
+        "Rosa",
+        "We've talked about this before, Pablo. A dog is a big responsibility."
+       ],
+       [
+        "Ken",
+        "Your mother's right. Dogs need to be walked at least twice a day, fed, trained, and taken to the vet."
+       ],
+       [
+        "Pablo",
+        "I know! I promise I'll walk it every morning before school and every evening after dinner."
+       ],
+       [
+        "Rosa",
+        "That's easy to say now, but what about when it's raining or snowing?"
+       ],
+       [
+        "Pablo",
+        "I'll still do it. I really mean it."
+       ],
+       [
+        "Ken",
+        "Who's going to take care of the dog when we're at work and you're at school? Dogs shouldn't be alone for eight or nine hours a day."
+       ],
+       [
+        "Rosa",
+        "My mother lives nearby. She's retired, and she loves dogs. Maybe she could help during the day."
+       ],
+       [
+        "Ken",
+        "That's a good point. What about the cost? Food, vet bills, and insurance can be over two thousand dollars a year."
+       ],
+       [
+        "Pablo",
+        "I could use some of my allowance to help pay for food."
+       ],
+       [
+        "Rosa",
+        "How about this? Pablo, you can volunteer at the animal shelter on weekends for two months. If you show us you're responsible, we'll adopt a dog from the shelter."
+       ],
+       [
+        "Pablo",
+        "Deal! When can I start?"
+       ],
+       [
+        "Ken",
+        "I'll call the shelter tomorrow."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What does Pablo want?",
+        "opts": [
+         "To get a dog",
+         "To go to the park",
+         "To visit the shelter",
+         "To get a cat"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How often does a dog need to be walked, according to Ken?",
+        "opts": [
+         "At least twice a day",
+         "Once a day",
+         "Three times a week",
+         "Every hour"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What is Rosa's concern about Pablo's promise?",
+        "opts": [
+         "He might not walk the dog in bad weather.",
+         "He doesn't know how to train a dog.",
+         "He might not have time for homework.",
+         "He's too young."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How long shouldn't dogs be left alone?",
+        "opts": [
+         "Two hours a day",
+         "Overnight",
+         "Eight or nine hours a day",
+         "Thirty minutes"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "Who could help care for the dog during the day?",
+        "opts": [
+         "Rosa's mother",
+         "A neighbour",
+         "Ken",
+         "A dog walker"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much can a dog cost each year?",
+        "opts": [
+         "Over two thousand dollars",
+         "Over ten thousand dollars",
+         "About one hundred dollars",
+         "About five hundred dollars"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Pablo do to show he's responsible?",
+        "opts": [
+         "Get better grades",
+         "Walk a neighbour's dog",
+         "Volunteer at the animal shelter for two months",
+         "Save money for a year"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will Ken do tomorrow?",
+        "opts": [
+         "Buy dog food",
+         "Visit a breeder",
+         "Call the shelter",
+         "Talk to the vet"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether tipping should be replaced with higher wages in restaurants.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Tipping in restaurants has become a hot topic in Canada, with many customers complaining that they're asked to tip more and more. Should restaurants replace tipping with higher wages? I'm joined by Diane Clarke, a restaurant owner, and Marcus Lee, a server."
+       ],
+       [
+        "Diane",
+        "At my restaurant, we eliminated tipping two years ago. We increased our menu prices by about eighteen percent and now pay all staff, including kitchen workers, a fair hourly wage. Customers know exactly what they'll pay, and there's no awkward moment at the end of the meal."
+       ],
+       [
+        "Marcus",
+        "I understand the idea, but as a server, I make most of my income from tips. On a busy weekend night, I can earn much more than I would with a fixed wage. Tips reward good service."
+       ],
+       [
+        "Diane",
+        "That's true for servers, but it's unfair to cooks and dishwashers, who work just as hard but usually don't receive tips. Our system shares the money more fairly."
+       ],
+       [
+        "Marcus",
+        "Fair point. But some customers might not want to pay higher menu prices. They might choose other restaurants that seem cheaper."
+       ],
+       [
+        "Diane",
+        "We did lose a few customers at first. But many people now prefer our approach, and our staff turnover has dropped significantly."
+       ],
+       [
+        "Marcus",
+        "That's interesting. I guess if I had a stable, good income, I wouldn't worry so much about slow nights."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What did Diane's restaurant do two years ago?",
+        "opts": [
+         "Eliminated tipping",
+         "Added a service charge",
+         "Closed for renovations",
+         "Raised wages without changing prices"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much did Diane increase menu prices?",
+        "opts": [
+         "About eighteen percent",
+         "About thirty percent",
+         "About ten percent",
+         "About five percent"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Why does Marcus prefer tipping?",
+        "opts": [
+         "He can earn more on busy nights.",
+         "Customers prefer it.",
+         "He works part-time.",
+         "He doesn't like his boss."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who does Diane say is treated unfairly by tipping?",
+        "opts": [
+         "Servers",
+         "Managers",
+         "Customers",
+         "Cooks and dishwashers"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What concern does Marcus have about higher menu prices?",
+        "opts": [
+         "Staff might quit.",
+         "The food quality might drop.",
+         "Taxes might increase.",
+         "Customers might choose restaurants that seem cheaper."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What has dropped at Diane's restaurant?",
+        "opts": [
+         "Customer satisfaction",
+         "Staff turnover",
+         "Food quality",
+         "Profits"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Parents and Guardians,",
+    "We are pleased to announce that Westview Elementary School will be holding its annual Science Fair on Thursday, April 17, in the school gym. All students from Grades 3 to 7 are invited to participate.",
+    "Students may work alone or in pairs. Each project should explore a scientific question through an experiment, a model, or research. Students must complete a project proposal form and return it to their teacher by March 7. Teachers will review the proposals to make sure the projects are safe and appropriate.",
+    "Projects will be displayed on tables in the gym. Each student or pair will receive a space measuring one metre wide. Please note that projects using fire, dangerous chemicals, or live animals are not permitted.",
+    "The fair will be open to families from 1:00 p.m. to 3:00 p.m. Judges from the local university will visit each project and ask students questions. The top three projects in each grade group will receive prizes, and the winners will be invited to the regional science fair in May.",
+    "We're also looking for parent volunteers to help set up tables in the morning and clean up after the event. If you're available, please contact Ms. Patel at the school office.",
+    "We look forward to seeing you there!",
+    "Westview Elementary School"
+   ],
+   "resp": [
+    "Dear Ms. Patel,",
+    "My daughter, Lily, is in Grade 5, and she's very excited about the science fair. She is planning to [7] how different types of soil affect plant growth.",
+    "I'd also like to [8] to help at the event. I'm available in the morning to help set up tables, but I have to [9] for work by noon, so I won't be able to help with the cleanup.",
+    "One question: Lily's project will include some small plants in pots. Will there be [10] near the tables, or should we bring a container of water from home?",
+    "Please let me know if you need any other [11].",
+    "Best regards,",
+    "Jennifer Miller"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To inform parents about the school science fair",
+      "To ask for donations",
+      "To announce a school closure",
+      "To invite parents to a meeting"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who can participate in the science fair?",
+     "opts": [
+      "All students",
+      "Only Grade 7 students",
+      "Parents and students",
+      "Students from Grades 3 to 7"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When must the project proposal form be returned?",
+     "opts": [
+      "By May 1",
+      "By April 17",
+      "By the end of the year",
+      "By March 7"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "What kind of projects are not permitted?",
+     "opts": [
+      "Projects using fire, dangerous chemicals, or live animals",
+      "Projects done in pairs",
+      "Research projects",
+      "Projects using models"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who will judge the projects?",
+     "opts": [
+      "Judges from the local university",
+      "Teachers",
+      "Students",
+      "Parents"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What are parent volunteers needed for?",
+     "opts": [
+      "Buying prizes",
+      "Judging the projects",
+      "Setting up tables and cleaning up",
+      "Driving students"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "ignore",
+      "investigate",
+      "forget",
+      "avoid"
+     ],
+     "ans": 1
+    },
+    "8": {
+     "opts": [
+      "complain",
+      "judge",
+      "pay",
+      "volunteer"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "wait",
+      "leave",
+      "arrive",
+      "sleep"
+     ],
+     "ans": 1
+    },
+    "10": {
+     "opts": [
+      "music",
+      "water",
+      "food",
+      "parking"
+     ],
+     "ans": 1
+    },
+    "11": {
+     "opts": [
+      "information",
+      "plants",
+      "money",
+      "volunteers"
+     ],
+     "ans": 0
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>Greenline Bike Share — Plans</h3>\n<table><tr><th>Plan</th><th>Price</th><th>Ride time included</th><th>Extra time</th></tr>\n<tr><td>Single Ride</td><td>$3.50</td><td>30 minutes</td><td>$0.25/min</td></tr>\n<tr><td>Day Pass</td><td>$15</td><td>Unlimited 60-min rides for 24 hours</td><td>$0.20/min</td></tr>\n<tr><td>Monthly</td><td>$30</td><td>Unlimited 45-min rides</td><td>$0.15/min</td></tr>\n<tr><td>Annual</td><td>$129</td><td>Unlimited 45-min rides</td><td>$0.15/min</td></tr>\n</table><p>E-bikes: extra $0.15/min on all plans. Students save 25% on Monthly and Annual plans.<br>Helmets are required by law. Return bikes to any station.</p></div>",
+   "email": [
+    "Hi Jake,",
+    "Since you're visiting next weekend, why don't we rent bikes? A [1] costs $15 and gives you unlimited rides for 24 hours.",
+    "Each ride can be up to [2] minutes without extra charges.",
+    "If you want an e-bike, it costs an extra [3] per minute.",
+    "Don't forget to bring your [4], because it's required by law.",
+    "And you don't have to return the bike to the same place. You can return it to [5] station.",
+    "See you soon,",
+    "Mia"
+   ],
+   "qs": [
+    {
+     "q": "How much is an annual plan?",
+     "opts": [
+      "$129",
+      "$15",
+      "$3.50",
+      "$30"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who can save 25% on Monthly and Annual plans?",
+     "opts": [
+      "Students",
+      "Seniors",
+      "Families",
+      "Children"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much does a single ride cost for extra time?",
+     "opts": [
+      "$0.25 per minute",
+      "Nothing extra",
+      "$0.20 per minute",
+      "$0.15 per minute"
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Single Ride",
+      "Annual plan",
+      "Monthly plan",
+      "Day Pass"
+     ],
+     "ans": 3
+    },
+    "2": {
+     "opts": [
+      "60",
+      "30",
+      "45",
+      "90"
+     ],
+     "ans": 0
+    },
+    "3": {
+     "opts": [
+      "$0.25",
+      "$3.50",
+      "$0.20",
+      "$0.15"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "helmet",
+      "phone",
+      "ID",
+      "lock"
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "the same",
+      "a nearby",
+      "any",
+      "the main"
+     ],
+     "ans": 2
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. In 2017, Canada celebrated its 150th birthday, and one of the most popular projects was the creation of the Trans Canada Trail, now called the Great Trail. It connects all ten provinces and three territories, making it one of the longest recreational trails in the world, at about twenty-four thousand kilometres.",
+    "B. The trail is made up of many different sections, including paths, roads, and even water routes, where people travel by canoe or kayak. Some parts go through busy cities, while others pass through remote wilderness.",
+    "C. The trail was built by thousands of volunteers and local organizations over more than twenty-five years. It cost hundreds of millions of dollars, funded by governments, businesses, and individual donations.",
+    "D. Today, people use the trail for walking, cycling, horseback riding, cross-country skiing, and snowmobiling, depending on the section. Some adventurers have even tried to travel the entire trail, a journey that can take more than a year."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Some parts of the trail are water routes.",
+     "ans": "B"
+    },
+    {
+     "s": "The trail was built by thousands of volunteers.",
+     "ans": "C"
+    },
+    {
+     "s": "People use the trail for cross-country skiing.",
+     "ans": "D"
+    },
+    {
+     "s": "The trail is about twenty-four thousand kilometres long.",
+     "ans": "A"
+    },
+    {
+     "s": "The trail connects all provinces and territories.",
+     "ans": "A"
+    },
+    {
+     "s": "Travelling the entire trail can take more than a year.",
+     "ans": "D"
+    },
+    {
+     "s": "The trail was funded by governments, businesses, and donations.",
+     "ans": "C"
+    },
+    {
+     "s": "Some parts go through remote wilderness.",
+     "ans": "B"
+    },
+    {
+     "s": "Motorcycles are allowed on all sections of the trail.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is Buying Second-Hand the New Normal?",
+    "Buying used items, from clothes and furniture to electronics, has become increasingly popular in Canada. Online marketplaces and second-hand stores report strong growth, especially among young people.",
+    "One of the main reasons is cost. With prices rising for many everyday items, buying second-hand allows people to get good-quality products for a fraction of the original price. For example, a used sofa in good condition might cost one-third of the price of a new one.",
+    "Another reason is concern for the environment. Manufacturing new products uses large amounts of energy, water, and raw materials. Buying second-hand extends the life of products and reduces waste going to landfills. The fashion industry, in particular, is known for its large environmental impact.",
+    "However, buying used items also has some risks. Electronics may not last as long, and used items usually don't come with a warranty. Buyers also need to be careful of scams on online marketplaces, such as sellers who ask for payment before showing the item.",
+    "\"Second-hand shopping is a smart choice, but always inspect items carefully,\" says consumer advocate Rachel Owens. \"When buying online, meet in a safe public place, and never pay in advance.\""
+   ],
+   "comment": [
+    "I started buying second-hand clothes last year, and I'll never [6] back! I found a beautiful wool coat for just twenty dollars, and it looks [7] new. I also love the feeling that I'm helping the environment by giving old things a second [8]. My only advice is to be patient. Sometimes you have to visit several stores before you [9] something you really like. I've also started selling my own clothes that I don't wear anymore, which helps me [10] some extra money."
+   ],
+   "qs": [
+    {
+     "q": "What has become increasingly popular in Canada?",
+     "opts": [
+      "Buying used items",
+      "Buying luxury items",
+      "Shopping only online",
+      "Making clothes at home"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "How much might a used sofa cost compared to a new one?",
+     "opts": [
+      "About one-third of the price",
+      "Twice the price",
+      "About half the price",
+      "The same price"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why is buying second-hand good for the environment?",
+     "opts": [
+      "Used items are made locally.",
+      "It extends the life of products and reduces waste.",
+      "Second-hand stores use solar power.",
+      "It reduces traffic."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is one risk of buying used electronics?",
+     "opts": [
+      "They are too heavy.",
+      "They may not last as long.",
+      "They are illegal to sell.",
+      "They are more expensive."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Rachel Owens advise?",
+     "opts": [
+      "Always buy from stores",
+      "Never pay in advance when buying online",
+      "Avoid second-hand clothes",
+      "Only buy new electronics"
+     ],
+     "ans": 1
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "go",
+      "turn",
+      "come",
+      "look"
+     ],
+     "ans": 0
+    },
+    "7": {
+     "opts": [
+      "hardly",
+      "never",
+      "rarely",
+      "almost"
+     ],
+     "ans": 3
+    },
+    "8": {
+     "opts": [
+      "chance",
+      "owner",
+      "price",
+      "life"
+     ],
+     "ans": 3
+    },
+    "9": {
+     "opts": [
+      "sell",
+      "lose",
+      "find",
+      "forget"
+     ],
+     "ans": 2
+    },
+    "10": {
+     "opts": [
+      "waste",
+      "spend",
+      "lose",
+      "earn"
+     ],
+     "ans": 3
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Explain what happened.",
+    "Describe how this affected you.",
+    "Say what you want the company to do."
+   ],
+   "title": "Problem with a Delivery Driver",
+   "info": "Last week, a delivery driver left a large package outside your building's main door instead of bringing it to your apartment, and it was stolen.",
+   "task": "Write an email to the delivery company in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service,\nI am writing to complain about a delivery that was supposed to arrive at my apartment on Tuesday, March 12. The tracking number is QX-482019. The package contained a new office chair that I ordered for $289.\nAccording to your tracking system, the package was \"delivered\" at 2:15 p.m. However, when I came home from work at 6 p.m., there was no package at my door. I later checked with my building manager, who looked at the security camera footage. It showed your driver leaving the package outside the building's main entrance, instead of bringing it up to my apartment or leaving it with the concierge, who is available all day. About thirty minutes later, a stranger picked up the box and walked away.\nThis situation has been very frustrating. I work from home three days a week and urgently need the chair because of back pain. I've also spent several hours dealing with this problem.\nI would like your company to either send me a replacement chair immediately or give me a full refund. I would also appreciate it if you could remind your drivers to follow delivery instructions carefully.\nSincerely,\nKevin Tran"
+  },
+  "t2": {
+   "title": "Choosing a Community Event",
+   "info": "Your city wants to hold a free summer event for residents. Residents are asked to choose between two options.",
+   "options": [
+    "An outdoor movie night in the park every Friday in July and August.",
+    "A one-day summer festival with food, music, and activities."
+   ],
+   "sample": "I would choose Option A, an outdoor movie night in the park every Friday in July and August.\nMy main reason is that weekly movie nights would give residents many opportunities to enjoy the event. A one-day festival can be exciting, but if people are busy, travelling or sick that day, they would miss it completely. With movie nights every Friday, people could attend whenever it's convenient for them.\nSecond, movie nights are relaxing and suitable for people of all ages. Families could bring blankets and snacks, and children, parents and grandparents could enjoy a film together. In contrast, a big festival can be crowded, noisy and tiring, which might not be comfortable for seniors or families with young children.\nThird, regular events help build a stronger community. Seeing the same neighbours every week would encourage people to talk and make new friends.\nI understand that a festival offers more variety, like food, music and activities. However, movie nights would also be less expensive to organize, since they only require a screen, a projector and some volunteers. For these reasons, I believe outdoor movie nights are the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours wants to learn how to cook but doesn't know where to start. Give your friend some advice.",
+   "sample": "That's great that you want to learn to cook! Here's some advice to get started. First, start with simple recipes that use only a few ingredients, like pasta with tomato sauce, scrambled eggs, or a stir-fry. Once you're comfortable, you can try more complicated dishes. Second, buy a few basic tools, like a good knife, a cutting board, a frying pan and a pot. You don't need expensive equipment. Third, watch cooking videos online. Seeing someone cook step by step is much easier than just reading a recipe. Fourth, read the whole recipe before you start, and prepare all your ingredients first. That way, you won't panic in the middle of cooking. Fifth, don't be afraid to make mistakes. Everyone burns something at first! And finally, cook with a friend or family member who knows how to cook. It's more fun, and you'll learn faster."
+  },
+  "t2": {
+   "text": "Talk about a time when you had to learn something new for your job or studies. Describe what happened.",
+   "sample": "When I started my job as an office assistant three years ago, I had to learn how to use a new accounting software program. I had never worked with accounting software before, so I was quite nervous. My manager gave me a short training session on my first day, but there was so much information that I couldn't remember everything. So, I decided to watch online tutorials in the evenings and practise with sample data. I also made a small notebook with step-by-step instructions for the tasks I did most often, like creating invoices and recording payments. Whenever I had a question, I asked a co-worker who had used the program for years, and she was always happy to help. After about a month, I felt confident using the software. Later, I even helped train a new employee. This experience taught me that with patience and practice, I can learn almost anything."
+  },
+  "t3": {
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "e": "👨‍🍳",
+      "x": 30.0,
+      "y": 50.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "👩",
+      "x": 60.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🧒",
+      "x": 80.0,
+      "y": 64.0,
+      "s": 34.0,
+      "label": ""
+     },
+     {
+      "e": "🍰",
+      "x": 50.0,
+      "y": 76.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🎂",
+      "x": 70.0,
+      "y": 30.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a family in a kitchen. On the left side, there's a man wearing a chef's hat, so he might be the father or a family member who loves cooking. In the middle, there's a woman, and on the right side, there's a young child. At the bottom, there's a piece of cake, and at the top, there's a birthday cake. It looks like they're preparing for a birthday party, maybe for the child. Everyone seems happy and excited. The man is probably finishing the cake, while the woman and child are watching. I imagine they'll soon add candles and sing \"Happy Birthday.\""
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "park",
+    "items": [
+     {
+      "e": "⚽",
+      "x": 50.0,
+      "y": 66.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "👦",
+      "x": 30.0,
+      "y": 56.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🪟",
+      "x": 76.0,
+      "y": 40.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🏠",
+      "x": 80.0,
+      "y": 36.0,
+      "s": 50.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a boy is playing soccer near a house, and there's a window behind the ball. I think the boy will kick the ball hard, and it will accidentally fly toward the window and break it. The boy will probably look shocked and worried. The owner of the house might come outside to see what happened. The boy will probably apologize and explain that it was an accident. The owner might be upset at first, but if the boy is honest, they might calm down. The boy's parents will probably have to pay for the window to be repaired. After this, the boy will likely play soccer at the park instead, where there's more space and no windows nearby."
+  },
+  "t5": {
+   "scenario": "Your school wants to raise money for new sports equipment. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Bake Sale",
+    "desc": "Students and parents bake goods to sell at lunchtime for one week."
+   },
+   "b": {
+    "name": "Fun Run",
+    "desc": "Students collect pledges from family and friends to run laps around the school field."
+   },
+   "persuade": "A parent prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a bake sale is popular, but I think a fun run would be a better way to raise money for sports equipment. First, a fun run usually raises much more money. Families and friends sponsor students for each lap, so even a small school can raise thousands of dollars. A bake sale often raises only a few hundred dollars, because items are sold for just one or two dollars each. Second, a fun run promotes physical activity, which matches our goal of buying sports equipment. It encourages students to exercise and have fun together. Third, a bake sale requires a lot of work from parents, who have to bake at home, and it can be difficult to follow allergy rules. Many students have food allergies, so a bake sale might not be safe for everyone. A fun run is inclusive, because students can run, jog or walk at their own pace."
+  },
+  "t6": {
+   "situation": "You and your friend planned a vacation together months ago. Now your friend wants to cancel because of money problems, but you've already paid a non-refundable deposit.",
+   "a": "Talk to your friend about going on the trip as planned.",
+   "b": "Talk to your friend about cancelling and sharing the lost deposit.",
+   "sample": "Hi, Sarah. Thanks for being honest with me about your money situation. I know it's not easy to talk about, and I really appreciate it. I'd still love to go on this trip with you, so I've been thinking about some ways we could make it more affordable. For example, we could change our hotel to a cheaper one, or rent an apartment and cook some of our meals instead of eating at restaurants. We could also skip some of the expensive tours and plan free activities, like hiking and visiting the beach. If it helps, I could cover a bit more of the costs now, and you could pay me back slowly after the trip, with no pressure. I've been looking forward to this vacation for months, and it wouldn't be the same without you. What do you think? Could one of these ideas work for you?"
+  },
+  "t7": {
+   "q": "Some people believe that it is important to have many friends. Others think it is better to have only a few close friends. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's better to have a few close friends than many casual friends. My first reason is that close friends offer real support. When you're going through a difficult time, like losing a job or a family problem, close friends will be there for you. Many casual friends might not even notice. Second, close friendships are built on trust. You can share your personal thoughts and feelings without worrying that they will be shared with others. Third, maintaining friendships takes time and energy. If you have too many friends, it's hard to spend quality time with each of them. However, I understand that having many friends also has advantages. You meet people with different backgrounds and ideas, and it can help you in your career by building a larger network. But overall, I believe a few deep friendships bring more happiness and meaning to life."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good backpack for their son who is starting high school. You found the backpack below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "🎒",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "💻",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the mall, and I found a backpack that would be perfect for Jason for high school. It's dark grey with a few small orange details, so it looks cool but not too flashy. It's quite big, about thirty litres, so it can hold all his books and binders. The best part is that it has a padded laptop compartment at the back, which fits up to a fifteen-inch laptop. On the front, there are two zipper pockets for pens, his phone and keys. There are also two side pockets for a water bottle and an umbrella. The shoulder straps are thick and padded, and there's a chest strap too, so it won't hurt his back. It's also water-resistant. It costs seventy-five dollars, and it comes with a five-year warranty. Should I get it?"
+  }
+ }
+}

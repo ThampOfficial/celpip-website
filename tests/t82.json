@@ -1,0 +1,1266 @@
+{
+ "id": "t82",
+ "title": "Practice Test 82",
+ "speakers": {
+  "Narrator": "N",
+  "Clerk": "F",
+  "Bruno": "M",
+  "Anita": "F",
+  "Peter": "M",
+  "Speaker": "F",
+  "Reporter": "M",
+  "Cleo": "F",
+  "Dan": "M",
+  "Faye": "F",
+  "Host": "M",
+  "Grace": "F",
+  "Tony": "M"
+ },
+ "listening": {
+  "parts": [
+   {
+    "n": 1,
+    "ctx": "You will hear a conversation between a man and a clerk at a dry cleaner.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Good morning. How can I help you?"
+       ],
+       [
+        "Bruno",
+        "Hi. I need this suit cleaned for a wedding next Saturday. There's also a stain on the jacket. I think it's red wine."
+       ],
+       [
+        "Clerk",
+        "Let me take a look. When did the stain happen?"
+       ],
+       [
+        "Bruno",
+        "About a week ago, at a dinner party."
+       ],
+       [
+        "Clerk",
+        "Wine stains are easier to remove when they're fresh. After a week, it might be more difficult, but we'll do our best. We have a special treatment for stains, which costs an extra ten dollars."
+       ],
+       [
+        "Bruno",
+        "Okay, please try. How much is it to clean the suit?"
+       ],
+       [
+        "Clerk",
+        "A two-piece suit is twenty-four dollars. With the stain treatment, it would be thirty-four dollars."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does the man need his suit cleaned?",
+        "opts": [
+         "For a business trip",
+         "For a wedding next Saturday",
+         "For a job interview",
+         "For a funeral"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What caused the stain?",
+        "opts": [
+         "Red wine",
+         "Tomato sauce",
+         "Ink",
+         "Coffee"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "How much does the stain treatment cost?",
+        "opts": [
+         "Twenty-four dollars",
+         "Thirty-four dollars",
+         "Five dollars",
+         "Ten dollars extra"
+        ],
+        "ans": 3
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Bruno",
+        "When will it be ready?"
+       ],
+       [
+        "Clerk",
+        "Our regular service takes three days, so it would be ready on Thursday. If you need it sooner, we have a same-day service for an extra fifteen dollars."
+       ],
+       [
+        "Bruno",
+        "Thursday is fine. The wedding isn't until Saturday."
+       ],
+       [
+        "Clerk",
+        "Great. Do you also need any alterations? The trousers look a little long."
+       ],
+       [
+        "Bruno",
+        "Actually, yes. Could you shorten them by about two centimetres?"
+       ],
+       [
+        "Clerk",
+        "Sure. That's an extra eighteen dollars, and it will still be ready on Thursday."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "When will the suit be ready?",
+        "opts": [
+         "Friday",
+         "Tomorrow",
+         "Thursday",
+         "Saturday"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "How much does same-day service cost?",
+        "opts": [
+         "An extra ten dollars",
+         "An extra fifteen dollars",
+         "An extra twenty-four dollars",
+         "It's free."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What alteration does the man want?",
+        "opts": [
+         "Lengthening the sleeves",
+         "Changing the buttons",
+         "Shortening the trousers",
+         "Taking in the jacket"
+        ],
+        "ans": 2
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        "Clerk",
+        "Here's your ticket. Please note that if we can't remove the stain completely, we'll let you know when you pick it up."
+       ],
+       [
+        "Bruno",
+        "Thanks. I hope it comes out."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How much do the alterations cost?",
+        "opts": [
+         "Twenty-four dollars",
+         "Ten dollars",
+         "Eighteen dollars",
+         "Fifteen dollars"
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What will happen if the stain can't be removed completely?",
+        "opts": [
+         "He'll get a refund.",
+         "The clerk will tell him at pickup.",
+         "He'll get a new suit.",
+         "They'll try again for free."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "ctx": "You will hear a conversation between two neighbours.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Anita",
+        "Peter, have you noticed the new speed bumps on our street?"
+       ],
+       [
+        "Peter",
+        "Yes, finally! Cars used to drive way too fast here."
+       ],
+       [
+        "Anita",
+        "I know. With all the kids playing outside, I was always worried someone would get hurt."
+       ],
+       [
+        "Peter",
+        "The city also lowered the speed limit to thirty kilometres an hour."
+       ],
+       [
+        "Anita",
+        "That's great. Did you know that several neighbours signed a petition last year? That's why the city made these changes."
+       ],
+       [
+        "Peter",
+        "Really? I didn't know. Who organized it?"
+       ],
+       [
+        "Anita",
+        "Mrs. Lopez from number twelve. She collected over a hundred signatures and presented them at a city council meeting."
+       ],
+       [
+        "Peter",
+        "Wow, that's impressive. We should thank her."
+       ],
+       [
+        "Anita",
+        "I was thinking of organizing a small street party this summer to celebrate. Maybe we could thank her then."
+       ],
+       [
+        "Peter",
+        "That's a lovely idea. Count me in. I can bring my barbecue."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What is new on their street?",
+        "opts": [
+         "Bike lanes",
+         "Speed bumps",
+         "A new playground",
+         "Streetlights"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What is the new speed limit?",
+        "opts": [
+         "Twenty kilometres an hour",
+         "Fifty kilometres an hour",
+         "Forty kilometres an hour",
+         "Thirty kilometres an hour"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why did the city make these changes?",
+        "opts": [
+         "The street was repaired.",
+         "A new school opened.",
+         "There was an accident.",
+         "Neighbours signed a petition."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Who organized the petition?",
+        "opts": [
+         "Mrs. Lopez",
+         "Anita",
+         "The city council",
+         "Peter"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What will Peter bring to the street party?",
+        "opts": [
+         "Drinks",
+         "His barbecue",
+         "Chairs",
+         "Music"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "ctx": "You will hear a speaker at a workshop about starting a small business.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Speaker",
+        "Good evening, everyone, and welcome to \"Starting Your Own Business.\" I'm Rachel, and I've been a small business advisor for over fifteen years. Tonight, I'll share some important tips for getting started."
+       ],
+       [
+        "Speaker",
+        "First, write a business plan. It doesn't need to be long, but it should describe what you're selling, who your customers are, how much it will cost to start, and how you'll make a profit. A good plan also helps if you need a loan from a bank."
+       ],
+       [
+        "Speaker",
+        "Second, research your competition. Find out who else is offering similar products or services, what they charge, and how you can be different or better."
+       ],
+       [
+        "Speaker",
+        "Third, register your business and get any licences you need. The requirements depend on your city and the type of business. For example, food businesses need health inspections."
+       ],
+       [
+        "Speaker",
+        "Fourth, keep your personal and business finances separate. Open a business bank account, and keep all your receipts. This will make tax time much easier."
+       ],
+       [
+        "Speaker",
+        "Finally, many new business owners don't know about free resources. Our centre offers free one-on-one advice sessions, and there are government grants for new entrepreneurs, especially young people and newcomers."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How long has Rachel been a small business advisor?",
+        "opts": [
+         "Over fifteen years",
+         "About ten years",
+         "Over twenty-five years",
+         "About five years"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What should a business plan describe?",
+        "opts": [
+         "Your personal history",
+         "What you're selling, your customers, costs, and profit",
+         "Your competitors' plans",
+         "Only your prices"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why should people research their competition?",
+        "opts": [
+         "To copy their products",
+         "To learn how they can be different or better",
+         "To find employees",
+         "To buy their businesses"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What do food businesses need?",
+        "opts": [
+         "A large building",
+         "Special insurance only",
+         "A university degree",
+         "Health inspections"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "Why should business and personal finances be separate?",
+        "opts": [
+         "It is required by law.",
+         "It will make tax time easier.",
+         "It saves money on fees.",
+         "Banks require it."
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Who are government grants especially for?",
+        "opts": [
+         "Seniors",
+         "Students only",
+         "Young people and newcomers",
+         "Large companies"
+        ],
+        "ans": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "ctx": "You will hear a news report.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Reporter",
+        "A popular hiking trail near Squamish, British Columbia, will now require visitors to book a free day pass in advance during the summer months."
+       ],
+       [
+        "Reporter",
+        "BC Parks says the trail to the top of the Stawamus Chief has become so popular that crowds are causing damage to plants and creating safety problems on narrow sections of the path. On busy weekends last summer, more than three thousand people hiked the trail in a single day."
+       ],
+       [
+        "Reporter",
+        "The new day passes will be available online two days before each date, starting at seven a.m. Each pass allows one vehicle or group to visit."
+       ],
+       [
+        "Reporter",
+        "Hikers who arrive by public transit or bicycle won't need a pass, as the program is mainly designed to reduce traffic and parking problems."
+       ],
+       [
+        "Reporter",
+        "Some local businesses worry that the new rules could reduce the number of tourists, but park officials say the passes will improve the experience for visitors."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "What will visitors now need to book?",
+        "opts": [
+         "A paid tour",
+         "A parking ticket",
+         "A camping spot",
+         "A free day pass"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many people hiked the trail on busy weekend days last summer?",
+        "opts": [
+         "More than three thousand",
+         "About one thousand",
+         "About thirty thousand",
+         "About three hundred"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "When will the day passes be available?",
+        "opts": [
+         "Two days before each date, at seven a.m.",
+         "One week before",
+         "On the same day",
+         "One month before"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Who won't need a pass?",
+        "opts": [
+         "Local residents",
+         "Hikers who arrive by transit or bicycle",
+         "Seniors",
+         "Children"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What concern do some local businesses have?",
+        "opts": [
+         "The trail will close.",
+         "The rules could reduce the number of tourists.",
+         "Parking will be free.",
+         "Prices will increase."
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "ctx": "You will hear three friends planning a surprise party for a friend.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Cleo",
+        "Mike's thirtieth birthday is coming up in three weeks. We have to plan something big."
+       ],
+       [
+        "Dan",
+        "Definitely. He's always organizing things for everyone else. It's time someone did something for him."
+       ],
+       [
+        "Faye",
+        "Should we do a surprise party?"
+       ],
+       [
+        "Cleo",
+        "Yes! But it's hard to keep secrets from him. He always finds out."
+       ],
+       [
+        "Dan",
+        "We could tell him we're just going out for a small dinner. Then we take him to a restaurant where everyone's waiting."
+       ],
+       [
+        "Faye",
+        "Good idea. Which restaurant?"
+       ],
+       [
+        "Cleo",
+        "He loves Mexican food. There's a restaurant downtown with a private room for up to thirty people."
+       ],
+       [
+        "Dan",
+        "How many people should we invite?"
+       ],
+       [
+        "Faye",
+        "Maybe twenty-five? His close friends, some co-workers, and his brother."
+       ],
+       [
+        "Cleo",
+        "His brother lives in Calgary, though. I'll call him to see if he can fly in. That would be a huge surprise."
+       ],
+       [
+        "Dan",
+        "That would be amazing. What about a gift?"
+       ],
+       [
+        "Faye",
+        "Everyone could chip in for something special. He's been talking about getting a new camera for photography."
+       ],
+       [
+        "Cleo",
+        "Great idea. If twenty-five people each give twenty dollars, we'll have five hundred dollars."
+       ],
+       [
+        "Dan",
+        "I'll book the private room tonight."
+       ],
+       [
+        "Faye",
+        "And I'll create a group chat for the guests, without Mike, of course!"
+       ]
+      ],
+      "qs": [
+       {
+        "q": "How old will Mike turn?",
+        "opts": [
+         "Twenty-five",
+         "Thirty",
+         "Thirty-five",
+         "Forty"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "Why do they want to do something for Mike?",
+        "opts": [
+         "He just got a new job.",
+         "He is sick.",
+         "He is moving away.",
+         "He always organizes things for everyone else."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How will they keep the party a surprise?",
+        "opts": [
+         "Invite him to a work meeting",
+         "Tell him they're going out for a small dinner",
+         "Tell him it's someone else's party",
+         "Have the party at his home"
+        ],
+        "ans": 1
+       },
+       {
+        "q": "What kind of food does Mike love?",
+        "opts": [
+         "Thai food",
+         "Italian food",
+         "Japanese food",
+         "Mexican food"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "How many people can the private room hold?",
+        "opts": [
+         "Up to thirty",
+         "Up to twenty",
+         "Up to twenty-five",
+         "Up to fifty"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "Where does Mike's brother live?",
+        "opts": [
+         "Calgary",
+         "Toronto",
+         "Vancouver",
+         "Montreal"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What gift will they buy?",
+        "opts": [
+         "A trip",
+         "A watch",
+         "A bicycle",
+         "A new camera"
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What will Faye do?",
+        "opts": [
+         "Buy the gift",
+         "Create a group chat for the guests",
+         "Call Mike's brother",
+         "Book the room"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "ctx": "You will hear a discussion on a radio program about whether companies should be allowed to track employees who work from home.",
+    "sections": [
+     {
+      "lines": [
+       [
+        "Host",
+        "Many companies now use software to track employees who work from home, such as recording keystrokes or taking screenshots of their computer screens. Is this acceptable? I'm joined by Grace Nguyen, a privacy lawyer, and Tony Rossi, a business owner."
+       ],
+       [
+        "Tony",
+        "As a business owner, I need to know that my employees are actually working when they're paid to work. Before the pandemic, I could see them in the office. Now, tracking software is the only way to make sure work is getting done."
+       ],
+       [
+        "Grace",
+        "I understand the concern, but constant monitoring can damage trust and increase stress. Studies show that employees who feel watched all the time are less creative and more likely to quit."
+       ],
+       [
+        "Tony",
+        "But if employees are honest and working hard, they have nothing to worry about."
+       ],
+       [
+        "Grace",
+        "It's not only about honesty. Some tracking software captures personal information, like private messages or banking details, if employees use their work computers for personal tasks. That's a serious privacy risk."
+       ],
+       [
+        "Tony",
+        "That's a fair point. I wouldn't want to see my employees' private information."
+       ],
+       [
+        "Grace",
+        "Instead of tracking every keystroke, companies could focus on results. Set clear goals and deadlines, and measure whether employees meet them."
+       ],
+       [
+        "Tony",
+        "Measuring results makes sense. I think I might try that approach before using tracking software."
+       ]
+      ],
+      "qs": [
+       {
+        "q": "Why does Tony want to track employees?",
+        "opts": [
+         "To make sure they're working when paid",
+         "To protect company data",
+         "To check their health",
+         "To reduce costs"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What do studies show about employees who feel watched all the time?",
+        "opts": [
+         "They work harder.",
+         "They are happier.",
+         "They are less creative and more likely to quit.",
+         "They take fewer sick days."
+        ],
+        "ans": 2
+       },
+       {
+        "q": "What does Tony say about honest employees?",
+        "opts": [
+         "They don't need jobs.",
+         "They should be paid more.",
+         "They should work in the office.",
+         "They have nothing to worry about."
+        ],
+        "ans": 3
+       },
+       {
+        "q": "What privacy risk does Grace mention?",
+        "opts": [
+         "Software may capture private messages or banking details.",
+         "Computers may be hacked.",
+         "Employees may steal data.",
+         "Cameras may record families."
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Grace suggest instead?",
+        "opts": [
+         "Focusing on results with clear goals and deadlines",
+         "Calling employees every hour",
+         "Banning remote work",
+         "Installing cameras"
+        ],
+        "ans": 0
+       },
+       {
+        "q": "What does Tony decide he might do?",
+        "opts": [
+         "Ask employees to return to the office",
+         "Try measuring results before using tracking software",
+         "Hire a manager",
+         "Buy tracking software immediately"
+        ],
+        "ans": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "P1": {
+   "passage": [
+    "Dear Member,",
+    "Thank you for joining the Riverside Community Garden. We're excited to have you as part of our growing community! Here is some important information for the season.",
+    "Each member has been assigned a garden plot measuring three metres by three metres. Your plot number and location are listed on the attached map. Plots must be planted by June 1. If a plot remains unplanted after this date, it may be given to someone on the waiting list.",
+    "Water is available from taps located throughout the garden. To conserve water, please water your plants early in the morning or in the evening, and use the watering cans provided rather than leaving hoses running.",
+    "All members are required to volunteer four hours per season to help maintain the shared areas, such as the paths, compost bins, and flower beds. You can sign up for volunteer shifts on the board in the tool shed.",
+    "Only organic gardening methods are allowed. Chemical pesticides and fertilizers are not permitted, as they can harm other members' plants and the bees that pollinate the garden.",
+    "Our first community potluck will be held on Saturday, May 24, at noon in the garden. Everyone is welcome to bring a dish to share.",
+    "Happy gardening!",
+    "Riverside Community Garden Committee"
+   ],
+   "resp": [
+    "Dear Riverside Community Garden Committee,",
+    "Thank you for accepting me as a new [7]. I'm very excited to start my first garden.",
+    "I have a few questions. I'm [8] new to gardening, so I'm not sure what to plant. Are there any experienced gardeners who might be willing to give [9] to beginners?",
+    "Also, I will be travelling for two weeks in July. Would it be possible for another member to [10] my plants while I'm away?",
+    "Finally, I'd love to attend the potluck on May 24. I'm planning to bring a homemade vegetable [11].",
+    "Thank you,",
+    "Maria Gonzalez"
+   ],
+   "qs": [
+    {
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To ask for donations",
+      "To announce a garden closure",
+      "To give new members information about the community garden",
+      "To sell garden tools"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How big is each garden plot?",
+     "opts": [
+      "Six metres by three metres",
+      "Three metres by three metres",
+      "One metre by two metres",
+      "Five metres by five metres"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What may happen if a plot is not planted by June 1?",
+     "opts": [
+      "The member will pay a fine.",
+      "Nothing.",
+      "The garden committee will plant it.",
+      "It may be given to someone on the waiting list."
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When should members water their plants?",
+     "opts": [
+      "Whenever they want",
+      "At noon",
+      "Early in the morning or in the evening",
+      "Only on weekends"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How many volunteer hours are required per season?",
+     "opts": [
+      "Four hours",
+      "Eight hours",
+      "Ten hours",
+      "Two hours"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Why are chemical pesticides not allowed?",
+     "opts": [
+      "They can harm other plants and bees.",
+      "They smell bad.",
+      "They are too expensive.",
+      "They attract animals."
+     ],
+     "ans": 0
+    }
+   ],
+   "blanks": {
+    "7": {
+     "opts": [
+      "member",
+      "owner",
+      "farmer",
+      "visitor"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "never",
+      "rarely",
+      "completely",
+      "hardly"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "plants",
+      "money",
+      "tools",
+      "advice"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "sell",
+      "remove",
+      "water",
+      "pick"
+     ],
+     "ans": 2
+    },
+    "11": {
+     "opts": [
+      "book",
+      "soup",
+      "chair",
+      "car"
+     ],
+     "ans": 1
+    }
+   }
+  },
+  "P2": {
+   "diagram": "<div class=\"dg\"><h3>City Museum — Admission and Programs</h3>\n<table><tr><th>Ticket</th><th>Price</th><th>Notes</th></tr>\n<tr><td>Adult</td><td>$24</td><td>—</td></tr>\n<tr><td>Senior (65+) / Student</td><td>$18</td><td>Student ID required</td></tr>\n<tr><td>Youth (6–17)</td><td>$12</td><td>Under 6 free</td></tr>\n<tr><td>Family (2 adults + up to 3 youth)</td><td>$62</td><td>—</td></tr>\n</table><p>Free admission Thursday evenings, 5–9 p.m. Audio guide: $5. Special exhibit \"Ancient Egypt\": $8 extra.<br>Guided tours daily at 11 a.m. and 2 p.m. (free with admission).</p></div>",
+   "email": [
+    "Hi Leah,",
+    "Let's go to the City Museum! If we go on [1] evening, admission is free.",
+    "But if we want to see the special exhibit, \"Ancient Egypt,\" it costs [2] extra.",
+    "I'd like to rent an [3] for $5, so I can learn more about the exhibits.",
+    "There are also free guided tours at 11 a.m. and [4], but those are during the day.",
+    "Since you're a student, if we go on another day, you'll pay [5], but you need your student ID.",
+    "Talk soon,",
+    "Sam"
+   ],
+   "qs": [
+    {
+     "q": "How much is a family ticket?",
+     "opts": [
+      "$62",
+      "$24",
+      "$48",
+      "$18"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who gets in free?",
+     "opts": [
+      "Youth",
+      "Seniors",
+      "Students",
+      "Children under 6"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "When are guided tours offered?",
+     "opts": [
+      "Thursday evenings",
+      "Only on weekends",
+      "Daily at 11 a.m. and 2 p.m.",
+      "Every hour"
+     ],
+     "ans": 2
+    }
+   ],
+   "blanks": {
+    "1": {
+     "opts": [
+      "Thursday",
+      "Saturday",
+      "Monday",
+      "Friday"
+     ],
+     "ans": 0
+    },
+    "2": {
+     "opts": [
+      "$12",
+      "$8",
+      "$5",
+      "$24"
+     ],
+     "ans": 1
+    },
+    "3": {
+     "opts": [
+      "headset",
+      "umbrella",
+      "ticket",
+      "audio guide"
+     ],
+     "ans": 3
+    },
+    "4": {
+     "opts": [
+      "2 p.m.",
+      "noon",
+      "5 p.m.",
+      "4 p.m."
+     ],
+     "ans": 0
+    },
+    "5": {
+     "opts": [
+      "$24",
+      "$12",
+      "nothing",
+      "$18"
+     ],
+     "ans": 3
+    }
+   }
+  },
+  "P3": {
+   "passage": [
+    "A. Every winter, the Rideau Canal in Ottawa becomes the Rideau Canal Skateway, but Ottawa isn't the only city famous for outdoor skating. Winnipeg's Red River Mutual Trail is one of the longest naturally frozen skating trails in the world, stretching up to about nine kilometres on the Red and Assiniboine rivers.",
+    "B. The trail is maintained by The Forks, a popular meeting place in downtown Winnipeg. Workers clear snow and flood the ice regularly to keep it smooth and safe for skaters.",
+    "C. Along the trail, visitors can find warming huts designed by architects and artists from around the world. Each year, there is a design competition, and the winning huts become part of the trail. Some huts look like giant animals, while others are made of ice or recycled materials.",
+    "D. The trail's opening date depends on the weather. The ice must be thick enough to support many skaters, so the trail usually opens in January and closes in late February or early March, when temperatures rise."
+   ],
+   "qs": [],
+   "blanks": {},
+   "stmts": [
+    {
+     "s": "Warming huts are designed by architects and artists.",
+     "ans": "C"
+    },
+    {
+     "s": "The trail's opening date depends on the weather.",
+     "ans": "D"
+    },
+    {
+     "s": "The trail is about nine kilometres long.",
+     "ans": "A"
+    },
+    {
+     "s": "Workers flood the ice to keep it smooth.",
+     "ans": "B"
+    },
+    {
+     "s": "There is a design competition each year.",
+     "ans": "C"
+    },
+    {
+     "s": "The trail usually opens in January.",
+     "ans": "D"
+    },
+    {
+     "s": "The trail is on two rivers.",
+     "ans": "A"
+    },
+    {
+     "s": "The Forks maintains the trail.",
+     "ans": "B"
+    },
+    {
+     "s": "The trail is open all year round.",
+     "ans": "E"
+    }
+   ]
+  },
+  "P4": {
+   "passage": [
+    "Is Working Four Days a Week the Future?",
+    "In recent years, several companies around the world have tested a four-day work week, where employees work four days instead of five, without a reduction in pay. Some Canadian companies have also started experimenting with this idea.",
+    "Supporters say a four-day week can improve employees' well-being and productivity. In a large trial in the United Kingdom, most participating companies reported that employees were less stressed and took fewer sick days, while productivity stayed the same or even improved. Many companies decided to keep the four-day week after the trial ended.",
+    "A four-day week can also help companies attract and keep talented employees. In a competitive job market, it can be a powerful benefit.",
+    "However, it doesn't work for every type of business. Hospitals, restaurants, and stores need to be open every day, so they would need to hire more staff or create rotating schedules. Some employees also find it difficult to complete all their work in four days, which can lead to longer, more stressful workdays.",
+    "\"The four-day week isn't about working less,\" says business consultant Dr. Laura Kim. \"It's about working smarter, by cutting unnecessary meetings and focusing on what really matters.\""
+   ],
+   "comment": [
+    "My company [6] a four-day work week last year, and it has made a big difference in my life. I now have every Friday off, which gives me time to [7] my errands, see the doctor, and spend more time with my kids. At first, I worried that I wouldn't [8] all my work in four days. But our team cut down on meetings, and we became much more [9]. I'm less tired, and I actually enjoy my job more. I hope more companies [10] this idea."
+   ],
+   "qs": [
+    {
+     "q": "What is a four-day work week?",
+     "opts": [
+      "Working four weeks a month",
+      "Working four days instead of five without a pay cut",
+      "Working four hours a day",
+      "Working only on weekends"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What did most UK trial companies report?",
+     "opts": [
+      "Companies lost money.",
+      "Employees worked longer hours.",
+      "Employees were less stressed and took fewer sick days.",
+      "Productivity decreased a lot."
+     ],
+     "ans": 2
+    },
+    {
+     "q": "How can a four-day week help companies?",
+     "opts": [
+      "It reduces the need for managers.",
+      "It helps attract and keep talented employees.",
+      "It reduces taxes.",
+      "It increases prices."
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Why doesn't it work for every business?",
+     "opts": [
+      "Some businesses need to be open every day.",
+      "It's illegal in Canada.",
+      "It's too expensive for all companies.",
+      "Employees don't want it."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "What does Dr. Laura Kim say?",
+     "opts": [
+      "It's about working less.",
+      "It's not a good idea.",
+      "It only works for small companies.",
+      "It's about working smarter."
+     ],
+     "ans": 3
+    }
+   ],
+   "blanks": {
+    "6": {
+     "opts": [
+      "refused",
+      "rejected",
+      "introduced",
+      "cancelled"
+     ],
+     "ans": 2
+    },
+    "7": {
+     "opts": [
+      "run",
+      "avoid",
+      "lose",
+      "forget"
+     ],
+     "ans": 0
+    },
+    "8": {
+     "opts": [
+      "lose",
+      "start",
+      "finish",
+      "hate"
+     ],
+     "ans": 2
+    },
+    "9": {
+     "opts": [
+      "lazy",
+      "slow",
+      "tired",
+      "efficient"
+     ],
+     "ans": 3
+    },
+    "10": {
+     "opts": [
+      "stop",
+      "ban",
+      "try",
+      "avoid"
+     ],
+     "ans": 2
+    }
+   }
+  }
+ },
+ "writing": {
+  "t1": {
+   "points": [
+    "Give details about your order.",
+    "Describe the damage.",
+    "Say what you want the store to do."
+   ],
+   "title": "Damaged Item from an Online Store",
+   "info": "You ordered a lamp from an online store. When it arrived, the glass part of the lamp was broken.",
+   "task": "Write an email to the store's customer service department in about 150-200 words. Your email should do the following things:",
+   "sample": "Dear Customer Service,\nI am writing about an order I placed on your website, Modern Living, on November 3. I ordered a table lamp, the model \"Aurora,\" with a white glass shade, for $129 plus $15 for shipping. My order number is ML-23781.\nThe package arrived yesterday, November 10. Unfortunately, when I opened the box, I found that the glass shade was completely broken into several pieces. The box itself also had a large dent on one side, so I believe the lamp was damaged during shipping. In addition, there was very little packing material inside the box to protect the glass. I took photos of the damaged box and the broken lamp, and I have attached them to this email.\nI bought this lamp as a gift for my mother's birthday, which is next week, so I am very disappointed. I would like you to send me a replacement lamp as soon as possible, preferably with express shipping at no extra cost. If a replacement is not available, I would like a full refund, including the shipping cost. Please also let me know whether I need to return the broken lamp.\nThank you for your help.\nSincerely,\nOlivia Brown"
+  },
+  "t2": {
+   "title": "Improving Workplace Health",
+   "info": "Your company wants to help employees be healthier. Employees are asked to choose between two options.",
+   "options": [
+    "Provide a free gym membership for every employee.",
+    "Provide free healthy snacks and lunches in the office."
+   ],
+   "sample": "I would choose Option B, free healthy snacks and lunches in the office.\nMy main reason is that everyone needs to eat every day, so all employees would benefit from this program. A gym membership would only help those who are interested in going to the gym and have time to go. Many employees, especially parents with young children or people with long commutes, simply don't have time to exercise before or after work. But everyone eats lunch, and providing healthy food would improve everyone's diet without requiring any extra time.\nSecond, healthy meals would help employees feel more energetic and focused during the workday. When people skip lunch or eat fast food, they often feel tired in the afternoon. Nutritious food can improve concentration and productivity.\nThird, eating lunch together would encourage employees to take a real break and connect with their co-workers, which can reduce stress and build a stronger team.\nI understand that exercise is also very important for health. However, employees can walk, run or bike without a gym membership. For these reasons, I believe free healthy food is the better choice."
+  }
+ },
+ "speaking": {
+  "t1": {
+   "text": "A friend of yours has a job interview by video call next week. Give your friend some advice.",
+   "sample": "That's exciting! Video interviews are becoming very common, so here's some advice. First, test your technology the day before. Make sure your camera, microphone and internet connection work well, and download the video app if you need to. Second, choose a quiet, clean space with good lighting. Sit facing a window or a lamp, so your face is clearly visible, and make sure the background isn't messy. Third, dress professionally, at least from the waist up! It helps you feel confident. Fourth, look at the camera, not the screen, when you speak. This creates eye contact with the interviewer. Fifth, have a copy of your resume and some notes nearby, but don't read from them. And finally, log in about five minutes early, so you're not rushing. Turn off notifications on your computer and phone, so nothing interrupts you."
+  },
+  "t2": {
+   "text": "Talk about a time when you made a new friend. Describe how you met and why you became friends.",
+   "sample": "I met one of my closest friends, Ana, in an English class when I first moved to Canada. On the first day, the teacher asked us to work in pairs, and Ana was sitting next to me. We started talking and discovered that we had both moved from different countries in the same month, and we were both feeling lonely and nervous about our new lives. After class, we went for coffee and talked for two hours. We had so much in common. We both love cooking, hiking and old movies. Over the next few months, we helped each other a lot. We studied together for our English tests, shared tips about finding jobs, and explored the city on weekends. Now, five years later, we're still best friends. She was even a bridesmaid at my wedding. I'm so grateful that we were sitting next to each other on that first day."
+  },
+  "t3": {
+   "scene": {
+    "bg": "street",
+    "items": [
+     {
+      "e": "🏪",
+      "x": 30.0,
+      "y": 40.0,
+      "s": 50.0,
+      "label": ""
+     },
+     {
+      "e": "🍞",
+      "x": 30.0,
+      "y": 60.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "🧑",
+      "x": 50.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "👵",
+      "x": 70.0,
+      "y": 60.0,
+      "s": 40.0,
+      "label": ""
+     },
+     {
+      "e": "🛍️",
+      "x": 80.0,
+      "y": 70.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "This picture shows a scene outside a small bakery. On the left side, there's the bakery, and in front of it, there's some bread, so it's probably a local bakery that sells fresh bread. In the middle, there's a young man, and on the right side, there's an older woman holding a shopping bag. It looks like they might be neighbours, chatting after buying bread. They both seem friendly and happy. Overall, it looks like a typical morning in a small neighbourhood, where people know each other and stop to talk. I imagine the young man might offer to help the older woman carry her bags home."
+  },
+  "t4": {
+   "text": "In this picture, what do you think will most probably happen next?",
+   "scene": {
+    "bg": "office",
+    "items": [
+     {
+      "e": "📞",
+      "x": 40.0,
+      "y": 50.0,
+      "s": 30.0,
+      "label": ""
+     },
+     {
+      "e": "☕",
+      "x": 60.0,
+      "y": 56.0,
+      "s": 26.0,
+      "label": ""
+     },
+     {
+      "e": "🧑‍💼",
+      "x": 50.0,
+      "y": 40.0,
+      "s": 46.0,
+      "label": ""
+     },
+     {
+      "e": "🐱",
+      "x": 76.0,
+      "y": 70.0,
+      "s": 30.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "In this picture, a man is working from home, and he's on an important phone call. On the desk, there's a cup of coffee, and on the floor, there's a cat that seems to be getting ready to jump onto the desk. I think the cat will jump up onto the desk and walk across the keyboard, or even knock over the coffee. The man might be surprised and say something loudly during his call. If the coffee spills, he'll have to quickly move his papers and laptop. The person on the other end of the call might laugh if they hear what's happening. After the call, the man will probably clean up the mess and put the cat in another room during his next meeting."
+  },
+  "t5": {
+   "scenario": "Your neighbourhood association has some money to improve the local park. Two options have been suggested. Choose the one you prefer.",
+   "a": {
+    "name": "Outdoor Ping-Pong Tables",
+    "desc": "Install two concrete ping-pong tables for people of all ages."
+   },
+   "b": {
+    "name": "Picnic Shelter",
+    "desc": "Build a covered picnic area with tables and barbecues."
+   },
+   "persuade": "A neighbour prefers the other option. Persuade them that your choice is better.",
+   "sample": "I understand why a picnic shelter would be nice, but I think outdoor ping-pong tables would be a better choice for our park. First, ping-pong is an activity that people of all ages can enjoy, from children to seniors. It's easy to learn, and it's a great way to stay active and have fun. Second, ping-pong tables would encourage people to interact with each other. Neighbours who don't know each other often start playing together, which builds a stronger community. Third, concrete ping-pong tables are very durable and don't need much maintenance, while a picnic shelter with barbecues would need regular cleaning and could attract garbage and pests. Also, ping-pong tables would be used every day, while a picnic shelter would mainly be used on summer weekends. There's already a covered picnic area at Riverside Park, just a ten-minute walk away."
+  },
+  "t6": {
+   "situation": "You recently found out that your landlord plans to sell the building you live in. You're worried that the new owner might ask you to move out.",
+   "a": "Talk to your landlord about your concerns.",
+   "b": "Talk to a tenant rights organization for advice.",
+   "sample": "Hi, Mr. Thompson. Thank you for taking the time to talk with me. I heard that you're planning to sell the building, and I wanted to ask you a few questions. I've lived here for six years, and I really love my apartment and the neighbourhood. My children go to the school down the street, so moving would be very difficult for our family. Could you tell me if you've already found a buyer, and when the sale might happen? I'm also wondering if you know whether the new owner plans to keep the current tenants. I understand that you have the right to sell your building, and I'm not trying to cause any problems. I'd just appreciate it if you could keep me informed and maybe mention to the buyer that we're good, long-term tenants who always pay rent on time. Thank you for understanding."
+  },
+  "t7": {
+   "q": "Some people think that it is better to live in the same city for your whole life. Others think it is better to live in different places. What is your opinion? Explain your reasons.",
+   "sample": "In my opinion, it's better to live in different places at least once during your life. My first reason is that moving to a new place helps you grow as a person. You have to adapt to new situations, make new friends and solve problems on your own, which makes you more independent and confident. Second, living in different places exposes you to new cultures, foods and ways of thinking. This makes you more open-minded and understanding of other people. Third, different cities offer different opportunities, like jobs or education programs that might not be available in your hometown. However, I understand that staying in one city also has benefits. You can maintain close relationships with family and long-time friends, and you feel a strong sense of belonging. But I believe that experiencing life in different places, even for a few years, is valuable for everyone."
+  },
+  "t8": {
+   "text": "Your friend wants to buy a good bike helmet for their daughter. You found the helmet below in a store. Call your friend and describe it in detail. Your friend cannot see it.",
+   "scene": {
+    "bg": "plain",
+    "items": [
+     {
+      "e": "⛑️",
+      "x": 46.0,
+      "y": 50.0,
+      "s": 80.0,
+      "label": ""
+     },
+     {
+      "e": "🚲",
+      "x": 78.0,
+      "y": 40.0,
+      "s": 26.0,
+      "label": ""
+     }
+    ]
+   },
+   "sample": "Hi, it's me! I'm at the bike shop, and I found a helmet that would be perfect for Emma. It's a children's helmet, for kids aged five to ten. It's bright pink with little white stars on it, and I think she'll love it. It also has a small LED light on the back that flashes, so drivers can see her when it's getting dark. Inside, there's a dial at the back that you turn to adjust the size, so it'll fit her for a few years as she grows. The straps are padded, so they won't hurt her chin, and the buckle has a magnetic clip, which is easy for kids to open and close by themselves. It's also certified for safety in Canada. It's forty-nine dollars. What do you think? Should I buy it?"
+  }
+ }
+}
